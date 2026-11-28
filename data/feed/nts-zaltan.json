@@ -5,6 +5,16 @@
  "id": "nts-zaltan",
  "items": [
   {
+   "date": "2026-11-27T14:00:00Z",
+   "desc": "Monthly sessions from Zaltan, the mind behind Paris-based leftfield dance, electronic & downtempo imprint Antinote, with occasional appearances from friends and artists on the label.",
+   "id": "zaltan-27th-november-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/dbb99ccf-1481-4454-bc0a-593cd681d662_1795651200.png",
+   "location": "Paris",
+   "tags": "Balearic House, Synth Pop",
+   "title": "Antinote w/ Zaltan",
+   "url": "https://www.nts.live/shows/zaltan/episodes/zaltan-27th-november-2026"
+  },
+  {
    "date": "2026-10-02T13:00:00Z",
    "desc": "Monthly sessions from Zaltan, the mind behind Paris-based leftfield dance, electronic & downtempo imprint Antinote, with occasional appearances from friends and artists on the label.",
    "id": "zaltan-2nd-october-2026",
@@ -113,19 +123,9 @@
    "tags": "House, Electro",
    "title": "Antinote w/ Theo Peyrator",
    "url": "https://www.nts.live/shows/zaltan/episodes/zaltan-2nd-october-2025"
-  },
-  {
-   "date": "2025-08-07T13:00:00Z",
-   "desc": "Monthly sessions from Zaltan, the mind behind Paris-based leftfield dance, electronic & downtempo imprint Antinote, with occasional appearances from friends and artists on the label.",
-   "id": "zaltan-7th-august-2025",
-   "image": "https://media.ntslive.co.uk/resize/400x400/8f00cf06-cbee-4119-b85c-fc9c6625794e_1754524800.jpeg",
-   "location": "Paris",
-   "tags": "Electronica, Bass, Experimental, Trip Hop",
-   "title": "Antinote w/ Désiré Bonaventure",
-   "url": "https://www.nts.live/shows/zaltan/episodes/zaltan-7th-august-2025"
   }
  ],
  "kind": "nts",
  "name": "Antinote w/ Zaltan",
- "updatedAt": "2026-10-20T08:42:00Z"
+ "updatedAt": "2026-11-28T21:30:32Z"
 }

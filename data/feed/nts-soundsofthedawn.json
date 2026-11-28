@@ -5,6 +5,16 @@
  "id": "nts-soundsofthedawn",
  "items": [
   {
+   "date": "2026-11-28T08:00:00Z",
+   "desc": "Sounds of the Dawn is a monthly two hour session through new age, ambient, environmental, meditation and relaxation cassettes from the seventies to the nineties. Tune in and zone out.",
+   "id": "soundsofthedawn-28th-november-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/fe2684c4-a54c-4c45-acab-fa63031666d2_1795651200.png",
+   "location": "Detroit",
+   "tags": "Electronica, Balearic House, Fourth World",
+   "title": "Sounds Of The Dawn",
+   "url": "https://www.nts.live/shows/soundsofthedawn/episodes/soundsofthedawn-28th-november-2026"
+  },
+  {
    "date": "2026-10-31T08:00:00Z",
    "desc": "Sounds of the Dawn is a monthly two hour session through new age, ambient, environmental, meditation and relaxation cassettes from the seventies to the nineties. Tune in and zone out.",
    "id": "soundsofthedawn-31st-october-2026",
@@ -113,19 +123,9 @@
    "tags": "Kosmische, New Age",
    "title": "Sounds Of The Dawn",
    "url": "https://www.nts.live/shows/soundsofthedawn/episodes/soundsofthedawn-24th-january-2026"
-  },
-  {
-   "date": "2025-11-29T08:00:00Z",
-   "desc": "Sounds of the Dawn is a monthly two hour session through new age, ambient, environmental, meditation and relaxation cassettes from the seventies to the nineties. Tune in and zone out.",
-   "id": "soundsofthedawn-29th-november-2025",
-   "image": "https://media.ntslive.co.uk/resize/400x400/95124244-f7fb-49f5-8dd1-f705b95920ca_1764288000.png",
-   "location": "Detroit",
-   "tags": "Kosmische, Ambient, New Age",
-   "title": "Sounds Of The Dawn",
-   "url": "https://www.nts.live/shows/soundsofthedawn/episodes/soundsofthedawn-29th-november-2025"
   }
  ],
  "kind": "nts",
  "name": "Sounds Of The Dawn",
- "updatedAt": "2026-10-31T22:30:49Z"
+ "updatedAt": "2026-11-28T21:30:32Z"
 }
