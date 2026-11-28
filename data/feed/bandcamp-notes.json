@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-11-28T15:30:50Z",
+   "desc": "Cool gifts for music enjoyers",
+   "duration": null,
+   "id": "https:--bandcamp.substack.com-p-the-second-annual-bandcamp-notes",
+   "image": "https://substackcdn.com/image/fetch/$s_!dMl3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0fb941c3-de23-42fc-9b56-a9a5772e3051_1456x1048.jpeg",
+   "title": "The Second Annual Bandcamp Notes Holiday Gift Guide",
+   "url": "https://bandcamp.substack.com/p/the-second-annual-bandcamp-notes"
+  },
+  {
+   "audio": null,
    "date": "2026-11-18T18:49:50Z",
    "desc": "Ambient pop powerhouse",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!fiU2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd857710-e4ec-4c59-8ef1-a5e90cefe711_1456x1048.jpeg",
    "title": "I Love This Record - \"The Amazing Undersea Adventures of Aqua Kitty and Friends\" by Heavy Vegetable",
    "url": "https://bandcamp.substack.com/p/i-love-this-record-the-amazing-undersea"
-  },
-  {
-   "audio": null,
-   "date": "2026-08-05T17:02:17Z",
-   "desc": "Give the drummer some",
-   "duration": null,
-   "id": "https:--bandcamp.substack.com-p-cool-band-alert-sunken-cages",
-   "image": "https://substackcdn.com/image/fetch/$s_!a_kC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc692a2ae-d19f-4a54-9238-56c2a21785b6_1456x1048.jpeg",
-   "title": "Cool Band Alert - Sunken Cages",
-   "url": "https://bandcamp.substack.com/p/cool-band-alert-sunken-cages"
   }
  ],
  "kind": "rss",
  "name": "Bandcamp Notes (Bandcamp Daily)",
- "updatedAt": "2026-11-22T09:38:37Z"
+ "updatedAt": "2026-11-28T21:30:09Z"
 }

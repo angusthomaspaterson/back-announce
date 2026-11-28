@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "d": "2026-11-28T19:48:39Z",
+   "g": "Writing",
+   "s": "Tone Glow",
+   "sid": "tone-glow",
+   "t": "Tone Glow 249: Radie Peat",
+   "u": "https://toneglow.substack.com/p/tone-glow-249-radie-peat"
+  },
+  {
+   "d": "2026-11-28T15:30:50Z",
+   "g": "Writing",
+   "s": "Bandcamp Notes (Bandcamp Daily)",
+   "sid": "bandcamp-notes",
+   "t": "The Second Annual Bandcamp Notes Holiday Gift Guide",
+   "u": "https://bandcamp.substack.com/p/the-second-annual-bandcamp-notes"
+  },
+  {
    "d": "2026-11-28T01:00:00Z",
    "g": "BBC",
    "s": "6 Music's Rave Forever",
@@ -146,26 +162,10 @@
    "sp": "Sound Opinions Carole King's Tapestry",
    "t": "Carole King's Tapestry",
    "u": "https://sound-opinions-0YBNbAs3.simplecast.com/episodes/carole-kings-tapestry-pwkmwZkp-AWAOeL4T"
-  },
-  {
-   "d": "2026-11-27T03:41:08Z",
-   "g": "Progressive & Trance",
-   "s": "21C Progressive House",
-   "sid": "21c-progressive",
-   "t": "OBZ | The Racket Club",
-   "u": "https://soundcloud.com/21cprogressivehouse/obz-the-racket-club"
-  },
-  {
-   "d": "2026-11-27T03:30:00Z",
-   "g": "triple j",
-   "s": "Friday Mix with Dave Woodhead and Kailyn Crabbe",
-   "sid": "triplej-friday-mix",
-   "t": "Friday Mix: Anna Lunoe",
-   "u": "https://www.abc.net.au/triplej/programs/friday-mix/annalunoe-djset-2026/107421190"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 180,
+ "newCount": 182,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -231,5 +231,5 @@
   }
  ],
  "sources": 187,
- "updated": "2026-11-28T02:01:25Z"
+ "updated": "2026-11-28T21:30:09Z"
 }

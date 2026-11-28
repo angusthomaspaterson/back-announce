@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-11-28T19:48:39Z",
+   "desc": "An interview with the Irish folk musician and Lankum member about authenticity in traditional music, solidarity with Palestine, and her new solo album ‘No Human Tongue Can Tell’",
+   "duration": null,
+   "id": "https:--toneglow.substack.com-p-tone-glow-249-radie-peat",
+   "image": "https://substackcdn.com/image/fetch/$s_!_ydV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9bd6ba76-6c6d-466c-b8a1-ab5f8e3cc56c_2000x1500.jpeg",
+   "title": "Tone Glow 249: Radie Peat",
+   "url": "https://toneglow.substack.com/p/tone-glow-249-radie-peat"
+  },
+  {
+   "audio": null,
    "date": "2026-11-19T22:04:43Z",
    "desc": "An interview with the Italian producer about skateboarding, studying under the photographer Guido Guidi, and how hardcore punk inspired his new album ‘All Ages’",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!Nnc7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d50f066-2756-499e-ba2d-dd84b1ec2bc8_1039x1404.png",
    "title": "Tone Glow 237: Duncan Harrison",
    "url": "https://toneglow.substack.com/p/tone-glow-237-duncan-harrison"
-  },
-  {
-   "audio": null,
-   "date": "2026-08-20T22:14:44Z",
-   "desc": "An interview with the Canadian musician and painter Pat Klassen about trading noise tapes,",
-   "duration": null,
-   "id": "https:--toneglow.substack.com-p-tone-glow-236-barn-sour",
-   "image": "https://substack-post-media.s3.amazonaws.com/public/images/aad7ca00-5335-4f93-8d9d-8014779845d9_1170x760.jpeg",
-   "title": "Tone Glow 236: Barn Sour",
-   "url": "https://toneglow.substack.com/p/tone-glow-236-barn-sour"
   }
  ],
  "kind": "rss",
  "name": "Tone Glow",
- "updatedAt": "2026-11-20T00:32:45Z"
+ "updatedAt": "2026-11-28T21:30:09Z"
 }
