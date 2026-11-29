@@ -345,6 +345,52 @@ class Inbox(unittest.TestCase):
         gather.ingest_inbox(self.inbox, self.data, now="2026-11-30T02:00:00Z", log=lambda *_: None)
         self.assertEqual(gather.load_json(path, None), first, "same items, so the file is not rewritten")
 
+    def test_single_file_saves_are_unpacked(self):
+        # Chrome's "Webpage, Single File": the page inside an email-style wrapper, as Angus first saved it.
+        import email.mime.multipart
+        import email.mime.text
+        msg = email.mime.multipart.MIMEMultipart("related", type="text/html")
+        msg["From"], msg["Subject"], msg["Snapshot-Content-Location"] = "<Saved by Blink>", "Bandcamp Daily", "https://daily.bandcamp.com/"
+        page = email.mime.text.MIMEText(fixture("bandcamp-daily.html").decode("utf-8"), "html", "utf-8")
+        msg.attach(page)
+        msg.attach(email.mime.text.MIMEText("body{}", "css", "utf-8"))
+        sid, items = gather.read_saved_page(msg.as_bytes())
+        self.assertEqual(sid, "bandcamp-daily")
+        self.assertEqual(items, gather.parse_bandcamp_daily(fixture("bandcamp-daily.html"), {}))
+
+    def test_new_items_are_staggered(self):
+        src = [dict(s, drip=7) for s in self.SOURCES]
+        gather.dump_json(os.path.join(self.data, "sources.json"), {"items": src})
+        self.put("Bandcamp Daily.html", fixture("bandcamp-daily.html"))
+        gather.ingest_inbox(self.inbox, self.data, now="2026-11-29T02:00:00Z", log=lambda *_: None)
+        path = os.path.join(self.data, "feed", "bandcamp-daily.json")
+        doc = gather.load_json(path, None)
+        held = [i for i in doc["items"] if "published" in i]
+        self.assertEqual(len(held), len(doc["items"]) - 1, "everything new is staggered; the stored story is left alone")
+        dates = sorted(i["date"] for i in held)
+        self.assertEqual(dates[0], "2026-11-29T02:00:00Z", "the first is out at once")
+        self.assertLess(dates[-1], "2026-12-06T02:00:00Z", "the last within the week")
+        self.assertEqual(len(set(dates)), len(dates))
+        by_release = sorted(held, key=lambda i: i["date"])
+        self.assertEqual([i["published"] for i in by_release], sorted(i["published"] for i in held), "oldest first")
+        late = by_release[-1]
+        self.assertIn("published ", late["tags"])
+        st = gather.load_json(os.path.join(self.data, "status.json"), None)["sources"]["bandcamp-daily"]
+        self.assertEqual(st["newest"], "2026-11-29T02:00:00Z", "the newest one already out")
+        # The same page saved again two days later reschedules nothing.
+        self.put("Bandcamp Daily (1).html", fixture("bandcamp-daily.html"))
+        gather.ingest_inbox(self.inbox, self.data, now="2026-12-01T02:00:00Z", log=lambda *_: None)
+        self.assertEqual(gather.load_json(path, None), doc)
+
+    def test_stagger_spans_the_time_since_the_last_save(self):
+        items = [gather.item(f"a-{n}", f"Story {n}", f"https://daily.bandcamp.com/features/a-{n}", f"2026-12-0{n}T00:00:00Z") for n in (3, 2, 1)]
+        out = gather.drip(items, "2026-12-04T00:00:00Z", "2026-12-01T00:00:00Z", 7)
+        self.assertEqual([(i["id"], i["date"]) for i in out],
+                         [("a-1", "2026-12-04T00:00:00Z"), ("a-2", "2026-12-05T00:00:00Z"), ("a-3", "2026-12-06T00:00:00Z")])
+        self.assertEqual(out[0]["tags"], "published 1 Dec")
+        one = gather.drip(items[:1], "2026-12-04T00:00:00Z", None, 7)
+        self.assertEqual(one[0]["date"], "2026-12-04T00:00:00Z", "a single new item is out at once")
+
     def test_an_empty_inbox_changes_nothing(self):
         before = gather.load_json(os.path.join(self.data, "status.json"), None)
         self.assertEqual(gather.ingest_inbox(self.inbox, self.data, log=lambda *_: None), {"read": {}, "skipped": {}})

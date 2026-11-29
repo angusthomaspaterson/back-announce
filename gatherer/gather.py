@@ -25,12 +25,14 @@ Optional on any source:
   "inbox":  true for a source fed by hand: Angus saves its page from his browser into the inbox
             folder and --inbox reads the file. It is never fetched (Bandcamp Daily and Radio).
   "keep":   how many items to keep instead of the usual 25.
+  "drip":   for an inbox source, stagger newly read items over up to this many days.
 
 A source that fails keeps its previous feed file and the error is written to
 status.json. Only the standard library is used. Each source keeps its newest 25.
 """
 import argparse
 import datetime
+import email
 import html
 import http.client
 import json
@@ -679,7 +681,8 @@ def finish(items, src, now=None):
     """
     now_iso = iso(now or datetime.datetime.now(UTC))
     horizon = iso((now or datetime.datetime.now(UTC)) + datetime.timedelta(days=1))
-    items = [i for i in items if i.get("url") and not (i.get("date") and i["date"] > horizon)]
+    # (Items held back on purpose, with a release time ahead, carry "published": see drip.)
+    items = [i for i in items if i.get("url") and not (i.get("date") and i["date"] > horizon and "published" not in i)]
     # BBC and ABC episodes come down after a few weeks; drop any whose window has closed.
     items = [i for i in items if not (i.get("until") and i["until"] < now_iso)]
     if src.get("match"):
@@ -842,9 +845,23 @@ def select_sources(sources, only="", match="", skip=""):
 INBOX_SKIP = (".url", ".cmd", ".lnk", ".txt", ".ini", ".tmp", ".crdownload")
 
 
+def saved_html(data):
+    """The HTML of a saved page: the file itself, or the page unpacked from a browser's
+    "Webpage, Single File" (.mhtml), which wraps it like an email with attachments."""
+    if not isinstance(data, bytes):
+        return data
+    head = data[:3000].lower()
+    if b"mime-version" in head and b"multipart/related" in head:
+        for part in email.message_from_bytes(data).walk():
+            if part.get_content_type() == "text/html":      # the first one is the page itself
+                return (part.get_payload(decode=True) or b"").decode(part.get_content_charset() or "utf-8", "ignore")
+        raise ValueError("no page inside this saved file")
+    return data.decode("utf-8", "ignore")
+
+
 def read_saved_page(data):
     """Work out what a saved page is. Returns (source id, items), or raises ValueError saying why not."""
-    text = data.decode("utf-8", "ignore") if isinstance(data, bytes) else data
+    text = saved_html(data)
     if "<title>Client Challenge</title>" in text:
         raise ValueError("this is Bandcamp's challenge page, not the real one: reload the page, then save it again")
     # Bandcamp Daily's home page, not its RSS feed: the feed stopped carrying Daily stories in 2026.
@@ -860,13 +877,44 @@ def read_saved_page(data):
     raise ValueError("not a Bandcamp Daily or Bandcamp Radio page")
 
 
+def drip(fresh, now, last, days):
+    """Stagger newly read items so a week's worth doesn't land in the feed at once.
+
+    They are released oldest first, evenly spaced from now over the time since the last save
+    (at most `days`, and `days` the first time). An item's "date" becomes its release time, which
+    the front ends treat like any upcoming item: hidden until then. Its real date is kept as
+    "published" and, when the day differs, shown in its tags ("Features · published 25 Nov").
+    """
+    start = datetime.datetime.fromisoformat(now.replace("Z", "+00:00"))
+    span = datetime.timedelta(days=days)
+    if last:
+        try:
+            since = start - datetime.datetime.fromisoformat(last.replace("Z", "+00:00"))
+            span = min(span, max(since, datetime.timedelta(0)))
+        except ValueError:
+            pass
+    # A page lists newest first: reversed, then by day, gives oldest first.
+    order = sorted(reversed(fresh), key=lambda i: i.get("date") or "")
+    out = []
+    for k, i in enumerate(order):
+        i, when = dict(i), iso(start + span * k / len(order))
+        i["published"] = i.get("date") or ""
+        if i["published"] and i["published"][:10] != when[:10]:
+            d = datetime.datetime.fromisoformat(i["published"].replace("Z", "+00:00"))
+            i["tags"] = " · ".join(x for x in (i.get("tags"), f"published {d.day} {d:%b}") if x)
+        i["date"] = when
+        out.append(i)
+    return out
+
+
 def ingest_inbox(inbox, data_dir, now=None, log=print):
     """Store the items from every saved page in the inbox folder.
 
-    New items are added to what the source already holds (matched by id or address), so a page
-    saved every few days keeps the run complete. Files are left where they are: the caller moves
-    them once the result is safely pushed. Returns {"read": {file name: source id}, "skipped":
-    {file name: reason}}.
+    Items the source doesn't hold yet (matched by id or address) are added to what it has, so a
+    page saved every few days keeps the run complete; what is already stored is left as it is.
+    A source with "drip": N staggers its new items over up to N days (see drip). Files are left
+    where they are: the caller moves them once the result is safely pushed. Returns
+    {"read": {file name: source id}, "skipped": {file name: reason}}.
     """
     now = now or iso(datetime.datetime.now(UTC))
     cfg = {s["id"]: s for s in load_json(os.path.join(data_dir, "sources.json"), {"items": []}).get("items", [])}
@@ -898,19 +946,24 @@ def ingest_inbox(inbox, data_dir, now=None, log=print):
     for sid, items in found.items():
         src, path = cfg[sid], os.path.join(feed_dir, f"{sid}.json")
         prev = load_json(path, None) or {}
-        ids, urls = {i["id"] for i in items}, {i.get("url") for i in items}
-        kept = [dict(i) for i in prev.get("items") or [] if i.get("id") not in ids and i.get("url") not in urls]
-        items = finish(items + kept, src)
+        have = prev.get("items") or []
+        ids, urls = {i.get("id") for i in have}, {i.get("url") for i in have}
+        fresh = [i for i in items if i["id"] not in ids and i.get("url") not in urls]
+        if fresh and src.get("drip"):
+            fresh = drip(fresh, now, prev.get("inboxAt"), float(src["drip"]))
+        items = finish(fresh + [dict(i) for i in have], src,
+                       now=datetime.datetime.fromisoformat(now.replace("Z", "+00:00")))
         body = {"id": sid, "name": src["name"], "kind": src["kind"], "home": src.get("home", ""),
-                "updatedAt": now, "items": items}
+                "updatedAt": now, "inboxAt": now, "items": items}
         for k in ("about", "aboutAt"):
             if prev.get(k):
                 body[k] = prev[k]
         if prev.get("items") != items or prev.get("linkOnly"):
             dump_json(path, body)
+        out_now = [i for i in items if (i.get("date") or "") <= now]
         status["sources"][sid] = {"ok": True, "count": len(items), "at": now, "inbox": True,
-                                  "newest": items[0]["date"] if items else None}
-        log(f"OK   {sid}: {len(items)} items, newest {items[0]['date'] if items else '-'}")
+                                  "newest": out_now[0]["date"] if out_now else None}
+        log(f"OK   {sid}: {len(fresh)} new of {len(items)} items" + (f", released up to {max(i['date'] for i in fresh)}" if fresh else ""))
     dump_json(status_path, status)
     return out
 
@@ -988,7 +1041,7 @@ def write_glance(data_dir, now=None, limit=20):
         for it in doc.get("items") or []:
             if src.get("upcoming") and (it.get("out") or "") >= yesterday:
                 releases.append({"t": it["title"], "u": it["url"], "out": it["out"], "k": it.get("tags", "")})
-            if src["id"] in paused or not it.get("date"):
+            if src["id"] in paused or not it.get("date") or it["date"] > now:
                 continue
             if it["date"] > last_seen:
                 new += 1

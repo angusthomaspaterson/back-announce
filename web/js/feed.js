@@ -87,8 +87,9 @@ export function allItems() {
   return dedupeAcross(out);
 }
 export function srcItems(id) {
-  const d = S.feed[id] || {};
-  const out = (S.full[id] || d.items || []).map(it => withSource(it, id));
+  const d = S.feed[id] || {}, now = nowIso();
+  // Items held for a staggered release ("published" is their real date) stay out until their time.
+  const out = (S.full[id] || d.items || []).filter(it => !(it.published !== undefined && it.date > now)).map(it => withSource(it, id));
   if (d.linkOnly && !out.length) out.push(linkOnlyCard(id));
   out.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
   return out;
@@ -486,7 +487,9 @@ function renderSourceList() {
   // A show switched on or off here stays in the list (showing its new state) until the filter changes,
   // so switching one back on from Paused doesn't make it vanish under your finger.
   const inView = s => S.srcView === 'all' || S.srcKeep.has(s.id) || (S.srcView === 'new' ? isNewInCatalogue(s) : S.srcView === 'on' ? !P.has(s.id) : P.has(s.id));
-  const newestOf = s => { const d = S.feed[s.id] && S.feed[s.id].items && S.feed[s.id].items[0] && S.feed[s.id].items[0].date; return dateOk(d) ? d : ''; };
+  // The newest item already out (a held or upcoming one doesn't count yet).
+  const nowS = nowIso();
+  const newestOf = s => { const it = ((S.feed[s.id] && S.feed[s.id].items) || []).find(i => !i.date || i.date <= nowS), d = it && it.date; return dateOk(d) ? d : ''; };
   // One row per show, naming its categories; under a category heading, only the others it is in.
   const row = (s, heading) => {
     const g = s.group || 'Other', ss = (st && st.sources && st.sources[s.id]) || {}, doc = S.feed[s.id], off = P.has(s.id);

@@ -33,6 +33,7 @@
   },
   {
    "added": "start",
+   "drip": 7,
    "group": "Writing",
    "home": "https://daily.bandcamp.com/",
    "id": "bandcamp-daily",
@@ -43,6 +44,7 @@
   },
   {
    "added": "start",
+   "drip": 7,
    "group": "Radio",
    "home": "https://bandcamp.com/radio",
    "id": "bandcamp-radio",
