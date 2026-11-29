@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "d": "2026-11-29T00:30:00Z",
+   "g": "BBC",
+   "s": "SHERELLE",
+   "sid": "bbc-sherelle",
+   "t": "Shaking Bum Bum (In The Winter)",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034p83"
+  },
+  {
+   "d": "2026-11-29T00:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Drum & Bass Show",
+   "sid": "bbc-radio-1s-drum-and-bass-show",
+   "t": "with Charlie Tee: Drop of the Week from Gray, Crossy & MC Jman",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034khm"
+  },
+  {
    "d": "2026-11-28T19:48:39Z",
    "g": "Writing",
    "s": "Tone Glow",
@@ -143,26 +159,10 @@
    "sid": "zensounds",
    "t": "Is the Boards of Canada Book Any Good?",
    "u": "https://www.zensounds.de/p/is-the-boards-of-canada-book-any"
-  },
-  {
-   "d": "2026-11-27T16:00:26Z",
-   "g": "Progressive & Trance",
-   "s": "John Digweed: Transitions",
-   "sid": "transitions",
-   "t": "Transitions with John Digweed and Braxton",
-   "u": "https://www.mixcloud.com/johndigweed/transitions-with-john-digweed-and-braxton/"
-  },
-  {
-   "d": "2026-11-27T14:00:00Z",
-   "g": "NTS",
-   "s": "Antinote w/ Zaltan",
-   "sid": "nts-zaltan",
-   "t": "Antinote w/ Zaltan",
-   "u": "https://www.nts.live/shows/zaltan/episodes/zaltan-27th-november-2026"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 192,
+ "newCount": 194,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -228,5 +228,5 @@
   }
  ],
  "sources": 187,
- "updated": "2026-11-28T21:30:32Z"
+ "updated": "2026-11-29T00:41:27Z"
 }
