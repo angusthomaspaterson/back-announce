@@ -367,16 +367,19 @@ class Inbox(unittest.TestCase):
         doc = gather.load_json(path, None)
         held = [i for i in doc["items"] if "published" in i]
         self.assertEqual(len(held), len(doc["items"]) - 1, "everything new is staggered; the stored story is left alone")
-        dates = sorted(i["date"] for i in held)
-        self.assertEqual(dates[0], "2026-11-29T02:00:00Z", "the first is out at once")
-        self.assertLess(dates[-1], "2026-12-06T02:00:00Z", "the last within the week")
-        self.assertEqual(len(set(dates)), len(dates))
-        by_release = sorted(held, key=lambda i: i["date"])
+        rel = sorted(i["releaseAt"] for i in held)
+        self.assertEqual(rel[0], "2026-11-29T02:00:00Z", "the first is out at once")
+        self.assertLess(rel[-1], "2026-12-06T02:00:00Z", "the last within the week")
+        self.assertEqual(len(set(rel)), len(rel))
+        by_release = sorted(held, key=lambda i: i["releaseAt"])
         self.assertEqual([i["published"] for i in by_release], sorted(i["published"] for i in held), "oldest first")
-        late = by_release[-1]
-        self.assertIn("published ", late["tags"])
+        self.assertIn("published ", by_release[-1]["tags"])
+        for i in held:
+            gap = (datetime.datetime.fromisoformat(i["releaseAt"].replace("Z", "+00:00"))
+                   - datetime.datetime.fromisoformat(i["date"].replace("Z", "+00:00"))).total_seconds() / 3600
+            self.assertTrue(2 <= gap <= 20, f"placed 2 to 20 hours before it appears, not {gap}")
         st = gather.load_json(os.path.join(self.data, "status.json"), None)["sources"]["bandcamp-daily"]
-        self.assertEqual(st["newest"], "2026-11-29T02:00:00Z", "the newest one already out")
+        self.assertLess(st["newest"], "2026-11-29T02:00:00Z", "the one already out, as placed in the feed")
         # The same page saved again two days later reschedules nothing.
         self.put("Bandcamp Daily (1).html", fixture("bandcamp-daily.html"))
         gather.ingest_inbox(self.inbox, self.data, now="2026-12-01T02:00:00Z", log=lambda *_: None)
@@ -385,11 +388,15 @@ class Inbox(unittest.TestCase):
     def test_stagger_spans_the_time_since_the_last_save(self):
         items = [gather.item(f"a-{n}", f"Story {n}", f"https://daily.bandcamp.com/features/a-{n}", f"2026-12-0{n}T00:00:00Z") for n in (3, 2, 1)]
         out = gather.drip(items, "2026-12-04T00:00:00Z", "2026-12-01T00:00:00Z", 7)
-        self.assertEqual([(i["id"], i["date"]) for i in out],
+        self.assertEqual([(i["id"], i["releaseAt"]) for i in out],
                          [("a-1", "2026-12-04T00:00:00Z"), ("a-2", "2026-12-05T00:00:00Z"), ("a-3", "2026-12-06T00:00:00Z")])
         self.assertEqual(out[0]["tags"], "published 1 Dec")
+        self.assertTrue(all(i["date"] < i["releaseAt"] for i in out))
+        self.assertEqual(gather.drip(items, "2026-12-04T00:00:00Z", "2026-12-01T00:00:00Z", 7), out, "the same every time")
         one = gather.drip(items[:1], "2026-12-04T00:00:00Z", None, 7)
-        self.assertEqual(one[0]["date"], "2026-12-04T00:00:00Z", "a single new item is out at once")
+        self.assertEqual(one[0]["releaseAt"], "2026-12-04T00:00:00Z", "a single new item is out at once")
+        self.assertTrue(gather.is_out(one[0], "2026-12-04T00:00:00Z"))
+        self.assertFalse(gather.is_out(one[0], "2026-12-03T23:59:59Z"), "hidden until its release, though its date is earlier")
 
     def test_an_empty_inbox_changes_nothing(self):
         before = gather.load_json(os.path.join(self.data, "status.json"), None)

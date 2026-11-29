@@ -33,6 +33,7 @@ status.json. Only the standard library is used. Each source keeps its newest 25.
 import argparse
 import datetime
 import email
+import hashlib
 import html
 import http.client
 import json
@@ -877,13 +878,29 @@ def read_saved_page(data):
     raise ValueError("not a Bandcamp Daily or Bandcamp Radio page")
 
 
+def scatter(i):
+    """Place a held item among the feed rather than on top of it.
+
+    It appears at "releaseAt", but its "date" (what the feed sorts by) is set 2 to 20 hours
+    earlier, a fixed amount per item, so it lands among the day's other new episodes instead of
+    above them all. Top now and then; not every time one is released.
+    """
+    i = dict(i)
+    rel = i.get("releaseAt") or i["date"]
+    i["releaseAt"] = rel
+    hours = 2 + int(hashlib.md5(i["id"].encode("utf-8")).hexdigest(), 16) % 1081 / 60   # 2:00 to 20:00
+    i["date"] = iso(datetime.datetime.fromisoformat(rel.replace("Z", "+00:00")) - datetime.timedelta(hours=hours))
+    return i
+
+
 def drip(fresh, now, last, days):
     """Stagger newly read items so a week's worth doesn't land in the feed at once.
 
     They are released oldest first, evenly spaced from now over the time since the last save
-    (at most `days`, and `days` the first time). An item's "date" becomes its release time, which
-    the front ends treat like any upcoming item: hidden until then. Its real date is kept as
-    "published" and, when the day differs, shown in its tags ("Features · published 25 Nov").
+    (at most `days`, and `days` the first time). An item's "releaseAt" is that release time, and
+    the front ends hide it until then; its "date" is set a little earlier (see scatter). Its real
+    date is kept as "published" and, when the day differs, shown in its tags ("Features ·
+    published 25 Nov").
     """
     start = datetime.datetime.fromisoformat(now.replace("Z", "+00:00"))
     span = datetime.timedelta(days=days)
@@ -903,8 +920,13 @@ def drip(fresh, now, last, days):
             d = datetime.datetime.fromisoformat(i["published"].replace("Z", "+00:00"))
             i["tags"] = " · ".join(x for x in (i.get("tags"), f"published {d.day} {d:%b}") if x)
         i["date"] = when
-        out.append(i)
+        out.append(scatter(i))
     return out
+
+
+def is_out(i, now):
+    """Released: not held back for a staggered release, and not dated ahead."""
+    return (i.get("releaseAt") or i.get("date") or "") <= now
 
 
 def ingest_inbox(inbox, data_dir, now=None, log=print):
@@ -960,7 +982,7 @@ def ingest_inbox(inbox, data_dir, now=None, log=print):
                 body[k] = prev[k]
         if prev.get("items") != items or prev.get("linkOnly"):
             dump_json(path, body)
-        out_now = [i for i in items if (i.get("date") or "") <= now]
+        out_now = [i for i in items if is_out(i, now)]
         status["sources"][sid] = {"ok": True, "count": len(items), "at": now, "inbox": True,
                                   "newest": out_now[0]["date"] if out_now else None}
         log(f"OK   {sid}: {len(fresh)} new of {len(items)} items" + (f", released up to {max(i['date'] for i in fresh)}" if fresh else ""))
@@ -1041,7 +1063,7 @@ def write_glance(data_dir, now=None, limit=20):
         for it in doc.get("items") or []:
             if src.get("upcoming") and (it.get("out") or "") >= yesterday:
                 releases.append({"t": it["title"], "u": it["url"], "out": it["out"], "k": it.get("tags", "")})
-            if src["id"] in paused or not it.get("date") or it["date"] > now:
+            if src["id"] in paused or not it.get("date") or not is_out(it, now):
                 continue
             if it["date"] > last_seen:
                 new += 1

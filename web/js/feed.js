@@ -74,6 +74,12 @@ function linkOnlyCard(id) {
   return withSource({id: 'linkonly', title: `Open ${nameOf(id)}`, url: d.home || c.home || '', date: d.updatedAt || null,
     desc: 'The site would not let the gatherer read this page, so there is nothing to show here yet. Open it directly; the next refresh tries again.', linkOnly: true}, id);
 }
+/**
+ * Out yet? An item held for a staggered release (Bandcamp, saved by hand) shows from
+ * "releaseAt", though its "date", which places it in the feed, is a few hours earlier, so it
+ * lands among the day's new episodes rather than on top. Anything else shows once its date has come.
+ */
+const isOut = (it, now) => !((it.releaseAt || it.date) > now);
 export function allItems() {
   const out = [], now = nowIso();
   for (const id of Object.keys(S.feed)) {
@@ -81,15 +87,15 @@ export function allItems() {
     const d = S.feed[id];
     if (d.linkOnly && !(d.items || []).length) { out.push(linkOnlyCard(id)); continue; }
     // Rinse lists shows up to a day before they air; they join the feed once they have.
-    for (const it of (d.items || [])) if (!it.date || it.date <= now) out.push(withSource(it, id));
+    for (const it of (d.items || [])) if (isOut(it, now)) out.push(withSource(it, id));
   }
   out.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
   return dedupeAcross(out);
 }
 export function srcItems(id) {
   const d = S.feed[id] || {}, now = nowIso();
-  // Items held for a staggered release ("published" is their real date) stay out until their time.
-  const out = (S.full[id] || d.items || []).filter(it => !(it.published !== undefined && it.date > now)).map(it => withSource(it, id));
+  // Items held for a staggered release stay out until their time (upcoming releases still show here).
+  const out = (S.full[id] || d.items || []).filter(it => !(it.published !== undefined && !isOut(it, now))).map(it => withSource(it, id));
   if (d.linkOnly && !out.length) out.push(linkOnlyCard(id));
   out.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
   return out;
@@ -185,7 +191,8 @@ function card(it, mode) {
   const key = it._key || savedKey(it);
   cardMap.set(key, it);
   const saved = inSaved || findSavedKey(it) !== null;
-  const isNew = !inSaved && !inPicks && !it.linkOnly && dateOk(it.date) && (!S.lastSeen || it.date > S.lastSeen);
+  // "New" counts from when an item appeared (its release, for a staggered one), not where it sits.
+  const isNew = !inSaved && !inPicks && !it.linkOnly && dateOk(it.date) && (!S.lastSeen || (it.releaseAt || it.date) > S.lastSeen);
   // A show Angus has picked: every episode of it carries the tag, and its avatar a ring.
   // His note is on the Picks page and the show's own page.
   const pick = inSaved || it.linkOnly ? null : pickOf(it.sid);
@@ -308,7 +315,7 @@ function renderSearch() {
   const shows = sourceList().filter(s => hit(`${s.name} ${catsOf(s).join(' ')} ${aboutOf(s.id)}`)).slice(0, 12);
   const eps = [], now = nowIso();
   for (const id of Object.keys(S.feed)) for (const it of (S.feed[id].items || [])) {
-    if (it.date && it.date > now) continue;
+    if (!isOut(it, now)) continue;
     if (hit(`${it.title} ${it.desc} ${nameOf(id)}`)) eps.push(withSource(it, id));
   }
   eps.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
@@ -374,7 +381,7 @@ function renderFilters(items, saved) {
     // Straight to the Paused list, newest first: the way back to something just paused.
     + (S.paused.size && !inSaved ? `<button class="chip src" id="openPaused" title="The ${showWord().toLowerCase()} you've paused, most recent first">${S.paused.size} paused</button>` : '');
 }
-function countNew(items) { return items.filter(i => !i.linkOnly && dateOk(i.date) && (!S.lastSeen || i.date > S.lastSeen)).length; }
+function countNew(items) { return items.filter(i => !i.linkOnly && dateOk(i.date) && (!S.lastSeen || (i.releaseAt || i.date) > S.lastSeen)).length; }
 
 function renderStream(items, saved) {
   const inSaved = S.view === 'saved', inPicks = S.view === 'picks';
@@ -489,7 +496,7 @@ function renderSourceList() {
   const inView = s => S.srcView === 'all' || S.srcKeep.has(s.id) || (S.srcView === 'new' ? isNewInCatalogue(s) : S.srcView === 'on' ? !P.has(s.id) : P.has(s.id));
   // The newest item already out (a held or upcoming one doesn't count yet).
   const nowS = nowIso();
-  const newestOf = s => { const it = ((S.feed[s.id] && S.feed[s.id].items) || []).find(i => !i.date || i.date <= nowS), d = it && it.date; return dateOk(d) ? d : ''; };
+  const newestOf = s => { const it = ((S.feed[s.id] && S.feed[s.id].items) || []).find(i => isOut(i, nowS)), d = it && it.date; return dateOk(d) ? d : ''; };
   // One row per show, naming its categories; under a category heading, only the others it is in.
   const row = (s, heading) => {
     const g = s.group || 'Other', ss = (st && st.sources && st.sources[s.id]) || {}, doc = S.feed[s.id], off = P.has(s.id);
