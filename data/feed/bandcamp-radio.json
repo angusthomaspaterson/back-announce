@@ -1,7 +1,88 @@
 {
  "home": "https://bandcamp.com/radio",
  "id": "bandcamp-radio",
+ "inboxAt": "2026-11-29T09:06:05Z",
  "items": [
+  {
+   "date": "2026-12-05T12:06:05Z",
+   "desc": "Guest DJ Martin Douglas interviews Dean Spunt of Post Present Medium about the underground label's 20 years of existence. Hosted by Martin Douglas . Featuring Post Present Medium .",
+   "id": "radio-1025",
+   "image": "https://f4.bcbits.com/img/0048688575_170.jpg",
+   "published": "2026-11-25T00:00:00Z",
+   "tags": "published 25 Nov",
+   "title": "Post Present Medium",
+   "url": "https://bandcamp.com/radio/1025"
+  },
+  {
+   "date": "2026-12-04T15:06:05Z",
+   "desc": "Ten years in, London's iconic live series Church of Sound release their debut compilation ft live recordings from Tony Allen, The Brother Moves On, Collocutor and more Hosted by Tina Edwards . Featuring Church of Sound .",
+   "id": "radio-1024",
+   "image": "https://f4.bcbits.com/img/0048688617_170.jpg",
+   "published": "2026-11-23T00:00:00Z",
+   "tags": "published 23 Nov",
+   "title": "Church Of Sound",
+   "url": "https://bandcamp.com/radio/1024"
+  },
+  {
+   "date": "2026-12-03T18:06:05Z",
+   "desc": "The Swiss post-doom duo E-L-R join the show to discuss the tumult and triumph of making their new album, 'Atropa.' Hosted by Brad Sanders . Featuring E-L-R .",
+   "id": "radio-1021",
+   "image": "https://f4.bcbits.com/img/0048330093_170.jpg",
+   "published": "2026-11-20T00:00:00Z",
+   "tags": "published 20 Nov",
+   "title": "E-L-R",
+   "url": "https://bandcamp.com/radio/1021"
+  },
+  {
+   "date": "2026-12-02T21:06:05Z",
+   "desc": "UNIIQU3 celebrates the release of her debut album Mass Appeal, which fuses her Jersey Club roots with gqom, bass and baile funk. Hosted by Emily Dust . Featuring UNIIQU3 , and Josephine Gyasi.",
+   "id": "radio-bandcamp-electronic-1023",
+   "image": "https://f4.bcbits.com/img/0048488925_170.jpg",
+   "published": "2026-11-18T00:00:00Z",
+   "tags": "Bandcamp Electronic · published 18 Nov",
+   "title": "Bandcamp Electronic: UNIIQU3",
+   "url": "https://bandcamp.com/radio/bandcamp-electronic/1023"
+  },
+  {
+   "date": "2026-12-02T00:06:05Z",
+   "desc": "Psych-cumbia traversing Los Bitchos celebrate their collaborative third album Hosted by Tina Edwards . Featuring Los Bitchos .",
+   "id": "radio-1027",
+   "image": "https://f4.bcbits.com/img/0048629990_170.jpg",
+   "published": "2026-11-16T00:00:00Z",
+   "tags": "published 16 Nov",
+   "title": "Los Bitchos",
+   "url": "https://bandcamp.com/radio/1027"
+  },
+  {
+   "date": "2026-12-01T03:06:05Z",
+   "desc": "The Koreatown Oddity returns with his new album, Purdy. An introspective and original sonic experience filled with radical self acceptance. He paints a picture of the artist painting a picture. Hosted by Stoney Creation . Featuring The Koreatown Oddity .",
+   "id": "radio-the-hip-hop-show-1017",
+   "image": "https://f4.bcbits.com/img/0048488778_170.jpg",
+   "published": "2026-11-13T00:00:00Z",
+   "tags": "The Hip Hop Show · published 13 Nov",
+   "title": "The Hip Hop Show: The Koreatown Oddity",
+   "url": "https://bandcamp.com/radio/the-hip-hop-show/1017"
+  },
+  {
+   "date": "2026-11-30T06:06:05Z",
+   "desc": "On the latest episode of the Indie Show, Shane Butler talks going solo and making new record \"Heavy Debt,\" and brings in favorite tunes from Syko Friend, John Andrews & The Yawns, and more. Hosted by Mariana Timony . Featuring Shane Butler .",
+   "id": "radio-the-indie-show-1020",
+   "image": "https://f4.bcbits.com/img/0048330102_170.jpg",
+   "published": "2026-11-11T00:00:00Z",
+   "tags": "The Indie Show · published 11 Nov",
+   "title": "The Indie Show: Shane Butler",
+   "url": "https://bandcamp.com/radio/the-indie-show/1020"
+  },
+  {
+   "date": "2026-11-29T09:06:05Z",
+   "desc": "Belfast's spoken-word, Jazz-punk outfit Robocobra Quartet chat with Tina Edwards Hosted by Tina Edwards . Featuring Robocobra Quartet .",
+   "id": "radio-bandcamp-selects-1018",
+   "image": "https://f4.bcbits.com/img/0048231961_170.jpg",
+   "published": "2026-11-09T00:00:00Z",
+   "tags": "Bandcamp Selects · published 9 Nov",
+   "title": "Bandcamp Selects: Robocobra Quartet",
+   "url": "https://bandcamp.com/radio/bandcamp-selects/1018"
+  },
   {
    "date": "2026-11-06T00:00:00Z",
    "desc": "Grutle Kjellson from Enslaved talks about collaborating with Sámi joiker Johan Sara Jr. and Blackfeet Nation elder Kevin Kicking Woman on the band's stunning new album, 'Mið.' Hosted by Brad Sanders . Featuring Enslaved .",
@@ -154,37 +235,9 @@
    "tags": "The Indie Show",
    "title": "The Indie Show: Dummy",
    "url": "https://bandcamp.com/radio/the-indie-show/988"
-  },
-  {
-   "date": "2026-09-28T00:00:00Z",
-   "desc": "Tina Edwards invites Melbourne-raised, London-based Audrey Powne to share her new album, Bodies of Water Hosted by Tina Edwards . Featuring Audrey Powne .",
-   "id": "radio-bandcamp-selects-1003",
-   "image": "https://f4.bcbits.com/img/0047383543_170.jpg",
-   "tags": "Bandcamp Selects",
-   "title": "Bandcamp Selects: Audrey Powne",
-   "url": "https://bandcamp.com/radio/bandcamp-selects/1003"
-  },
-  {
-   "date": "2026-09-25T00:00:00Z",
-   "desc": "Lee Payne of New Wave of British Heavy Metal originators Cloven Hoof discusses the long-running band's new album and collaborating with Jag Panzer's Harry \"The Tyrant\" Conklin. Hosted by Brad Sanders . Featuring Cloven Hoof .",
-   "id": "radio-the-metal-show-1001",
-   "image": "https://f4.bcbits.com/img/0047269035_170.jpg",
-   "tags": "The Metal Show",
-   "title": "The Metal Show: Cloven Hoof",
-   "url": "https://bandcamp.com/radio/the-metal-show/1001"
-  },
-  {
-   "date": "2026-09-23T00:00:00Z",
-   "desc": "Rapper, producer, DJ and screenwriter The Last Skeptik joins Emily to break down his new album Unreliable Narrator and his journey from beatmaker for the likes of Kojey Radical, Scrufizzer and Mikill Pane to making his own drama series Tiny Romances and writing for Hollywood. Hosted by Emily Dust . Featuring The Last Skeptik and Tina Edwards.",
-   "id": "radio-bandcamp-electronic-1002",
-   "image": "https://f4.bcbits.com/img/0047269660_170.jpg",
-   "tags": "Bandcamp Electronic",
-   "title": "Bandcamp Electronic: The Last Skeptik",
-   "url": "https://bandcamp.com/radio/bandcamp-electronic/1002"
   }
  ],
  "kind": "manual",
- "linkOnly": true,
  "name": "Bandcamp Radio",
- "updatedAt": "2026-11-06T23:44:12Z"
+ "updatedAt": "2026-11-29T09:06:05Z"
 }
