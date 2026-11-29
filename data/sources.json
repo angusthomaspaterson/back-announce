@@ -36,6 +36,8 @@
    "group": "Writing",
    "home": "https://daily.bandcamp.com/",
    "id": "bandcamp-daily",
+   "inbox": true,
+   "keep": 60,
    "kind": "manual",
    "name": "Bandcamp Daily"
   },
@@ -44,6 +46,7 @@
    "group": "Radio",
    "home": "https://bandcamp.com/radio",
    "id": "bandcamp-radio",
+   "inbox": true,
    "kind": "manual",
    "name": "Bandcamp Radio"
   },

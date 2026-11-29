@@ -22,6 +22,9 @@ Optional on any source:
             items whose title matches are folded into one item per day
             (First Floor posts each track recommendation as its own post).
   "image":  a fallback image URL for items that carry none (a show's artwork).
+  "inbox":  true for a source fed by hand: Angus saves its page from his browser into the inbox
+            folder and --inbox reads the file. It is never fetched (Bandcamp Daily and Radio).
+  "keep":   how many items to keep instead of the usual 25.
 
 A source that fails keeps its previous feed file and the error is written to
 status.json. Only the standard library is used. Each source keeps its newest 25.
@@ -371,7 +374,8 @@ def parse_bandcamp_daily(page, src):
         page = page.decode("utf-8", "ignore")
     out, seen = [], set()
     for chunk in page.split('class="list-article')[1:]:
-        m = re.search(r'<a class="title" href="(/[a-z0-9-]+/[a-z0-9-]+)">(.*?)</a>', chunk, re.S)
+        # A page saved from a browser as "Webpage, Complete" has its links made absolute.
+        m = re.search(r'<a class="title" href="(?:https://daily\.bandcamp\.com)?(/[a-z0-9-]+/[a-z0-9-]+)/?">(.*?)</a>', chunk, re.S)
         if not m:
             continue
         path, title = m.group(1), html.unescape(m.group(2))
@@ -387,11 +391,22 @@ def parse_bandcamp_daily(page, src):
                 date = iso(datetime.datetime.strptime(dm.group(1), "%B %d, %Y"))
             except ValueError:
                 pass
-        im = re.search(r'<img src="([^"]+)"', chunk)
+        im = re.search(r'<img[^>]*? src="([^"]+)"', chunk)
         bl = re.search(r'<p class="blurb">(.*?)</p>', chunk, re.S)
         out.append(item(path.strip("/").replace("/", "-"), title, "https://daily.bandcamp.com" + path, date,
-                        bl.group(1) if bl else "", {"tags": franchise, "image": im.group(1) if im else None}))
+                        bl.group(1) if bl else "", {"tags": franchise, "image": _bcbits(im.group(1)) if im else None}))
     return out
+
+
+def _bcbits(src):
+    """A Bandcamp picture's address. A "Webpage, Complete" save points pictures at its own
+    folder ("./Bandcamp Daily_files/0047655551_150.jpg"); the file name is Bandcamp's own, so
+    the address it came from can be put back. Anything else that isn't a web address is dropped."""
+    src = html.unescape(src or "")
+    if src.startswith("https://"):
+        return src
+    m = re.search(r"(?:^|[/\\])(\d{10}_\d+(?:\.jpg)?)$", src)
+    return f"https://f4.bcbits.com/img/{m.group(1)}" if m else None
 
 
 def parse_bandcamp_radio(page, src):
@@ -685,7 +700,8 @@ def finish(items, src, now=None):
         seen.add(i["id"])
         unique.append(i)
     unique.sort(key=lambda i: i.get("date") or "", reverse=True)
-    return drop_repeats(unique)[:KEEP]
+    # A source can keep more than the usual 25 ("keep"): Bandcamp Daily posts several a day.
+    return drop_repeats(unique)[:int(src.get("keep") or KEEP)]
 
 
 def _title_key(title):
@@ -798,12 +814,17 @@ def run(sources, feed_dir, status_path, fetcher=fetch, workers=WORKERS, now=None
 
 
 def select_sources(sources, only="", match="", skip=""):
-    """Narrow the source list: by id (--only), or by a substring of the url/home (--match, --skip)."""
+    """Narrow the source list: by id (--only), or by a substring of the url/home (--match, --skip).
+
+    Sources fed by hand from the inbox ("inbox": true) are never fetched unless named with --only.
+    """
     def where(s):
         return f"{s.get('url', '')} {s.get('home', '')}".lower()
     if only:
         wanted = set(x.strip() for x in only.split(",") if x.strip())
         sources = [s for s in sources if s["id"] in wanted]
+    else:
+        sources = [s for s in sources if not s.get("inbox")]
     # --match and --skip take one or more comma-separated pieces of address.
     pieces = lambda text: [p.strip().lower() for p in text.split(",") if p.strip()]  # noqa: E731
     if match:
@@ -811,6 +832,87 @@ def select_sources(sources, only="", match="", skip=""):
     if skip:
         sources = [s for s in sources if not any(p in where(s) for p in pieces(skip))]
     return sources
+
+
+# ---------- the inbox: pages Angus saves by hand ----------
+# Bandcamp turns automated readers away (its "Client Challenge", since Nov 2026), feed readers
+# included. So Angus opens Bandcamp Daily and Bandcamp Radio in his own browser, saves each page
+# into an inbox folder, and this reads the saved files. Nothing here touches the network.
+
+INBOX_SKIP = (".url", ".cmd", ".lnk", ".txt", ".ini", ".tmp", ".crdownload")
+
+
+def read_saved_page(data):
+    """Work out what a saved page is. Returns (source id, items), or raises ValueError saying why not."""
+    text = data.decode("utf-8", "ignore") if isinstance(data, bytes) else data
+    if "<title>Client Challenge</title>" in text:
+        raise ValueError("this is Bandcamp's challenge page, not the real one: reload the page, then save it again")
+    # Bandcamp Daily's home page, not its RSS feed: the feed stopped carrying Daily stories in 2026.
+    if 'class="list-article' in text:
+        return "bandcamp-daily", parse_bandcamp_daily(text, {})
+    if 'data-blob="' in text:
+        try:
+            items = parse_bandcamp_radio(text, {})
+        except ValueError:
+            items = []
+        if items:
+            return "bandcamp-radio", items
+    raise ValueError("not a Bandcamp Daily or Bandcamp Radio page")
+
+
+def ingest_inbox(inbox, data_dir, now=None, log=print):
+    """Store the items from every saved page in the inbox folder.
+
+    New items are added to what the source already holds (matched by id or address), so a page
+    saved every few days keeps the run complete. Files are left where they are: the caller moves
+    them once the result is safely pushed. Returns {"read": {file name: source id}, "skipped":
+    {file name: reason}}.
+    """
+    now = now or iso(datetime.datetime.now(UTC))
+    cfg = {s["id"]: s for s in load_json(os.path.join(data_dir, "sources.json"), {"items": []}).get("items", [])}
+    feed_dir, status_path = os.path.join(data_dir, "feed"), os.path.join(data_dir, "status.json")
+    out, found = {"read": {}, "skipped": {}}, {}
+    names = [n for n in os.listdir(inbox) if os.path.isfile(os.path.join(inbox, n)) and not n.lower().endswith(INBOX_SKIP)]
+    for name in sorted(names, key=lambda n: os.path.getmtime(os.path.join(inbox, n))):
+        try:
+            with open(os.path.join(inbox, name), "rb") as f:
+                sid, items = read_saved_page(f.read())
+            if sid not in cfg:
+                raise ValueError(f"{sid} is no longer in the source list")
+            if not items:
+                raise ValueError("no stories or shows found on the page")
+        except (OSError, ValueError) as e:
+            out["skipped"][name] = str(e)
+            log(f"SKIP {name}: {e}")
+            continue
+        # A later save of the same page wins over an earlier one.
+        merged = {i["id"]: i for i in found.get(sid, [])}
+        merged.update({i["id"]: i for i in items})
+        found[sid] = list(merged.values())
+        out["read"][name] = sid
+        log(f"READ {name}: {sid}, {len(items)} items")
+    if not found:
+        return out
+    status = load_json(status_path, {}) or {}
+    status.setdefault("sources", {})
+    for sid, items in found.items():
+        src, path = cfg[sid], os.path.join(feed_dir, f"{sid}.json")
+        prev = load_json(path, None) or {}
+        ids, urls = {i["id"] for i in items}, {i.get("url") for i in items}
+        kept = [dict(i) for i in prev.get("items") or [] if i.get("id") not in ids and i.get("url") not in urls]
+        items = finish(items + kept, src)
+        body = {"id": sid, "name": src["name"], "kind": src["kind"], "home": src.get("home", ""),
+                "updatedAt": now, "items": items}
+        for k in ("about", "aboutAt"):
+            if prev.get(k):
+                body[k] = prev[k]
+        if prev.get("items") != items or prev.get("linkOnly"):
+            dump_json(path, body)
+        status["sources"][sid] = {"ok": True, "count": len(items), "at": now, "inbox": True,
+                                  "newest": items[0]["date"] if items else None}
+        log(f"OK   {sid}: {len(items)} items, newest {items[0]['date'] if items else '-'}")
+    dump_json(status_path, status)
+    return out
 
 
 BUNDLE_DAYS = 45      # the timeline's reach; a show's page loads its full file when asked
@@ -914,7 +1016,14 @@ def main(argv=None):
     ap.add_argument("--match", default="", help="only sources whose url or home contains this, e.g. substack.com")
     ap.add_argument("--skip", default="", help="leave out sources whose url or home contains this")
     ap.add_argument("--workers", type=int, default=WORKERS)
+    ap.add_argument("--inbox", default="", help="read the pages saved in this folder instead of fetching anything")
     args = ap.parse_args(argv)
+    if args.inbox:
+        got = ingest_inbox(args.inbox, args.data)
+        write_bundle(args.data)
+        write_glance(args.data)
+        print(f"done: {len(got['read'])} read, {len(got['skipped'])} skipped", file=sys.stderr)
+        return 0
     cfg = load_json(os.path.join(args.data, "sources.json"), {"items": []})
     sources = select_sources(cfg["items"], args.only, args.match, args.skip)
     status = run(sources, os.path.join(args.data, "feed"), os.path.join(args.data, "status.json"), workers=args.workers)

@@ -266,6 +266,97 @@ class ParseBandcamp(unittest.TestCase):
         with self.assertRaises(ValueError):
             gather.parse_bandcamp_radio("<html></html>", {})
 
+    def test_daily_saved_as_webpage_complete(self):
+        # A browser's "Webpage, Complete" save makes links absolute and points pictures at its own folder.
+        page = fixture("bandcamp-daily.html").decode("utf-8")
+        saved = page.replace('href="/', 'href="https://daily.bandcamp.com/').replace(
+            'src="https://f4.bcbits.com/img/', 'src="./Bandcamp Daily_files/')
+        self.assertNotEqual(saved, page)
+        self.assertEqual(gather.parse_bandcamp_daily(saved, {}), gather.parse_bandcamp_daily(page, {}))
+
+    def test_picture_addresses(self):
+        self.assertEqual(gather._bcbits("https://f4.bcbits.com/img/0047655551_150.jpg"), "https://f4.bcbits.com/img/0047655551_150.jpg")
+        self.assertEqual(gather._bcbits("./Bandcamp Daily_files/0047655551_150.jpg"), "https://f4.bcbits.com/img/0047655551_150.jpg")
+        self.assertEqual(gather._bcbits("Bandcamp%20Daily_files/0047928486_180"), "https://f4.bcbits.com/img/0047928486_180")
+        self.assertIsNone(gather._bcbits("./Bandcamp Daily_files/logo.png"))
+
+
+class Inbox(unittest.TestCase):
+    """Pages Angus saves by hand, because Bandcamp turns automated readers away."""
+
+    SOURCES = [{"id": "bandcamp-daily", "name": "Bandcamp Daily", "kind": "manual", "home": "https://daily.bandcamp.com/", "inbox": True, "keep": 60},
+               {"id": "bandcamp-radio", "name": "Bandcamp Radio", "kind": "manual", "home": "https://bandcamp.com/radio", "inbox": True}]
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.data, self.inbox = os.path.join(self.tmp.name, "data"), os.path.join(self.tmp.name, "inbox")
+        os.makedirs(os.path.join(self.data, "feed")); os.makedirs(self.inbox)
+        gather.dump_json(os.path.join(self.data, "sources.json"), {"items": self.SOURCES})
+        # What the blocked gatherer left behind: an old item and the link-only mark.
+        old = gather.item("features-an-older-story", "An older story", "https://daily.bandcamp.com/features/an-older-story", "2026-09-30T00:00:00Z")
+        gather.dump_json(os.path.join(self.data, "feed", "bandcamp-daily.json"),
+                         {"id": "bandcamp-daily", "name": "Bandcamp Daily", "kind": "manual", "home": "https://daily.bandcamp.com/",
+                          "updatedAt": "2026-11-06T00:00:00Z", "linkOnly": True, "about": "Bandcamp's music magazine.", "items": [old]})
+        gather.dump_json(os.path.join(self.data, "status.json"), {"lastRun": "2026-11-28T00:00:00Z", "sources": {
+            "bandcamp-daily": {"ok": False, "linkOnly": True, "error": "blocked"}, "moxie": {"ok": True, "count": 3}}})
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def put(self, name, data):
+        with open(os.path.join(self.inbox, name), "wb") as f:
+            f.write(data)
+
+    def test_saved_pages_become_the_feed(self):
+        self.put("Bandcamp Daily.html", fixture("bandcamp-daily.html"))
+        self.put("Bandcamp Radio.htm", fixture("bandcamp-radio.html"))
+        self.put("1. Open Bandcamp Daily.url", b"[InternetShortcut]\nURL=https://daily.bandcamp.com/\n")
+        self.put("holiday.html", b"<html><body>Not Bandcamp</body></html>")
+        self.put("blocked.html", b"<html><head><title>Client Challenge</title></head></html>")
+        os.makedirs(os.path.join(self.inbox, "Bandcamp Daily_files"))
+        got = gather.ingest_inbox(self.inbox, self.data, now="2026-11-29T02:00:00Z", log=lambda *_: None)
+        self.assertEqual(got["read"], {"Bandcamp Daily.html": "bandcamp-daily", "Bandcamp Radio.htm": "bandcamp-radio"})
+        self.assertEqual(sorted(got["skipped"]), ["blocked.html", "holiday.html"])
+        self.assertIn("challenge", got["skipped"]["blocked.html"])
+        daily = gather.load_json(os.path.join(self.data, "feed", "bandcamp-daily.json"), None)
+        self.assertNotIn("linkOnly", daily)
+        self.assertEqual(daily["about"], "Bandcamp's music magazine.")
+        ids = [i["id"] for i in daily["items"]]
+        self.assertIn("features-instant-self-titled-feature", ids)
+        self.assertIn("features-an-older-story", ids, "what was already stored is kept")
+        dates = [i["date"] or "" for i in daily["items"]]
+        self.assertEqual(dates, sorted(dates, reverse=True), "newest first")
+        self.assertGreater(len(ids), 25, "Bandcamp Daily keeps more than the usual 25")
+        radio = gather.load_json(os.path.join(self.data, "feed", "bandcamp-radio.json"), None)
+        self.assertTrue(any(i["id"] == "radio-bandcamp-selects-1009" for i in radio["items"]))
+        st = gather.load_json(os.path.join(self.data, "status.json"), None)["sources"]
+        self.assertEqual((st["bandcamp-daily"]["ok"], st["bandcamp-daily"]["inbox"], st["bandcamp-daily"]["count"]), (True, True, len(ids)))
+        self.assertNotIn("linkOnly", st["bandcamp-daily"])
+        self.assertEqual(st["moxie"], {"ok": True, "count": 3}, "other sources' status is untouched")
+        # Files stay put: the laptop job moves them once the result is pushed.
+        self.assertTrue(os.path.exists(os.path.join(self.inbox, "Bandcamp Daily.html")))
+
+    def test_saving_the_same_page_again_adds_nothing(self):
+        self.put("Bandcamp Daily.html", fixture("bandcamp-daily.html"))
+        gather.ingest_inbox(self.inbox, self.data, now="2026-11-29T02:00:00Z", log=lambda *_: None)
+        path = os.path.join(self.data, "feed", "bandcamp-daily.json")
+        first = gather.load_json(path, None)
+        self.put("Bandcamp Daily (1).html", fixture("bandcamp-daily.html"))
+        gather.ingest_inbox(self.inbox, self.data, now="2026-11-30T02:00:00Z", log=lambda *_: None)
+        self.assertEqual(gather.load_json(path, None), first, "same items, so the file is not rewritten")
+
+    def test_an_empty_inbox_changes_nothing(self):
+        before = gather.load_json(os.path.join(self.data, "status.json"), None)
+        self.assertEqual(gather.ingest_inbox(self.inbox, self.data, log=lambda *_: None), {"read": {}, "skipped": {}})
+        self.assertEqual(gather.load_json(os.path.join(self.data, "status.json"), None), before)
+
+    def test_hand_fed_sources_are_never_fetched(self):
+        ids = lambda xs: [s["id"] for s in xs]  # noqa: E731
+        both = self.SOURCES + [{"id": "moxie", "kind": "nts", "slug": "moxie", "home": "https://www.nts.live/shows/moxie"}]
+        self.assertEqual(ids(gather.select_sources(both)), ["moxie"])
+        self.assertEqual(ids(gather.select_sources(both, match="bandcamp.com")), [])
+        self.assertEqual(ids(gather.select_sources(both, only="bandcamp-radio")), ["bandcamp-radio"])
+
 
 class ParseAnjunadeep(unittest.TestCase):
     SRC = {"id": "anjunadeep-releases", "name": "Anjunadeep releases", "kind": "manual", "home": "https://anjunadeep.com/music", "upcoming": True}
