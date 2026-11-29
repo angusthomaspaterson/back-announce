@@ -1,6 +1,63 @@
 {
  "items": [
   {
+   "d": "2026-11-29T08:03:09Z",
+   "g": "Radio",
+   "s": "Soulection Radio",
+   "sid": "soulection",
+   "t": "Show #755 | Deep House, Soulful House, Amapiano, & Jazz House",
+   "u": "https://soundcloud.com/soulection/show-755"
+  },
+  {
+   "d": "2026-11-29T06:00:00Z",
+   "g": "Progressive & Trance",
+   "s": "Resident by Hernan Cattaneo",
+   "sid": "resident",
+   "sp": "Resident by Hernan Cattaneo Resident / Episode 812 / November 28 2026",
+   "t": "Resident / Episode 812 / November 28 2026",
+   "u": "https://podcast.hernancattaneo.com/e/resident-episode-812-november-28-2026/"
+  },
+  {
+   "d": "2026-11-29T06:00:00Z",
+   "g": "triple j",
+   "s": "Blak Out with Nooky",
+   "sid": "triplej-blak-out",
+   "t": "Blak Out, 29 Nov",
+   "u": "https://www.abc.net.au/triplej/programs/blak-out/blak-out/107418014"
+  },
+  {
+   "d": "2026-11-29T04:00:00Z",
+   "g": "BBC",
+   "s": "Pete Tong's Hot Mix",
+   "sid": "bbc-pete-tongs-hot-mix",
+   "t": "Nandu, Mita Gami, Tripolism and more",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034khw"
+  },
+  {
+   "d": "2026-11-29T03:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Classic Essential Mix",
+   "sid": "bbc-radio-1s-classic-essential-mix",
+   "t": "Shanti Celeste 2018",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034khr"
+  },
+  {
+   "d": "2026-11-29T01:00:00Z",
+   "g": "BBC",
+   "s": "SHERELLE",
+   "sid": "bbc-sherelle",
+   "t": "The Sweatbox - with BAMBII",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034p85"
+  },
+  {
+   "d": "2026-11-29T01:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1 Dance Drum & Bass Mix",
+   "sid": "bbc-radio-1-dance-drum-and-bass-mix",
+   "t": "DNB60",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034khp"
+  },
+  {
    "d": "2026-11-29T00:30:00Z",
    "g": "BBC",
    "s": "SHERELLE",
@@ -103,66 +160,10 @@
    "sid": "bbc-radio-1s-essential-mix",
    "t": "ATRIP",
    "u": "https://www.bbc.co.uk/sounds/play/m00348v7"
-  },
-  {
-   "d": "2026-11-28T01:00:00Z",
-   "g": "BBC",
-   "s": "6 Music's Rave Forever",
-   "sid": "bbc-6-musics-rave-forever",
-   "t": "The Guest Mix: Plump DJs",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034bt8"
-  },
-  {
-   "d": "2026-11-28T00:00:00Z",
-   "g": "BBC",
-   "s": "The 6 Mix with Mary Anne Hobbs",
-   "sid": "bbc-the-6-mix-with-mary-anne-hobbs",
-   "t": "Queermas takeover with BASHKKA",
-   "u": "https://www.bbc.co.uk/sounds/play/m00340fg"
-  },
-  {
-   "d": "2026-11-28T00:00:00Z",
-   "g": "BBC",
-   "s": "Pete Tong",
-   "sid": "bbc-pete-tong",
-   "t": "The Month in Dance: November 2026",
-   "u": "https://www.bbc.co.uk/sounds/play/m00348v5"
-  },
-  {
-   "d": "2026-11-27T22:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Future Dance with Sarah Story",
-   "sid": "bbc-radio-1s-future-dance-with-sarah-story",
-   "t": "Emma 2000 in the mix",
-   "u": "https://www.bbc.co.uk/sounds/play/m00348v3"
-  },
-  {
-   "d": "2026-11-27T21:28:26Z",
-   "g": "Progressive & Trance",
-   "s": "John Digweed: Transitions",
-   "sid": "transitions",
-   "t": "John Digweed - Quattro IV Breaks Mini-Mix",
-   "u": "https://www.mixcloud.com/johndigweed/john-digweed-quattro-iv-breaks-mini-mix/"
-  },
-  {
-   "d": "2026-11-27T21:11:08Z",
-   "g": "Progressive & Trance",
-   "s": "Above & Beyond: Group Therapy",
-   "sid": "group-therapy",
-   "t": "Group Therapy 705 with Above & Beyond and Quivver",
-   "u": "https://www.mixcloud.com/aboveandbeyond/group-therapy-705-with-above-beyond-and-quivver/"
-  },
-  {
-   "d": "2026-11-27T17:42:12Z",
-   "g": "Writing",
-   "s": "zensounds (Stephan Kunze)",
-   "sid": "zensounds",
-   "t": "Is the Boards of Canada Book Any Good?",
-   "u": "https://www.zensounds.de/p/is-the-boards-of-canada-book-any"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 194,
+ "newCount": 201,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -228,5 +229,5 @@
   }
  ],
  "sources": 187,
- "updated": "2026-11-29T00:41:27Z"
+ "updated": "2026-11-29T08:29:15Z"
 }
