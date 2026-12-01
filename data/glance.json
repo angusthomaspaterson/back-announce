@@ -10,6 +10,38 @@
    "u": "https://www.youtube.com/watch?v=OKePMiITJPU"
   },
   {
+   "d": "2026-12-01T16:55:51Z",
+   "g": "Writing",
+   "s": "Stereogum: Album of the Week",
+   "sid": "stereogum-aotw",
+   "t": "Album Of The Week: King Gizzard & The Lizard Wizard Entropy",
+   "u": "https://stereogum.com/2523424/album-of-the-week-king-gizzard-the-lizard-wizard-entropy/reviews/album-of-the-week/"
+  },
+  {
+   "d": "2026-12-01T16:11:02Z",
+   "g": "Writing",
+   "s": "Crack Magazine",
+   "sid": "crack-magazine",
+   "t": "midwxst to conclude 2026 tour with three final US dates this December",
+   "u": "https://crackmagazine.net/2026/12/midwxst-2026-tour-december-dates/?utm_source=rss&utm_medium=rss&utm_campaign=midwxst-2026-tour-december-dates"
+  },
+  {
+   "d": "2026-12-01T15:44:30Z",
+   "g": "Writing",
+   "s": "Crack Magazine",
+   "sid": "crack-magazine",
+   "t": "Algoriddim launches djay Pro 6 with new track analysis technology",
+   "u": "https://crackmagazine.net/2026/12/algoriddim-djay-pro-6-launch/?utm_source=rss&utm_medium=rss&utm_campaign=algoriddim-djay-pro-6-launch"
+  },
+  {
+   "d": "2026-12-01T14:48:46Z",
+   "g": "Writing",
+   "s": "Crack Magazine",
+   "sid": "crack-magazine",
+   "t": "AlphaTheta shares new research on local music scenes alongside new video, ‘Shoutout To You’",
+   "u": "https://crackmagazine.net/2026/12/alphatheta-shout-out-to-you-video/?utm_source=rss&utm_medium=rss&utm_campaign=alphatheta-shout-out-to-you-video"
+  },
+  {
    "d": "2026-12-01T12:29:53Z",
    "g": "Radio",
    "s": "Balearic Breakfast (Colleen 'Cosmo' Murphy)",
@@ -134,43 +166,10 @@
    "sid": "gorilla-vs-bear",
    "t": "gorilla vs. bear’s albums of 2026",
    "u": "https://www.gorillavsbear.net/gorilla-vs-bears-albums-of-2026/"
-  },
-  {
-   "d": "2026-12-01T03:14:12Z",
-   "g": "Progressive & Trance",
-   "s": "SkyTop Residency (Alexey Sonar)",
-   "sid": "skytop-residency",
-   "sp": "Alexey Sonar SkyTop Residency 454",
-   "t": "Alexey Sonar - SkyTop Residency 454 #454",
-   "u": "https://promodj.com/alexeysonar/radioshows/8003319/Alexey_Sonar_SkyTop_Residency_454_454"
-  },
-  {
-   "d": "2026-12-01T00:00:00Z",
-   "g": "Progressive & Trance",
-   "s": "Balance Music (Selections)",
-   "sid": "balance-music",
-   "t": "Adam Freeland: Balance Croatia 2026",
-   "u": "https://soundcloud.com/balance-series/adam-freeland-live-from-balance-croatia-2026"
-  },
-  {
-   "d": "2026-11-30T22:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Classic Essential Mix",
-   "sid": "bbc-radio-1s-classic-essential-mix",
-   "t": "Peggy Gou 2018",
-   "u": "https://www.bbc.co.uk/sounds/play/m000nknk"
-  },
-  {
-   "d": "2026-11-30T22:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Future Artists with Sian Eleri",
-   "sid": "bbc-radio-1s-future-artists-with-sian-eleri",
-   "t": "The Ultimate Daine Song!",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034mqp"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 253,
+ "newCount": 258,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -236,5 +235,5 @@
   }
  ],
  "sources": 187,
- "updated": "2026-12-01T20:13:31Z"
+ "updated": "2026-12-01T20:13:53Z"
 }
