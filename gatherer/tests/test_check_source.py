@@ -72,8 +72,8 @@ class Links(unittest.TestCase):
 
 
 class Check(unittest.TestCase):
-    def ok(self, url, sources=EXISTING):
-        r = cs.check(url, sources, fake, NOW)
+    def ok(self, url, sources=EXISTING, now=NOW):
+        r = cs.check(url, sources, fake, now)
         self.assertTrue(r["ok"], r)
         self.assertNotIn("duplicate", r, r)
         return r
@@ -98,7 +98,8 @@ class Check(unittest.TestCase):
 
     def test_abc_program_and_episode_links(self):
         for url in ("https://www.abc.net.au/triplej/programs/mix-up", "https://www.abc.net.au/triplej/programs/mix-up/piezo-djset-2026/107313774"):
-            r = self.ok(url)
+            # The saved episodes are up from 31 Oct to 30 Nov 2026, so check them inside that window.
+            r = self.ok(url, now="2026-11-05T04:00:00Z")
             self.assertEqual(r["source"]["kind"], "abc")
             self.assertEqual(r["source"]["home"], "https://www.abc.net.au/triplej/programs/mix-up")
             self.assertEqual(r["source"]["name"], "Mix Up with Kailyn Crabbe (triple j)")

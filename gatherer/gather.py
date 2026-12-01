@@ -739,7 +739,8 @@ def gather_one(src, fetcher=fetch, prev_items=None, now=None):
         items = items + [dict(i) for i in prev_items if i.get("id") not in ids]
     if src.get("upcoming"):
         items = settle_upcoming(items, prev_items, now or iso(datetime.datetime.now(UTC)))
-    return finish(items, src)
+    # Pass the run's time on, so the tests' fixed date decides which episodes have expired.
+    return finish(items, src, now=datetime.datetime.fromisoformat(now.replace("Z", "+00:00")) if now else None)
 
 
 # ---------- the run ----------
