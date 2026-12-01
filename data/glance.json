@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "d": "2026-12-01T19:00:07Z",
+   "g": "Progressive & Trance",
+   "s": "Underground Live Forever (Paul Thomas & Das Pharaoh)",
+   "sid": "underground-live-forever",
+   "sp": "Underground Live Forever Episode 052",
+   "t": "Underground Live Forever - ULF052: Live from Watt presents UV in Amsterdam with Gai Barone",
+   "u": "https://www.youtube.com/watch?v=OKePMiITJPU"
+  },
+  {
    "d": "2026-12-01T12:29:53Z",
    "g": "Radio",
    "s": "Balearic Breakfast (Colleen 'Cosmo' Murphy)",
@@ -103,6 +112,14 @@
    "u": "https://omny.fm/shows/kexp-song-of-the-day/jjuujjuu-on-the-black-magic-of-the-black-angels"
   },
   {
+   "d": "2026-12-01T05:32:05Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "The Best Hip-Hop on Bandcamp, November 2026",
+   "u": "https://daily.bandcamp.com/best-hip-hop/the-best-hip-hop-on-bandcamp-november-2026"
+  },
+  {
    "d": "2026-12-01T05:13:00Z",
    "g": "Writing",
    "s": "Mixmag Australia/Asia",
@@ -150,26 +167,10 @@
    "sid": "bbc-radio-1s-future-artists-with-sian-eleri",
    "t": "The Ultimate Daine Song!",
    "u": "https://www.bbc.co.uk/sounds/play/m0034mqp"
-  },
-  {
-   "d": "2026-11-30T21:25:05Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "Pharaoh Overlord, “7”",
-   "u": "https://daily.bandcamp.com/album-of-the-day/pharaoh-overlord-7-review"
-  },
-  {
-   "d": "2026-11-30T20:01:05Z",
-   "g": "Radio",
-   "s": "Bandcamp Radio",
-   "sid": "bandcamp-radio",
-   "t": "The Hip Hop Show: The Koreatown Oddity",
-   "u": "https://bandcamp.com/radio/the-hip-hop-show/1017"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 252,
+ "newCount": 253,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -235,5 +236,5 @@
   }
  ],
  "sources": 187,
- "updated": "2026-12-01T12:59:54Z"
+ "updated": "2026-12-01T20:13:31Z"
 }
