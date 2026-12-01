@@ -5,6 +5,24 @@
  "id": "first-floor",
  "items": [
   {
+   "date": "2026-11-30T18:38:15Z",
+   "desc": "Liz Harris – Music for Two Films About Water (kranky) Eszaid – Confusion is… (world of knots)",
+   "id": "rollup-2026-11-30",
+   "image": "https://substackcdn.com/image/fetch/$s_!maHN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe811de20-673b-4af6-bf83-d969baa12089_1456x1048.jpeg",
+   "links": [
+    {
+     "t": "Liz Harris – Music for Two Films About Water",
+     "u": "https://firstfloor.substack.com/p/liz-harris-music-for-two-films-about"
+    },
+    {
+     "t": "Eszaid – Confusion is…",
+     "u": "https://firstfloor.substack.com/p/eszaid-confusion-is"
+    }
+   ],
+   "title": "First Floor recommendations, 30 Nov: 2 records",
+   "url": "https://firstfloor.substack.com/p/eszaid-confusion-is"
+  },
+  {
    "date": "2026-11-26T11:02:44Z",
    "desc": "First Floor #338 – Sort of a Holiday",
    "id": "rollup-2026-11-26",
@@ -100,18 +118,10 @@
   },
   {
    "date": "2026-11-18T14:05:47Z",
-   "desc": "X-Altera – As We Enter / Bass Check VIP (BOPSIDE) The Bug & Hollie Cook – Ladybug 4 (Pressure) Bodhi – Echoic (Hotflush) Anastasia Kristensen & Kamen – Danse Macabre (absorb emit) mega:oba – 002 (LOFS) Viner – 2330 (PATAR) Roxanne Harris – longform (Leaving)",
+   "desc": "Bodhi – Echoic (Hotflush) Anastasia Kristensen & Kamen – Danse Macabre (absorb emit) mega:oba – 002 (LOFS) Viner – 2330 (PATAR) Roxanne Harris – longform (Leaving)",
    "id": "rollup-2026-11-18",
-   "image": "https://substackcdn.com/image/fetch/$s_!SgLL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F25f5396a-da7d-4d30-9f6f-3f7acda84ecd_1456x1048.jpeg",
+   "image": "https://substackcdn.com/image/fetch/$s_!Vx8q!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8f8d54e-f768-43ba-9285-2e70875f763d_1456x1048.jpeg",
    "links": [
-    {
-     "t": "X-Altera – As We Enter / Bass Check VIP",
-     "u": "https://firstfloor.substack.com/p/x-altera-as-we-enter-bass-check-vip"
-    },
-    {
-     "t": "The Bug & Hollie Cook – Ladybug 4",
-     "u": "https://firstfloor.substack.com/p/the-bug-and-hollie-cook-ladybug-4"
-    },
     {
      "t": "Bodhi – Echoic",
      "u": "https://firstfloor.substack.com/p/bodhi-echoic"
@@ -133,11 +143,11 @@
      "u": "https://firstfloor.substack.com/p/roxanne-harris-longform"
     }
    ],
-   "title": "First Floor recommendations, 18 Nov: 7 records",
+   "title": "First Floor recommendations, 18 Nov: 5 records",
    "url": "https://firstfloor.substack.com/p/roxanne-harris-longform"
   }
  ],
  "kind": "rss",
  "name": "First Floor",
- "updatedAt": "2026-11-26T21:30:07Z"
+ "updatedAt": "2026-12-01T12:52:52Z"
 }

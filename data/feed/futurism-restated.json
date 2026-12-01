@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-01T11:02:53Z",
+   "desc": "The songwriting duo discusses its supernaturally inspired new song, “Cross Whisper”",
+   "duration": null,
+   "id": "https:--futurismrestated.substack.com-p-fr-204-depeche-modes-martin-gore",
+   "image": "https://substackcdn.com/image/fetch/$s_!HnUg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc685c1d1-e337-418f-ad6f-a4b9c2fee567_4000x2668.jpeg",
+   "title": "FR 204: Depeche Mode’s Martin Gore and Cliff Damavandi on Black Birds Tapping at the Chamber Door",
+   "url": "https://futurismrestated.substack.com/p/fr-204-depeche-modes-martin-gore"
+  },
+  {
+   "audio": null,
    "date": "2026-11-24T12:24:16Z",
    "desc": "New music from Demdike Stare, Laurie Torres, Anthony Child, and more",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!fh3X!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49f54ce3-9c66-4a8c-8a53-ab0b1b575e5e_4032x3024.jpeg",
    "title": "FR 186: Levitating With Lambchop",
    "url": "https://futurismrestated.substack.com/p/fr-186-levitating-with-lambchop"
-  },
-  {
-   "audio": null,
-   "date": "2026-08-25T10:02:34Z",
-   "desc": "Notes on electroclash, the motley sound of a mischievous era",
-   "duration": null,
-   "id": "https:--futurismrestated.substack.com-p-fr-185-clashing-tribes",
-   "image": "https://substackcdn.com/image/fetch/$s_!S4Nl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe222b06b-974f-4d97-b910-09fbac6bda75_5712x4284.jpeg",
-   "title": "FR 185: Clashing Tribes",
-   "url": "https://futurismrestated.substack.com/p/fr-185-clashing-tribes"
   }
  ],
  "kind": "rss",
  "name": "Futurism Restated (Philip Sherburne)",
- "updatedAt": "2026-11-25T01:52:32Z"
+ "updatedAt": "2026-12-01T12:52:52Z"
 }

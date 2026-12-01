@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-11-29T19:41:40Z",
+   "desc": "An interview with the Korean filmmaker about his early avant-garde short films, how Kim Ki-young and Jang Sun-woo inspired his own works, and his new feature film ‘The Fin’ (2025)",
+   "duration": null,
+   "id": "https:--toneglow.substack.com-p-film-show-077-park-syeyoung",
+   "image": "https://substackcdn.com/image/fetch/$s_!eSGh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8eed8e31-d950-4d8a-98e5-c79685a7d9cb_752x1134.png",
+   "title": "Film Show 077: Park Syeyoung",
+   "url": "https://toneglow.substack.com/p/film-show-077-park-syeyoung"
+  },
+  {
+   "audio": null,
    "date": "2026-11-28T19:48:39Z",
    "desc": "An interview with the Irish folk musician and Lankum member about authenticity in traditional music, solidarity with Palestine, and her new solo album ‘No Human Tongue Can Tell’",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substack-post-media.s3.amazonaws.com/public/images/afd96368-15ed-4666-8d78-43ca688993be_3024x2305.jpeg",
    "title": "Tone Glow 238: Klara Lewis",
    "url": "https://toneglow.substack.com/p/tone-glow-238-klara-lewis"
-  },
-  {
-   "audio": null,
-   "date": "2026-08-30T18:09:59Z",
-   "desc": "An interview with the British experimental musician about Brighton’s experimental music scene, running his record label adhuman, and showing up to live gigs with just his voice",
-   "duration": null,
-   "id": "https:--toneglow.substack.com-p-tone-glow-237-duncan-harrison",
-   "image": "https://substackcdn.com/image/fetch/$s_!Nnc7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d50f066-2756-499e-ba2d-dd84b1ec2bc8_1039x1404.png",
-   "title": "Tone Glow 237: Duncan Harrison",
-   "url": "https://toneglow.substack.com/p/tone-glow-237-duncan-harrison"
   }
  ],
  "kind": "rss",
  "name": "Tone Glow",
- "updatedAt": "2026-11-28T21:30:09Z"
+ "updatedAt": "2026-12-01T12:52:52Z"
 }

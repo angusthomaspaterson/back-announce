@@ -1,6 +1,86 @@
 {
  "items": [
   {
+   "d": "2026-12-01T11:02:53Z",
+   "g": "Writing",
+   "s": "Futurism Restated (Philip Sherburne)",
+   "sid": "futurism-restated",
+   "t": "FR 204: Depeche Mode’s Martin Gore and Cliff Damavandi on Black Birds Tapping at the Chamber Door",
+   "u": "https://futurismrestated.substack.com/p/fr-204-depeche-modes-martin-gore"
+  },
+  {
+   "d": "2026-12-01T10:36:47Z",
+   "g": "Writing",
+   "s": "zensounds (Stephan Kunze)",
+   "sid": "zensounds",
+   "t": "The 50 Best Vaporwave Albums of 2026",
+   "u": "https://www.zensounds.de/p/best-vaporwave-2026"
+  },
+  {
+   "d": "2026-11-30T21:25:05Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "Pharaoh Overlord, “7”",
+   "u": "https://daily.bandcamp.com/album-of-the-day/pharaoh-overlord-7-review"
+  },
+  {
+   "d": "2026-11-30T20:01:05Z",
+   "g": "Radio",
+   "s": "Bandcamp Radio",
+   "sid": "bandcamp-radio",
+   "t": "The Hip Hop Show: The Koreatown Oddity",
+   "u": "https://bandcamp.com/radio/the-hip-hop-show/1017"
+  },
+  {
+   "d": "2026-11-30T18:38:15Z",
+   "g": "Writing",
+   "s": "First Floor",
+   "sid": "first-floor",
+   "t": "First Floor recommendations, 30 Nov: 2 records",
+   "u": "https://firstfloor.substack.com/p/eszaid-confusion-is"
+  },
+  {
+   "d": "2026-11-30T14:40:05Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "Healing Sounds Picked By Sound Healer IKSRE (I Keep Seeing Rainbows Everywhere)",
+   "u": "https://daily.bandcamp.com/big-ups/iksre-big-ups"
+  },
+  {
+   "d": "2026-11-30T14:11:05Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "The Best Metal on Bandcamp, November 2026",
+   "u": "https://daily.bandcamp.com/best-metal/the-best-metal-on-bandcamp-november-2026"
+  },
+  {
+   "d": "2026-11-30T00:15:05Z",
+   "g": "Radio",
+   "s": "Bandcamp Radio",
+   "sid": "bandcamp-radio",
+   "t": "The Indie Show: Shane Butler",
+   "u": "https://bandcamp.com/radio/the-indie-show/1020"
+  },
+  {
+   "d": "2026-11-30T00:07:05Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "Howlin’ Rain, “Watermelon”",
+   "u": "https://daily.bandcamp.com/album-of-the-day/howlin-rain-watermelon"
+  },
+  {
+   "d": "2026-11-29T23:24:05Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "Essential Releases, November 13, 2026",
+   "u": "https://daily.bandcamp.com/essential-releases/essential-releases-november-13-2026"
+  },
+  {
    "d": "2026-11-29T23:00:00Z",
    "g": "BBC",
    "s": "BBC Introducing on Radio 1 Dance",
@@ -33,6 +113,14 @@
    "u": "https://www.bbc.co.uk/sounds/play/m0034p0x"
   },
   {
+   "d": "2026-11-29T20:11:05Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "The Tragic Life and Outsized Legacy of Bill Evans",
+   "u": "https://daily.bandcamp.com/lists/bill-evans-album-guide"
+  },
+  {
    "d": "2026-11-29T20:00:00Z",
    "g": "BBC",
    "s": "Mary Anne Hobbs",
@@ -41,132 +129,55 @@
    "u": "https://www.bbc.co.uk/sounds/play/m0034p0v"
   },
   {
+   "d": "2026-11-29T19:41:40Z",
+   "g": "Writing",
+   "s": "Tone Glow",
+   "sid": "tone-glow",
+   "t": "Film Show 077: Park Syeyoung",
+   "u": "https://toneglow.substack.com/p/film-show-077-park-syeyoung"
+  },
+  {
+   "d": "2026-11-29T15:35:39Z",
+   "g": "Writing",
+   "s": "Herb Sundays",
+   "sid": "herb-sundays",
+   "t": "Herb Sundays 204: Dubstep, by Lauren Martin",
+   "u": "https://herbsundays.substack.com/p/herb-sundays-204-dubstep-by-lauren"
+  },
+  {
+   "d": "2026-11-29T13:10:05Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "Donwill & The Expert, “EXPERTISE”",
+   "u": "https://daily.bandcamp.com/album-of-the-day/donwill-the-expert-expertise-review"
+  },
+  {
    "d": "2026-11-29T08:58:05Z",
    "g": "Writing",
    "s": "Bandcamp Daily",
    "sid": "bandcamp-daily",
    "t": "What Twisted Teens Listen to on Bandcamp",
    "u": "https://daily.bandcamp.com/big-ups/twisted-teens-big-ups"
-  },
-  {
-   "d": "2026-11-29T08:03:09Z",
-   "g": "Radio",
-   "s": "Soulection Radio",
-   "sid": "soulection",
-   "t": "Show #755 | Deep House, Soulful House, Amapiano, & Jazz House",
-   "u": "https://soundcloud.com/soulection/show-755"
-  },
-  {
-   "d": "2026-11-29T06:35:05Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "The Best Latin Music on Bandcamp, October 2026",
-   "u": "https://daily.bandcamp.com/best-latin/the-best-latin-music-on-bandcamp-october-2026"
-  },
-  {
-   "d": "2026-11-29T06:00:00Z",
-   "g": "Progressive & Trance",
-   "s": "Resident by Hernan Cattaneo",
-   "sid": "resident",
-   "sp": "Resident by Hernan Cattaneo Resident / Episode 812 / November 28 2026",
-   "t": "Resident / Episode 812 / November 28 2026",
-   "u": "https://podcast.hernancattaneo.com/e/resident-episode-812-november-28-2026/"
-  },
-  {
-   "d": "2026-11-29T06:00:00Z",
-   "g": "triple j",
-   "s": "Blak Out with Nooky",
-   "sid": "triplej-blak-out",
-   "t": "Blak Out, 29 Nov",
-   "u": "https://www.abc.net.au/triplej/programs/blak-out/blak-out/107418014"
-  },
-  {
-   "d": "2026-11-29T04:00:00Z",
-   "g": "BBC",
-   "s": "Pete Tong's Hot Mix",
-   "sid": "bbc-pete-tongs-hot-mix",
-   "t": "Nandu, Mita Gami, Tripolism and more",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034khw"
-  },
-  {
-   "d": "2026-11-29T03:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Classic Essential Mix",
-   "sid": "bbc-radio-1s-classic-essential-mix",
-   "t": "Shanti Celeste 2018",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034khr"
-  },
-  {
-   "d": "2026-11-29T01:00:00Z",
-   "g": "BBC",
-   "s": "SHERELLE",
-   "sid": "bbc-sherelle",
-   "t": "The Sweatbox - with BAMBII",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034p85"
-  },
-  {
-   "d": "2026-11-29T01:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1 Dance Drum & Bass Mix",
-   "sid": "bbc-radio-1-dance-drum-and-bass-mix",
-   "t": "DNB60",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034khp"
-  },
-  {
-   "d": "2026-11-29T00:30:00Z",
-   "g": "BBC",
-   "s": "SHERELLE",
-   "sid": "bbc-sherelle",
-   "t": "Shaking Bum Bum (In The Winter)",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034p83"
-  },
-  {
-   "d": "2026-11-29T00:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Drum & Bass Show",
-   "sid": "bbc-radio-1s-drum-and-bass-show",
-   "t": "with Charlie Tee: Drop of the Week from Gray, Crossy & MC Jman",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034khm"
-  },
-  {
-   "d": "2026-11-28T19:48:39Z",
-   "g": "Writing",
-   "s": "Tone Glow",
-   "sid": "tone-glow",
-   "t": "Tone Glow 249: Radie Peat",
-   "u": "https://toneglow.substack.com/p/tone-glow-249-radie-peat"
-  },
-  {
-   "d": "2026-11-28T18:00:00Z",
-   "g": "BBC",
-   "s": "Gilles Peterson on 6 Music",
-   "sid": "bbc-gilles-peterson",
-   "t": "Zakia Sewell sits in: Hive Mind Records in Focus",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034p7x"
-  },
-  {
-   "d": "2026-11-28T16:34:05Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "Various Artists, “La Ola Nocturna: Experimental Songs and Deviant Pop from the Spanish ’80s”",
-   "u": "https://daily.bandcamp.com/album-of-the-day/various-artists-la-ola-nocturna-experimental-songs-and-deviant-pop-from-the-spanish-80s-review"
-  },
-  {
-   "d": "2026-11-28T15:48:05Z",
-   "g": "Radio",
-   "s": "Bandcamp Radio",
-   "sid": "bandcamp-radio",
-   "t": "Bandcamp Selects: Robocobra Quartet",
-   "u": "https://bandcamp.com/radio/bandcamp-selects/1018"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 210,
+ "newCount": 224,
  "paused": 0,
  "releases": [],
  "saved": [
+  {
+   "at": "2026-12-01T02:24:22Z",
+   "s": "Stuart Maconie's Freak Zone",
+   "t": "Sandra Kerr and John Faulkner's Music from Bagpuss",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034p0x"
+  },
+  {
+   "at": "2026-11-30T14:36:55Z",
+   "s": "Resident by Hernan Cattaneo",
+   "t": "Resident / Episode 812 / November 28 2026",
+   "u": "https://podcast.hernancattaneo.com/e/resident-episode-812-november-28-2026/"
+  },
   {
    "at": "2026-11-27T13:59:28Z",
    "s": "Gai Barone: Patterns",
@@ -214,20 +225,8 @@
    "s": "Radio 1's Drum & Bass Show",
    "t": "with Charlie Tee: 1991 & Grace Barton Drop of the Week!",
    "u": "https://www.bbc.co.uk/sounds/play/m003427m"
-  },
-  {
-   "at": "2026-11-17T12:53:24Z",
-   "s": "Balance Music (Selections)",
-   "t": "Pole Folder: Live from Balance Croatia 2026",
-   "u": "https://soundcloud.com/balance-series/pole-folder-balance-2026"
-  },
-  {
-   "at": "2026-11-16T14:35:36Z",
-   "s": "6 Music's Rave Forever",
-   "t": "Gaming: Rave Radio",
-   "u": "https://www.bbc.co.uk/sounds/play/m0033n8v"
   }
  ],
  "sources": 187,
- "updated": "2026-11-30T01:23:35Z"
+ "updated": "2026-12-01T12:52:52Z"
 }

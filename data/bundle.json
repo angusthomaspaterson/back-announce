@@ -1325,20 +1325,10 @@
      "title": "Gotta have House Music!",
      "until": "2026-12-22T02:00:00Z",
      "url": "https://www.bbc.co.uk/sounds/play/m0032s33"
-    },
-    {
-     "date": "2026-10-17T00:00:00Z",
-     "desc": "On BBC Sounds until 15 Dec. Slow down to bask in autumn’s cool glow with an ambient hour of down-tempo and melodic electronica. A playlist perfect for a brisk Autumn walk or a cosy couch day. Expect to hear sounds from the likes of Aphex Twin, HAAi, Autechre, Four Tet, Boards of Canada and many more. A We Are Grape production for BBC 6 Music.",
-     "duration": "3600",
-     "id": "m0032d7y",
-     "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0lvg1rn.jpg",
-     "title": "Autumnal Electronica",
-     "until": "2026-12-15T02:00:00Z",
-     "url": "https://www.bbc.co.uk/sounds/play/m0032d7y"
     }
    ],
    "kind": "bbc",
-   "more": 2,
+   "more": 3,
    "name": "6 Music's Rave Forever",
    "updatedAt": "2026-11-28T02:01:25Z"
   },
@@ -1798,20 +1788,10 @@
      "title": "All Gone Dutch - AAT & ANOTR",
      "until": "2026-12-17T20:00:00Z",
      "url": "https://www.bbc.co.uk/sounds/play/m0032n28"
-    },
-    {
-     "date": "2026-10-16T23:00:00Z",
-     "desc": "On BBC Sounds until 11 Dec. Josh Baker joins Pete to talk about his mammoth 3-hour Essential Mix, recorded live at the closing party of his Ibiza residency. Plus, Cuba-born Blue Marlin Ibiza resident Khenya guest stars in the Hot Mix. There's also new music from the likes of TSHA, Prospa x KETTAMA, Liva K, ANOTR, Steve Lawler, Deer Jade, TOMORA, Joey London Style, Mochakk, Ammo Avenue, Syreeta x DJ Minx and more. Produced by We Are Grape for BBC Radio 1.",
-     "duration": "7200",
-     "id": "m0032g8n",
-     "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0lyg6dr.jpg",
-     "title": "Josh Baker and Khenya",
-     "until": "2026-12-10T20:00:00Z",
-     "url": "https://www.bbc.co.uk/sounds/play/m0032g8n"
     }
    ],
    "kind": "bbc",
-   "more": 1,
+   "more": 2,
    "name": "Pete Tong",
    "updatedAt": "2026-11-28T02:01:25Z"
   },
@@ -3498,6 +3478,24 @@
    "id": "first-floor",
    "items": [
     {
+     "date": "2026-11-30T18:38:15Z",
+     "desc": "Liz Harris – Music for Two Films About Water (kranky) Eszaid – Confusion is… (world of knots)",
+     "id": "rollup-2026-11-30",
+     "image": "https://substackcdn.com/image/fetch/$s_!maHN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe811de20-673b-4af6-bf83-d969baa12089_1456x1048.jpeg",
+     "links": [
+      {
+       "t": "Liz Harris – Music for Two Films About Water",
+       "u": "https://firstfloor.substack.com/p/liz-harris-music-for-two-films-about"
+      },
+      {
+       "t": "Eszaid – Confusion is…",
+       "u": "https://firstfloor.substack.com/p/eszaid-confusion-is"
+      }
+     ],
+     "title": "First Floor recommendations, 30 Nov: 2 records",
+     "url": "https://firstfloor.substack.com/p/eszaid-confusion-is"
+    },
+    {
      "date": "2026-11-26T11:02:44Z",
      "desc": "First Floor #338 – Sort of a Holiday",
      "id": "rollup-2026-11-26",
@@ -3593,18 +3591,10 @@
     },
     {
      "date": "2026-11-18T14:05:47Z",
-     "desc": "X-Altera – As We Enter / Bass Check VIP (BOPSIDE) The Bug & Hollie Cook – Ladybug 4 (Pressure) Bodhi – Echoic (Hotflush) Anastasia Kristensen & Kamen – Danse Macabre (absorb emit) mega:oba – 002 (LOFS) Viner – 2330 (PATAR) Roxanne Harris – longform (Leaving)",
+     "desc": "Bodhi – Echoic (Hotflush) Anastasia Kristensen & Kamen – Danse Macabre (absorb emit) mega:oba – 002 (LOFS) Viner – 2330 (PATAR) Roxanne Harris – longform (Leaving)",
      "id": "rollup-2026-11-18",
-     "image": "https://substackcdn.com/image/fetch/$s_!SgLL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F25f5396a-da7d-4d30-9f6f-3f7acda84ecd_1456x1048.jpeg",
+     "image": "https://substackcdn.com/image/fetch/$s_!Vx8q!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8f8d54e-f768-43ba-9285-2e70875f763d_1456x1048.jpeg",
      "links": [
-      {
-       "t": "X-Altera – As We Enter / Bass Check VIP",
-       "u": "https://firstfloor.substack.com/p/x-altera-as-we-enter-bass-check-vip"
-      },
-      {
-       "t": "The Bug & Hollie Cook – Ladybug 4",
-       "u": "https://firstfloor.substack.com/p/the-bug-and-hollie-cook-ladybug-4"
-      },
       {
        "t": "Bodhi – Echoic",
        "u": "https://firstfloor.substack.com/p/bodhi-echoic"
@@ -3626,13 +3616,13 @@
        "u": "https://firstfloor.substack.com/p/roxanne-harris-longform"
       }
      ],
-     "title": "First Floor recommendations, 18 Nov: 7 records",
+     "title": "First Floor recommendations, 18 Nov: 5 records",
      "url": "https://firstfloor.substack.com/p/roxanne-harris-longform"
     }
    ],
    "kind": "rss",
    "name": "First Floor",
-   "updatedAt": "2026-11-26T21:30:07Z"
+   "updatedAt": "2026-12-01T12:52:52Z"
   },
   "flow-state": {
    "about": "Every weekday, one interesting artist and two instrumental albums, hand-picked, good to work to.",
@@ -3851,6 +3841,16 @@
    "items": [
     {
      "audio": null,
+     "date": "2026-12-01T11:02:53Z",
+     "desc": "The songwriting duo discusses its supernaturally inspired new song, “Cross Whisper”",
+     "duration": null,
+     "id": "https:--futurismrestated.substack.com-p-fr-204-depeche-modes-martin-gore",
+     "image": "https://substackcdn.com/image/fetch/$s_!HnUg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc685c1d1-e337-418f-ad6f-a4b9c2fee567_4000x2668.jpeg",
+     "title": "FR 204: Depeche Mode’s Martin Gore and Cliff Damavandi on Black Birds Tapping at the Chamber Door",
+     "url": "https://futurismrestated.substack.com/p/fr-204-depeche-modes-martin-gore"
+    },
+    {
+     "audio": null,
      "date": "2026-11-24T12:24:16Z",
      "desc": "New music from Demdike Stare, Laurie Torres, Anthony Child, and more",
      "duration": null,
@@ -3951,9 +3951,9 @@
     }
    ],
    "kind": "rss",
-   "more": 10,
+   "more": 9,
    "name": "Futurism Restated (Philip Sherburne)",
-   "updatedAt": "2026-11-25T01:52:32Z"
+   "updatedAt": "2026-12-01T12:52:52Z"
   },
   "gai-barone-patterns": {
    "about": "💥Taking Credits 💥",
@@ -4019,20 +4019,10 @@
      "image": "https://i1.sndcdn.com/artworks-SpdFyEYym3P0JsyV-jL9UZw-t3000x3000.jpg",
      "title": "Patterns 723",
      "url": "https://soundcloud.com/gai-barone/patterns-723"
-    },
-    {
-     "audio": "https://feeds.soundcloud.com/stream/2420144322-gai-barone-patterns-722.mp3",
-     "date": "2026-10-16T04:55:10Z",
-     "desc": "Please Support Patterns: https://buymeacoffee.com/gaibarone [0:00:00] 01. Patterns - Intro (00:56) [0:00:56] 02. Gai Barone - Dside (04:13) [0:05:09] 03. Gorge - Osane (04:34) [0:09:43] 04. DUDU (SL) - Neural Dream (06:10) [0:15:53] 05. Maze 28 & Ricky Ryan - Free Spirit (Kyotto Dark Mix) (05:49) [0:21:42] 06. Dj Meoz - The 9th Door (06:23) [0:28:05] 07. Cumele & Yvin Sinna - Hybrid (06:05) [0:34:10] 08. Juan Deminicis - The Circle (05:03) [0:39:13] 09. Gux Jimenez & Kurt Caesar - Electrico Mantra (05:28) [0:44:41] 10. Lemon8 - New York New York (Kasey Taylor & Anthony Pappa Remix) (07:46) [0…",
-     "duration": "01:15:16",
-     "id": "tag:soundcloud-2010:tracks-2420144322",
-     "image": "https://i1.sndcdn.com/artworks-LtrUcNi2B2qzBhO6-hv78Zg-t3000x3000.jpg",
-     "title": "Patterns 722",
-     "url": "https://soundcloud.com/gai-barone/patterns-722"
     }
    ],
    "kind": "rss",
-   "more": 18,
+   "more": 19,
    "name": "Gai Barone: Patterns",
    "updatedAt": "2026-11-27T11:23:12Z"
   },
@@ -4251,20 +4241,10 @@
      "tags": "Trance, Progressive, Progressive house, Above & Beyond",
      "title": "Group Therapy 699 with Above & Beyond and Lørean",
      "url": "https://www.mixcloud.com/aboveandbeyond/group-therapy-699-with-above-beyond-and-l%C3%B8rean/"
-    },
-    {
-     "date": "2026-10-16T20:10:38Z",
-     "desc": "",
-     "duration": "7200",
-     "id": "-aboveandbeyond-group-therapy-698-with-above-beyond-and-super8-tab-",
-     "image": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/d/8/0/6/28cd-a5b1-4197-8c4e-71940d2fdbbb",
-     "tags": "Trance, Progressive, Progressive house, Above & Beyond",
-     "title": "Group Therapy 698 with Above & Beyond and Super8 & Tab",
-     "url": "https://www.mixcloud.com/aboveandbeyond/group-therapy-698-with-above-beyond-and-super8-tab/"
     }
    ],
    "kind": "mixcloud",
-   "more": 18,
+   "more": 19,
    "name": "Above & Beyond: Group Therapy",
    "updatedAt": "2026-11-27T21:30:34Z"
   },
@@ -4273,6 +4253,16 @@
    "home": "https://herbsundays.substack.com/",
    "id": "herb-sundays",
    "items": [
+    {
+     "audio": null,
+     "date": "2026-11-29T15:35:39Z",
+     "desc": "A HERB SUNDAYS™ genre study from the acclaimed Glasgow-born, London-based writer.",
+     "duration": null,
+     "id": "https:--herbsundays.substack.com-p-herb-sundays-204-dubstep-by-lauren",
+     "image": "https://substackcdn.com/image/fetch/$s_!q4_w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F358894e2-a90c-403d-a1cf-94e408759d39_3000x3000.jpeg",
+     "title": "Herb Sundays 204: Dubstep, by Lauren Martin",
+     "url": "https://herbsundays.substack.com/p/herb-sundays-204-dubstep-by-lauren"
+    },
     {
      "audio": null,
      "date": "2026-11-15T14:38:16Z",
@@ -4325,9 +4315,9 @@
     }
    ],
    "kind": "rss",
-   "more": 15,
+   "more": 14,
    "name": "Herb Sundays",
-   "updatedAt": "2026-11-15T21:30:06Z"
+   "updatedAt": "2026-12-01T12:52:52Z"
   },
   "ilian-tape": {
    "about": "Munich based record label founded in 2007 and run by the Zenker Brothers. Artists: Andrea, Andrés Zacco, Atrice, Dario Zenker, Deetron presents Soulmate, Djrum, Dj Plant Texture, Etch, Fields of Mist, Fireground, Forest Drive West, Full Bloom, Jake Muir, Jichael Mackson, Kas / G…",
@@ -4565,20 +4555,10 @@
      "image": "https://content.production.cdn.art19.com/images/da/43/75/92/da437592-56cf-4ffe-a3f7-b4ea9c09763f/36e5f1f0a5699816a44ee7ea00782df6fe78647d2c584ccaa453da6870288d8d6b1148ee3f3226374e794c86bdd8c9fd5931dfa77dd40adbf9b5407425bd7271.jpeg",
      "title": "The Legacy Of Elephant 6 and The Rise Of Laptop Twee",
      "url": "https://rss.art19.com/episodes/d00d874b-1dfb-41cf-9ffe-b12cda540ebd.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
-    },
-    {
-     "audio": "https://rss.art19.com/episodes/f3012b9d-467a-424d-97bf-8e382c9ee6ee.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-     "date": "2026-10-16T08:30:00Z",
-     "desc": "Steven and Ian do a quick Sportscast about Steve's book tour coinciding with the Brewers' magical playoffs run (2:29) before pivoting to a conversation about allegations against Geordie Greep and how the story broke (9:41). After that, they discuss a recent list of emo albums and what Ian thought about it (24:50). Then they talk about the week's big indie releases, including albums by Dummy, Eels, Geologist, and The Avalanches (32:20) before focusing on the latest by Fontaines D.C. and what it means for their overall standing (38:39). In Recommendation Corner, they discuss new albums by Juno …",
-     "duration": "00:55:48",
-     "id": "gid:--art19-episode-locator-V0-LqSfxT0lS8l2vwAhVsfZcQsJ8xFcL2Jroi7djr9_-Ts",
-     "image": "https://content.production.cdn.art19.com/images/da/43/75/92/da437592-56cf-4ffe-a3f7-b4ea9c09763f/36e5f1f0a5699816a44ee7ea00782df6fe78647d2c584ccaa453da6870288d8d6b1148ee3f3226374e794c86bdd8c9fd5931dfa77dd40adbf9b5407425bd7271.jpeg",
-     "title": "A Big New Fontaines DC Album + The 200 Greatest Emo Albums",
-     "url": "https://rss.art19.com/episodes/f3012b9d-467a-424d-97bf-8e382c9ee6ee.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
     }
    ],
    "kind": "rss",
-   "more": 18,
+   "more": 19,
    "name": "Indiecast",
    "updatedAt": "2026-11-27T11:23:12Z"
   },
@@ -4656,20 +4636,10 @@
      "image": "https://inverted-audio.com/wp-content/uploads/cropped-android-chrome-512x512-1-32x32.png",
      "title": "Premiere: Sven Tasnadi – Explorer",
      "url": "https://inverted-audio.com/premiere-sven-tasnadi-explorer/"
-    },
-    {
-     "audio": null,
-     "date": "2026-10-17T08:17:09Z",
-     "desc": "We’re excited to introduce Community Cuts, a new monthly all-vinyl DJ series celebrating the record collectors, selectors and music lovers who make up the Inverted Audio Continue Reading The post Community Cuts: A Monthly All-Vinyl DJ Series at Inverted Audio Record Store appeared first on Inverted Audio .",
-     "duration": null,
-     "id": "https:--inverted-audio.com--p-95042",
-     "image": "https://inverted-audio.com/wp-content/uploads/cropped-android-chrome-512x512-1-32x32.png",
-     "title": "Community Cuts: A Monthly All-Vinyl DJ Series at Inverted Audio Record Store",
-     "url": "https://inverted-audio.com/community-cuts/"
     }
    ],
    "kind": "rss",
-   "more": 2,
+   "more": 3,
    "name": "Inverted Audio",
    "updatedAt": "2026-11-23T21:30:28Z"
   },
@@ -6626,20 +6596,10 @@
      "tags": "Pop",
      "title": "In Focus: Robyn",
      "url": "https://www.nts.live/shows/in-focus/episodes/in-focus-robyn-23rd-october-2026"
-    },
-    {
-     "date": "2026-10-16T10:00:00Z",
-     "desc": "American composer and synthesist, Pauline Anna Strom first began releasing music in the early 1980s under the moniker Trans-Millenia Consort. Working for the most part in isolation, she crafted immersive synth soundscapes, conjuring imagined worlds between ancient myth and imagined futures. After her early records fell out of circulation, her work was introduced to new audiences in 2017 through the compilation Trans-Milenia Music. She returned to releasing original work with the 2020 album Angel Tears in Sunlight, released by RVNG Intl just months after her passing.",
-     "id": "in-focus-pauline-anna-strom-16th-october-2026",
-     "image": "https://media.ntslive.co.uk/resize/400x400/8ca58095-1dcd-4d22-a9d2-e787d88bf9d6_1792022400.jpeg",
-     "location": "",
-     "tags": "Ambient, New Age",
-     "title": "In Focus: pauline anna strom",
-     "url": "https://www.nts.live/shows/in-focus/episodes/in-focus-pauline-anna-strom-16th-october-2026"
     }
    ],
    "kind": "nts",
-   "more": 5,
+   "more": 6,
    "name": "NTS In Focus",
    "updatedAt": "2026-11-27T21:30:34Z"
   },
@@ -8152,30 +8112,10 @@
      "image": null,
      "title": "Stick Around for Tea",
      "url": "https://pitchfork.com/reviews/albums/worldpeace-dmt-stick-around-for-tea/"
-    },
-    {
-     "audio": null,
-     "date": "2026-10-17T04:00:00Z",
-     "desc": "The UK selector throws caution—and genre—to the winds on an audacious 82-minute set that careens between ambient, drill’n’bass, post-punk, breakcore, and more.",
-     "duration": null,
-     "id": "6ad0ea0f056973d40b8be8a3",
-     "image": null,
-     "title": "DJ-Kicks",
-     "url": "https://pitchfork.com/reviews/albums/djrum-dj-kicks/"
-    },
-    {
-     "audio": null,
-     "date": "2026-10-16T04:03:00Z",
-     "desc": "The Philly duo’s folk music radiates a special kind of energy. Their second album is tinged with psychedelia, a wicker wunderkammer of songs, spells, and secrets.",
-     "duration": null,
-     "id": "6ad1237f897ef4ba5187c687",
-     "image": null,
-     "title": "Autosmile",
-     "url": "https://pitchfork.com/reviews/albums/at-sign-autosmile/"
     }
    ],
    "kind": "rss",
-   "more": 16,
+   "more": 18,
    "name": "Pitchfork: Best New Albums",
    "updatedAt": "2026-11-23T21:30:28Z"
   },
@@ -10129,20 +10069,10 @@
      "image": "https://image.simplecastcdn.com/images/2cf6a02f-0d83-47c7-a772-7eb4e1c50adb/870994b7-1d45-4c65-9b68-3ce3bf81f28a/3000x3000/a68a13e373ec132f337c6262692a9e70592305965f2778c37bdd164c3e1906b4c4e9d0e23dd8b799a022c5079924ea399a2dd748b2eebeddf2f8d783ffaca98a.jpeg?aid=rss_feed",
      "title": "Much More Than a One-Hit Wonder",
      "url": "https://sound-opinions-0YBNbAs3.simplecast.com/episodes/much-more-than-a-one-hit-wonder-50TzarTU"
-    },
-    {
-     "audio": "https://s.gum.fm/s-5faacd45811dda0026e0832a/injector.simplecastaudio.com/8993d57e-298d-4b47-9eb8-dd2224e2ba3b/episodes/e5fb45b8-e603-47bf-a8f7-e155bfae45b0/audio/128/default.mp3?aid=rss_feed&awCollectionId=8993d57e-298d-4b47-9eb8-dd2224e2ba3b&awEpisodeId=e5fb45b8-e603-47bf-a8f7-e155bfae45b0&feed=nvUUFpwZ",
-     "date": "2026-10-16T05:00:00Z",
-     "desc": "Hosts Jim DeRogatis and Greg Kot review some new albums from Michael Kiwanuka, Neil Young, Chaka Khan, The Tubs and This is Lorelei. They also bid farewell to Cheetah Chrome, guitarist for the Dead Boys and Rocket from the Tombs, and hear from some listeners. Join our Facebook Group: https://bit.ly/3sivr9T Become a member on Patreon: https://bit.ly/3slWZvc Sign up for our newsletter: https://bit.ly/4frcVZo Make a donation via PayPal: https://bit.ly/3dmt9lU Send us a Voice Memo: Desktop: bit.ly/2RyD5Ah   Mobile: sayhi.chat/soundops   Featured Songs: This Is Lorelei, \"Billy Came Back,\" The Sing…",
-     "duration": "00:54:29",
-     "id": "gid:--art19-episode-locator-V0-xCvbpBg5cIg1P-GisY3iuC_oUhPBZC3vKmKZxnw2jWI",
-     "image": "https://image.simplecastcdn.com/images/2cf6a02f-0d83-47c7-a772-7eb4e1c50adb/71333ac4-b997-4514-b62b-c024cf91377e/3000x3000/a68a13e373ec132f337c6262692a9e70592305965f2778c37bdd164c3e1906b4c4e9d0e23dd8b799a022c5079924ea399a2dd748b2eebeddf2f8d783ffaca98a.jpeg?aid=rss_feed",
-     "title": "Fall Review Roundup: Opinions on Neil Young, This is Lorelei, Michael Kiwanuka & More",
-     "url": "https://sound-opinions-0YBNbAs3.simplecast.com/episodes/fall-review-roundup-opinions-on-neil-young-this-is-lorelei-michael-kiwanuka-more-JFUYeF0b"
     }
    ],
    "kind": "rss",
-   "more": 11,
+   "more": 12,
    "name": "Sound Opinions",
    "updatedAt": "2026-11-27T11:23:12Z"
   },
@@ -10509,6 +10439,16 @@
    "items": [
     {
      "audio": null,
+     "date": "2026-11-29T19:41:40Z",
+     "desc": "An interview with the Korean filmmaker about his early avant-garde short films, how Kim Ki-young and Jang Sun-woo inspired his own works, and his new feature film ‘The Fin’ (2025)",
+     "duration": null,
+     "id": "https:--toneglow.substack.com-p-film-show-077-park-syeyoung",
+     "image": "https://substackcdn.com/image/fetch/$s_!eSGh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8eed8e31-d950-4d8a-98e5-c79685a7d9cb_752x1134.png",
+     "title": "Film Show 077: Park Syeyoung",
+     "url": "https://toneglow.substack.com/p/film-show-077-park-syeyoung"
+    },
+    {
+     "audio": null,
      "date": "2026-11-28T19:48:39Z",
      "desc": "An interview with the Irish folk musician and Lankum member about authenticity in traditional music, solidarity with Palestine, and her new solo album ‘No Human Tongue Can Tell’",
      "duration": null,
@@ -10579,9 +10519,9 @@
     }
    ],
    "kind": "rss",
-   "more": 13,
+   "more": 12,
    "name": "Tone Glow",
-   "updatedAt": "2026-11-28T21:30:09Z"
+   "updatedAt": "2026-12-01T12:52:52Z"
   },
   "transitions": {
    "about": "Some DJ careers are built on hype. John Digweed’s career is built on substance. One of the planet’s most popular DJs, his sets never fall out of favour with clubbers the world over, as his relentless global gig schedule testifies.",
@@ -10677,20 +10617,10 @@
      "tags": "Techno, Dub techno, Club, Electronica",
      "title": "Transitions with John Digweed and Tigerhook",
      "url": "https://www.mixcloud.com/johndigweed/transitions-with-john-digweed-and-tigerhook/"
-    },
-    {
-     "date": "2026-10-16T15:00:34Z",
-     "desc": "",
-     "duration": "7243",
-     "id": "-johndigweed-transitions-john-digweed-and-martin-garcia-",
-     "image": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/3/0/0/9/f362-9de0-420b-a688-50b7ffd03ed4",
-     "tags": "Electronica, Progressive house, Melodic house, Deep Techno",
-     "title": "Transitions with John Digweed and Martin Garcia",
-     "url": "https://www.mixcloud.com/johndigweed/transitions-john-digweed-and-martin-garcia/"
     }
    ],
    "kind": "mixcloud",
-   "more": 15,
+   "more": 16,
    "name": "John Digweed: Transitions",
    "updatedAt": "2026-11-27T21:30:34Z"
   },
@@ -11459,6 +11389,16 @@
    "items": [
     {
      "audio": null,
+     "date": "2026-12-01T10:36:47Z",
+     "desc": "zensounds 禅の音 picks the releases of the year",
+     "duration": null,
+     "id": "https:--www.zensounds.de-p-best-vaporwave-2026",
+     "image": "https://substackcdn.com/image/fetch/$s_!Bjw6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc246b285-b97b-49a0-b3ae-72d98bf871ad_896x860.png",
+     "title": "The 50 Best Vaporwave Albums of 2026",
+     "url": "https://www.zensounds.de/p/best-vaporwave-2026"
+    },
+    {
+     "audio": null,
      "date": "2026-11-27T17:42:12Z",
      "desc": "Disco Pogo dedicated a whole illustrated coffeetable volume to everyone’s favorite Scottish hauntologists",
      "duration": null,
@@ -11589,9 +11529,9 @@
     }
    ],
    "kind": "rss",
-   "more": 7,
+   "more": 6,
    "name": "zensounds (Stephan Kunze)",
-   "updatedAt": "2026-11-27T21:30:07Z"
+   "updatedAt": "2026-12-01T12:52:52Z"
   }
  },
  "sources": [
@@ -13573,7 +13513,7 @@
   }
  ],
  "status": {
-  "lastRun": "2026-11-30T01:23:35Z",
+  "lastRun": "2026-12-01T12:52:52Z",
   "sources": {
    "21c-progressive": {
     "at": "2026-11-30T01:23:35Z",
@@ -13613,7 +13553,7 @@
     "ok": true
    },
    "bandcamp-notes": {
-    "at": "2026-11-28T21:30:09Z",
+    "at": "2026-12-01T12:52:52Z",
     "count": 20,
     "newest": "2026-11-28T15:30:50Z",
     "ok": true
@@ -13806,7 +13746,7 @@
     "ok": true
    },
    "erratic-aesthetic": {
-    "at": "2026-11-28T21:30:09Z",
+    "at": "2026-12-01T12:52:52Z",
     "count": 20,
     "newest": "2026-08-03T07:31:36Z",
     "ok": true
@@ -13818,9 +13758,9 @@
     "ok": true
    },
    "first-floor": {
-    "at": "2026-11-28T21:30:09Z",
-    "count": 6,
-    "newest": "2026-11-26T11:02:44Z",
+    "at": "2026-12-01T12:52:52Z",
+    "count": 7,
+    "newest": "2026-11-30T18:38:15Z",
     "ok": true
    },
    "flow-state": {
@@ -13830,9 +13770,9 @@
     "ok": true
    },
    "futurism-restated": {
-    "at": "2026-11-28T21:30:09Z",
+    "at": "2026-12-01T12:52:52Z",
     "count": 20,
-    "newest": "2026-11-24T12:24:16Z",
+    "newest": "2026-12-01T11:02:53Z",
     "ok": true
    },
    "gai-barone-patterns": {
@@ -13860,9 +13800,9 @@
     "ok": true
    },
    "herb-sundays": {
-    "at": "2026-11-28T21:30:09Z",
+    "at": "2026-12-01T12:52:52Z",
     "count": 20,
-    "newest": "2026-11-15T14:38:16Z",
+    "newest": "2026-11-29T15:35:39Z",
     "ok": true
    },
    "ilian-tape": {
@@ -13920,7 +13860,7 @@
     "ok": true
    },
    "money-4-nothing": {
-    "at": "2026-11-28T21:30:09Z",
+    "at": "2026-12-01T12:52:52Z",
     "count": 20,
     "newest": "2026-11-09T21:26:19Z",
     "ok": true
@@ -13944,7 +13884,7 @@
     "ok": true
    },
    "no-tags": {
-    "at": "2026-11-28T21:30:09Z",
+    "at": "2026-12-01T12:52:52Z",
     "count": 25,
     "newest": "2026-11-25T14:02:16Z",
     "ok": true
@@ -14617,9 +14557,9 @@
     "ok": true
    },
    "tone-glow": {
-    "at": "2026-11-28T21:30:09Z",
+    "at": "2026-12-01T12:52:52Z",
     "count": 20,
-    "newest": "2026-11-28T19:48:39Z",
+    "newest": "2026-11-29T19:41:40Z",
     "ok": true
    },
    "transitions": {
@@ -14689,15 +14629,15 @@
     "ok": true
    },
    "underground-live-forever": {
-    "at": "2026-11-28T21:30:09Z",
+    "at": "2026-12-01T12:52:52Z",
     "count": 10,
     "newest": "2026-11-25T10:01:35Z",
     "ok": true
    },
    "zensounds": {
-    "at": "2026-11-28T21:30:09Z",
+    "at": "2026-12-01T12:52:52Z",
     "count": 20,
-    "newest": "2026-11-27T17:42:12Z",
+    "newest": "2026-12-01T10:36:47Z",
     "ok": true
    }
   }

@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-01T10:36:47Z",
+   "desc": "zensounds 禅の音 picks the releases of the year",
+   "duration": null,
+   "id": "https:--www.zensounds.de-p-best-vaporwave-2026",
+   "image": "https://substackcdn.com/image/fetch/$s_!Bjw6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc246b285-b97b-49a0-b3ae-72d98bf871ad_896x860.png",
+   "title": "The 50 Best Vaporwave Albums of 2026",
+   "url": "https://www.zensounds.de/p/best-vaporwave-2026"
+  },
+  {
+   "audio": null,
    "date": "2026-11-27T17:42:12Z",
    "desc": "Disco Pogo dedicated a whole illustrated coffeetable volume to everyone’s favorite Scottish hauntologists",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!u_j-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9e27e8f7-5bb0-411a-b46c-5c45dfa7b5b0_516x516.png",
    "title": "Vapor Talks #44: Matsu (Shatterfoil Industries)",
    "url": "https://www.zensounds.de/p/vapor-talks-44-matsu-shatterfoil"
-  },
-  {
-   "audio": null,
-   "date": "2026-09-26T06:57:39Z",
-   "desc": "How a teenager from southern Germany made an album in 2022 that gradually won over the synthwave community",
-   "duration": null,
-   "id": "https:--www.zensounds.de-p-hypixi-quarter-vision",
-   "image": "https://substackcdn.com/image/fetch/$s_!2uye!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7eb7ac6a-b8e0-4a36-a0d2-89f9073634a7_3122x3136.webp",
-   "title": "Hypixi !!!: Quarter Vision",
-   "url": "https://www.zensounds.de/p/hypixi-quarter-vision"
   }
  ],
  "kind": "rss",
  "name": "zensounds (Stephan Kunze)",
- "updatedAt": "2026-11-27T21:30:07Z"
+ "updatedAt": "2026-12-01T12:52:52Z"
 }

@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-11-29T15:35:39Z",
+   "desc": "A HERB SUNDAYS™ genre study from the acclaimed Glasgow-born, London-based writer.",
+   "duration": null,
+   "id": "https:--herbsundays.substack.com-p-herb-sundays-204-dubstep-by-lauren",
+   "image": "https://substackcdn.com/image/fetch/$s_!q4_w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F358894e2-a90c-403d-a1cf-94e408759d39_3000x3000.jpeg",
+   "title": "Herb Sundays 204: Dubstep, by Lauren Martin",
+   "url": "https://herbsundays.substack.com/p/herb-sundays-204-dubstep-by-lauren"
+  },
+  {
+   "audio": null,
    "date": "2026-11-15T14:38:16Z",
    "desc": "The New York-based Canadian book dealer leans into “soft funk.”",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!ExT-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd84b0d41-5c11-49b1-bdb8-bed0963eb071_800x800.jpeg",
    "title": "Herb Sundays 191: Italo Disco 2: Rites of Italo",
    "url": "https://herbsundays.substack.com/p/herb-sundays-191-italo-disco-2-rites"
-  },
-  {
-   "audio": null,
-   "date": "2026-06-14T21:32:02Z",
-   "desc": "Part 1 - secrets and lies, definitions and presumptions feat. faves from Angelica Frey, Daniel Wang, Hercules & Love Affair, Josh Cheon (Dark Entries), and more.",
-   "duration": null,
-   "id": "https:--herbsundays.substack.com-p-herb-sundays-190-italo-disco",
-   "image": "https://substackcdn.com/image/fetch/$s_!0qY0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F538b9ae5-a73b-47d0-a353-7dbd16d62fd8_3000x3000.jpeg",
-   "title": "Herb Sundays 190: Italo Disco",
-   "url": "https://herbsundays.substack.com/p/herb-sundays-190-italo-disco"
   }
  ],
  "kind": "rss",
  "name": "Herb Sundays",
- "updatedAt": "2026-11-15T21:30:06Z"
+ "updatedAt": "2026-12-01T12:52:52Z"
 }
