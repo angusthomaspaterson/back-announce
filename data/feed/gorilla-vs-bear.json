@@ -4,6 +4,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-01T05:00:27Z",
+   "desc": "Presenting our favorite albums of 2026: The most subjectively correct year-end list in the world, every single year since 2005... Continue reading…",
+   "duration": null,
+   "id": "https:--www.gorillavsbear.net--p-388147",
+   "image": "https://townsquare.media/site/833/files/2026/11/attachment-gvsb-albums_2026-final.jpg?format=natural",
+   "title": "gorilla vs. bear’s albums of 2026",
+   "url": "https://www.gorillavsbear.net/gorilla-vs-bears-albums-of-2026/"
+  },
+  {
+   "audio": null,
    "date": "2026-11-18T13:59:16Z",
    "desc": "Video directed by Igor Pjörrt ... Continue reading…",
    "duration": null,
@@ -241,19 +251,9 @@
    "image": "https://townsquare.media/site/833/files/2026/06/attachment-paycheque-heatwave.jpg?format=natural",
    "title": "Paycheque – Heatwave",
    "url": "https://www.gorillavsbear.net/paycheque-heatwave/"
-  },
-  {
-   "audio": null,
-   "date": "2026-04-23T13:49:56Z",
-   "desc": "Taken from Cate Kennan 's new album Shadows , coming in June on Kranky ... Continue reading…",
-   "duration": null,
-   "id": "https:--www.gorillavsbear.net--p-387950",
-   "image": "https://townsquare.media/site/833/files/2026/04/attachment-devils-hour.jpg?format=natural",
-   "title": "Cate Kennan – Devil’s Hour",
-   "url": "https://www.gorillavsbear.net/cate-kennan-devils-hour/"
   }
  ],
  "kind": "rss",
  "name": "Gorilla vs. Bear",
- "updatedAt": "2026-11-18T15:31:22Z"
+ "updatedAt": "2026-12-01T12:59:54Z"
 }

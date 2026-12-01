@@ -5,6 +5,28 @@
  "id": "triplej-core",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qt/Z/uc.mp3",
+   "date": "2026-12-01T12:00:00Z",
+   "desc": "Jutes jumps on the line with Jack ahead of his debut Australian tour in January supporting Dayseeker! Available until 31 Dec.",
+   "duration": "677",
+   "id": "107443606",
+   "image": "https://live-production.wcms.abc-cdn.net.au/d8cb750ada561a5d53e8b7146f44d7a0?impolicy=wcms_crop_resize&cropH=1289&cropW=2291&xPos=0&yPos=106&width=862&height=485&imformat=generic",
+   "title": "Jutes Interview",
+   "until": "2026-12-31T12:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/core/jutes-iv/107443606"
+  },
+  {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qv/Z/f6.aac",
+   "date": "2026-12-01T10:00:00Z",
+   "desc": "CORE is the show that explores the broad spectrum of heavy music. Available until 31 Dec. Tracklist: Headwreck – Ruckus; Guilt Trip – Guilt Trip; Reliqa – Hands to the Ceiling; WARGASM (UK) – Swallow; PeelingFlesh – Wig Split [Ft. Sanguisugabogg]; Spouse – Pinfold; Northlane – The Otherside; Hot Mulligan – I Don’t Think It’s the Right Time for Emojis; Power Trip – Mutual Death Warrant; Jutes – Disassociate; Jutes – Smile, You're on Camera; Ocean Sleeper – My Forever Drug; Freedom of Fear – Vile; Mirrors – Grey Haven; Pain of Truth – Chinatown, NY; Cenobia – Make Us Whole Again; Infant Annihil…",
+   "duration": "7200",
+   "id": "107427890",
+   "image": "https://live-production.wcms.abc-cdn.net.au/26f94817a83566ba175f35a449566dca?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+   "title": "CORE, 1 Dec",
+   "until": "2026-12-31T10:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/core/core/107427890"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/qn/Z/uk.mp3",
    "date": "2026-11-24T12:00:00Z",
    "desc": "Marcus and Jon of Northlane jump into the studio with Jack ahead of the release of their 7th studio record Anemoia. Available until 24 Dec.",
@@ -84,5 +106,5 @@
  ],
  "kind": "abc",
  "name": "CORE with Jack Bergin",
- "updatedAt": "2026-11-26T21:30:28Z"
+ "updatedAt": "2026-12-01T12:59:54Z"
 }

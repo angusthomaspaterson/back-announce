@@ -5,6 +5,16 @@
  "id": "nts-kit-grill",
  "items": [
   {
+   "date": "2026-11-29T16:00:00Z",
+   "desc": "Kit Grill presents a monthly excursion into music from around the world. Sunday, monthly, 4-5pm GMT. kitgrill.com",
+   "id": "kit-grill-29th-november-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/53757da5-5b22-432a-862d-dfb16e26bf30_1795910400.jpeg",
+   "location": "London",
+   "tags": "Post Punk, Trip Hop, Dancehall, Dub",
+   "title": "Kit Grill w/ Daniel David Freeman",
+   "url": "https://www.nts.live/shows/kit-grill/episodes/kit-grill-29th-november-2026"
+  },
+  {
    "date": "2026-11-01T16:00:00Z",
    "desc": "Kit Grill presents a monthly excursion into music from around the world. Sunday, monthly, 4-5pm GMT. kitgrill.com",
    "id": "kit-grill-1st-november-2026",
@@ -113,19 +123,9 @@
    "tags": "Post Punk, Ambient, Modern Classical",
    "title": "Kit Grill",
    "url": "https://www.nts.live/shows/kit-grill/episodes/kit-grill-25th-january-2026"
-  },
-  {
-   "date": "2025-11-30T16:00:00Z",
-   "desc": "Kit Grill presents a monthly excursion into music from around the world. Sunday, monthly, 4-5pm GMT. kitgrill.com",
-   "id": "kit-grill-30th-november-2025",
-   "image": "https://media.ntslive.co.uk/resize/400x400/fd3b6dec-6f33-4f22-832b-d541031fcca3_1764460800.jpeg",
-   "location": "London",
-   "tags": "Minimal Synth, New Wave, Leftfield Pop",
-   "title": "KIT GRILL W/ LAURIE LYNCH",
-   "url": "https://www.nts.live/shows/kit-grill/episodes/kit-grill-30th-november-2025"
   }
  ],
  "kind": "nts",
  "name": "Kit Grill",
- "updatedAt": "2026-11-03T01:37:20Z"
+ "updatedAt": "2026-12-01T12:59:54Z"
 }

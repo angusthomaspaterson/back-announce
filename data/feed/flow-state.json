@@ -5,6 +5,26 @@
  "id": "flow-state",
  "items": [
   {
+   "audio": "https://api.substack.com/feed/podcast/227266215/a6c511859b5928124c09ff337c932849.mp3",
+   "date": "2026-12-01T08:02:04Z",
+   "desc": "Today we have a guest mix from Isik Kural, a Turkish multi-instrumentalist and composer based in Glasgow, whose new album Motorcycles and Cherry Wind is out now on RVNG Intl.",
+   "duration": null,
+   "id": "https:--www.flowstate.fm-p-flow-state-ep-353-isik-kural-guest",
+   "image": "https://substackcdn.com/image/fetch/$s_!AOrD!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71381723-ba9a-49d2-9939-47b26b709019_888x888.png",
+   "title": "Flow State Ep. 353: Isik Kural Guest Mix",
+   "url": "https://www.flowstate.fm/p/flow-state-ep-353-isik-kural-guest"
+  },
+  {
+   "audio": null,
+   "date": "2026-11-30T18:02:06Z",
+   "desc": "Today we’re listening to Isaiah Mitchell, an American guitarist from Encinitas, California.",
+   "duration": null,
+   "id": "https:--www.flowstate.fm-p-isaiah-mitchell",
+   "image": "https://substackcdn.com/image/fetch/$s_!UH3P!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff317d87a-d414-4943-af42-bb26e99802b2_2178x1570.png",
+   "title": "Isaiah Mitchell",
+   "url": "https://www.flowstate.fm/p/isaiah-mitchell"
+  },
+  {
    "audio": "https://api.substack.com/feed/podcast/226449002/7e944bc21c3c3a240025d6a2857950f7.mp3",
    "date": "2026-11-25T08:03:31Z",
    "desc": "On today’s episode of Across the Horizon, Bob Holmes of the ambient country band SUSS has Andrew Tuttle & Darren Cross on the show to talk about their new release AT/DC. Hailing from Australia, Andrew and Darren are experimental musicians whose banjo and acoustic guitar collaborations stretch the boundaries of ambient Americana.",
@@ -183,29 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!bFwK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd6b1cbf-0346-4e9b-8429-6769aa6ab224_3134x1728.png",
    "title": "Sakura Tsuruta",
    "url": "https://www.flowstate.fm/p/sakura-tsuruta"
-  },
-  {
-   "audio": null,
-   "date": "2026-10-29T07:03:05Z",
-   "desc": "Today we’re listening to Jeremiah Chiu, a Taiwanese-American synthesist and composer from Chicago.",
-   "duration": null,
-   "id": "https:--www.flowstate.fm-p-jeremiah-chiu-interview",
-   "image": "https://substack-post-media.s3.amazonaws.com/public/images/34491955-7ea2-413c-acae-d8f1c7949a2d_2354x1416.png",
-   "title": "Jeremiah Chiu (Interview)",
-   "url": "https://www.flowstate.fm/p/jeremiah-chiu-interview"
-  },
-  {
-   "audio": "https://api.substack.com/feed/podcast/222246308/ed8734f9ab2605ea9b5b30b4e6a3ad63.mp3",
-   "date": "2026-10-28T07:03:10Z",
-   "desc": "On today’s episode of Across the Horizon, Bob Holmes of the band SUSS is joined by harpist and composer Mary Lattimore, one of the curators of Across the Horizon Volume 2. They talk about her contributions to the series as well as those of her guests, Nailah Hunter and Meg Baird.",
-   "duration": null,
-   "id": "https:--www.flowstate.fm-p-across-the-horizon-ep-73-mary-lattimore",
-   "image": "https://substackcdn.com/image/fetch/$s_!ikfI!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8c918c5d-d162-4b1c-a0e9-d02ec2f3160e_942x628.jpeg",
-   "title": "Across the Horizon Ep. 73: Mary Lattimore",
-   "url": "https://www.flowstate.fm/p/across-the-horizon-ep-73-mary-lattimore"
   }
  ],
  "kind": "rss",
  "name": "Flow State",
- "updatedAt": "2026-11-25T21:30:28Z"
+ "updatedAt": "2026-12-01T12:59:54Z"
 }

@@ -5,6 +5,16 @@
  "id": "in-our-headphones",
  "items": [
   {
+   "audio": "https://traffic.omny.fm/d/clips/bad5d079-8dcb-4630-8770-aa090049131d/32b2ac38-5a48-4300-9fa6-aa40002038b5/cdb48649-c18f-4274-9e55-b5120134d13d/audio.mp3?utm_source=Podcast&in_playlist=4ac1c451-4315-4096-ab9b-aa40002038c4",
+   "date": "2026-12-01T08:00:00Z",
+   "desc": "Host Evie Stokes sits down with JJUUJJUU, aka Phil Pirrone, to talk about the music that’s moving him right now. The two chat about Pirrone’s work curating and producing the Desert Daze psych festival and his involvement in Seattle’s recent Baba Obscura festival. The two also geek out about their mutual love of The Black Angels and why they both find the band’s debut album, Passover , an absolute classic. Produced by Dusty Henry Mastered by William Myers Production support: Serafima Healy Listen to the full songs on KEXP’s “In Our Headphones”  playlist on Spotify or the “What’s In Our Headpho…",
+   "duration": "1034",
+   "id": "cdb48649-c18f-4274-9e55-b5120134d13d",
+   "image": "https://www.omnycontent.com/d/clips/bad5d079-8dcb-4630-8770-aa090049131d/32b2ac38-5a48-4300-9fa6-aa40002038b5/cdb48649-c18f-4274-9e55-b5120134d13d/image.jpg?t=1796083605&size=Large",
+   "title": "JJUUJJUU on the Black Magic of The Black Angels",
+   "url": "https://omny.fm/shows/kexp-song-of-the-day/jjuujjuu-on-the-black-magic-of-the-black-angels"
+  },
+  {
    "audio": "https://traffic.omny.fm/d/clips/bad5d079-8dcb-4630-8770-aa090049131d/32b2ac38-5a48-4300-9fa6-aa40002038b5/502f29a5-8c73-4b92-a971-b50d0104c130/audio.mp3?utm_source=Podcast&in_playlist=4ac1c451-4315-4096-ab9b-aa40002038c4",
    "date": "2026-11-26T08:00:00Z",
    "desc": "Host Evie Stokes sits down again with one of KEXP’s newest DJs, Cherrelle. This time, Cherrelle brings in a track from Atlanta-based artist Kareen Lomax and talks about falling in love with the record, their shared Southern experience, and the magic that comes with her overnight shift. Produced by Dusty Henry Mastered by William Myers Production support: Serafima Healy Listen to the full songs on KEXP’s “In Our Headphones”  playlist on Spotify or the “What’s In Our Headphones”  playlist on YouTube. Support the podcast: kexp.org/headphones Contact us at headphones@kexp.org . Support the show: …",
@@ -243,19 +253,9 @@
    "image": "https://www.omnycontent.com/d/programs/bad5d079-8dcb-4630-8770-aa090049131d/32b2ac38-5a48-4300-9fa6-aa40002038b5/image.jpg?t=1769004578&size=Large",
    "title": "El Sonido’s Albina Cabrera on Austin TV’s Explosive Post-Rock",
    "url": "https://omny.fm/shows/kexp-song-of-the-day/el-sonido-s-albina-cabrera-on-austin-tv-s-explosive-post-rock"
-  },
-  {
-   "audio": "https://traffic.omny.fm/d/clips/bad5d079-8dcb-4630-8770-aa090049131d/32b2ac38-5a48-4300-9fa6-aa40002038b5/b7931ce5-7126-4d39-a81e-b4be013c9819/audio.mp3?utm_source=Podcast&in_playlist=4ac1c451-4315-4096-ab9b-aa40002038c4",
-   "date": "2026-09-08T07:00:00Z",
-   "desc": "Host Evie Stokes sits down with KEXP DJ and host of the El Sonido: Cancioneros podcast, Albina Cabrera, to talk about the music that’s moving her. Albina also shares more about KEXP’s upcoming Aqui y Ahora programming, a month dedicated to amplifying the contributions, resilience, and music of Latinx, Hispanic, and Latino-identified communities worldwide. Albina’s first selection this week comes from the New York- and Berlin-based Guatemalan artist aLex vs aLex. Evie and Albina gush over the project’s lush sound and aLex vs aLex’s role in the current R&B revival. KEXP celebrates Aqui y Ahora …",
-   "duration": "594",
-   "id": "b7931ce5-7126-4d39-a81e-b4be013c9819",
-   "image": "https://www.omnycontent.com/d/programs/bad5d079-8dcb-4630-8770-aa090049131d/32b2ac38-5a48-4300-9fa6-aa40002038b5/image.jpg?t=1769004578&size=Large",
-   "title": "El Sonido’s Albina Cabrera on aLex vs aLex’s Mesmerizing R&",
-   "url": "https://omny.fm/shows/kexp-song-of-the-day/el-sonido-s-albina-cabrera-on-alex-vs-alex-s-mesmerizing-r"
   }
  ],
  "kind": "rss",
  "name": "KEXP: In Our Headphones",
- "updatedAt": "2026-11-26T21:30:28Z"
+ "updatedAt": "2026-12-01T12:59:54Z"
 }

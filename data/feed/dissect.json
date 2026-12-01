@@ -5,6 +5,26 @@
  "id": "dissect",
  "items": [
   {
+   "audio": "https://traffic.megaphone.fm/GLT8244507877.mp3",
+   "date": "2026-12-01T10:34:00Z",
+   "desc": "Cole breaks down his 10 favorite songs of 2026! Playlist of his picks, honorable mentions, and Dissect listener favorites. Collaborative playlist made by Dissect listeners. Host: Cole Cuchna Editor: Kevin Pooler Additional Production: Justin Sayles Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+   "duration": "4194",
+   "id": "cf20ba56-ecfb-11f1-b318-ef0c4b329d21",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/cf20ba56-ecfb-11f1-b318-ef0c4b329d21/image/dab396a6647755a402b5b3ea32d3f199.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "title": "Our 10 Favorite Songs of 2026, Dissected",
+   "url": "https://traffic.megaphone.fm/GLT8244507877.mp3"
+  },
+  {
+   "audio": "https://traffic.megaphone.fm/GLT5228467911.mp3",
+   "date": "2026-12-01T10:33:00Z",
+   "desc": "earthsignchels dissects her breakout single “Daddy Died,” named Dissect’s 2026 Song of the Year. She shares the personal inspiration behind the song, reflects on the grieving process, explores the symbolism of its powerful self-directed music video, and breaks down her follow-up single, “Crazy.” Host: Cole Cuchna Guest: earthsignchels Engineer: Sarah Reddy Editor: Kevin Pooler Additional Production: Justin Sayles Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+   "duration": "3037",
+   "id": "4bfdd78a-ecfb-11f1-bf69-9b56a162b6b0",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/4bfdd78a-ecfb-11f1-bf69-9b56a162b6b0/image/dab396a6647755a402b5b3ea32d3f199.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "title": "Our Song of the Year: \"Daddy Died\" Dissected by earthsignchels",
+   "url": "https://traffic.megaphone.fm/GLT5228467911.mp3"
+  },
+  {
    "audio": "https://traffic.megaphone.fm/GLT6976557503.mp3",
    "date": "2026-11-24T10:30:00Z",
    "desc": "Continuing our celebration of Dissect’s 10th anniversary with Part 2 of our 10 greatest musical discoveries - from Frank Ocean to Beyoncé. Grand Theft Auto VI from Rockstar Games. The biggest, most immersive evolution of the series yet. Out Now on PlayStation 5 and Xbox Series X or S. Host: Cole Cuchna Editor: Kevin Pooler Additional Production: Justin Sayles Learn more about your ad choices. Visit podcastchoices.com/adchoices",
@@ -233,29 +253,9 @@
    "image": "https://megaphone-images.spotifycdn.com/podcasts/1057a336-5076-11f1-b82c-2f986a401970/image/d984d665e9612d7b522401f03e16d166.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "title": "E9 - 'Human After All' & 'Alive 2007' by Daft Punk",
    "url": "https://traffic.megaphone.fm/GLT6275622474.mp3"
-  },
-  {
-   "audio": "https://traffic.megaphone.fm/GLT3952220735.mp3",
-   "date": "2026-05-19T09:31:00Z",
-   "desc": "Cole is joined by The Ringer’s Charles Holmes and Justin Sayles to discuss Drake’s three-album release stunt. They speculate on the strategy behind the 43-song drop before diving into ICEMAN’s music and lyrics. Finally, they discuss Habibti and Maid of Honour, ending the conversation by wondering where Drake will go next. Host: Cole Cuchna Guests: Charles Holmes, Justin Sayles Editor: Kevin Pooler Engineer: Sarah Reddy Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-   "duration": "3455",
-   "id": "d501651e-531e-11f1-b74e-f3df283ff279",
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/d501651e-531e-11f1-b74e-f3df283ff279/image/dab396a6647755a402b5b3ea32d3f199.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "title": "Drake Drops ICEMAN...and Habibti...and Maid of Honour. Why?",
-   "url": "https://traffic.megaphone.fm/GLT3952220735.mp3"
-  },
-  {
-   "audio": "https://traffic.megaphone.fm/GLT6951482103.mp3?updated=1778621544",
-   "date": "2026-05-12T10:01:00Z",
-   "desc": "We’re taking a brief intermission from our Daft Punk season - but don’t worry, we’re still talking Daft Punk in a special episode of Last Song Standing, the show where Cole and Charles Holmes debate an artist’s catalog to determine their single best song. In this episode, Cole and Charles nominate the tracks from Homework and Discovery they believe deserve a spot in the conversation. Then, after the season finale, they’ll return for Part 2 to cover Human After All, Alive 2007, and Random Access Memories - where the final nominees will battle it out until one remains: the last song standing. C…",
-   "duration": "6350",
-   "id": "f9353aa0-4d88-11f1-9c9c-dfe91617912a",
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/f9353aa0-4d88-11f1-9c9c-dfe91617912a/image/d984d665e9612d7b522401f03e16d166.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "title": "What is Daft Punk's Best Song Ever? [Season Intermission]",
-   "url": "https://traffic.megaphone.fm/GLT6951482103.mp3?updated=1778621544"
   }
  ],
  "kind": "rss",
  "name": "Dissect",
- "updatedAt": "2026-11-25T01:53:13Z"
+ "updatedAt": "2026-12-01T12:59:54Z"
 }

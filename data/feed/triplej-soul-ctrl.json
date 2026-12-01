@@ -5,6 +5,17 @@
  "id": "triplej-soul-ctrl",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qu/Z/a7.aac",
+   "date": "2026-11-30T10:00:00Z",
+   "desc": "Your weekly dose of neo-soul, RNB and smooth jams with Tanya Bunter. Available until 30 Dec. Tracklist: Omar Apollo – NO ME BUSQUES; Close Counters – SOULACOASTA; Madison Avenue – DON'T CALL ME BABY; MfanaTouchLine & Blxckie – SWAGGER [Ft. Uncle Waffles, DBN Gogo]; JGrrey – deh pon; emjaysoul, Dylan Atlantis, Zion Garcia, Sollyy, Guano C, Station Hayds & Askro Ice Cold – WANNA BE THERE; Jorja Smith – I Lied, You Lied [Ft. Katy B, Malika (The Funky Remix]; Ravyn Lenae – Free Room [Ft. Appleby]; Super Tight Hoodie Pull – MAKE UP YOUR MIND; Odeal – Soh-Soh; Yvng Ev – Don’t Love You; Marlena Shaw…",
+   "duration": "7200",
+   "id": "107423302",
+   "image": "https://live-production.wcms.abc-cdn.net.au/1b77a6b6ec7d4449801cfec60b360ec5?impolicy=wcms_crop_resize&cropH=1125&cropW=1500&xPos=250&yPos=0&width=862&height=647&imformat=generic",
+   "title": "soul ctrl, 30 Nov",
+   "until": "2026-12-30T10:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/soul-ctrl/soul-ctrl/107423302"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/qn/Z/85.aac",
    "date": "2026-11-23T10:00:00Z",
    "desc": "Your weekly dose of neo-soul, RNB and smooth jams with Tanya Bunter. Available until 23 Dec. Tracklist: Owelu Dreamhouse – Oluwasam; VINCE EVANS – HONEST; Hiatus Kaiyote – By Fire; Teether & Kuya Neil – keyz 2 tha city [Ft. raychi]; Jalmar & MC Flavinho – Más; Jewel Owusu – blurryeyed; Zafty – Glasses; Emma Donovan – Take Me To The River; aywy & saie – undecide; Grace Barbé – Afro-Sega; Toby Hobart – Swim; Parissa Tosif – Cry (فراه); Renée Geyer – Heading In The Right Direction; Ruel – Debbie Don't Cry; JACOTÉNE – Tell Me (I Heard It From My Father); Saltwater Band – Compass; Olana & Swick – …",
@@ -36,20 +47,9 @@
    "title": "soul ctrl: talkin' bout a revolution",
    "until": "2026-12-09T10:00:00Z",
    "url": "https://www.abc.net.au/triplej/programs/soul-ctrl/soul-ctrl/107343582"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/q1/Z/m9.aac",
-   "date": "2026-11-02T10:00:00Z",
-   "desc": "JOKES, tanya's giving you heavenly vibes for a couple of hours here on soul ctrl... Available until 2 Dec. Tracklist: ROMME – SPELL.; Janet Jackson – Got 'Til It's Gone [Ft. Q-Tip, Joni Mitchell]; Jessie Reyez & Samara Cyn – FOR SIXXX IN THE MORNIN; JAY-Z – Big Pimpin' [Ft. UGK]; Priya Ragu – Madras; Toro Y Moi – Say That; parriun – MOOD RING; Cydnee with a C – Party; Salami Rose Joe Louis – Propaganda [Ft. Brijean]; Kolter – Trapped; TAKARA – Woof; Beyoncé & Shakira – Beautiful Liar; Jorge Ben Jor – Taj Mahal; Yung Maynie – Leave Me Alone; zaqquack – i dont like that; Nemzzz – GEEKIN [Ft. Li…",
-   "duration": "7199",
-   "id": "107316702",
-   "image": "https://live-production.wcms.abc-cdn.net.au/f7ab07b0d78c51f7bde2f48482bbc390?impolicy=wcms_crop_resize&cropH=1279&cropW=2274&xPos=0&yPos=68&width=862&height=485&imformat=generic",
-   "title": "soul ctrl: heaven can wait",
-   "until": "2026-12-02T10:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/soul-ctrl/soul-ctrl/107316702"
   }
  ],
  "kind": "abc",
  "name": "soul ctrl with Tanya Bunter",
- "updatedAt": "2026-11-24T04:18:31Z"
+ "updatedAt": "2026-12-01T12:59:54Z"
 }

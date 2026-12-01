@@ -5,6 +5,16 @@
  "id": "nts-mutualism",
  "items": [
   {
+   "date": "2026-11-28T19:00:00Z",
+   "desc": "Centred around forward-thinking club music and experimental sounds, Mutualism functions as a label, mix series and club night with a focus on inclusivity, exploration and collaboration.",
+   "id": "mutualism-28th-november-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/22608121-36c3-44dd-aed6-4cab455d5718_1795737600.jpeg",
+   "location": "Manchester",
+   "tags": "Experimental, Ambient",
+   "title": "Mutualism w/ BFTT",
+   "url": "https://www.nts.live/shows/mutualism/episodes/mutualism-28th-november-2026"
+  },
+  {
    "date": "2026-10-31T19:00:00Z",
    "desc": "Centred around forward-thinking club music and experimental sounds, Mutualism functions as a label, mix series and club night with a focus on inclusivity, exploration and collaboration. From the host: This Halloween mix is intended to sit in the place in which surrealism, horror and sci fi collide, and is a combination of OSTs from video games, movies and television shows that best express that intersection.",
    "id": "mutualism-31st-october-2026",
@@ -113,19 +123,9 @@
    "tags": "Electronica, Club, Hyperpop",
    "title": "Mutualism w/ Kore S",
    "url": "https://www.nts.live/shows/mutualism/episodes/mutualism-24th-january-2026"
-  },
-  {
-   "date": "2025-11-29T19:00:00Z",
-   "desc": "Centred around forward-thinking club music and experimental sounds, Mutualism functions as a label, mix series and club night with a focus on inclusivity, exploration and collaboration.",
-   "id": "mutualism-29th-november-2025",
-   "image": "https://media.ntslive.co.uk/resize/400x400/dee70468-aeae-4e67-b377-6bbc6bcb9dde_1764460800.png",
-   "location": "Manchester",
-   "tags": "Experimental, Drone, Musique Concrete, Noise",
-   "title": "Mutualism w/ In Atoms",
-   "url": "https://www.nts.live/shows/mutualism/episodes/mutualism-29th-november-2025"
   }
  ],
  "kind": "nts",
  "name": "Mutualism",
- "updatedAt": "2026-11-03T01:37:20Z"
+ "updatedAt": "2026-12-01T12:59:54Z"
 }
