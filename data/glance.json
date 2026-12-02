@@ -125,6 +125,14 @@
    "u": "https://stereogum.com/2523424/album-of-the-week-king-gizzard-the-lizard-wizard-entropy/reviews/album-of-the-week/"
   },
   {
+   "d": "2026-12-01T15:00:00Z",
+   "g": "Writing",
+   "s": "Pitchfork: Features",
+   "sid": "pitchfork-features",
+   "t": "The 50 Best Albums of 2026",
+   "u": "https://pitchfork.com/story/best-albums-2026/"
+  },
+  {
    "d": "2026-12-01T12:29:53Z",
    "g": "Radio",
    "s": "Balearic Breakfast (Colleen 'Cosmo' Murphy)",
@@ -149,25 +157,16 @@
    "u": "https://futurismrestated.substack.com/p/fr-204-depeche-modes-martin-gore"
   },
   {
-   "d": "2026-12-01T10:36:47Z",
+   "d": "2026-12-01T11:00:29Z",
    "g": "Writing",
-   "s": "zensounds (Stephan Kunze)",
-   "sid": "zensounds",
-   "t": "The 50 Best Vaporwave Albums of 2026",
-   "u": "https://www.zensounds.de/p/best-vaporwave-2026"
-  },
-  {
-   "d": "2026-12-01T10:34:00Z",
-   "g": "Podcasts",
-   "s": "Dissect",
-   "sid": "dissect",
-   "sp": "Dissect Our 10 Favorite Songs of 2026, Dissected",
-   "t": "Our 10 Favorite Songs of 2026, Dissected",
-   "u": "https://traffic.megaphone.fm/GLT8244507877.mp3"
+   "s": "RA Features",
+   "sid": "ra-features",
+   "t": "The Best Records of 2026",
+   "u": "https://ra.co/features/4535"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 264,
+ "newCount": 269,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -232,6 +231,6 @@
    "u": "https://www.bbc.co.uk/sounds/play/m003427m"
   }
  ],
- "sources": 188,
- "updated": "2026-12-02T11:40:01Z"
+ "sources": 191,
+ "updated": "2026-12-02T11:54:08Z"
 }
