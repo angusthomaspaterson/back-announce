@@ -5,6 +5,16 @@
  "id": "ra-podcast",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2448670503-resident-advisor-ex-821-pinch-carre.mp3",
+   "date": "2026-12-02T11:50:08Z",
+   "desc": "Two generations of dubstep, from either side of the Atlantic, talk revival, reinvention and how a UK sound became a punchline elsewhere. In late 2003, Rob Ellis, a drum & bass head from Bristol, walked into FWD>>, the seminal dubstep party at Plastic People in London. Within an hour he was converted, and he decided he had to bring the sound to his adopted city. As Pinch, Ellis went on to start the first dedicated dubstep night outside London and to launch Tectonic Recordings, a label that has shaped the genre for two decades. In this Exchange, hosted by RA's Tom Gledhill, Ellis sits down with…",
+   "duration": "00:53:01",
+   "id": "tag:soundcloud-2010:tracks-2448670503",
+   "image": "https://i1.sndcdn.com/artworks-zYnYuobfRfrMMYMR-dvOvPQ-t3000x3000.jpg",
+   "title": "EX.821 Pinch & Carré",
+   "url": "https://soundcloud.com/resident-advisor/ex-821-pinch-carre"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2445848127-resident-advisor-ra-1067-psyk.mp3",
    "date": "2026-11-29T22:00:20Z",
    "desc": "Deeper-than-deep techno. Try to summon what it feels like to be in the midst of a Psyk set and one image rises to the surface: the ocean. Deep techno has always had an affinity with water, but few have mapped those depths as diligently as the Madrid artist. For more than 15 years, Psyk has been one of the sound's steadiest and most compelling advocates, founding Non Series in 2011 and releasing on Mote Evolver, Tresor and Blueprint. What sets him apart is restraint. His music is built from subtle shifts in texture, rhythm and space, with tension that's allowed to simmer rather than explode. A…",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-2zeMEyn4ROgda4yd-2V9fhQ-t3000x3000.jpg",
    "title": "RA.1044 Love Injection",
    "url": "https://soundcloud.com/resident-advisor/ra-1044-love-injection"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2341050815-resident-advisor-ex-802-bladee.mp3",
-   "date": "2026-06-17T11:05:35Z",
-   "desc": "The Drain Gang cofounder talks about mysticism, Gen Z and his new album, Sulfur Surfer. Bladee's work as a founding member of the Swedish collective Drain Gang has shaped a new generation of underground music. The group's sound, which is rooted in cloud rap and Auto-Tune experimentation, and pulls from trance, noise, metal, goth and grunge, has earned them an enormous following of fans—AKA \"drainers\"—overwhelmingly under 30. Bladee has long been one of Drain Gang's most prominent voices, building a prolific solo career alongside the collective's output. His work engages with mysticism through…",
-   "duration": "00:53:22",
-   "id": "tag:soundcloud-2010:tracks-2341050815",
-   "image": "https://i1.sndcdn.com/artworks-b9udRgmaVK66Lms6-udr3NA-t3000x3000.png",
-   "title": "EX.802 Bladee",
-   "url": "https://soundcloud.com/resident-advisor/ex-802-bladee"
   }
  ],
  "kind": "rss",
  "name": "RA Podcast",
- "updatedAt": "2026-12-02T11:54:08Z"
+ "updatedAt": "2026-12-02T11:55:31Z"
 }
