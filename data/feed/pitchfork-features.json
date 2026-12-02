@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-02T15:00:00Z",
+   "desc": "Call it fate, luck, or manifestation: Popstar finally turned Tinashe into a bona fide pop star. We met up with the indefatigable artist in Los Angeles and New York to understand just what it’s like to have your one and only dream come true.",
+   "duration": null,
+   "id": "6b0616f4cdfaa7ad763d3072",
+   "image": "https://media.pitchfork.com/photos/6b061a53a3825c4b54785705/master/pass/P4k0326_Tinashe_22_watermarked_watermarked.jpg",
+   "title": "Artist of the Year: Tinashe",
+   "url": "https://pitchfork.com/story/tinashe-artist-of-the-year/"
+  },
+  {
+   "audio": null,
    "date": "2026-12-01T15:00:00Z",
    "desc": "Featuring Madonna, underscores, Boards of Canada, Worldpeace DMT, Rylo Rodriguez, L’Rain, and more",
    "duration": null,
@@ -243,19 +253,9 @@
    "image": "https://media.pitchfork.com/photos/6a750b048c91694bf159f5ce/master/pass/Photo%20Jul%2027%202026,%206%2026%2048%20PM.jpg",
    "title": "The Life of the Party: A Week on Tour With Charli xcx",
    "url": "https://pitchfork.com/story/the-life-of-the-party-a-week-on-tour-with-charli-xcx/"
-  },
-  {
-   "audio": null,
-   "date": "2026-07-21T15:25:56Z",
-   "desc": "From Y2K callbacks to warm-blooded ballads to breathless club beats",
-   "duration": null,
-   "id": "6a5e5b9702f6a16802ac19f9",
-   "image": "https://media.pitchfork.com/photos/6a5f8a7a4156aad82afb267a/master/pass/P4K26_Songs%20of%20the%20Summer_2x1.gif",
-   "title": "20 Contenders for 2026 Song of the Summer",
-   "url": "https://pitchfork.com/story/20-contenders-for-2026-song-of-the-summer/"
   }
  ],
  "kind": "rss",
  "name": "Pitchfork: Features",
- "updatedAt": "2026-12-02T11:54:08Z"
+ "updatedAt": "2026-12-02T15:39:16Z"
 }

@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "d": "2026-12-02T15:00:00Z",
+   "g": "Writing",
+   "s": "Pitchfork: Features",
+   "sid": "pitchfork-features",
+   "t": "Artist of the Year: Tinashe",
+   "u": "https://pitchfork.com/story/tinashe-artist-of-the-year/"
+  },
+  {
    "d": "2026-12-02T13:12:09Z",
    "g": "Mixes",
    "s": "Phonica Mix Series",
@@ -40,6 +48,14 @@
    "sid": "bbc-benji-b",
    "t": "The 2026 Mixtape: Part One",
    "u": "https://www.bbc.co.uk/sounds/play/m0034yff"
+  },
+  {
+   "d": "2026-12-02T10:21:05Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "Costa Rica’s Never-Ending Death Metal Renaissance, Mapped",
+   "u": "https://daily.bandcamp.com/scene-report/costa-rica-death-metal-scene-report"
   },
   {
    "d": "2026-12-02T10:00:00Z",
@@ -133,41 +149,24 @@
    "u": "https://www.bbc.co.uk/sounds/play/m0034kxv"
   },
   {
+   "d": "2026-12-01T21:00:00Z",
+   "g": "Rinse FM",
+   "s": "Hodge",
+   "sid": "rinse-hodge",
+   "t": "Hodge, 1 Dec 2026",
+   "u": "https://www.rinse.fm/episodes/hodge-01-12-2026-2100"
+  },
+  {
    "d": "2026-12-01T20:03:05Z",
    "g": "Radio",
    "s": "Bandcamp Radio",
    "sid": "bandcamp-radio",
    "t": "Los Bitchos",
    "u": "https://bandcamp.com/radio/1027"
-  },
-  {
-   "d": "2026-12-01T19:00:07Z",
-   "g": "Progressive & Trance",
-   "s": "Underground Live Forever (Paul Thomas & Das Pharaoh)",
-   "sid": "underground-live-forever",
-   "sp": "Underground Live Forever Episode 052",
-   "t": "Underground Live Forever - ULF052: Live from Watt presents UV in Amsterdam with Gai Barone",
-   "u": "https://www.youtube.com/watch?v=OKePMiITJPU"
-  },
-  {
-   "d": "2026-12-01T19:00:05Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "Wayfarer, “Riders of the Setting Sun”",
-   "u": "https://daily.bandcamp.com/album-of-the-day/wayfarer-riders-of-the-setting-sun-review"
-  },
-  {
-   "d": "2026-12-01T19:00:00Z",
-   "g": "NTS",
-   "s": "Champeta w/ Edna Martinez",
-   "sid": "nts-edna-martinez",
-   "t": "Edna Martinez w/ Madame Vacile",
-   "u": "https://www.nts.live/shows/edna-martinez/episodes/edna-martinez-1st-december-2026"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 272,
+ "newCount": 275,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -233,5 +232,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-02T14:00:18Z"
+ "updated": "2026-12-02T15:39:16Z"
 }
