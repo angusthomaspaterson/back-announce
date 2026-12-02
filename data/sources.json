@@ -703,6 +703,7 @@
    "home": "https://mixmag.net.au/",
    "id": "mixmag-anz",
    "kind": "rss",
+   "matchUrl": "^https://mixmag\\.net\\.au/feature/",
    "name": "Mixmag Australia/Asia",
    "url": "https://mixmag.net.au/rss.xml"
   },

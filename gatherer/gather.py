@@ -21,6 +21,8 @@ Optional on any source:
   "rollup": {"match": "<regex on title>", "title": "Recommendations"}
             items whose title matches are folded into one item per day
             (First Floor posts each track recommendation as its own post).
+  "match":  a regex on the title; only items that match are kept.
+  "matchUrl": a regex on the item's address; only items that match are kept (Mixmag's features).
   "image":  a fallback image URL for items that carry none (a show's artwork).
   "inbox":  true for a source fed by hand: Angus saves its page from his browser into the inbox
             folder and --inbox reads the file. It is never fetched (Bandcamp Daily and Radio).
@@ -691,6 +693,11 @@ def finish(items, src, now=None):
         # also posts single tracks and teasers.
         keep = re.compile(src["match"], re.I)
         items = [i for i in items if keep.search(i.get("title") or "")]
+    if src.get("matchUrl"):
+        # The same on each item's address, e.g. only the features in a magazine feed that is
+        # half news (Mixmag's features live under /feature/, its news under /read/).
+        keep = re.compile(src["matchUrl"], re.I)
+        items = [i for i in items if keep.search(i.get("url") or "")]
     if src.get("image"):
         for i in items:
             if not i.get("image"):

@@ -77,6 +77,16 @@ class ParseRss(unittest.TestCase):
         kept = gather.finish(items, src, now=datetime.datetime(2026, 11, 20, tzinfo=datetime.timezone.utc))
         self.assertEqual([i["id"] for i in kept], ["c", "d"])
 
+    def test_match_url_keeps_only_mixmag_features(self):
+        # Mixmag's feed is half news (/read/...-news) and half features (/feature/...).
+        src = {"id": "mixmag-anz", "name": "Mixmag", "kind": "rss", "url": "x", "matchUrl": r"^https://mixmag\.net\.au/feature/"}
+        items = gather.parse_rss(fixture("mixmag-au.xml"), src)
+        self.assertTrue(any("/read/" in i["url"] for i in items))
+        kept = gather.finish(items, src, now=datetime.datetime(2026, 12, 2, 12, tzinfo=datetime.timezone.utc))
+        self.assertEqual(len(kept), 25)
+        self.assertTrue(all(i["url"].startswith("https://mixmag.net.au/feature/") for i in kept))
+        self.assertEqual(kept[0]["title"], "The swamp remembers: BRACT & BAYANG (tha Bushranger)'s 'Mangrove City Blues'")
+
     def test_accumulate_keeps_earlier_items(self):
         src = {"id": "ulf", "name": "ULF", "kind": "rss", "url": "x", "match": r"^Underground Live Forever - ULF\d", "accumulate": True}
         old = [gather.item("yt:video:old1", "Underground Live Forever - ULF030", "https://www.youtube.com/watch?v=old1", "2026-07-07T18:00:00Z"),
