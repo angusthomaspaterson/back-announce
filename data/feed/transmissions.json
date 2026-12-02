@@ -5,6 +5,16 @@
  "id": "transmissions",
  "items": [
   {
+   "audio": "https://sphinx.acast.com/p/open/s/6ab7050662a47b6bec260ab5/e/6b0f48dae95eb67022049ccb/media.mp3",
+   "date": "2026-12-02T07:00:00Z",
+   "desc": "This week on Transmissions, we bring our 12th season to a close with Aquarium Drunkard founder Justin Gage. He joins host Jason P. Woodbury to discuss the 2026 run of episodes, the launch the Radio Free Aquarium Drunkard app—a live, 24-hour broadcast curated by Gage—and the duo's journey to Utrecht, the Netherlands, for Le Guess Who? 2026. Gage and Woodbury discuss some of what they saw, from Water Damage's two-hour rock drone, to the outrageous math rock of Horse Lords, to a transcendent dub set from Scientist, and dig into the festival's ethos, its similarities and differences from Big Ears…",
+   "duration": "51:22",
+   "id": "6b0f48dae95eb67022049ccb",
+   "image": "https://assets.pippa.io/shows/6ab7050662a47b6bec260ab5/1796163249001-9167eb3e-77c8-489b-ab98-87aa46640a08.jpeg",
+   "title": "Transmissions :: Le Guess Who?",
+   "url": "https://aquariumdrunkard.com/2026/12/02/transmissions-le-guess-who/"
+  },
+  {
    "audio": "https://sphinx.acast.com/p/open/s/6ab7050662a47b6bec260ab5/e/6b05f5a8adf1e02d02dba42f/media.mp3",
    "date": "2026-11-25T07:00:00Z",
    "desc": "Welcome back to Transmissions, your weekly interview podcast from Aquarium Drunkard with host Jason P. Woodbury. This week on the show, we’re presenting the penultimate episode of our 12th season. And we’ve saved a tremendous talk for this second to last installment: our guest is singer/songwriter Beth Orton. In the mid-’90s, she emerged as a purveyor of electronic folk, working with artists like William Orbit, The Chemical Brothers, and Four Tet. Her latest is The Ground Above . Reviewing it for Aquarium Drunkard, Kyle Lemmon described it as “a free-flowing mixture of electronic funk, spirit…",
@@ -243,19 +253,9 @@
    "image": "https://assets.pippa.io/shows/6ab7050662a47b6bec260ab5/bf8acc25f90da800f58c60510cdeb706.jpg",
    "title": "All One Song :: Lee Ranaldo on \"Down By the River\"",
    "url": "https://shows.acast.com/aquarium-drunkard-transmissions/episodes/6ab705e9432e34fa453e3a00"
-  },
-  {
-   "audio": "https://sphinx.acast.com/p/open/s/6ab7050662a47b6bec260ab5/e/cf4acbc0-6470-11f1-9657-3f8ad86171ce/media.mp3",
-   "date": "2026-06-10T07:00:00Z",
-   "desc": "We’re coming dangerously close to the end of the road for this latest season of Neil Young deep dives. And the end of the road is the topic at hand when it comes to today’s song — “Berlin.” Now, we’ve covered some deep cuts over the course of the past two seasons. But “Berlin” has to be one of the deepest. It was passed over on the recent Archives Vol. III box and you can’t even stream it via Neil’s site; the only official way to experience this moody tune is to watch In Berlin , the concert film that captures the last performance of the semi-chaotic Trans tour of Europe in 1982. With its doo…",
-   "duration": "1:14:31",
-   "id": "cf4acbc0-6470-11f1-9657-3f8ad86171ce",
-   "image": "https://assets.pippa.io/shows/6ab7050662a47b6bec260ab5/c42a63313a3a88b73437c18aca9743fc.jpg",
-   "title": "All One Song :: Matt Valentine on \"Berlin\"",
-   "url": "https://shows.acast.com/aquarium-drunkard-transmissions/episodes/6ab70583864264ef3eff3b2c"
   }
  ],
  "kind": "rss",
  "name": "Transmissions (Aquarium Drunkard)",
- "updatedAt": "2026-11-25T07:16:40Z"
+ "updatedAt": "2026-12-02T11:35:19Z"
 }

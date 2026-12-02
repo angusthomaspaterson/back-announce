@@ -5,6 +5,16 @@
  "id": "tape-notes",
  "items": [
   {
+   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/TNL9265936365.mp3",
+   "date": "2026-12-02T00:00:00Z",
+   "desc": "WATCH THE FULL VIDEO EPISODE @ ⁠Patreon.com/tapenotes⁠  John is joined by MK, aka Marc Kinchen, to talk about how he wrote, recorded and produced the album ‘In the Night Again’. MK is a producer and DJ from Detroit. After being mentored by renowned Detroit techno pioneer Kevin Saunderson as a teen, he became one of house music’s most sought-after remixers with his reworking of The Nightcrawlers’ ‘Push the Feeling On’. MK’s multi-platinum hits include ‘17’ and the UK No. 1 ‘Dior’ featuring Chrystal, and his total streams now top 3 billion. MK has also produced Jay-Z, Willow Smith and many othe…",
+   "duration": "4153",
+   "id": "b552b550-ece9-11f1-be93-2b211af14e0e",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/549216f2-2213-11ed-88d5-9f3c360557f6/image/Main_Artwork_3000x3000.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "title": "TN:195 MK",
+   "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/TNL9265936365.mp3"
+  },
+  {
    "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/TNL9339702411.mp3",
    "date": "2026-11-25T00:00:00Z",
    "desc": "We’ve been having a look back through the Tape Notes archive to bring back some of our favourite early episodes that you may have missed. This selection is our conversation with Matt and Andy of Bicep, talking though tracks from their record 'Isles'. Unravelling the mystery of how they do what they do, Matt and Andy talk us through the countless demos and subsequent iterations, exploring the abundance of sounds and samples sent to them from collaborators and how this influenced the direction of their music.  From hours spent experimenting in the studio to what they did when creativity hit a l…",
@@ -243,19 +253,9 @@
    "image": "https://megaphone-images.spotifycdn.com/podcasts/549216f2-2213-11ed-88d5-9f3c360557f6/image/Main_Artwork_3000x3000.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "title": "TN:175 Mumford & Sons and Aaron Dessner",
    "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/TNL5910544683.mp3?updated=1779100380"
-  },
-  {
-   "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/TNL2352803999.mp3?updated=1779100092",
-   "date": "2026-02-13T06:00:00Z",
-   "desc": "John sits down with Danny L Harle to discuss how he wrote, recorded and produced the album Cerulean. Danny L Harle is a British producer, artist and composer. One of the most sought-after songwriters and producers in music today, he has worked with numerous artists including Caroline Polachek, Florence and the Machine and Dua Lipa. Danny began releasing solo electronic music in 2013 on A.G. Cook’s label PC Music, with his debut album Harlecore arriving in 2021. Cerulean, Danny’s second album, was released in February 2026. Featuring collaborations with Caroline Polachek, PinkPatheress, Clairo…",
-   "duration": "5204",
-   "id": "c0a8e406-0833-11f1-8d49-0fbc3f518c43",
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/549216f2-2213-11ed-88d5-9f3c360557f6/image/Main_Artwork_3000x3000.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "title": "TN:174 Danny L Harle",
-   "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/TNL2352803999.mp3?updated=1779100092"
   }
  ],
  "kind": "rss",
  "name": "Tape Notes",
- "updatedAt": "2026-11-25T01:53:13Z"
+ "updatedAt": "2026-12-02T11:35:19Z"
 }

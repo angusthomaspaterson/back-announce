@@ -5,6 +5,16 @@
  "id": "flow-state",
  "items": [
   {
+   "audio": null,
+   "date": "2026-12-02T08:01:58Z",
+   "desc": "Today we’re listening to Johann Sebastian Bach, a German composer from Eisenach.",
+   "duration": null,
+   "id": "https:--www.flowstate.fm-p-johann-sebastian-bach",
+   "image": "https://substackcdn.com/image/fetch/$s_!BWEo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F36174a0c-97b2-4ee0-9ed4-2e325d9bf504_1672x1500.png",
+   "title": "Johann Sebastian Bach",
+   "url": "https://www.flowstate.fm/p/johann-sebastian-bach"
+  },
+  {
    "audio": "https://api.substack.com/feed/podcast/227266215/a6c511859b5928124c09ff337c932849.mp3",
    "date": "2026-12-01T08:02:04Z",
    "desc": "Today we have a guest mix from Isik Kural, a Turkish multi-instrumentalist and composer based in Glasgow, whose new album Motorcycles and Cherry Wind is out now on RVNG Intl.",
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!tsO-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c81b7a5-f4a5-40c2-a3a2-ab79e7b47ffc_1200x1200.jpeg",
    "title": "Kali Malone",
    "url": "https://www.flowstate.fm/p/kali-malone-167"
-  },
-  {
-   "audio": null,
-   "date": "2026-10-30T07:02:56Z",
-   "desc": "Today we’re listening to Sakura Tsuruta, a Japanese electronic musician from Tokyo.",
-   "duration": null,
-   "id": "https:--www.flowstate.fm-p-sakura-tsuruta",
-   "image": "https://substackcdn.com/image/fetch/$s_!bFwK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd6b1cbf-0346-4e9b-8429-6769aa6ab224_3134x1728.png",
-   "title": "Sakura Tsuruta",
-   "url": "https://www.flowstate.fm/p/sakura-tsuruta"
   }
  ],
  "kind": "rss",
  "name": "Flow State",
- "updatedAt": "2026-12-01T12:59:54Z"
+ "updatedAt": "2026-12-02T11:35:19Z"
 }

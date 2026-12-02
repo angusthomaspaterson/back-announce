@@ -1597,31 +1597,11 @@
      "title": "with Jaguar: Sam Girling Dancefloor Moment",
      "until": "2026-12-08T22:00:00Z",
      "url": "https://www.bbc.co.uk/sounds/play/m00338x0"
-    },
-    {
-     "date": "2026-11-01T23:00:00Z",
-     "desc": "On BBC Sounds until 2 Dec. Jaguar brings you an Dancefloor Weapons selection featuring Rebekah Abdeen, Poté, Leena Punks, Rudi Creswick, Scarlett O'Malley, Indigo Eyes, HIFEELINGS, Arthi, Gardna, 1111 & more. Produced by BBC Audio for BBC Radio 1 Dance.",
-     "duration": "3600",
-     "id": "m0033p55",
-     "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0m2fycd.jpg",
-     "title": "with Jaguar: Dancefloor Weapons",
-     "until": "2026-12-01T23:00:00Z",
-     "url": "https://www.bbc.co.uk/sounds/play/m0033p55"
-    },
-    {
-     "date": "2026-10-29T23:00:00Z",
-     "desc": "On BBC Sounds until 2 Dec. Jaguar has a Dancefloor Moment from Douvelle19 & an October wrap-up, including Jessie Marcella, DÜKES, 1111, Kiimi & Meg Ward, Big Softy, Amber Stays Late, SHUFFA & more. Produced by BBC Audio for BBC Radio 1 Dance.",
-     "duration": "3600",
-     "id": "m00333n0",
-     "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0m2fycd.jpg",
-     "title": "with Jaguar... Douvelle19 Dancefloor Moment & the October wrap-up",
-     "until": "2026-12-01T22:00:00Z",
-     "url": "https://www.bbc.co.uk/sounds/play/m00333n0"
     }
    ],
    "kind": "bbc",
    "name": "BBC Introducing on Radio 1 Dance",
-   "updatedAt": "2026-11-30T01:23:35Z"
+   "updatedAt": "2026-12-02T11:35:19Z"
   },
   "bbc-jamz-supernova": {
    "about": "With an uplifting array of alternative RnB, global club sounds and leftfield electronica.",
@@ -1841,6 +1821,16 @@
    "id": "bbc-radio-1-dance-drum-and-bass-mix",
    "items": [
     {
+     "date": "2026-12-02T02:00:00Z",
+     "desc": "On BBC Sounds until 1 Jan. Mixed up D&B from Radio 1 Dance. Produced by We Are Grape for BBC Radio 1 Dance.",
+     "duration": "3600",
+     "id": "m0031vr4",
+     "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0m26fg0.jpg",
+     "title": "DNB60",
+     "until": "2027-01-01T02:00:00Z",
+     "url": "https://www.bbc.co.uk/sounds/play/m0031vr4"
+    },
+    {
      "date": "2026-11-29T01:00:00Z",
      "desc": "On BBC Sounds until 22 Jan. After a massive year, one of Radio 1 Dance's Future Stars for 2026, [IVY], takes on the DNB60. Expect an hour of raucous dance floor drum & bass mixed with [IVY]'s signature 4x4 sound. Produced by We Are Grape for BBC Radio 1 Dance.",
      "duration": "3600",
@@ -1909,32 +1899,12 @@
      "title": "RageMode",
      "until": "2026-12-18T01:30:00Z",
      "url": "https://www.bbc.co.uk/sounds/play/m00338bc"
-    },
-    {
-     "date": "2026-10-18T00:00:00Z",
-     "desc": "On BBC Sounds until 11 Dec. Newcastle's finest, Nectax, provides a deep and atmospheric Chilled Drum & Bass Mix. Produced by We Are Grape for BBC Radio 1 Dance.",
-     "duration": "1800",
-     "id": "m0032mj1",
-     "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0m26fl2.jpg",
-     "title": "Chilled D&B with Nectax",
-     "until": "2026-12-11T02:00:00Z",
-     "url": "https://www.bbc.co.uk/sounds/play/m0032mj1"
-    },
-    {
-     "date": "2026-10-17T23:30:00Z",
-     "desc": "On BBC Sounds until 11 Dec. Charlie Tee welcomes Beama into the Drum & Bass Mix for a high energy half hour. Produced by We Are Grape for BBC Radio 1 Dance.",
-     "duration": "1800",
-     "id": "m0032mhz",
-     "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0m26f04.jpg",
-     "title": "Beama",
-     "until": "2026-12-11T01:30:00Z",
-     "url": "https://www.bbc.co.uk/sounds/play/m0032mhz"
     }
    ],
    "kind": "bbc",
-   "more": 2,
+   "more": 4,
    "name": "Radio 1 Dance Drum & Bass Mix",
-   "updatedAt": "2026-11-29T08:29:15Z"
+   "updatedAt": "2026-12-02T11:35:19Z"
   },
   "bbc-radio-1s-chillest-show-with-sian-eleri": {
    "about": "Sian Eleri lays down Planet Earth's most soothing musical vibes.",
@@ -1980,27 +1950,27 @@
      "title": "Rex Orange County Chill Mix",
      "until": "2026-12-08T23:00:00Z",
      "url": "https://www.bbc.co.uk/sounds/play/m0033ptw"
-    },
-    {
-     "date": "2026-11-01T23:00:00Z",
-     "desc": "On BBC Sounds until 2 Dec. Hear the music pop duo After listen to wind down in this week's Chill Mix as Sian Eleri lays down Planet Earth's most soothing musical vibes. Produced by BBC Audio for BBC Radio 1.",
-     "duration": "7200",
-     "id": "m0033878",
-     "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0lyffy8.jpg",
-     "title": "After Chill Mix",
-     "until": "2026-12-01T23:00:00Z",
-     "url": "https://www.bbc.co.uk/sounds/play/m0033878"
     }
    ],
    "kind": "bbc",
    "name": "Radio 1's Chillest Show with Sian Eleri",
-   "updatedAt": "2026-11-30T01:23:35Z"
+   "updatedAt": "2026-12-02T11:35:19Z"
   },
   "bbc-radio-1s-classic-essential-mix": {
    "about": "Relive classic Radio 1 Essential Mixes from the archive.",
    "home": "https://www.bbc.co.uk/programmes/b00f3pc4",
    "id": "bbc-radio-1s-classic-essential-mix",
    "items": [
+    {
+     "date": "2026-12-01T22:00:00Z",
+     "desc": "On BBC Sounds until 25 Jan. Relive Goldie & James Davidson's collaborative mix as Subjective, first broadcast in October 2018.",
+     "duration": "7200",
+     "id": "m00338bh",
+     "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0m2dn9d.jpg",
+     "title": "Subjective (Goldie & James Davidson) 2018",
+     "until": "2027-01-25T05:00:00Z",
+     "url": "https://www.bbc.co.uk/sounds/play/m00338bh"
+    },
     {
      "date": "2026-11-30T22:00:00Z",
      "desc": "On BBC Sounds until 30 Jan. Relive Peggy Gou's debut Essential Mix for Radio 1.",
@@ -2145,7 +2115,7 @@
    "kind": "bbc",
    "more": 2,
    "name": "Radio 1's Classic Essential Mix",
-   "updatedAt": "2026-12-01T12:59:54Z"
+   "updatedAt": "2026-12-02T11:35:19Z"
   },
   "bbc-radio-1s-drum-and-bass-show": {
    "about": "The hottest D&B, exclusives and big guests.",
@@ -2294,6 +2264,16 @@
    "id": "bbc-radio-1s-future-artists-with-sian-eleri",
    "items": [
     {
+     "date": "2026-12-01T22:00:00Z",
+     "desc": "On BBC Sounds until 1 Jan. Sian crowns underscores as Radio 1's Future Artist of the Month for December. Produced by Listen for BBC Radio 1.",
+     "duration": "7200",
+     "id": "m0034kxv",
+     "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0lygg0y.jpg",
+     "title": "Future Artist of the Month: underscores",
+     "until": "2026-12-31T22:00:00Z",
+     "url": "https://www.bbc.co.uk/sounds/play/m0034kxv"
+    },
+    {
      "date": "2026-11-30T22:00:00Z",
      "desc": "On BBC Sounds until 31 Dec. Daine drops by the studio to play The Ultimate Song, but what will it be? Produced by Listen for BBC Radio 1.",
      "duration": "7200",
@@ -2386,7 +2366,7 @@
    ],
    "kind": "bbc",
    "name": "Radio 1's Future Artists with Sian Eleri",
-   "updatedAt": "2026-12-01T12:59:54Z"
+   "updatedAt": "2026-12-02T11:35:19Z"
   },
   "bbc-radio-1s-future-dance-with-sarah-story": {
    "about": "Future club music from Radio 1.",
@@ -2572,21 +2552,11 @@
      "title": "Sonny Sharrock - Ask the Ages",
      "until": "2026-12-08T22:00:00Z",
      "url": "https://www.bbc.co.uk/sounds/play/m0033mm5"
-    },
-    {
-     "date": "2026-11-01T22:00:00Z",
-     "desc": "On BBC Sounds until 2 Dec. Welcome to the Freak Zone, 6 Music's home for all the weird and wonderful music you didn't know you needed to hear. This week there's math rock and wonky pop, groovy sounds from Turkey and Nigeria, top tunes from Brian, Keith and Vashti, and Purcell played by a pair of top Norwegian jazzers. Plus, Stuart's featured album is Robbie Basho's masterpiece of American primitive guitar Visions of the Country.",
-     "duration": "7200",
-     "id": "m0033f7t",
-     "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0m76l7h.jpg",
-     "title": "Robbie Basho's Visions of the Country",
-     "until": "2026-12-01T22:00:00Z",
-     "url": "https://www.bbc.co.uk/sounds/play/m0033f7t"
     }
    ],
    "kind": "bbc",
    "name": "Stuart Maconie's Freak Zone",
-   "updatedAt": "2026-11-30T01:23:35Z"
+   "updatedAt": "2026-12-02T11:35:19Z"
   },
   "bbc-the-6-mix-with-mary-anne-hobbs": {
    "about": "Mary Anne curates a 60 minute guest mix.",
@@ -2761,174 +2731,364 @@
    "updatedAt": "2026-11-03T01:37:20Z"
   },
   "crack-magazine": {
-   "home": "https://crackmagazine.net/",
+   "home": "https://crackmagazine.net/profiles/",
    "id": "crack-magazine",
    "items": [
     {
      "audio": null,
-     "date": "2026-12-01T16:11:02Z",
-     "desc": "The artist will perform in Atlanta, Houston and Los Angeles in support of his latest album, 'SOLITUDE IN SILENCE'. The post midwxst to conclude 2026 tour with three final US dates this December appeared first on Crack Magazine .",
+     "date": "2026-11-26T15:52:14Z",
+     "desc": "Electronic R&B artist Dawuna discusses rebuilding his musical identity after a health crisis, falling in love, and the making of 'African Family Laptop Musick' and 'Love’s Arp'. The post <u>Dawuna</u> created two of the year’s most striking albums appeared first on Crack Magazine .",
      "duration": null,
-     "id": "https:--crackmagazine.net--p-237021",
+     "id": "https:--crackmagazine.net--post_type-article-p-236880",
      "image": null,
-     "title": "midwxst to conclude 2026 tour with three final US dates this December",
-     "url": "https://crackmagazine.net/2026/12/midwxst-2026-tour-december-dates/?utm_source=rss&utm_medium=rss&utm_campaign=midwxst-2026-tour-december-dates"
+     "title": "Dawuna created two of the year’s most striking albums",
+     "url": "https://crackmagazine.net/article/profiles/dawuna-interview-loves-arp/?utm_source=rss&utm_medium=rss&utm_campaign=dawuna-interview-loves-arp"
     },
     {
      "audio": null,
-     "date": "2026-12-01T15:44:30Z",
-     "desc": "The latest version of the DJ software introduces song structure recognition, automated cue points and new tools for live editing. The post Algoriddim launches djay Pro 6 with new track analysis technology appeared first on Crack Magazine .",
+     "date": "2026-11-24T17:07:07Z",
+     "desc": "RÓIS discusses the re-release of 'MO LÉAN', reimagining Irish folk traditions and moving from songs of death and mourning towards love and collaboration. The post <u>RÓIS</u> is recontextualising ancient Irish folk traditions appeared first on Crack Magazine .",
      "duration": null,
-     "id": "https:--crackmagazine.net--p-237018",
+     "id": "https:--crackmagazine.net--post_type-article-p-236823",
      "image": null,
-     "title": "Algoriddim launches djay Pro 6 with new track analysis technology",
-     "url": "https://crackmagazine.net/2026/12/algoriddim-djay-pro-6-launch/?utm_source=rss&utm_medium=rss&utm_campaign=algoriddim-djay-pro-6-launch"
+     "title": "RÓIS is recontextualising ancient Irish folk traditions",
+     "url": "https://crackmagazine.net/article/profiles/rois-interview-mo-lean-re-release/?utm_source=rss&utm_medium=rss&utm_campaign=rois-interview-mo-lean-re-release"
     },
     {
      "audio": null,
-     "date": "2026-12-01T14:48:46Z",
-     "desc": "The study explores the role of local music scenes in shaping friendships, communities and music discovery. The post AlphaTheta shares new research on local music scenes alongside new video, ‘Shoutout To You’ appeared first on Crack Magazine .",
+     "date": "2026-11-19T18:10:14Z",
+     "desc": "At 90, minimalist pioneer Steve Reich remains a titan of modern music whose influence resonates far beyond the classical world. Here, he reflects on how successive generations have absorbed and transformed his work, and why creative progress depends on artists learning from one another. The post <u>Steve Reich</u>: What does it mean to be influential? appeared first on Crack Magazine .",
      "duration": null,
-     "id": "https:--crackmagazine.net--p-236968",
+     "id": "https:--crackmagazine.net--post_type-article-p-236731",
      "image": null,
-     "title": "AlphaTheta shares new research on local music scenes alongside new video, ‘Shoutout To You’",
-     "url": "https://crackmagazine.net/2026/12/alphatheta-shout-out-to-you-video/?utm_source=rss&utm_medium=rss&utm_campaign=alphatheta-shout-out-to-you-video"
+     "title": "Steve Reich: What does it mean to be influential?",
+     "url": "https://crackmagazine.net/article/profiles/steve-reich-interview-influence-90/?utm_source=rss&utm_medium=rss&utm_campaign=steve-reich-interview-influence-90"
     },
     {
      "audio": null,
-     "date": "2026-11-26T16:21:11Z",
-     "desc": "Taking place at a church in Stoke Newington, the event forms part of the artist’s ongoing exhibition at Serpentine South. The post Justin Caguiat to present an evening of film, sound and performance in London tomorrow appeared first on Crack Magazine .",
+     "date": "2026-11-18T16:53:35Z",
+     "desc": "In 2026 alone, heavensouls has shifted from swaggering, Fela Kuti-inspired plunderphonics to chirruping, frenetic IDM. He’s clearly never heard of a pigeonhole in his life. The post Rising: <u>heavensouls</u> is full of sonic surprises appeared first on Crack Magazine .",
      "duration": null,
-     "id": "https:--crackmagazine.net--p-236897",
-     "image": "https://crackmagazine.net/wp-content/uploads/2026/11/2026.10.06_Serp-Justin-Caguiat_018.2.jpeg",
-     "title": "Justin Caguiat to present an evening of film, sound and performance in London tomorrow",
-     "url": "https://crackmagazine.net/2026/11/justin-caguiat-serpentine-south-london/?utm_source=rss&utm_medium=rss&utm_campaign=justin-caguiat-serpentine-south-london"
-    },
-    {
-     "audio": null,
-     "date": "2026-11-25T14:10:21Z",
-     "desc": "Rewire returns to The Hague between 8 and 11 April next year for its 2027 edition. The post 61 new artists announced for Rewire 2027 appeared first on Crack Magazine .",
-     "duration": null,
-     "id": "https:--crackmagazine.net--p-236848",
+     "id": "https:--crackmagazine.net--post_type-article-p-236664",
      "image": null,
-     "title": "61 new artists announced for Rewire 2027",
-     "url": "https://crackmagazine.net/2026/11/rewire-2027-first-artist-announced/?utm_source=rss&utm_medium=rss&utm_campaign=rewire-2027-first-artist-announced"
+     "title": "Rising: heavensouls is full of sonic surprises",
+     "url": "https://crackmagazine.net/article/profiles/rising-heavensouls/?utm_source=rss&utm_medium=rss&utm_campaign=rising-heavensouls"
     },
     {
      "audio": null,
-     "date": "2026-11-25T13:00:10Z",
-     "desc": "The London festival will return to Brockwell Park on 29 May. Field Day has revealed... The post fakemink and Overmono announced as the first headliners for Field Day 2027 appeared first on Crack Magazine .",
+     "date": "2026-11-13T14:44:54Z",
+     "desc": "On his latest album, 'WpointM', French-Congolese rapper Tiakola has turned his journey from the banlieues to the top of francophone music into a defiant celebration of African heritage and a new French identity. The post <u>Tiakola</u>’s <i>WpointM</i> reflects a new generation of French rap appeared first on Crack Magazine .",
      "duration": null,
-     "id": "https:--crackmagazine.net--p-236853",
-     "image": "https://crackmagazine.net/wp-content/uploads/2026/11/field-day-2026-fakemink-poster-scaled.png",
-     "title": "fakemink and Overmono announced as the first headliners for Field Day 2027",
-     "url": "https://crackmagazine.net/2026/11/fakemink-overmono-field-day-2027/?utm_source=rss&utm_medium=rss&utm_campaign=fakemink-overmono-field-day-2027"
-    },
-    {
-     "audio": null,
-     "date": "2026-11-23T15:07:13Z",
-     "desc": "Bringing together 29 artists across music and visual art, VIGIL explores the act of witnessing, with all proceeds supporting the Ghassan Abu Sittah Children’s Fund. The post Watch ‘Path Trace’, a short film from VIGIL’s charity compilation and exhibition appeared first on Crack Magazine .",
-     "duration": null,
-     "id": "https:--crackmagazine.net--p-236819",
+     "id": "https:--crackmagazine.net--post_type-article-p-236625",
      "image": null,
-     "title": "Watch ‘Path Trace’, a short film from VIGIL’s charity compilation and exhibition",
-     "url": "https://crackmagazine.net/2026/11/path-trace-short-film-premiere-vigil/?utm_source=rss&utm_medium=rss&utm_campaign=path-trace-short-film-premiere-vigil"
+     "title": "Tiakola’s WpointM reflects a new generation of French rap",
+     "url": "https://crackmagazine.net/article/profiles/tiakola-wpointm-interview/?utm_source=rss&utm_medium=rss&utm_campaign=tiakola-wpointm-interview"
     },
     {
      "audio": null,
-     "date": "2026-11-20T15:59:08Z",
-     "desc": "Hitsujibungaku, Kyary Pamyu Pamyu and Otoboke Beaver will perform at Outernet Live this December. The post Japanese music showcase matsuri to make European debut in London appeared first on Crack Magazine .",
+     "date": "2026-11-13T10:27:20Z",
+     "desc": "Rooted in Southern rap and immersed in London’s underground club scene, DJ Creole Princess channels both influences into a sound charged with window-rattling bass and unapologetic princess energy. The post <u>DJ Creole Princess</u>: “I’m not dipping my toes in this mysterious new world. I was born and raised on this shit” appeared first on Crack Magazine .",
      "duration": null,
-     "id": "https:--crackmagazine.net--p-236809",
-     "image": "https://crackmagazine.net/wp-content/uploads/2026/11/MATSURI26-LIVE-NATION-1600x900-1.jpg",
-     "title": "Japanese music showcase matsuri to make European debut in London",
-     "url": "https://crackmagazine.net/2026/11/japanese-music-showcase-matsuri-london-debut/?utm_source=rss&utm_medium=rss&utm_campaign=japanese-music-showcase-matsuri-london-debut"
-    },
-    {
-     "audio": null,
-     "date": "2026-11-20T12:13:38Z",
-     "desc": "Edinburgh’s Hogmanay has revealed its full programme for 2026, which runs from 29 December to 1 January. The post Underworld and The Fratellis to headline Edinburgh’s Hogmanay 2026 appeared first on Crack Magazine .",
-     "duration": null,
-     "id": "https:--crackmagazine.net--p-236790",
+     "id": "https:--crackmagazine.net--post_type-article-p-236514",
      "image": null,
-     "title": "Underworld and The Fratellis to headline Edinburgh’s Hogmanay 2026",
-     "url": "https://crackmagazine.net/2026/11/underworld-fratellis-edinburghs-hogmanay-2026/?utm_source=rss&utm_medium=rss&utm_campaign=underworld-fratellis-edinburghs-hogmanay-2026"
+     "title": "DJ Creole Princess: “I’m not dipping my toes in this mysterious new world. I was born and raised on this shit”",
+     "url": "https://crackmagazine.net/article/profiles/dj-creole-princess-interview/?utm_source=rss&utm_medium=rss&utm_campaign=dj-creole-princess-interview"
     },
     {
      "audio": null,
-     "date": "2026-11-18T10:04:40Z",
-     "desc": "Underscores, Little Simz, Kraftwerk, Massive Attack and more are among the first acts announced for... The post Glastonbury drops first names for 2027 appeared first on Crack Magazine .",
+     "date": "2026-11-06T08:45:07Z",
+     "desc": "Drawing from the Technicolour fantasy of Bollywood and a kaleidoscope of other influences, Mumbai-raised, LA-based Naisha conjures a pop universe steeped in the sounds and memories of her childhood. No wonder Skrillex is a fan. The post <u>Naisha</u> conjures a pop universe seeped in the sounds of her childhood in India appeared first on Crack Magazine .",
      "duration": null,
-     "id": "https:--crackmagazine.net--p-236721",
+     "id": "https:--crackmagazine.net--post_type-article-p-236362",
      "image": null,
-     "title": "Glastonbury drops first names for 2027",
-     "url": "https://crackmagazine.net/2026/11/glastonbury-drops-first-names-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=glastonbury-drops-first-names-for-2027"
+     "title": "Naisha conjures a pop universe seeped in the sounds of her childhood in India",
+     "url": "https://crackmagazine.net/article/profiles/naisha-interview/?utm_source=rss&utm_medium=rss&utm_campaign=naisha-interview"
     },
     {
      "audio": null,
-     "date": "2026-11-13T10:36:20Z",
-     "desc": "The latest version of Ableton Live adds ARA 2 support, new sound design tools and expanded mixing capabilities. The post Ableton announces Live 13 with new Step Sequencer, devices and Push 3 features appeared first on Crack Magazine .",
+     "date": "2026-11-05T13:04:20Z",
+     "desc": "Part art-world experiment, part anything-goes dance-punk fever dream, London’s buzziest four-piece, RIP Magic, are turning puckish sonic pranks, DIY instincts and a shared appetite for the unexpected into a world entirely of their own making. The post <u>RIP Magic</u>: A Theory of Everything appeared first on Crack Magazine .",
      "duration": null,
-     "id": "https:--crackmagazine.net--p-236653",
+     "id": "https:--crackmagazine.net--post_type-article-p-236286",
      "image": null,
-     "title": "Ableton announces Live 13 with new Step Sequencer, devices and Push 3 features",
-     "url": "https://crackmagazine.net/2026/11/ableton-announces-live-13/?utm_source=rss&utm_medium=rss&utm_campaign=ableton-announces-live-13"
+     "title": "RIP Magic: A Theory of Everything",
+     "url": "https://crackmagazine.net/article/profiles/rip-magic-cover-story-interview/?utm_source=rss&utm_medium=rss&utm_campaign=rip-magic-cover-story-interview"
     },
     {
      "audio": null,
-     "date": "2026-11-10T14:35:39Z",
-     "desc": "The first acts have been revealed for next year's edition, which returns to London's Southwark Park on Saturday, 28 August. The post RALLY announces first names for 2027, led by Kelela appeared first on Crack Magazine .",
+     "date": "2026-10-28T12:47:33Z",
+     "desc": "US shoegazers DIIV have teamed up with A. G. Cook for a creative reset on their ambitious new album, 'ZIRP!' The post <u>DIIV</u>: Dress for Success appeared first on Crack Magazine .",
      "duration": null,
-     "id": "https:--crackmagazine.net--p-236487",
+     "id": "https:--crackmagazine.net--post_type-article-p-235911",
      "image": null,
-     "title": "RALLY announces first names for 2027, led by Kelela",
-     "url": "https://crackmagazine.net/2026/11/rally-2027-lineup-kelela/?utm_source=rss&utm_medium=rss&utm_campaign=rally-2027-lineup-kelela"
+     "title": "DIIV: Dress for Success",
+     "url": "https://crackmagazine.net/article/profiles/diiv-zirp-interview/?utm_source=rss&utm_medium=rss&utm_campaign=diiv-zirp-interview"
     },
     {
      "audio": null,
-     "date": "2026-11-05T16:43:01Z",
-     "desc": "Chicago DJ and producer Hiroko Yamamura discusses club culture, music production and her new track Weight of It in a new interview with Ableton. The post Download the live set of Hiroko Yamamura’s new track <i>Weight of It</i> appeared first on Crack Magazine .",
+     "date": "2026-10-22T10:26:40Z",
+     "desc": "Since releasing their debut EP, 'KILL Bathing Suits', earlier this year, the Leeds four-piece have been making their mark with intense, unpredictable live shows. The post Rising: <u>Bathing Suits</u> make music to forget your fears appeared first on Crack Magazine .",
      "duration": null,
-     "id": "https:--crackmagazine.net--p-236344",
+     "id": "https:--crackmagazine.net--post_type-article-p-235780",
      "image": null,
-     "title": "Download the live set of Hiroko Yamamura’s new track Weight of It",
-     "url": "https://crackmagazine.net/2026/11/download-hiroko-yamamura-weight-of-it/?utm_source=rss&utm_medium=rss&utm_campaign=download-hiroko-yamamura-weight-of-it"
-    },
-    {
-     "audio": null,
-     "date": "2026-11-05T10:19:30Z",
-     "desc": "Designer Joshua Bullen’s debut collection for A COLD WALL is set to be unveiled in Paris for Autumn/Winter 2027. The post Joshua Bullen appointed as Designer In Residence at A COLD WALL appeared first on Crack Magazine .",
-     "duration": null,
-     "id": "https:--crackmagazine.net--p-236337",
-     "image": null,
-     "title": "Joshua Bullen appointed as Designer In Residence at A COLD WALL",
-     "url": "https://crackmagazine.net/2026/11/joshua-bullen-appointed-designer-in-residence-a-cold-wall/?utm_source=rss&utm_medium=rss&utm_campaign=joshua-bullen-appointed-designer-in-residence-a-cold-wall"
-    },
-    {
-     "audio": null,
-     "date": "2026-10-26T16:39:56Z",
-     "desc": "We've teamed up with Apple Music to offer emerging photographers the chance to capture The Warehouse Project’s 20th anniversary season. The post Crack and Apple Music launch photography opportunity for The Warehouse Project’s 20th anniversary season appeared first on Crack Magazine .",
-     "duration": null,
-     "id": "https:--crackmagazine.net--p-235897",
-     "image": null,
-     "title": "Crack and Apple Music launch photography opportunity for The Warehouse Project’s 20th anniversary season",
-     "url": "https://crackmagazine.net/2026/10/apple-music-warehouse-project-20th-anniversary-season-photographer/?utm_source=rss&utm_medium=rss&utm_campaign=apple-music-warehouse-project-20th-anniversary-season-photographer"
-    },
-    {
-     "audio": null,
-     "date": "2026-10-21T13:15:37Z",
-     "desc": "Mumush Festival returns to the valley of Adrianu Mare, Transylvania, Romania, from 18–23 August 2027 for its seventh edition. The post Mumush Festival announces 2027 edition appeared first on Crack Magazine .",
-     "duration": null,
-     "id": "https:--crackmagazine.net--p-235776",
-     "image": null,
-     "title": "Mumush Festival announces 2027 edition",
-     "url": "https://crackmagazine.net/2026/10/mumush-festival-announces-2027-edition/?utm_source=rss&utm_medium=rss&utm_campaign=mumush-festival-announces-2027-edition"
+     "title": "Rising: Bathing Suits make music to forget your fears",
+     "url": "https://crackmagazine.net/article/profiles/rising-bathing-suits-interview/?utm_source=rss&utm_medium=rss&utm_campaign=rising-bathing-suits-interview"
     }
    ],
    "kind": "rss",
-   "more": 9,
-   "name": "Crack Magazine",
-   "updatedAt": "2026-12-01T20:13:53Z"
+   "more": 15,
+   "name": "Crack Magazine: Profiles",
+   "updatedAt": "2026-12-02T11:35:19Z"
+  },
+  "crack-magazine-long-reads": {
+   "home": "https://crackmagazine.net/long-reads/",
+   "id": "crack-magazine-long-reads",
+   "items": [
+    {
+     "audio": null,
+     "date": "2026-11-27T14:26:38Z",
+     "desc": "Welcome back to Selections, a series of artist-curated playlists from those in the know. The post Listen to <u>Call Super</u>’s ‘Of Hearth and Hall’ playlist appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-236910",
+     "image": null,
+     "title": "Listen to Call Super’s ‘Of Hearth and Hall’ playlist",
+     "url": "https://crackmagazine.net/article/long-reads/call-super-selections/?utm_source=rss&utm_medium=rss&utm_campaign=call-super-selections"
+    },
+    {
+     "audio": null,
+     "date": "2026-11-26T11:49:37Z",
+     "desc": "Eris Drew and Maya Bouldry-Morrison, a.k.a. Alchemical Sisters, share their favourite obscure internet archives, music resources and online rabbit holes. The post Screen Time: <u>Alchemical Sisters</u> appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-236794",
+     "image": null,
+     "title": "Screen Time: Alchemical Sisters",
+     "url": "https://crackmagazine.net/article/long-reads/screen-time-alchemical-sisters/?utm_source=rss&utm_medium=rss&utm_campaign=screen-time-alchemical-sisters"
+    },
+    {
+     "audio": null,
+     "date": "2026-11-20T14:42:45Z",
+     "desc": "Welcome back to Selections, a series of artist-curated playlists from those in the know. The post Listen to <u>untitled (halo)</u>’s playlist for driving into the sunset appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-236803",
+     "image": null,
+     "title": "Listen to untitled (halo)’s playlist for driving into the sunset",
+     "url": "https://crackmagazine.net/article/long-reads/selections-untitled-halo/?utm_source=rss&utm_medium=rss&utm_campaign=selections-untitled-halo"
+    },
+    {
+     "audio": null,
+     "date": "2026-11-19T12:52:26Z",
+     "desc": "Kelsey Lu, Los Thuthanaka and more brought boundary-pushing sounds to Utrecht for Le Guess Who? 2026. The post <u>Le Guess Who?</u> 2026 through five key performances appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-236705",
+     "image": null,
+     "title": "Le Guess Who? 2026 through five key performances",
+     "url": "https://crackmagazine.net/article/long-reads/le-guess-who-2026-through-five-key-performances/?utm_source=rss&utm_medium=rss&utm_campaign=le-guess-who-2026-through-five-key-performances"
+    },
+    {
+     "audio": null,
+     "date": "2026-11-18T13:55:57Z",
+     "desc": "Welcome back to Selections, a series of artist-curated playlists from those in the know. The post Listen to a playlist of autumnal nostalgia from <u>Form Affinity</u> appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-236723",
+     "image": null,
+     "title": "Listen to a playlist of autumnal nostalgia from Form Affinity",
+     "url": "https://crackmagazine.net/article/long-reads/selections-form-affinity/?utm_source=rss&utm_medium=rss&utm_campaign=selections-form-affinity"
+    },
+    {
+     "audio": null,
+     "date": "2026-11-17T12:40:06Z",
+     "desc": "Back with a stunning new album steeped in introspection, Space Afrika’s Joshua Tarelle Reid reflects on the profound impact Carlos Martiel’s visceral artworks have had on the duo. The post Pay it Forward: <u>Space Afrika</u> on <u>Carlos Martiel</u> appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-236700",
+     "image": null,
+     "title": "Pay it Forward: Space Afrika on Carlos Martiel",
+     "url": "https://crackmagazine.net/article/long-reads/space-afrika-on-carlos-martiel/?utm_source=rss&utm_medium=rss&utm_campaign=space-afrika-on-carlos-martiel"
+    },
+    {
+     "audio": null,
+     "date": "2026-11-17T10:20:47Z",
+     "desc": "The MOBO-nominated artist discusses her fluid production process, the tools that help spark new ideas, and why broadening our listening habits can open unexpected doors. The post Producer <u>Ceebeaats</u> on creative versatility and widening her musical horizons appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-229422",
+     "image": "https://crackmagazine.net/wp-content/uploads/2026/02/Alphateta-2.svg",
+     "title": "Producer Ceebeaats on creative versatility and widening her musical horizons",
+     "url": "https://crackmagazine.net/article/long-reads/producer-ceebeaats-interview-alphatheta-chordcat/?utm_source=rss&utm_medium=rss&utm_campaign=producer-ceebeaats-interview-alphatheta-chordcat"
+    },
+    {
+     "audio": null,
+     "date": "2026-11-16T15:24:45Z",
+     "desc": "From Roni Size to Linapary to Urumi, revisit six performances from the Belleville stage at this year's edition of Paléo Festival in Nyon. The post Watch six key dance sets from <u>Paléo Festival</u> 2026 appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-236667",
+     "image": null,
+     "title": "Watch six key dance sets from Paléo Festival 2026",
+     "url": "https://crackmagazine.net/article/long-reads/watch-six-sets-paleo-festival-2026/?utm_source=rss&utm_medium=rss&utm_campaign=watch-six-sets-paleo-festival-2026"
+    },
+    {
+     "audio": null,
+     "date": "2026-11-11T17:28:12Z",
+     "desc": "bloodsports, Touching Ice, upsammy and Valentina Magaletti, My New Band Believe and Mandy, Indiana delivered five of the standout sets at this year's edition of the Portuguese festival. The post <u>Mucho Flow</u> 2026 through five key performances appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-236549",
+     "image": null,
+     "title": "Mucho Flow 2026 through five key performances",
+     "url": "https://crackmagazine.net/article/long-reads/mucho-flow-2026-review/?utm_source=rss&utm_medium=rss&utm_campaign=mucho-flow-2026-review"
+    },
+    {
+     "audio": null,
+     "date": "2026-11-11T16:51:23Z",
+     "desc": "Music distributor Amuse celebrated 100 UK-based independent artists by pressing their music onto vinyl, following an open-call competition. The post In Photos: <u>Amuse</u>’s DIY artist listening party in London appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-236496",
+     "image": null,
+     "title": "In Photos: Amuse’s DIY artist listening party in London",
+     "url": "https://crackmagazine.net/article/long-reads/in-photos-amuse-event-london/?utm_source=rss&utm_medium=rss&utm_campaign=in-photos-amuse-event-london"
+    },
+    {
+     "audio": null,
+     "date": "2026-11-10T14:14:49Z",
+     "desc": "Simple Things returned to Bristol for its 12th edition last weekend, with over 24 hours of live music, club nights and guest-curated programmes taking over venues across the city. Here are some of our favourite moments. The post In Photos: <u>Simple Things</u> 2026 appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-236454",
+     "image": null,
+     "title": "In Photos: Simple Things 2026",
+     "url": "https://crackmagazine.net/article/long-reads/in-photos-simple-things-2026/?utm_source=rss&utm_medium=rss&utm_campaign=in-photos-simple-things-2026"
+    },
+    {
+     "audio": null,
+     "date": "2026-11-06T16:56:26Z",
+     "desc": "Richard Fairlie discusses the influence of Pokémon on his music, finding community through gaming, and what he's expecting from London's Pokémon Night Out. The post <u>Richard Fairlie</u>: “<u>Pokémon</u> fans have some of the biggest imaginations on the planet” appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-235862",
+     "image": "https://crackmagazine.net/wp-content/uploads/2026/10/Pokemon.svg",
+     "title": "Richard Fairlie: “Pokémon fans have some of the biggest imaginations on the planet”",
+     "url": "https://crackmagazine.net/article/long-reads/richard-fairlie-interview-pokemon-night-out/?utm_source=rss&utm_medium=rss&utm_campaign=richard-fairlie-interview-pokemon-night-out"
+    },
+    {
+     "audio": null,
+     "date": "2026-11-06T14:00:57Z",
+     "desc": "Zayok takes us through his screen time, from obscure grime mixtapes to nostalgic YouTube clips and rare 90s R&B. The post Screen Time: <u>Zayok</u> appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-236383",
+     "image": null,
+     "title": "Screen Time: Zayok",
+     "url": "https://crackmagazine.net/article/long-reads/screen-time-zayok/?utm_source=rss&utm_medium=rss&utm_campaign=screen-time-zayok"
+    },
+    {
+     "audio": null,
+     "date": "2026-11-05T18:18:18Z",
+     "desc": "At the Portuguese festival’s 2026 edition, artists reflect on the value of experimental spaces and the communities they foster. The post “It is more needed than ever for us to go beyond the screen”: Five acts on coming together at <u>Semibreve</u> appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-236394",
+     "image": null,
+     "title": "“It is more needed than ever for us to go beyond the screen”: Five acts on coming together at Semibreve",
+     "url": "https://crackmagazine.net/article/long-reads/semibreve-2026-artists-community-review/?utm_source=rss&utm_medium=rss&utm_campaign=semibreve-2026-artists-community-review"
+    },
+    {
+     "audio": null,
+     "date": "2026-11-04T16:29:13Z",
+     "desc": "Leeds band Bathing Suits select their favourite local live music venues, record shops, galleries, cinemas and more. The post <u>Bathing Suits</u>’ guide to Leeds appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-236167",
+     "image": null,
+     "title": "Bathing Suits’ guide to Leeds",
+     "url": "https://crackmagazine.net/article/long-reads/bathing-suits-band-guide-to-leeds/?utm_source=rss&utm_medium=rss&utm_campaign=bathing-suits-band-guide-to-leeds"
+    },
+    {
+     "audio": null,
+     "date": "2026-11-04T13:45:48Z",
+     "desc": "Juan Atkins spent his life imagining the sound of the future. Following his passing at the age of 64, we look back at the ideas, innovations and records that changed electronic music forever. The post Decoding… The legacy of <u>Juan Atkins</u>, Godfather of Techno appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-236246",
+     "image": null,
+     "title": "Decoding… The legacy of Juan Atkins, Godfather of Techno",
+     "url": "https://crackmagazine.net/article/long-reads/decoding-juan-atkins/?utm_source=rss&utm_medium=rss&utm_campaign=decoding-juan-atkins"
+    },
+    {
+     "audio": null,
+     "date": "2026-11-03T18:11:41Z",
+     "desc": "Düsseldorf-based artist Moritz Riesenbeck discusses Mapping Waidmarkt, a project commissioned by the city of Cologne that explores collective memory through architecture, sound and public participation. The post “Renewal, adaptation and growth”: The making of <u>Mapping Waidmarkt</u> appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-236185",
+     "image": null,
+     "title": "“Renewal, adaptation and growth”: The making of Mapping Waidmarkt",
+     "url": "https://crackmagazine.net/article/long-reads/moritz-riesenbeck-mapping-waidmarkt-interview/?utm_source=rss&utm_medium=rss&utm_campaign=moritz-riesenbeck-mapping-waidmarkt-interview"
+    },
+    {
+     "audio": null,
+     "date": "2026-10-30T17:33:42Z",
+     "desc": "Amsterdam Dance Event marked its 30th anniversary last week with five days of electronic music, art and industry discussions across the city. The post In Photos: <u>ADE</u>’s 30th edition appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-236108",
+     "image": null,
+     "title": "In Photos: ADE’s 30th edition",
+     "url": "https://crackmagazine.net/article/long-reads/in-photos-ade-2026-30th-anniversary/?utm_source=rss&utm_medium=rss&utm_campaign=in-photos-ade-2026-30th-anniversary"
+    },
+    {
+     "audio": null,
+     "date": "2026-10-30T11:51:20Z",
+     "desc": "As 'The Music is Black: A British Story' enters its final two months at the V&A East Museum, curatorial team member Josephine Small reflects on ten objects that capture the breadth of stories and sounds explored throughout the exhibition. The post The stories behind 10 objects in <u>V&A East Museum</u>’s <u><i>The Music is Black: A British Story</u></i> appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-235971",
+     "image": null,
+     "title": "The stories behind 10 objects in V&A East Museum’s The Music is Black: A British Story",
+     "url": "https://crackmagazine.net/article/long-reads/music-is-black-british-story-vanda-east-exhibition-objects/?utm_source=rss&utm_medium=rss&utm_campaign=music-is-black-british-story-vanda-east-exhibition-objects"
+    },
+    {
+     "audio": null,
+     "date": "2026-10-29T15:15:40Z",
+     "desc": "With highlights from KMRU and ML Buch, the 2026 edition of Venice's Biennale Musica brought together contemporary composition, underground dance music and ambitious artistic collaborations. The post <u>Biennale Musica</u> 2026: Caterina Barbieri’s wide-ranging programme rewarded close listening appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-236009",
+     "image": null,
+     "title": "Biennale Musica 2026: Caterina Barbieri’s wide-ranging programme rewarded close listening",
+     "url": "https://crackmagazine.net/article/long-reads/biennale-musica-2026-review/?utm_source=rss&utm_medium=rss&utm_campaign=biennale-musica-2026-review"
+    },
+    {
+     "audio": null,
+     "date": "2026-10-28T12:41:35Z",
+     "desc": "From KI/KI’s headline show to the return of Homobloc, look back at the opening weeks of The Warehouse Project’s milestone season. The post In Photos: 20 years of <u>The Warehouse Project</u> – the season so far appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-235866",
+     "image": null,
+     "title": "In Photos: 20 years of The Warehouse Project – the season so far",
+     "url": "https://crackmagazine.net/article/long-reads/in-photos-20-years-warehouse-project-manchester-season/?utm_source=rss&utm_medium=rss&utm_campaign=in-photos-20-years-warehouse-project-manchester-season"
+    },
+    {
+     "audio": null,
+     "date": "2026-10-23T14:29:17Z",
+     "desc": "A look at Amsterdam’s DIY sound systems, the communities behind them and how they’re keeping sound system culture alive outside mainstream nightlife. The post Hybrid Forms: Tracing the evolution of Amsterdam’s sound systems appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-235816",
+     "image": null,
+     "title": "Hybrid Forms: Tracing the evolution of Amsterdam’s sound systems",
+     "url": "https://crackmagazine.net/article/long-reads/amsterdam-sound-systems-evolution/?utm_source=rss&utm_medium=rss&utm_campaign=amsterdam-sound-systems-evolution"
+    },
+    {
+     "audio": null,
+     "date": "2026-10-22T13:02:01Z",
+     "desc": "Director Garth Jennings discusses his new documentary, 'Pulp: What Do You Do for an Encore?'. The post “This is going to be a jumble sale”: <u>Garth Jennings</u> on bringing the <u>Pulp</u> story to the screen appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-235801",
+     "image": null,
+     "title": "“This is going to be a jumble sale”: Garth Jennings on bringing the Pulp story to the screen",
+     "url": "https://crackmagazine.net/article/long-reads/pulp-what-do-you-do-for-an-encore-documentary-garth-jennings/?utm_source=rss&utm_medium=rss&utm_campaign=pulp-what-do-you-do-for-an-encore-documentary-garth-jennings"
+    },
+    {
+     "audio": null,
+     "date": "2026-10-22T10:21:38Z",
+     "desc": "With standout sets from Tokischa, B0YG1RL and Nick León, Miami's III Points continues to champion its local creative communities while welcoming an increasingly eclectic crowd. The post Underground sounds and main stage stars play side-by-side at Miami’s <u>III Points</u> appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-235742",
+     "image": null,
+     "title": "Underground sounds and main stage stars play side-by-side at Miami’s III Points",
+     "url": "https://crackmagazine.net/article/long-reads/iii-points-review-miami-2026/?utm_source=rss&utm_medium=rss&utm_campaign=iii-points-review-miami-2026"
+    }
+   ],
+   "kind": "rss",
+   "more": 1,
+   "name": "Crack Magazine: Long Reads",
+   "updatedAt": "2026-12-02T11:35:19Z"
   },
   "crack-mix": {
    "about": "Listening closely. An independent platform for contemporary culture.",
@@ -3671,6 +3831,16 @@
    "id": "flow-state",
    "items": [
     {
+     "audio": null,
+     "date": "2026-12-02T08:01:58Z",
+     "desc": "Today we’re listening to Johann Sebastian Bach, a German composer from Eisenach.",
+     "duration": null,
+     "id": "https:--www.flowstate.fm-p-johann-sebastian-bach",
+     "image": "https://substackcdn.com/image/fetch/$s_!BWEo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F36174a0c-97b2-4ee0-9ed4-2e325d9bf504_1672x1500.png",
+     "title": "Johann Sebastian Bach",
+     "url": "https://www.flowstate.fm/p/johann-sebastian-bach"
+    },
+    {
      "audio": "https://api.substack.com/feed/podcast/227266215/a6c511859b5928124c09ff337c932849.mp3",
      "date": "2026-12-01T08:02:04Z",
      "desc": "Today we have a guest mix from Isik Kural, a Turkish multi-instrumentalist and composer based in Glasgow, whose new album Motorcycles and Cherry Wind is out now on RVNG Intl.",
@@ -3859,21 +4029,11 @@
      "image": "https://substackcdn.com/image/fetch/$s_!tsO-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c81b7a5-f4a5-40c2-a3a2-ab79e7b47ffc_1200x1200.jpeg",
      "title": "Kali Malone",
      "url": "https://www.flowstate.fm/p/kali-malone-167"
-    },
-    {
-     "audio": null,
-     "date": "2026-10-30T07:02:56Z",
-     "desc": "Today we’re listening to Sakura Tsuruta, a Japanese electronic musician from Tokyo.",
-     "duration": null,
-     "id": "https:--www.flowstate.fm-p-sakura-tsuruta",
-     "image": "https://substackcdn.com/image/fetch/$s_!bFwK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd6b1cbf-0346-4e9b-8429-6769aa6ab224_3134x1728.png",
-     "title": "Sakura Tsuruta",
-     "url": "https://www.flowstate.fm/p/sakura-tsuruta"
     }
    ],
    "kind": "rss",
    "name": "Flow State",
-   "updatedAt": "2026-12-01T12:59:54Z"
+   "updatedAt": "2026-12-02T11:35:19Z"
   },
   "futurism-restated": {
    "about": "A newsletter about electronic and experimental music.",
@@ -4630,6 +4790,16 @@
    "items": [
     {
      "audio": null,
+     "date": "2026-12-02T08:22:29Z",
+     "desc": "On Sunday 6 December, DJ Antepop returns to Cafe 1001 on Brick Lane from 5pm to 8pm to perform an all-vinyl session spanning ambient, deep house, Continue Reading The post Inverted Audio with DJ Antepop x Café 1001 (December 2026) appeared first on Inverted Audio .",
+     "duration": null,
+     "id": "https:--inverted-audio.com--p-95246",
+     "image": "https://inverted-audio.com/wp-content/uploads/cropped-android-chrome-512x512-1-32x32.png",
+     "title": "Inverted Audio with DJ Antepop x Café 1001 (December 2026)",
+     "url": "https://inverted-audio.com/cafe-1001-december-2026/"
+    },
+    {
+     "audio": null,
      "date": "2026-12-01T09:53:11Z",
      "desc": "Los Angeles producer Maude Vôs debuted Delusional Records in 2021, mixing the darkness of 2020 with cavernous deep house grooves on ‘The Umbra’. That inaugural release Continue Reading The post Premiere: Viiaan – On Demons and Diamonds appeared first on Inverted Audio .",
      "duration": null,
@@ -4720,9 +4890,8 @@
     }
    ],
    "kind": "rss",
-   "more": 1,
    "name": "Inverted Audio",
-   "updatedAt": "2026-12-01T12:59:54Z"
+   "updatedAt": "2026-12-02T11:35:19Z"
   },
   "inverted-audio-mix": {
    "about": "Electronic Music Magazine & Record Store launched in 2009 to spotlight underground music culture in a personal and detailed fashion.",
@@ -4893,6 +5062,16 @@
    "home": "https://mixmag.net.au/",
    "id": "mixmag-anz",
    "items": [
+    {
+     "audio": null,
+     "date": "2026-12-02T02:57:00Z",
+     "desc": "On 'Mangrove City Blues', their second album together, Bayang (tha Bushranger) and BRACT let the swamp of Sydney rise once again, and go looking for beauty in its floodwaters. Continue reading...",
+     "duration": null,
+     "id": "https:--mixmag.net.au-feature-the-swamp-remembers-bract-bayang-tha-bushrangers-mangrove-city-blues",
+     "image": null,
+     "title": "The swamp remembers: BRACT & BAYANG (tha Bushranger)'s 'Mangrove City Blues'",
+     "url": "https://mixmag.net.au/feature/the-swamp-remembers-bract-bayang-tha-bushrangers-mangrove-city-blues"
+    },
     {
      "audio": null,
      "date": "2026-12-01T05:13:00Z",
@@ -5132,21 +5311,11 @@
      "image": null,
      "title": "Venue Spotlight: Angel Music Bar",
      "url": "https://mixmag.net.au/feature/venue-spotlight-angel-music-bar"
-    },
-    {
-     "audio": null,
-     "date": "2026-10-26T23:44:00Z",
-     "desc": "The two-stage event will debut at Ozone Reserve in Boorloo/Perth on Sunday 28 February and at the Gateway Bridge Underpass in Meanjin/Brisbane on Saturday 6 March, with pre-sale registration now open and no lineup announced so far. Continue reading...",
-     "duration": null,
-     "id": "https:--mixmag.net.au-read-untitled-group-announces-drift-a-new-single-day-festival-for-boorloo-and-meanjin-in-2027-news",
-     "image": "https://mixmag.net.au/assets/uploads/images/_twoThirds/1920-x-1005-FB_Simple.jpg",
-     "title": "Untitled Group announces DRIFT, a new single-day festival for Boorloo and Meanjin in 2027",
-     "url": "https://mixmag.net.au/read/untitled-group-announces-drift-a-new-single-day-festival-for-boorloo-and-meanjin-in-2027-news"
     }
    ],
    "kind": "rss",
    "name": "Mixmag Australia/Asia",
-   "updatedAt": "2026-12-01T12:59:54Z"
+   "updatedAt": "2026-12-02T11:35:19Z"
   },
   "money-4-nothing": {
    "about": "Podcast and Newsletter on Music and Capitalism",
@@ -8569,20 +8738,10 @@
      "image": "https://pbcdn1.podbean.com/imglogo/image-logo/274700/Urbana_Play_RESIDENT_Feed_ok_2024_wasqf8.jpg",
      "title": "Resident / Episode 807 / October 24 2026",
      "url": "https://podcast.hernancattaneo.com/e/resident-episode-807-october-24-2026/"
-    },
-    {
-     "audio": "https://mcdn.podbean.com/mf/web/vpw978hswgb8txui/806-HernanCattaneo-2026-10-17.mp3",
-     "date": "2026-10-18T06:00:00Z",
-     "desc": "1 - Dreamteller - Guardian of Music 2 - Dreamteller - Always By Your Side 3 - Uccelli - Undertone 4 - Sentre - Bosh 5 - Agustin Pietrocola - Profound Concept (Iovino Remix) 6 - Around Us & Gai Barone - Digital Dream 7 - Gowzer - Deception 8 - Gorkiz & Tavaresgui - Solar Wind 9 - Agoostina - ID 10 - André Moret - Now Is Just A Dream Download episode on MP3 (Right click, save link as...) Help me support NGO Alegría Intensiva, Hospital Clown, in Argentina. Donate now by clicking here!!! Donar desde Argentina haciendo click aquí!!!",
-     "duration": "3610",
-     "id": "hernancattaneo.podbean.com-ec5b17e7-8d77-3cb6-92e2-9328e0343abd",
-     "image": "https://pbcdn1.podbean.com/imglogo/image-logo/274700/Urbana_Play_RESIDENT_Feed_ok_2024_wasqf8.jpg",
-     "title": "Resident / Episode 806 / October 17 2026",
-     "url": "https://podcast.hernancattaneo.com/e/resident-episode-806-october-17-2026/"
     }
    ],
    "kind": "rss",
-   "more": 18,
+   "more": 19,
    "name": "Resident by Hernan Cattaneo",
    "updatedAt": "2026-11-29T08:29:15Z"
   },
@@ -10042,6 +10201,16 @@
    "id": "sound-opinions",
    "items": [
     {
+     "audio": "https://s.gum.fm/s-5faacd45811dda0026e0832a/injector.simplecastaudio.com/8993d57e-298d-4b47-9eb8-dd2224e2ba3b/episodes/9be66575-f051-43df-831c-929e8ba7a3b7/audio/128/default.mp3?aid=rss_feed&awCollectionId=8993d57e-298d-4b47-9eb8-dd2224e2ba3b&awEpisodeId=9be66575-f051-43df-831c-929e8ba7a3b7&feed=nvUUFpwZ",
+     "date": "2026-12-02T06:00:00Z",
+     "desc": "In this bonus episode, Jim plays a track that samples one of Greg’s past Desert Island Jukebox picks. Join our Facebook Group: https://bit.ly/3sivr9T Become a member on Patreon: https://bit.ly/3slWZvc Sign up for our newsletter: https://bit.ly/4frcVZo Make a donation via PayPal: https://bit.ly/3dmt9lU Send us a Voice Memo: Desktop: bit.ly/2RyD5Ah   Mobile: sayhi.chat/soundops   Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+     "duration": "00:05:30",
+     "id": "8bde5a8c-9a61-4336-a017-94fdc4c92528",
+     "image": "https://image.simplecastcdn.com/images/2cf6a02f-0d83-47c7-a772-7eb4e1c50adb/d182c7bb-4d58-486e-a96c-aa81c821150b/3000x3000/a68a13e373ec132f337c6262692a9e70592305965f2778c37bdd164c3e1906b4c4e9d0e23dd8b799a022c5079924ea399a2dd748b2eebeddf2f8d783ffaca98a.jpeg?aid=rss_feed",
+     "title": "A Song That Traveled from Belgium to Chicago",
+     "url": "https://sound-opinions-0YBNbAs3.simplecast.com/episodes/a-song-that-traveled-from-belgium-to-chicago-RbAsjXk_"
+    },
+    {
      "audio": "https://s.gum.fm/s-5faacd45811dda0026e0832a/injector.simplecastaudio.com/8993d57e-298d-4b47-9eb8-dd2224e2ba3b/episodes/2fc0f211-80bf-4a07-9eef-5498acbef607/audio/128/default.mp3?aid=rss_feed&awCollectionId=8993d57e-298d-4b47-9eb8-dd2224e2ba3b&awEpisodeId=2fc0f211-80bf-4a07-9eef-5498acbef607&feed=nvUUFpwZ",
      "date": "2026-11-27T06:00:00Z",
      "desc": "Join our Facebook Group:  https://bit.ly/3sivr9T Become a member on Patreon:  https://bit.ly/3slWZvc Sign up for our newsletter:  https://bit.ly/4frcVZo Make a donation via PayPal:  https://bit.ly/3dmt9lU Send us a Voice Memo: Desktop:  bit.ly/2RyD5Ah   Mobile:  sayhi.chat/soundops   Featured Songs: Carole King, \"It's Too Late,\" Tapestry, Ode, 1971 The Beatles, \"With A Little Help From My Friends,\" Sgt. Pepper's Lonely Hearts Club Band, Parlophone, 1967 The Shirelles, \"Will You Love Me Tomorrow,\" Tonight's the Night, Scepter, 1960 Little Eva, \"The Loco-motion,\" The Loco-motion (Single), Dimen…",
@@ -10173,9 +10342,9 @@
     }
    ],
    "kind": "rss",
-   "more": 12,
+   "more": 11,
    "name": "Sound Opinions",
-   "updatedAt": "2026-11-27T11:23:12Z"
+   "updatedAt": "2026-12-02T11:35:19Z"
   },
   "spectrum-radio": {
    "about": "Spectrum is the brand new radio show and events series by Joris Voorn, aallowing him to share the full reach of his extensive musical tastes with both his loyal fan base and new listeners alike.",
@@ -10379,7 +10548,7 @@
      "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8323720399.mp3",
      "date": "2026-12-01T08:01:00Z",
      "desc": "For most of 2026, Stella Lefty’s “Boston” has been climbing up the Billboard Hot 100. But while “Boston” has taken Lefty to the stratospheres of pop, it’s not without scrutiny: serious accusations of plagiarism have been thrown around in the wake of her rise. Thus, Lefty has been thrown into a modern industry quagmire. But zooming out from the claims themselves – of which there are many – what does the magnifying glass held to her career say about the state of pop music? On this episode of Switched on Pop, Nate walks us through the world of forensic musicology alongside resident Gen-Z emissar…",
-     "duration": "2896",
+     "duration": "2895",
      "id": "42de9466-be65-11f0-9a96-d33f2d2e7a9b",
      "image": "https://megaphone-images.spotifycdn.com/podcasts/42de9466-be65-11f0-9a96-d33f2d2e7a9b/image/02252fdf1c163d467ff1e21b980be9a5.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
      "title": "Who gets away with copying in pop?",
@@ -10449,13 +10618,23 @@
    "kind": "rss",
    "more": 18,
    "name": "Switched On Pop",
-   "updatedAt": "2026-12-01T12:59:54Z"
+   "updatedAt": "2026-12-02T11:35:19Z"
   },
   "tape-notes": {
    "about": "Tape Notes is a podcast about the art and craft of music production. Hosted by John Kennedy, each episode reunites an artist and producer to talk about the highlights of their collaboration in the studio.",
    "home": "https://tapenotes.co.uk/",
    "id": "tape-notes",
    "items": [
+    {
+     "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/TNL9265936365.mp3",
+     "date": "2026-12-02T00:00:00Z",
+     "desc": "WATCH THE FULL VIDEO EPISODE @ ⁠Patreon.com/tapenotes⁠  John is joined by MK, aka Marc Kinchen, to talk about how he wrote, recorded and produced the album ‘In the Night Again’. MK is a producer and DJ from Detroit. After being mentored by renowned Detroit techno pioneer Kevin Saunderson as a teen, he became one of house music’s most sought-after remixers with his reworking of The Nightcrawlers’ ‘Push the Feeling On’. MK’s multi-platinum hits include ‘17’ and the UK No. 1 ‘Dior’ featuring Chrystal, and his total streams now top 3 billion. MK has also produced Jay-Z, Willow Smith and many othe…",
+     "duration": "4153",
+     "id": "b552b550-ece9-11f1-be93-2b211af14e0e",
+     "image": "https://megaphone-images.spotifycdn.com/podcasts/549216f2-2213-11ed-88d5-9f3c360557f6/image/Main_Artwork_3000x3000.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+     "title": "TN:195 MK",
+     "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/TNL9265936365.mp3"
+    },
     {
      "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/TNL9339702411.mp3",
      "date": "2026-11-25T00:00:00Z",
@@ -10508,9 +10687,9 @@
     }
    ],
    "kind": "rss",
-   "more": 20,
+   "more": 19,
    "name": "Tape Notes",
-   "updatedAt": "2026-11-25T01:53:13Z"
+   "updatedAt": "2026-12-02T11:35:19Z"
   },
   "time-to-track": {
    "about": "Andrew Wowk is a DJ, producer, radio host, promoter, and writer who has been active in the Eora (Sydney) electronic music scene for over 20 years.",
@@ -10751,6 +10930,16 @@
    "id": "transmissions",
    "items": [
     {
+     "audio": "https://sphinx.acast.com/p/open/s/6ab7050662a47b6bec260ab5/e/6b0f48dae95eb67022049ccb/media.mp3",
+     "date": "2026-12-02T07:00:00Z",
+     "desc": "This week on Transmissions, we bring our 12th season to a close with Aquarium Drunkard founder Justin Gage. He joins host Jason P. Woodbury to discuss the 2026 run of episodes, the launch the Radio Free Aquarium Drunkard app—a live, 24-hour broadcast curated by Gage—and the duo's journey to Utrecht, the Netherlands, for Le Guess Who? 2026. Gage and Woodbury discuss some of what they saw, from Water Damage's two-hour rock drone, to the outrageous math rock of Horse Lords, to a transcendent dub set from Scientist, and dig into the festival's ethos, its similarities and differences from Big Ears…",
+     "duration": "51:22",
+     "id": "6b0f48dae95eb67022049ccb",
+     "image": "https://assets.pippa.io/shows/6ab7050662a47b6bec260ab5/1796163249001-9167eb3e-77c8-489b-ab98-87aa46640a08.jpeg",
+     "title": "Transmissions :: Le Guess Who?",
+     "url": "https://aquariumdrunkard.com/2026/12/02/transmissions-le-guess-who/"
+    },
+    {
      "audio": "https://sphinx.acast.com/p/open/s/6ab7050662a47b6bec260ab5/e/6b05f5a8adf1e02d02dba42f/media.mp3",
      "date": "2026-11-25T07:00:00Z",
      "desc": "Welcome back to Transmissions, your weekly interview podcast from Aquarium Drunkard with host Jason P. Woodbury. This week on the show, we’re presenting the penultimate episode of our 12th season. And we’ve saved a tremendous talk for this second to last installment: our guest is singer/songwriter Beth Orton. In the mid-’90s, she emerged as a purveyor of electronic folk, working with artists like William Orbit, The Chemical Brothers, and Four Tet. Her latest is The Ground Above . Reviewing it for Aquarium Drunkard, Kyle Lemmon described it as “a free-flowing mixture of electronic funk, spirit…",
@@ -10812,9 +11001,9 @@
     }
    ],
    "kind": "rss",
-   "more": 19,
+   "more": 18,
    "name": "Transmissions (Aquarium Drunkard)",
-   "updatedAt": "2026-11-25T07:16:40Z"
+   "updatedAt": "2026-12-02T11:35:19Z"
   },
   "triplej-blak-out": {
    "about": "Playing nothing but slappers from Indigenous artists, Nooky’s doing laps and spinning tracks. Turn up and Blak Out.",
@@ -12360,11 +12549,20 @@
   {
    "added": "sweep",
    "group": "Writing",
-   "home": "https://crackmagazine.net/",
+   "home": "https://crackmagazine.net/profiles/",
    "id": "crack-magazine",
    "kind": "rss",
-   "name": "Crack Magazine",
-   "url": "https://crackmagazine.net/feed/"
+   "name": "Crack Magazine: Profiles",
+   "url": "https://crackmagazine.net/profiles/feed/"
+  },
+  {
+   "added": "2 Dec",
+   "group": "Writing",
+   "home": "https://crackmagazine.net/long-reads/",
+   "id": "crack-magazine-long-reads",
+   "kind": "rss",
+   "name": "Crack Magazine: Long Reads",
+   "url": "https://crackmagazine.net/long-reads/feed/"
   },
   {
    "added": "sweep",
@@ -13656,34 +13854,34 @@
   }
  ],
  "status": {
-  "lastRun": "2026-12-01T20:13:53Z",
+  "lastRun": "2026-12-02T11:35:19Z",
   "sources": {
    "21c-progressive": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-27T03:41:08Z",
     "ok": true
    },
    "all-songs-considered": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 20,
     "newest": "2026-12-01T10:00:00Z",
     "ok": true
    },
    "anjunadeep-edition": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 22,
     "newest": "2026-11-26T17:16:16Z",
     "ok": true
    },
    "balance-music": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-12-01T00:00:00Z",
     "ok": true
    },
    "balearic-breakfast": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-12-01T12:29:53Z",
     "ok": true
@@ -13709,181 +13907,187 @@
     "ok": true
    },
    "bbc-6-musics-rave-forever": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 8,
     "newest": "2026-11-28T01:00:00Z",
     "ok": true
    },
    "bbc-benji-b": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 4,
     "newest": "2026-11-26T01:00:00Z",
     "ok": true
    },
    "bbc-gilles-peterson": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 4,
     "newest": "2026-11-28T18:00:00Z",
     "ok": true
    },
    "bbc-introducing-mixtape": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 10,
     "newest": "2026-11-27T12:00:00Z",
     "ok": true
    },
    "bbc-introducing-on-radio-1-dance": {
-    "at": "2026-12-01T20:13:53Z",
-    "count": 10,
+    "at": "2026-12-02T11:35:19Z",
+    "count": 8,
     "newest": "2026-11-29T23:00:00Z",
     "ok": true
    },
    "bbc-jamz-supernova": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 4,
     "newest": "2026-11-28T15:00:00Z",
     "ok": true
    },
    "bbc-mary-anne-hobbs": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 5,
     "newest": "2026-11-29T20:00:00Z",
     "ok": true
    },
    "bbc-pete-tong": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 8,
     "newest": "2026-11-28T00:00:00Z",
     "ok": true
    },
    "bbc-pete-tongs-hot-mix": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 3,
     "newest": "2026-11-29T04:00:00Z",
     "ok": true
    },
    "bbc-radio-1-dance-drum-and-bass-mix": {
-    "at": "2026-12-01T20:13:53Z",
-    "count": 11,
-    "newest": "2026-11-29T01:00:00Z",
+    "at": "2026-12-02T11:35:19Z",
+    "count": 12,
+    "newest": "2026-12-02T02:00:00Z",
     "ok": true
    },
    "bbc-radio-1s-chillest-show-with-sian-eleri": {
-    "at": "2026-12-01T20:13:53Z",
-    "count": 5,
+    "at": "2026-12-02T11:35:19Z",
+    "count": 4,
     "newest": "2026-11-29T23:00:00Z",
     "ok": true
    },
    "bbc-radio-1s-classic-essential-mix": {
-    "at": "2026-12-01T20:13:53Z",
-    "count": 16,
-    "newest": "2026-11-30T22:00:00Z",
+    "at": "2026-12-02T11:35:19Z",
+    "count": 17,
+    "newest": "2026-12-01T22:00:00Z",
     "ok": true
    },
    "bbc-radio-1s-drum-and-bass-show": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 4,
     "newest": "2026-11-29T00:00:00Z",
     "ok": true
    },
    "bbc-radio-1s-essential-mix": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 11,
     "newest": "2026-11-28T02:00:00Z",
     "ok": true
    },
    "bbc-radio-1s-future-artists-with-sian-eleri": {
-    "at": "2026-12-01T20:13:53Z",
-    "count": 9,
-    "newest": "2026-11-30T22:00:00Z",
+    "at": "2026-12-02T11:35:19Z",
+    "count": 10,
+    "newest": "2026-12-01T22:00:00Z",
     "ok": true
    },
    "bbc-radio-1s-future-dance-with-sarah-story": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 4,
     "newest": "2026-11-27T22:00:00Z",
     "ok": true
    },
    "bbc-sherelle": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 8,
     "newest": "2026-11-29T01:00:00Z",
     "ok": true
    },
    "bbc-stuart-maconies-freak-zone": {
-    "at": "2026-12-01T20:13:53Z",
-    "count": 5,
+    "at": "2026-12-02T11:35:19Z",
+    "count": 4,
     "newest": "2026-11-29T22:00:00Z",
     "ok": true
    },
    "bbc-the-6-mix-with-mary-anne-hobbs": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 5,
     "newest": "2026-11-28T00:00:00Z",
     "ok": true
    },
    "bbc-the-residency-on-radio-1-dance": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 8,
     "newest": "2026-11-27T01:00:00Z",
     "ok": true
    },
    "citr-techno-progressivo": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-02T03:00:00Z",
     "ok": true
    },
    "crack-magazine": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
-    "newest": "2026-12-01T16:11:02Z",
+    "newest": "2026-11-26T15:52:14Z",
+    "ok": true
+   },
+   "crack-magazine-long-reads": {
+    "at": "2026-12-02T11:35:19Z",
+    "count": 25,
+    "newest": "2026-11-27T14:26:38Z",
     "ok": true
    },
    "crack-mix": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-10T16:03:48Z",
     "ok": true
    },
    "days-like-nights": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-30T12:00:10Z",
     "ok": true
    },
    "dekmantel-podcast": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-24T13:04:09Z",
     "ok": true
    },
    "dissect": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-12-01T10:34:00Z",
     "ok": true
    },
    "doublej-classic-albums": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 10,
     "newest": "2026-11-30T07:00:00Z",
     "ok": true
    },
    "doublej-take-5": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 4,
     "newest": "2026-11-26T01:00:00Z",
     "ok": true
    },
    "doublej-the-block-party": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 4,
     "newest": "2026-11-27T08:00:00Z",
     "ok": true
    },
    "dr-packer": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-24T01:35:56Z",
     "ok": true
@@ -13895,7 +14099,7 @@
     "ok": true
    },
    "fbi-midday-mix": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-27T08:03:22Z",
     "ok": true
@@ -13907,9 +14111,9 @@
     "ok": true
    },
    "flow-state": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 20,
-    "newest": "2026-12-01T08:02:04Z",
+    "newest": "2026-12-02T08:01:58Z",
     "ok": true
    },
    "futurism-restated": {
@@ -13919,25 +14123,25 @@
     "ok": true
    },
    "gai-barone-patterns": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-27T11:05:21Z",
     "ok": true
    },
    "gilles-peterson": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-20T15:04:25Z",
     "ok": true
    },
    "gorilla-vs-bear": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-12-01T05:00:27Z",
     "ok": true
    },
    "group-therapy": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-27T21:11:08Z",
     "ok": true
@@ -13949,57 +14153,57 @@
     "ok": true
    },
    "ilian-tape": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-11T09:23:19Z",
     "ok": true
    },
    "in-our-headphones": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-12-01T08:00:00Z",
     "ok": true
    },
    "indiecast": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-27T09:00:00Z",
     "ok": true
    },
    "inverted-audio": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 10,
-    "newest": "2026-12-01T09:53:11Z",
+    "newest": "2026-12-02T08:22:29Z",
     "ok": true
    },
    "inverted-audio-mix": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-08-20T09:14:23Z",
     "ok": true
    },
    "joof-radio": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-10T09:47:41Z",
     "ok": true
    },
    "love-is-the-message": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-19T14:13:58Z",
     "ok": true
    },
    "manual-movement": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-14T12:08:00Z",
     "ok": true
    },
    "mixmag-anz": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
-    "newest": "2026-12-01T05:13:00Z",
+    "newest": "2026-12-02T02:57:00Z",
     "ok": true
    },
    "money-4-nothing": {
@@ -14009,19 +14213,19 @@
     "ok": true
    },
    "music-not-diving": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-04T04:00:00Z",
     "ok": true
    },
    "nialler9": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-19T12:43:06Z",
     "ok": true
    },
    "no-skips": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 6,
     "newest": "2026-11-10T02:12:29Z",
     "ok": true
@@ -14033,667 +14237,668 @@
     "ok": true
    },
    "nts-a-colourful-storm": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-08T21:00:00Z",
     "ok": true
    },
    "nts-ad93": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-22T20:00:00Z",
     "ok": true
    },
    "nts-alexander-nut": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-21T12:00:00Z",
     "ok": true
    },
    "nts-anz": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-19T17:00:00Z",
     "ok": true
    },
    "nts-batu": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-04T23:00:00Z",
     "ok": true
    },
    "nts-ben-sims": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-29T00:00:00Z",
     "ok": true
    },
    "nts-bill-brewster": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-10T13:00:00Z",
     "ok": true
    },
    "nts-calm-roots": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-09-14T19:00:00Z",
     "ok": true
    },
    "nts-canyoufeelthesun-w-call-super-parris": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-19T01:00:00Z",
     "ok": true
    },
    "nts-carmen-villain": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 10,
     "newest": "2026-11-11T14:00:00Z",
     "ok": true
    },
    "nts-circuits": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-03T22:00:00Z",
     "ok": true
    },
    "nts-courtesy": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-06T15:00:00Z",
     "ok": true
    },
    "nts-daniel-avery": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-08-18T21:00:00Z",
     "ok": true
    },
    "nts-danielle": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-10-13T20:00:00Z",
     "ok": true
    },
    "nts-dark-entries-record": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-12T20:00:00Z",
     "ok": true
    },
    "nts-david-holmes": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-23T13:00:00Z",
     "ok": true
    },
    "nts-day-care": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-16T22:00:00Z",
     "ok": true
    },
    "nts-deep-medi": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-20T22:00:00Z",
     "ok": true
    },
    "nts-dj-persuasion": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-19T21:00:00Z",
     "ok": true
    },
    "nts-donna-leake": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-23T15:00:00Z",
     "ok": true
    },
    "nts-early-bird-pam": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-26T07:00:00Z",
     "ok": true
    },
    "nts-edna-martinez": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-03T19:00:00Z",
     "ok": true
    },
    "nts-field-work": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-07T20:00:00Z",
     "ok": true
    },
    "nts-floating-points": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-09-21T12:00:00Z",
     "ok": true
    },
    "nts-funkineven": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-25T19:00:00Z",
     "ok": true
    },
    "nts-gigi-fm": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-04T22:00:00Z",
     "ok": true
    },
    "nts-great-southern-lands": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-10T12:00:00Z",
     "ok": true
    },
    "nts-hd": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-23T19:00:00Z",
     "ok": true
    },
    "nts-hooversound": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-18T21:00:00Z",
     "ok": true
    },
    "nts-if-music": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-22T13:00:00Z",
     "ok": true
    },
    "nts-in-focus": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-27T11:00:00Z",
     "ok": true
    },
    "nts-introspekt": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-06T23:00:00Z",
     "ok": true
    },
    "nts-kevin-saunderson": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 8,
     "newest": "2026-10-23T20:00:00Z",
     "ok": true
    },
    "nts-kit-grill": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-29T16:00:00Z",
     "ok": true
    },
    "nts-laurel-halo": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-17T16:00:00Z",
     "ok": true
    },
    "nts-loraine-james": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-24T14:00:00Z",
     "ok": true
    },
    "nts-lukid": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-17T12:00:00Z",
     "ok": true
    },
    "nts-mala-junta": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-23T15:00:00Z",
     "ok": true
    },
    "nts-moin": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-03T12:00:00Z",
     "ok": true
    },
    "nts-motor-system": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-05T00:00:00Z",
     "ok": true
    },
    "nts-moxie": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-25T15:00:00Z",
     "ok": true
    },
    "nts-mutualism": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-28T19:00:00Z",
     "ok": true
    },
    "nts-nabihah-iqbal": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-25T17:00:00Z",
     "ok": true
    },
    "nts-nia-archives": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-06T17:00:00Z",
     "ok": true
    },
    "nts-ok-williams": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-26T17:00:00Z",
     "ok": true
    },
    "nts-optimo": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-24T17:00:00Z",
     "ok": true
    },
    "nts-organic-music": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-04T06:00:00Z",
     "ok": true
    },
    "nts-pender-street-steppers": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-10T18:00:00Z",
     "ok": true
    },
    "nts-rhythm-section": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-25T14:00:00Z",
     "ok": true
    },
    "nts-ross-allen": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-28T12:00:00Z",
     "ok": true
    },
    "nts-rupture": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-10T20:00:00Z",
     "ok": true
    },
    "nts-secret-sundaze": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-12T15:00:00Z",
     "ok": true
    },
    "nts-shanti-celeste": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-05T13:00:00Z",
     "ok": true
    },
    "nts-skee-mask": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-06T16:00:00Z",
     "ok": true
    },
    "nts-sofie-birch": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-08-24T17:00:00Z",
     "ok": true
    },
    "nts-soundsofthedawn": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-28T08:00:00Z",
     "ok": true
    },
    "nts-space-afrika": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-24T22:00:00Z",
     "ok": true
    },
    "nts-the-trilogy-tapes": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-09T17:00:00Z",
     "ok": true
    },
    "nts-tim-reaper": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-18T18:00:00Z",
     "ok": true
    },
    "nts-touching-bass": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-21T16:00:00Z",
     "ok": true
    },
    "nts-travs-presents": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-10-09T20:00:00Z",
     "ok": true
    },
    "nts-upsammy": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-10-29T13:00:00Z",
     "ok": true
    },
    "nts-yu-su": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-10T17:00:00Z",
     "ok": true
    },
    "nts-zaltan": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-27T14:00:00Z",
     "ok": true
    },
    "odd-one-out": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-04T18:00:00Z",
     "ok": true
    },
    "phonica-mix": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-03T12:47:04Z",
     "ok": true
    },
    "pitchfork-bna": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-23T05:02:00Z",
     "ok": true
    },
    "pitchfork-review": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-10-28T09:00:00Z",
     "ok": true
    },
    "pjenne": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 23,
     "newest": "2026-11-11T22:45:50Z",
     "ok": true
    },
    "popcast": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 2,
     "newest": "2026-11-20T14:48:44Z",
     "ok": true
    },
    "quietus-radio": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-10T21:46:25Z",
     "ok": true
    },
    "ra-exchange": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-25T14:58:07Z",
     "ok": true
    },
    "ra-podcast": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-29T22:00:20Z",
     "ok": true
    },
    "resident": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-29T06:00:00Z",
     "ok": true
    },
    "rinse-bryan-gee": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-25T19:00:00Z",
     "ok": true
    },
    "rinse-crucast": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 24,
     "newest": "2026-11-07T21:00:00Z",
     "ok": true
    },
    "rinse-dametalmessiah": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 11,
     "newest": "2026-10-11T20:00:00Z",
     "ok": true
    },
    "rinse-dj-flight": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-11T19:00:00Z",
     "ok": true
    },
    "rinse-dj-hype": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-26T19:00:00Z",
     "ok": true
    },
    "rinse-eclecticist": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-25T13:00:00Z",
     "ok": true
    },
    "rinse-ed-gillett": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 16,
     "newest": "2026-10-19T12:00:00Z",
     "ok": true
    },
    "rinse-emerald": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 12,
     "newest": "2026-11-14T19:00:00Z",
     "ok": true
    },
    "rinse-fabio-grooverider": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-09-16T18:00:00Z",
     "ok": true
    },
    "rinse-fracture": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-24T22:00:00Z",
     "ok": true
    },
    "rinse-hi-fidelity": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-26T12:00:00Z",
     "ok": true
    },
    "rinse-hodge": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-06T21:00:00Z",
     "ok": true
    },
    "rinse-i-jordan": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-27T22:00:00Z",
     "ok": true
    },
    "rinse-kara": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 7,
     "newest": "2026-11-21T21:00:00Z",
     "ok": true
    },
    "rinse-klute": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-23T23:00:00Z",
     "ok": true
    },
    "rinse-pariah": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-05T21:00:00Z",
     "ok": true
    },
    "rinse-planet-wax": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-06T19:00:00Z",
     "ok": true
    },
    "rinse-plastician": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 16,
     "newest": "2026-11-22T18:00:00Z",
     "ok": true
    },
    "rinse-settle-down": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 8,
     "newest": "2026-11-25T23:00:00Z",
     "ok": true
    },
    "rinse-stones-taro": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-09T23:00:00Z",
     "ok": true
    },
    "rinse-tim-garcia": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-30T10:00:00Z",
     "ok": true
    },
    "rinse-tom-ravenscroft": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-12T15:00:00Z",
     "ok": true
    },
    "rinse-transparent-audio": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 6,
     "newest": "2026-11-07T23:00:00Z",
     "ok": true
    },
    "rinse-utopia": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-25T15:00:00Z",
     "ok": true
    },
    "rinse-yazmin-lacey": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-26T10:00:00Z",
     "ok": true
    },
    "rtr2": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-24T05:50:18Z",
     "ok": true
    },
    "selador-sessions": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-26T00:00:00Z",
     "ok": true
    },
    "skytop-residency": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
+    "error": "HTTPError: HTTP Error 505: HTTP Version Not Supported",
     "newest": "2026-12-01T03:14:12Z",
-    "ok": true
+    "ok": false
    },
    "song-exploder": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-25T17:00:00Z",
     "ok": true
    },
    "soulection": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-29T08:03:09Z",
     "ok": true
    },
    "sound-opinions": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
-    "newest": "2026-11-27T06:00:00Z",
+    "newest": "2026-12-02T06:00:00Z",
     "ok": true
    },
    "spectrum-radio": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-26T11:14:00Z",
     "ok": true
    },
    "stereogum-aotw": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-12-01T16:55:51Z",
     "ok": true
    },
    "super-progressive": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-30T09:00:00Z",
     "ok": true
    },
    "switched-on-pop": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-12-01T08:01:00Z",
     "ok": true
    },
    "tape-notes": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
-    "newest": "2026-11-25T00:00:00Z",
+    "newest": "2026-12-02T00:00:00Z",
     "ok": true
    },
    "time-to-track": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-25T10:00:55Z",
     "ok": true
@@ -14705,67 +14910,67 @@
     "ok": true
    },
    "transitions": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
     "newest": "2026-11-27T21:28:26Z",
     "ok": true
    },
    "transmissions": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 25,
-    "newest": "2026-11-25T07:00:00Z",
+    "newest": "2026-12-02T07:00:00Z",
     "ok": true
    },
    "triplej-blak-out": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 4,
     "newest": "2026-11-29T06:00:00Z",
     "ok": true
    },
    "triplej-core": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 9,
     "newest": "2026-12-01T12:00:00Z",
     "ok": true
    },
    "triplej-doof": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 4,
     "newest": "2026-11-27T11:00:00Z",
     "ok": true
    },
    "triplej-friday-mix": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 4,
     "newest": "2026-11-27T03:30:00Z",
     "ok": true
    },
    "triplej-hip-hop-show": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 4,
     "newest": "2026-11-26T10:00:00Z",
     "ok": true
    },
    "triplej-house-party": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 8,
     "newest": "2026-11-28T07:00:00Z",
     "ok": true
    },
    "triplej-mix-up": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 10,
     "newest": "2026-11-28T14:00:00Z",
     "ok": true
    },
    "triplej-prism": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 4,
     "newest": "2026-11-25T10:00:00Z",
     "ok": true
    },
    "triplej-soul-ctrl": {
-    "at": "2026-12-01T20:13:53Z",
+    "at": "2026-12-02T11:35:19Z",
     "count": 4,
     "newest": "2026-11-30T10:00:00Z",
     "ok": true
