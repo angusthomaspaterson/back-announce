@@ -682,11 +682,20 @@
   {
    "added": "sweep",
    "group": "Writing",
-   "home": "https://crackmagazine.net/",
+   "home": "https://crackmagazine.net/profiles/",
    "id": "crack-magazine",
    "kind": "rss",
-   "name": "Crack Magazine",
-   "url": "https://crackmagazine.net/feed/"
+   "name": "Crack Magazine: Profiles",
+   "url": "https://crackmagazine.net/profiles/feed/"
+  },
+  {
+   "added": "2 Dec",
+   "group": "Writing",
+   "home": "https://crackmagazine.net/long-reads/",
+   "id": "crack-magazine-long-reads",
+   "kind": "rss",
+   "name": "Crack Magazine: Long Reads",
+   "url": "https://crackmagazine.net/long-reads/feed/"
   },
   {
    "added": "sweep",
