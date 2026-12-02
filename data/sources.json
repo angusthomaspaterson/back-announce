@@ -703,15 +703,6 @@
   {
    "added": "sweep",
    "group": "Writing",
-   "home": "https://inverted-audio.com/",
-   "id": "inverted-audio",
-   "kind": "rss",
-   "name": "Inverted Audio",
-   "url": "https://inverted-audio.com/feed/"
-  },
-  {
-   "added": "sweep",
-   "group": "Writing",
    "home": "https://crackmagazine.net/profiles/",
    "id": "crack-magazine",
    "kind": "rss",
