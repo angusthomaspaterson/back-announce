@@ -573,15 +573,6 @@
   },
   {
    "added": "sweep",
-   "group": "Podcasts",
-   "home": "https://pitchfork.com/",
-   "id": "pitchfork-review",
-   "kind": "rss",
-   "name": "The Pitchfork Review",
-   "url": "https://feeds.megaphone.fm/CNE7678775057"
-  },
-  {
-   "added": "sweep",
    "also": [
     "Rock, Metal, Indie"
    ],
@@ -664,11 +655,50 @@
   {
    "added": "sweep",
    "group": "Writing",
+   "artistFromUrl": true,
    "home": "https://pitchfork.com/reviews/best/albums/",
    "id": "pitchfork-bna",
    "kind": "rss",
    "name": "Pitchfork: Best New Albums",
    "url": "https://pitchfork.com/feed/reviews/best/albums/rss"
+  },
+  {
+   "added": "2 Dec",
+   "artistFromUrl": true,
+   "group": "Writing",
+   "home": "https://pitchfork.com/reviews/best/tracks/",
+   "id": "pitchfork-best-tracks",
+   "kind": "rss",
+   "name": "Pitchfork: Best New Tracks",
+   "url": "https://pitchfork.com/feed/reviews/best/tracks/rss"
+  },
+  {
+   "added": "2 Dec",
+   "artistFromUrl": true,
+   "group": "Writing",
+   "home": "https://pitchfork.com/reviews/best/reissues/",
+   "id": "pitchfork-best-reissues",
+   "kind": "rss",
+   "name": "Pitchfork: Best New Reissues",
+   "url": "https://pitchfork.com/feed/reviews/best/reissues/rss"
+  },
+  {
+   "added": "2 Dec",
+   "group": "Writing",
+   "home": "https://pitchfork.com/features/",
+   "id": "pitchfork-features",
+   "kind": "rss",
+   "name": "Pitchfork: Features",
+   "url": "https://pitchfork.com/feed/feed-features/rss"
+  },
+  {
+   "added": "2 Dec",
+   "group": "Writing",
+   "home": "https://ra.co/features",
+   "id": "ra-features",
+   "kind": "ra",
+   "name": "RA Features",
+   "url": "https://ra.co/features"
   },
   {
    "added": "sweep",

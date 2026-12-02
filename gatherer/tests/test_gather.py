@@ -87,6 +87,24 @@ class ParseRss(unittest.TestCase):
         self.assertTrue(all(i["url"].startswith("https://mixmag.net.au/feature/") for i in kept))
         self.assertEqual(kept[0]["title"], "The swamp remembers: BRACT & BAYANG (tha Bushranger)'s 'Mangrove City Blues'")
 
+    def test_artist_from_url_on_pitchfork_reviews(self):
+        # Pitchfork's titles carry only the record; the artist is at the front of the address.
+        src = {"id": "pitchfork-bna", "name": "Pitchfork", "kind": "rss", "url": "x", "artistFromUrl": True}
+        now = datetime.datetime(2026, 12, 2, 12, tzinfo=datetime.timezone.utc)
+        albums = [i["title"] for i in gather.finish(gather.parse_rss(fixture("pitchfork-best-albums.rss"), src), src, now=now)]
+        self.assertEqual(albums[:3], ["Atlas Sound: Thanatos", "Armand Hammer: Snakes & Ladders", "Baby Osamaa: On Tha Run"])
+        self.assertIn("Alchemical Sisters: Alchemical Sisters", albums)   # an album named after the band
+        self.assertIn("At Sign: Autosmile", albums)                       # "@" is "at" in the address
+        tracks = [i["title"] for i in gather.finish(gather.parse_rss(fixture("pitchfork-best-tracks.rss"), src), src, now=now)]
+        self.assertIn("The War on Drugs: “Who’s That”", tracks)
+        self.assertIn("“R.I.P Peace”", tracks)   # an address that doesn't end with the title is left alone
+
+    def test_rss_image_skips_an_empty_media_content(self):
+        # Pitchfork's items carry an empty <media:content/> and then the real <media:thumbnail>.
+        items = gather.parse_rss(fixture("pitchfork-best-albums.rss"), {"id": "p", "name": "P"})
+        self.assertTrue(items[0]["image"].startswith("https://media.pitchfork.com/photos/6aff1bf1a9a6e7302a17fdd2/"))
+        self.assertTrue(all(i.get("image") for i in items))
+
     def test_accumulate_keeps_earlier_items(self):
         src = {"id": "ulf", "name": "ULF", "kind": "rss", "url": "x", "match": r"^Underground Live Forever - ULF\d", "accumulate": True}
         old = [gather.item("yt:video:old1", "Underground Live Forever - ULF030", "https://www.youtube.com/watch?v=old1", "2026-07-07T18:00:00Z"),
@@ -231,6 +249,22 @@ class ParseRinse(unittest.TestCase):
         self.assertEqual(gather.iso(gather.uk_to_utc(dt(2026, 3, 29, 3, 0))), "2026-03-29T02:00:00Z")
         self.assertEqual(gather.iso(gather.uk_to_utc(dt(2026, 10, 25, 0, 30))), "2026-10-24T23:30:00Z")
         self.assertEqual(gather.iso(gather.uk_to_utc(dt(2026, 10, 25, 3, 0))), "2026-10-25T03:00:00Z")
+
+
+class ParseRa(unittest.TestCase):
+    def test_features_page(self):
+        src = {"id": "ra-features", "name": "RA Features", "kind": "ra", "home": "https://ra.co/features"}
+        items = gather.parse_ra(fixture("ra-features.html"), src)
+        self.assertEqual(len(items), 25)
+        kept = gather.finish(items, src, now=datetime.datetime(2026, 12, 2, 12, tzinfo=datetime.timezone.utc))
+        top = kept[0]
+        self.assertEqual(top["title"], "The Best Records of 2026")
+        self.assertEqual(top["url"], "https://ra.co/features/4535")
+        self.assertEqual(top["date"], "2026-12-01T11:00:29Z")
+        self.assertTrue(top["image"].startswith("https://static.ra.co/images/features/"))
+        self.assertTrue(top["desc"])
+        self.assertEqual(kept[1]["title"], "Top Ten Festivals 2026: December")
+        self.assertIs(gather.KINDS["ra"], gather.do_ra)
 
 
 class ParseMixcloud(unittest.TestCase):

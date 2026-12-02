@@ -14,6 +14,7 @@ SOURCE KINDS
   abc       {"id","name","kind":"abc","home"}               a triple j or Double J program page; its latest
                                                              episodes' own pages give the audio and tracklist
   rinse     {"id","name","kind":"rinse","slug","home"}      a Rinse FM show, read from its show page
+  ra        {"id","name","kind":"ra","home"}                RA's features, read from ra.co/features (RA has no feed for them)
   mixcloud  {"id","name","kind":"mixcloud","user","home"}   a Mixcloud account, read from api.mixcloud.com/<user>/cloudcasts/
   manual    {"id","name","kind":"manual","home"}            Bandcamp Daily and Bandcamp Radio, read from their home pages.
                                                              If Bandcamp refuses the request the source is marked link-only.
@@ -23,6 +24,7 @@ Optional on any source:
             (First Floor posts each track recommendation as its own post).
   "match":  a regex on the title; only items that match are kept.
   "matchUrl": a regex on the item's address; only items that match are kept (Mixmag's features).
+  "artistFromUrl": true to put the artist, read from the address, in front of the title (Pitchfork).
   "image":  a fallback image URL for items that carry none (a show's artwork).
   "inbox":  true for a source fed by hand: Angus saves its page from his browser into the inbox
             folder and --inbox reads the file. It is never fetched (Bandcamp Daily and Radio).
@@ -43,6 +45,7 @@ import os
 import re
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -177,11 +180,9 @@ def parse_rss(data, src):
         if not img and enc is not None and (enc.get("type") or "").startswith("image/"):
             img = enc.get("url")
         if not img:
-            mc = e.find("media:content", NS)
-            if mc is None:
-                mc = e.find("media:thumbnail", NS)
-            if mc is not None:
-                img = mc.get("url")
+            # The first with an address: Pitchfork puts an empty <media:content/> before its thumbnail.
+            img = next((m.get("url") for tag in ("media:content", "media:thumbnail")
+                        for m in e.findall(tag, NS) if m.get("url")), None)
         if not img:
             body = _text(e, "content:encoded") or desc
             m = re.search(r'<img[^>]+src="([^"]+)"', body)
@@ -544,6 +545,27 @@ def do_rinse(src, fetcher):
     return parse_rinse(fetcher(f"https://www.rinse.fm/shows/{src['slug']}"), src)
 
 
+def parse_ra(page, src):
+    """RA's features page (ra.co/features). RA publishes no feed for its writing, but the page
+    carries its latest 25 features as data: title, blurb, date, picture and address."""
+    if isinstance(page, bytes):
+        page = page.decode("utf-8", "ignore")
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S)
+    state = json.loads(m.group(1))["props"]["apolloState"]
+    out = []
+    for f in state.values():
+        if not isinstance(f, dict) or f.get("__typename") != "Feature" or not f.get("contentUrl"):
+            continue
+        img = f.get("imageListingUrl") or next((i.get("imageUrl") for i in f.get("images") or [] if i.get("imageUrl")), None)
+        out.append(item(f"ra-feature-{f.get('id')}", f.get("title"), urllib.parse.urljoin("https://ra.co", f["contentUrl"]),
+                        parse_date(f.get("date")), f.get("blurb") or "", {"image": img}))
+    return out
+
+
+def do_ra(src, fetcher):
+    return parse_ra(fetcher(src["home"]), src)
+
+
 def do_mixcloud(src, fetcher):
     return parse_mixcloud(fetcher(f"https://api.mixcloud.com/{src['user']}/cloudcasts/?limit={KEEP}"), src)
 
@@ -590,7 +612,7 @@ def parse_about(kind, data):
         return tidy_about(p.get("short_synopsis") or p.get("medium_synopsis") or "")
     if kind == "mixcloud":
         return tidy_about(json.loads(data).get("biog") or "")
-    if kind in ("abc", "rinse"):
+    if kind in ("abc", "rinse", "ra"):
         return tidy_about(_meta(data, "og:description") or _meta(data, "description"))
     return ""
 
@@ -605,7 +627,7 @@ def about_url(src):
         return f"https://www.bbc.co.uk/programmes/{src['pid']}.json"
     if k == "mixcloud":
         return f"https://api.mixcloud.com/{src['user']}/"
-    if k == "abc":
+    if k in ("abc", "ra"):
         return src.get("home")
     if k == "rinse":
         return f"https://www.rinse.fm/shows/{src['slug']}"
@@ -648,7 +670,7 @@ def do_manual(src, fetcher):
     raise ValueError(f"no parser for manual source {home}")
 
 
-KINDS = {"rss": do_rss, "nts": do_nts, "bbc": do_bbc, "abc": do_abc, "rinse": do_rinse, "mixcloud": do_mixcloud, "manual": do_manual}
+KINDS = {"rss": do_rss, "nts": do_nts, "bbc": do_bbc, "abc": do_abc, "rinse": do_rinse, "ra": do_ra, "mixcloud": do_mixcloud, "manual": do_manual}
 
 
 # ---------- post-processing ----------
@@ -676,6 +698,30 @@ def rollup(items, src):
     return keep
 
 
+def _slug(text):
+    """A title as Pitchfork writes it in an address: "Who’s That" -> "whos-that"."""
+    t = unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode().lower()
+    t = re.sub(r"['\"]", "", t).replace("&", " and ").replace("@", " at ")
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+
+
+SMALL_WORDS = {"a", "an", "and", "at", "for", "in", "of", "on", "or", "the", "to"}
+
+
+def artist_from_url(it):
+    """Pitchfork's reviews give only the record's title ("Thanatos"); the artist is in the
+    address before it (/reviews/albums/atlas-sound-thanatos/). Returns "Atlas Sound: Thanatos",
+    or the title unchanged when the address doesn't end with it. Capitals are a best guess."""
+    title = it.get("title") or ""
+    last = urllib.parse.urlsplit(it.get("url") or "").path.rstrip("/").rsplit("/", 1)[-1]
+    tail = _slug(title)
+    if not tail or not last.endswith("-" + tail):
+        return title
+    words = last[: -len(tail) - 1].split("-")
+    artist = " ".join(w if i and w in SMALL_WORDS else w[:1].upper() + w[1:] for i, w in enumerate(words) if w)
+    return f"{artist}: {title}" if artist else title
+
+
 def finish(items, src, now=None):
     """Apply the fallback image and rollup, drop duplicates, sort newest first, keep 25.
 
@@ -698,6 +744,9 @@ def finish(items, src, now=None):
         # half news (Mixmag's features live under /feature/, its news under /read/).
         keep = re.compile(src["matchUrl"], re.I)
         items = [i for i in items if keep.search(i.get("url") or "")]
+    if src.get("artistFromUrl"):
+        for i in items:
+            i["title"] = artist_from_url(i)
     if src.get("image"):
         for i in items:
             if not i.get("image"):
