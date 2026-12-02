@@ -5,6 +5,16 @@
  "id": "nts-edna-martinez",
  "items": [
   {
+   "date": "2026-12-01T19:00:00Z",
+   "desc": "DJ, producer and curator Edna Martínez, from Cartagena de Indias, works across the sonic worlds of the Caribbean and its diasporas. Rooted in champeta and picó culture, her practice connects sound system traditions, migrations and histories, bringing archival sounds and contemporary productions into dialogue across scenes and territories.",
+   "id": "edna-martinez-1st-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/5e36df09-ba30-4ee7-a07d-daa1a10b3928_1795996800.jpeg",
+   "location": "Berlin",
+   "tags": "Bass, Amapiano , Kuduro",
+   "title": "Edna Martinez w/ Madame Vacile",
+   "url": "https://www.nts.live/shows/edna-martinez/episodes/edna-martinez-1st-december-2026"
+  },
+  {
    "date": "2026-11-03T19:00:00Z",
    "desc": "DJ, producer and curator Edna Martínez, from Cartagena de Indias, works across the sonic worlds of the Caribbean and its diasporas. Rooted in champeta and picó culture, her practice connects sound system traditions, migrations and histories, bringing archival sounds and contemporary productions into dialogue across scenes and territories.",
    "id": "edna-martinez-3rd-november-2026",
@@ -113,19 +123,9 @@
    "tags": "Bass, Club, Champeta",
    "title": "Champeta w/ Edna Martinez - Zaider Special",
    "url": "https://www.nts.live/shows/edna-martinez/episodes/edna-martinez-2nd-december-2025"
-  },
-  {
-   "date": "2025-10-07T18:00:00Z",
-   "desc": "From the host - \"Arn4l2 digs deep into 80s and 90s South African gems, all on vinyl.\"",
-   "id": "edna-martinez-7th-october-2025",
-   "image": "https://media.ntslive.co.uk/resize/400x400/538a2977-d182-4306-ad72-9fd5a63a9076_1759968000.jpeg",
-   "location": "Berlin",
-   "tags": "Bubblegum",
-   "title": "Champeta - Edna Martinez w/ Arn4l2",
-   "url": "https://www.nts.live/shows/edna-martinez/episodes/edna-martinez-7th-october-2025"
   }
  ],
  "kind": "nts",
  "name": "Champeta w/ Edna Martinez",
- "updatedAt": "2026-11-06T23:44:12Z"
+ "updatedAt": "2026-12-02T13:59:04Z"
 }

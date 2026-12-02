@@ -5,6 +5,16 @@
  "id": "nts-circuits",
  "items": [
   {
+   "date": "2026-12-01T22:00:00Z",
+   "desc": "Connections in electronic music: the history of house and techno as presented to you by the wonderful Olly Chubb.",
+   "id": "circuits-1st-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/6647aed9-7efe-449a-93b9-990b9ecce290_1795737600.jpeg",
+   "location": "London",
+   "tags": "Techno, Detroit Techno, House",
+   "title": "Circuits w/ Olly Chubb",
+   "url": "https://www.nts.live/shows/circuits/episodes/circuits-1st-december-2026"
+  },
+  {
    "date": "2026-11-03T22:00:00Z",
    "desc": "Connections in electronic music: the history of house and techno as presented to you by the wonderful Olly Chubb.",
    "id": "circuits-3rd-november-2026",
@@ -113,19 +123,9 @@
    "tags": "Techno",
    "title": "Circuits w/ Olly Chubb",
    "url": "https://www.nts.live/shows/circuits/episodes/circuits-27th-january-2026"
-  },
-  {
-   "date": "2025-12-02T22:00:00Z",
-   "desc": "Connections in electronic music: the history of house and techno as presented to you by the wonderful Olly Chubb. From the host: If you want to hear more music like this - and more music from the past that still sounds like the future, come to Circuits' party in east London, Friday 3rd Dec: https://ra.co/events/2296541",
-   "id": "circuits-2nd-december-2025",
-   "image": "https://media.ntslive.co.uk/resize/400x400/77c52465-c638-4301-b9f7-fb90a93b9e53_1764720000.jpeg",
-   "location": "London",
-   "tags": "Detroit Techno",
-   "title": "Circuits w/ Olly Chubb: Underground Resistance Special - Part 4",
-   "url": "https://www.nts.live/shows/circuits/episodes/circuits-2nd-december-2025"
   }
  ],
  "kind": "nts",
  "name": "Circuits w/ Olly Chubb",
- "updatedAt": "2026-11-05T00:24:22Z"
+ "updatedAt": "2026-12-02T13:59:04Z"
 }

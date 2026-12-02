@@ -5,6 +5,16 @@
  "id": "ra-exchange",
  "items": [
   {
+   "audio": "https://sphinx.acast.com/p/open/s/68adcb4f19edea8a0a083a60/e/6b101642999d920bf3b78b2c/media.mp3",
+   "date": "2026-12-02T12:59:45Z",
+   "desc": "Two generations of dubstep, from either side of the Atlantic, talk revival, reinvention and how a UK sound became a punchline elsewhere. In late 2003, Rob Ellis, a drum & bass head from Bristol, walked into FWD>>, the seminal dubstep party at Plastic People in London. Within an hour he was converted, and he decided he had to bring the sound to his adopted city. As Pinch, Ellis went on to start the first dedicated dubstep night outside London and to launch Tectonic Recordings, a label that has shaped the genre for two decades. In this Exchange, hosted by RA's Tom Gledhill, Ellis sits down with…",
+   "duration": "53:01",
+   "id": "6b101642999d920bf3b78b2c",
+   "image": "https://assets.pippa.io/shows/68adcb4f19edea8a0a083a60/1796216356688-dd19909d-217e-448f-8be2-55b853805f4a.jpeg",
+   "title": "EX.821 Pinch & Carré",
+   "url": "https://shows.acast.com/raexchange/episodes/ex821-pinch-carre"
+  },
+  {
    "audio": "https://sphinx.acast.com/p/open/s/68adcb4f19edea8a0a083a60/e/6b06f77fc23d4207677920b9/media.mp3",
    "date": "2026-11-25T14:58:07Z",
    "desc": "The DJ and producer at the centre of UK garage's revival talks freedom, flops and his surprise new album, Open Late. If you've heard a UK garage or bassline tune at a festival in recent years, there's a good chance it was made by Sammy Virji. The British producer started making music at university, then dropped out once his bookings could cover his rent. Since then, the milestones have kept coming: Virji has gone viral on TikTok, played Coachella and reached the UK Top 20 with \"Talk of the Town,\" his collaboration with Fred again.. and Reggie. He's become the beaming face of UK garage's 2020s…",
@@ -243,19 +253,9 @@
    "image": "https://assets.pippa.io/shows/68adcb4f19edea8a0a083a60/1778670274255-3cbf7e53-652b-42de-878a-da0a2a873837.jpeg",
    "title": "EX.797 Ed O'Brien",
    "url": "https://shows.acast.com/raexchange/episodes/ex797-ed-obrien"
-  },
-  {
-   "audio": "https://sphinx.acast.com/p/open/s/68adcb4f19edea8a0a083a60/e/69e8ac956e5b90839a3efb33/media.mp3",
-   "date": "2026-04-22T11:10:13Z",
-   "desc": "The longtime BBC Radio 1 DJ talks about his rigorous music-discovery routine, soundtracking the world's most elite runways and the legacy of his party series, Deviation. Since first stepping onto the airwaves more than 20 years ago, Benji B has spent his career bridging London club culture with the worlds of art and fashion. He's hosted his weekly BBC Radio 1 show for over two decades, founded the legendary Deviation party series, and served as musical director for Celine, Louis Vuitton and now Burberry. Beyond the booth, the London DJ has also left fingerprints on some of the 21st century’s …",
-   "duration": "1:00:32",
-   "id": "69e8ac956e5b90839a3efb33",
-   "image": "https://assets.pippa.io/shows/68adcb4f19edea8a0a083a60/1776856032225-f68e5ad8-db36-4c5a-b1dd-e77fbbac4b35.jpeg",
-   "title": "EX.796 Benji B",
-   "url": "https://shows.acast.com/raexchange/episodes/ex796-benji-b"
   }
  ],
  "kind": "rss",
  "name": "RA Exchange",
- "updatedAt": "2026-11-25T21:30:28Z"
+ "updatedAt": "2026-12-02T13:59:04Z"
 }

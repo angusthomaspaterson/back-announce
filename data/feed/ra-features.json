@@ -3,6 +3,14 @@
  "id": "ra-features",
  "items": [
   {
+   "date": "2026-12-02T12:00:46Z",
+   "desc": "From rowdy bassline and cosmic house to Latin breaks and pop curveballs, these are the 50 tracks that lit up the year in electronic music.",
+   "id": "ra-feature-4533",
+   "image": "https://static.ra.co/images/features/2027/xl_header_2026besttracks-list.jpg",
+   "title": "The Best Tracks of 2026",
+   "url": "https://ra.co/features/4533"
+  },
+  {
    "date": "2026-12-01T11:00:29Z",
    "desc": "This year's standouts span breakneck singeli, spacious dub, minimal techno and lo-fi R&B—and for once, our #1 isn't a record at all.",
    "id": "ra-feature-4535",
@@ -193,17 +201,9 @@
    "image": "https://static.ra.co/images/features/2026/sp_bnm_june_26_headerregular-list.jpg",
    "title": "39 Releases Soundtracking Our Staff's Spring & Summer",
    "url": "https://ra.co/features/4510"
-  },
-  {
-   "date": "2026-06-09T09:00:52Z",
-   "desc": "Fewer sober raves? New music quota in DJ sets? Resident Advisor staff weigh in.",
-   "id": "ra-feature-4506",
-   "image": "https://static.ra.co/images/features/2027/header-desk-list.jpg",
-   "title": "What Would We Change About Modern Electronic Culture?",
-   "url": "https://ra.co/features/4506"
   }
  ],
  "kind": "ra",
  "name": "RA Features",
- "updatedAt": "2026-12-02T11:54:08Z"
+ "updatedAt": "2026-12-02T13:59:04Z"
 }

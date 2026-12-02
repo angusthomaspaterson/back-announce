@@ -5,6 +5,17 @@
  "id": "triplej-prism",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r0/Z/hj.aac",
+   "date": "2026-12-02T10:00:00Z",
+   "desc": "Join tiffi tonight to chat all the new music that has graced us this past week from the likes of YOASOBI, Dani Enli, ROX LAVI, Sophie Powers and more; as well as a little refresher of the Aussie pop tracks that defined PRISM in 2026, all eligible to vote for in the Hottest 100! Available until 1 Jan. Tracklist: YOASOBI – KILLA; KWON EUNBI – DEJAVU; Stray Kids – Lonely Night; PLAVE & RIIZE – Lowkey; Tilly Fenton – Boys in Bars; EARTH TO EMILY – GIRL IN MY PHONE; XG – DEPENDS; Perfectworld – Real Love [Ft. Cat, Calmell]; Sharny – Miss Demeanour; Bella Kay – Like a Dog; Gracie Abrams – Lost in I…",
+   "duration": "7200",
+   "id": "107432786",
+   "image": "https://live-production.wcms.abc-cdn.net.au/2df5a4a91294887e2b06baeb5a1c88d0?impolicy=wcms_crop_resize&cropH=281&cropW=500&xPos=0&yPos=158&width=862&height=485&imformat=generic",
+   "title": "Prism: IT'S DECEMBER AND THE H100 VOTES ARE OPEN !!!!!!!!!!!!",
+   "until": "2027-01-01T10:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/prism/prism-26-12-02/107432786"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/qp/Z/n3.aac",
    "date": "2026-11-25T10:00:00Z",
    "desc": "Join tiffi tonight as she chats the 2026 soundtrack boom and celebrates locals for the last week of Aus Music Month. Tune in tonight to hear new music from beabadoobee, Amelie Wills, LISA, 2charm, teddie, Zara Larsson, Porter Robinson and more :). Available until 25 Dec. Tracklist: ENHYPEN – I Want You; NAYEON – BABY ANGEL; Yves – Polaroid; LISA – Leave With Me; Nuera – digital love; 2charm – goonerpop; teddie – damn; ange-bella – FUNction; KARLEE GIRL – Get ‘Em Girls; annie hamilton – cut like a diamond; Lara Buchanan – Spine; One Direction – Olivia; Harry Styles – Pop; Amelie Wills – String…",
@@ -51,5 +62,5 @@
  ],
  "kind": "abc",
  "name": "Prism with tiffi",
- "updatedAt": "2026-11-27T11:23:12Z"
+ "updatedAt": "2026-12-02T13:59:04Z"
 }

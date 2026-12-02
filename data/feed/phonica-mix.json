@@ -5,6 +5,16 @@
  "id": "phonica-mix",
  "items": [
   {
+   "date": "2026-12-02T13:12:09Z",
+   "desc": "",
+   "duration": "6063",
+   "id": "-phonicarecords-phonica-mix-series-150-sophie-mcalister-",
+   "image": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/7/3/6/3/703e-ac59-4978-a0df-8e4f9d87d2ed",
+   "tags": "House, Disco, Techno, Sophie mcalister",
+   "title": "Phonica Mix Series 150: Sophie McAlister",
+   "url": "https://www.mixcloud.com/phonicarecords/phonica-mix-series-150-sophie-mcalister/"
+  },
+  {
    "date": "2026-11-03T12:47:04Z",
    "desc": "",
    "duration": "3882",
@@ -243,19 +253,9 @@
    "tags": "House, Drum and bass, Easy listening, Tech house",
    "title": "Phonica Mix Series 126: Rhythms Of Prescott",
    "url": "https://www.mixcloud.com/phonicarecords/phonica-mix-series-126-rhythms-of-prescott/"
-  },
-  {
-   "date": "2024-11-04T15:54:03Z",
-   "desc": "",
-   "duration": "6466",
-   "id": "-phonicarecords-phonica-mix-series-125-mattias-el-mansour-",
-   "image": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/7/6/c/9/865a-601a-40af-95c3-5138d19760cd",
-   "tags": "Mattias el mansouri, House, Techno, Chill",
-   "title": "Phonica Mix Series 125: Mattias El Mansouri",
-   "url": "https://www.mixcloud.com/phonicarecords/phonica-mix-series-125-mattias-el-mansour/"
   }
  ],
  "kind": "mixcloud",
  "name": "Phonica Mix Series",
- "updatedAt": "2026-11-03T23:59:56Z"
+ "updatedAt": "2026-12-02T13:59:04Z"
 }
