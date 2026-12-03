@@ -1358,6 +1358,16 @@
    "url": "https://feeds.soundcloud.com/users/soundcloud:users:732625912/sounds.rss"
   },
   {
+   "added": "3 Dec",
+   "group": "Progressive & Trance",
+   "home": "https://soundcloud.com/sudbeat",
+   "id": "sudbeat-mixologic",
+   "kind": "rss",
+   "match": "mixologic",
+   "name": "Sudbeat: Mixologic",
+   "url": "https://feeds.soundcloud.com/users/soundcloud:users:276344/sounds.rss"
+  },
+  {
    "accumulate": true,
    "added": "20 Oct",
    "group": "Progressive & Trance",
