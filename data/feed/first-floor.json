@@ -5,6 +5,20 @@
  "id": "first-floor",
  "items": [
   {
+   "date": "2026-12-03T11:30:49Z",
+   "desc": "First Floor #339 – Thinking About Other Things",
+   "id": "rollup-2026-12-03",
+   "image": "https://substack-post-media.s3.amazonaws.com/public/images/32f2d946-4cd0-4579-8653-4366a91d4486_1456x1048.png",
+   "links": [
+    {
+     "t": "First Floor #339 – Thinking About Other Things",
+     "u": "https://firstfloor.substack.com/p/first-floor-339-thinking-about-other"
+    }
+   ],
+   "title": "First Floor recommendations, 3 Dec: 1 record",
+   "url": "https://firstfloor.substack.com/p/first-floor-339-thinking-about-other"
+  },
+  {
    "date": "2026-12-02T23:17:18Z",
    "desc": "Skee Mask – Peacemanagement (Ilian Tape) Observer – Drums & Chords (Self-released) Alejandro da Rocha – S/T (No Skyline) Regent – North Prism (Monnom Black) Kinn – Thumbsucker (Downwards) 18 Figures – Rez Bina (Southern Lights) Alloy Sea – Silt 1 (Syn Syn) Psalm Star Electric – Zero Sand (Kino Disk)",
    "id": "rollup-2026-12-02",
@@ -80,14 +94,10 @@
   },
   {
    "date": "2026-11-25T15:48:38Z",
-   "desc": "Teqmun – Anomalocaris (Kindergarten) R+R – L’essentiel (Secret Weapon) Jan Loup – Vengus (5 hex) (Oscilla Sound) Bjarki – The Body Works (Bjarki) Sam Binga & Fracture – Bad Operation (Pineapple) PRAYER – That Which Lines the Sky (Fossss) The Bug & YL Hooi – Ladybug 5 (Pressure) Nineties Techno Redux – Leak (SK_eleven)",
+   "desc": "R+R – L’essentiel (Secret Weapon) Jan Loup – Vengus (5 hex) (Oscilla Sound) Bjarki – The Body Works (Bjarki) Sam Binga & Fracture – Bad Operation (Pineapple) PRAYER – That Which Lines the Sky (Fossss) The Bug & YL Hooi – Ladybug 5 (Pressure) Nineties Techno Redux – Leak (SK_eleven)",
    "id": "rollup-2026-11-25",
-   "image": "https://substackcdn.com/image/fetch/$s_!LOrv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F31e3ffae-5f95-4265-a1c9-ccc8d2b7be5e_1456x1048.jpeg",
+   "image": "https://substackcdn.com/image/fetch/$s_!gPUV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F184bb6a4-eb73-4335-9064-10f61e49d9fe_1456x1048.jpeg",
    "links": [
-    {
-     "t": "Teqmun – Anomalocaris",
-     "u": "https://firstfloor.substack.com/p/teqmun-anomalocaris"
-    },
     {
      "t": "R+R – L’essentiel",
      "u": "https://firstfloor.substack.com/p/rr-lessentiel"
@@ -117,7 +127,7 @@
      "u": "https://firstfloor.substack.com/p/nineties-techno-redux-leak"
     }
    ],
-   "title": "First Floor recommendations, 25 Nov: 8 records",
+   "title": "First Floor recommendations, 25 Nov: 7 records",
    "url": "https://firstfloor.substack.com/p/nineties-techno-redux-leak"
   },
   {
@@ -133,5 +143,5 @@
  ],
  "kind": "rss",
  "name": "First Floor",
- "updatedAt": "2026-12-03T03:23:29Z"
+ "updatedAt": "2026-12-03T21:30:07Z"
 }
