@@ -5,6 +5,16 @@
  "id": "nts-daniel-avery",
  "items": [
   {
+   "date": "2026-12-02T20:00:00Z",
+   "desc": "For over a decade Daniel Avery has shone as a singular artist and one of the electronic underground’s most forward-thinking voices. This year sees the release of Tremor, his most expansive album to date.",
+   "id": "daniel-avery-2nd-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/22e8301d-9d90-43b8-b0b1-e1144ef38b9b_1796083200.jpeg",
+   "location": "London",
+   "tags": "Techno, Acid, Tech House",
+   "title": "Daniel Avery",
+   "url": "https://www.nts.live/shows/daniel-avery/episodes/daniel-avery-2nd-december-2026"
+  },
+  {
    "date": "2026-08-18T21:00:00Z",
    "desc": "Ahead of his performance at RALLY 2026, Daniel Avery plays an hour of sounds from his sonic world – tracks from himself, Gilla Band, Spirit Blue, YHWH Nailgun and more.",
    "id": "daniel-avery-18th-august-2026",
@@ -113,19 +123,9 @@
    "tags": "Techno, Live Performance, Ambient Techno",
    "title": "Daniel Avery",
    "url": "https://www.nts.live/shows/daniel-avery/episodes/daniel-avery-4th-december-2018"
-  },
-  {
-   "date": "2018-11-06T16:00:00Z",
-   "desc": "For over a decade Daniel Avery has shone as a singular artist and one of the electronic underground’s most forward-thinking voices. This year sees the release of Tremor, his most expansive album to date.",
-   "id": "daniel-avery-6th-november-2018",
-   "image": "https://media.ntslive.co.uk/resize/400x400/c7e39a6a-5457-45b7-8e99-c4c1a7ee7e42_1541548800.jpeg",
-   "location": "London",
-   "tags": "Electro, Ambient Techno",
-   "title": "Daniel Avery",
-   "url": "https://www.nts.live/shows/daniel-avery/episodes/daniel-avery-6th-november-2018"
   }
  ],
  "kind": "nts",
  "name": "Daniel Avery",
- "updatedAt": "2026-10-13T04:20:38Z"
+ "updatedAt": "2026-12-03T20:11:48Z"
 }

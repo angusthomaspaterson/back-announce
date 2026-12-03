@@ -5,6 +5,16 @@
  "id": "crack-mix",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2449378953-crackmagazine-radio-alhara-crack-mix.mp3",
+   "date": "2026-12-03T15:56:36Z",
+   "desc": "Palestinian independent radio station Radio alHara delivers a mix spotlighting artists and labels participating in Istanbul’s inaugural Ground Zero festival. If you’re a fan, become a Supporter: crackm.ag/subscriptions",
+   "duration": "01:00:11",
+   "id": "tag:soundcloud-2010:tracks-2449378953",
+   "image": "https://i1.sndcdn.com/artworks-Ue0hPzOg8smfg26b-ypXe3Q-t3000x3000.jpg",
+   "title": "Crack Mix 617: Radio alHara",
+   "url": "https://soundcloud.com/crackmagazine/radio-alhara-crack-mix"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2435601555-crackmagazine-meg-ward-hay-gay.mp3",
    "date": "2026-11-10T16:03:48Z",
    "desc": "Meg Ward and Harry Gay – a.k.a. Mega Gay – deliver a high-energy mix of “heaters, melters, pumpers and belters.” If you’re a fan, become a Supporter: crackm.ag/subscriptions",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-tTJd9cRPDFrzp9TN-0VpNNA-t3000x3000.png",
    "title": "Manchester's New Underground: SILVERWINGKILLER Mix",
    "url": "https://soundcloud.com/crackmagazine/manchester-new-underground-silverwingkiller-mix"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2268321698-crackmagazine-manchester-new-underground-buffee-mix.mp3",
-   "date": "2026-02-19T16:00:05Z",
-   "desc": "In Manchester’s underground, a disparate group of artists – Another Country $$$$, BUFFEE, Crimewave, Mogan and SILVERWINGKILLER – are blurring the lines between bands, DJs and performance art. Bound by a shared ethos and fed up with the predictable, they’re building a DIY communal culture driven by friendship, shared purpose and a desire to upend convention. Read our profile on the rising scene at crackmagazine.net, and press play on BUFFEE's freewheeling 45-minute ride through Janet Jackson, Grimes, Dylan Brady, Basement Jaxx and more. If you’re a fan, become a Supporter: crackm.ag/subscript…",
-   "duration": "00:45:26",
-   "id": "tag:soundcloud-2010:tracks-2268321698",
-   "image": "https://i1.sndcdn.com/artworks-NajLaO56yIFcw9fn-yWFKLg-t3000x3000.png",
-   "title": "Manchester's New Underground: BUFFEE Mix",
-   "url": "https://soundcloud.com/crackmagazine/manchester-new-underground-buffee-mix"
   }
  ],
  "kind": "rss",
  "name": "Crack Mix",
- "updatedAt": "2026-11-12T01:33:18Z"
+ "updatedAt": "2026-12-03T20:11:48Z"
 }

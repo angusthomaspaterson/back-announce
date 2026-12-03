@@ -5,6 +5,36 @@
  "id": "transitions",
  "items": [
   {
+   "date": "2026-12-03T17:41:12Z",
+   "desc": "",
+   "duration": "1256",
+   "id": "-johndigweed-quattro-iv-charlie-may-no-memory-no-fx-",
+   "image": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/8/9/d/e/83bf-f706-4b4d-9d97-88c097d388f8",
+   "tags": "",
+   "title": "Quattro IV - Charlie May - No Memory No Fx (Mini-Mix)",
+   "url": "https://www.mixcloud.com/johndigweed/quattro-iv-charlie-may-no-memory-no-fx/"
+  },
+  {
+   "date": "2026-12-03T17:38:11Z",
+   "desc": "",
+   "duration": "1620",
+   "id": "-johndigweed-john-digweed-quattro-iv-tempo-mini-mix-",
+   "image": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/6/b/0/6/15ca-6e0f-4837-8e0f-1bf939eaefcf",
+   "tags": "Electronic",
+   "title": "John Digweed Quattro IV Tempo (Mini-Mix)",
+   "url": "https://www.mixcloud.com/johndigweed/john-digweed-quattro-iv-tempo-mini-mix/"
+  },
+  {
+   "date": "2026-12-03T17:33:44Z",
+   "desc": "",
+   "duration": "1578",
+   "id": "-johndigweed-john-digweed-quattro-iv-redux-mini-mix-",
+   "image": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/7/a/c/c/4044-4fb2-4170-be8d-dc6abc705df2",
+   "tags": "",
+   "title": "John Digweed Quattro IV Redux (Mini- Mix)",
+   "url": "https://www.mixcloud.com/johndigweed/john-digweed-quattro-iv-redux-mini-mix/"
+  },
+  {
    "date": "2026-11-27T21:28:26Z",
    "desc": "",
    "duration": "1561",
@@ -31,7 +61,7 @@
    "id": "-johndigweed-john-digweed-quattro-4-soundscape-minimix-",
    "image": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/b/6/6/9/4555-34bd-47e5-9a55-d90cff5b45f3",
    "tags": "Ambient, Ambient dub, Chillout",
-   "title": "John Digweed Quattro 4 Soundscape Minimix",
+   "title": "John Digweed Quattro IV Soundscape (Mini-Mix)",
    "url": "https://www.mixcloud.com/johndigweed/john-digweed-quattro-4-soundscape-minimix/"
   },
   {
@@ -223,39 +253,9 @@
    "tags": "Live, Progressive house, Techno, Melodic house",
    "title": "John Digweed Live at Monumento Nacional a la Bandera, Rosario",
    "url": "https://www.mixcloud.com/johndigweed/john-digweed-live-at-monumento-nacional-a-la-bandera-rosario/"
-  },
-  {
-   "date": "2026-08-07T15:00:59Z",
-   "desc": "",
-   "duration": "7136",
-   "id": "-johndigweed-transitions-with-john-digweed-and-bonafique-",
-   "image": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/1/1/5/d/c6f4-e13f-4815-b619-d82fb1ddb093",
-   "tags": "Electronica, Club, Melodic house, Techno",
-   "title": "Transitions with John Digweed and Bonafique",
-   "url": "https://www.mixcloud.com/johndigweed/transitions-with-john-digweed-and-bonafique/"
-  },
-  {
-   "date": "2026-08-07T11:00:23Z",
-   "desc": "",
-   "duration": "3600",
-   "id": "-johndigweed-compiled-mixed-043-",
-   "image": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/3/a/0/d/e33e-4f96-4b68-ae87-e2efae46924f",
-   "tags": "Techno, Breaks, Electronica, Club",
-   "title": "Compiled & Mixed 043",
-   "url": "https://www.mixcloud.com/johndigweed/compiled-mixed-043/"
-  },
-  {
-   "date": "2026-07-31T15:00:30Z",
-   "desc": "",
-   "duration": "7198",
-   "id": "-johndigweed-transitions-with-john-digweed-and-ben-gomori-",
-   "image": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/9/9/a/3/803e-c2f7-4961-837e-7eea44301f41",
-   "tags": "Electronica, Deep Techno, Club, Underground",
-   "title": "Transitions with John Digweed and Ben Gomori",
-   "url": "https://www.mixcloud.com/johndigweed/transitions-with-john-digweed-and-ben-gomori/"
   }
  ],
  "kind": "mixcloud",
  "name": "John Digweed: Transitions",
- "updatedAt": "2026-11-27T21:30:34Z"
+ "updatedAt": "2026-12-03T20:11:48Z"
 }

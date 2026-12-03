@@ -3,7 +3,15 @@
  "id": "ra-features",
  "items": [
   {
-   "date": "2026-12-02T12:00:53Z",
+   "date": "2026-12-03T11:00:49Z",
+   "desc": "This year's mixes chased feelings, rewrote histories and paid tribute to entire genres. Here are our top 25, taking in baile funk, downtempo, freaky electro, Jersey club and more.",
+   "id": "ra-feature-4534",
+   "image": "https://static.ra.co/images/features/2027/xl_header_2026bestmixes-list.jpg",
+   "title": "The Best Mixes of 2026",
+   "url": "https://ra.co/features/4534"
+  },
+  {
+   "date": "2026-12-02T12:00:06Z",
    "desc": "From rowdy bassline and cosmic house to Latin breaks and pop curveballs, these are the 50 tracks that lit up the year in electronic music.",
    "id": "ra-feature-4533",
    "image": "https://static.ra.co/images/features/2027/xl_header_2026besttracks-list.jpg",
@@ -11,7 +19,7 @@
    "url": "https://ra.co/features/4533"
   },
   {
-   "date": "2026-12-01T11:00:29Z",
+   "date": "2026-12-01T11:00:02Z",
    "desc": "This year's standouts span breakneck singeli, spacious dub, minimal techno and lo-fi R&B—and for once, our #1 isn't a record at all.",
    "id": "ra-feature-4535",
    "image": "https://static.ra.co/images/features/2027/xl_header_2026bestrecords-list.jpg",
@@ -67,7 +75,7 @@
    "url": "https://ra.co/features/4529"
   },
   {
-   "date": "2026-10-27T15:00:27Z",
+   "date": "2026-10-27T15:00:09Z",
    "desc": "The Cult of Dresden exploded in 2026. How? In our latest film and feature, the duo talk to Rachel Grace Almeida about punk, trust and how they slow-burned to beloved status the right way.",
    "id": "ra-feature-4527",
    "image": "https://static.ra.co/images/features/2027/aodj-head-desk_dresden-list.jpg",
@@ -193,17 +201,9 @@
    "image": "https://static.ra.co/images/features/2026/ahitt_ghetto_headreg_-list.jpg",
    "title": "A History of Ghettotech in Ten Tracks",
    "url": "https://ra.co/features/4511"
-  },
-  {
-   "date": "2026-06-25T10:00:25Z",
-   "desc": "13 staff members select their favourite albums, singles and mixes of recent months. Any genre goes.",
-   "id": "ra-feature-4510",
-   "image": "https://static.ra.co/images/features/2026/sp_bnm_june_26_headerregular-list.jpg",
-   "title": "39 Releases Soundtracking Our Staff's Spring & Summer",
-   "url": "https://ra.co/features/4510"
   }
  ],
  "kind": "ra",
  "name": "RA Features",
- "updatedAt": "2026-12-03T03:23:51Z"
+ "updatedAt": "2026-12-03T20:11:48Z"
 }

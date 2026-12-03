@@ -5,6 +5,16 @@
  "id": "spectrum-radio",
  "items": [
   {
+   "audio": "https://traffic.libsyn.com/secure/jorisvoornspectrum/Spectrum_Radio_501__Joris_Voorn_sc.mp3?dest-id=504876",
+   "date": "2026-12-03T15:41:00Z",
+   "desc": "Live from Óbuda Bay, Budapest",
+   "duration": "58:43",
+   "id": "c302921d-b419-48e4-8491-2c6b0b1737d6",
+   "image": "https://static.libsyn.com/p/assets/4/a/e/d/4aedf43816550b6f5f2e77a3093c12a1/Spectrum_Radio_501.jpg",
+   "title": "Spectrum Radio 501",
+   "url": "https://jorisvoornspectrum.libsyn.com/spectrum-radio-501"
+  },
+  {
    "audio": "https://traffic.libsyn.com/secure/jorisvoornspectrum/Spectrum_Radio_500_-_Joris_Voorn_sc_v2.mp3?dest-id=504876",
    "date": "2026-11-26T11:14:00Z",
    "desc": "Live from Spectrum x Lab54 House Party, Amsterdam",
@@ -243,19 +253,9 @@
    "image": "https://static.libsyn.com/p/assets/5/c/1/0/5c1049e500b112a0d959afa2a1bf1c87/Spectrum_Radio_477.jpg",
    "title": "Spectrum Radio 477",
    "url": "https://jorisvoornspectrum.libsyn.com/spectrum-radio-477"
-  },
-  {
-   "audio": "https://traffic.libsyn.com/secure/jorisvoornspectrum/Spectrum_Radio_476__Joris_Voorn_sc.mp3?dest-id=504876",
-   "date": "2026-06-11T14:47:00Z",
-   "desc": "Live from Colorado Charlie, Scheveningen",
-   "duration": "01:00:04",
-   "id": "4c08a63e-0e03-4d1b-b2bb-d2da08be83a1",
-   "image": "https://static.libsyn.com/p/assets/7/6/7/1/767153a5e3b3fd40d959afa2a1bf1c87/Spectrum_Radio_476.jpg",
-   "title": "Spectrum Radio 476",
-   "url": "https://jorisvoornspectrum.libsyn.com/spectrum-radio-476"
   }
  ],
  "kind": "rss",
  "name": "Joris Voorn: Spectrum Radio",
- "updatedAt": "2026-11-26T21:30:28Z"
+ "updatedAt": "2026-12-03T20:11:48Z"
 }

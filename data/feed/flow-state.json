@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-03T09:15:31Z",
+   "desc": "Today we’re listening to Greg Foat, a British jazz pianist and composer from Ventnor on Isle of Wight. He started playing piano at age ten and quickly began composing original music, eventually going on to study jazz piano at Middlesex.",
+   "duration": null,
+   "id": "https:--www.flowstate.fm-p-greg-foat-6b2",
+   "image": "https://substackcdn.com/image/fetch/$s_!ZQa-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feca8239c-fde0-4ee3-aa38-fbda40ee89b5_1200x800.jpeg",
+   "title": "Greg Foat",
+   "url": "https://www.flowstate.fm/p/greg-foat-6b2"
+  },
+  {
+   "audio": null,
    "date": "2026-12-02T08:01:58Z",
    "desc": "Today we’re listening to Johann Sebastian Bach, a German composer from Eisenach.",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!AOrD!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71381723-ba9a-49d2-9939-47b26b709019_888x888.png",
    "title": "Flow State Episode 350",
    "url": "https://www.flowstate.fm/p/flow-state-episode-350"
-  },
-  {
-   "audio": null,
-   "date": "2026-11-02T08:03:14Z",
-   "desc": "Today we’re listening to Kali Malone, an American organist, synthesist, and composer from Colorado.",
-   "duration": null,
-   "id": "https:--www.flowstate.fm-p-kali-malone-167",
-   "image": "https://substackcdn.com/image/fetch/$s_!tsO-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c81b7a5-f4a5-40c2-a3a2-ab79e7b47ffc_1200x1200.jpeg",
-   "title": "Kali Malone",
-   "url": "https://www.flowstate.fm/p/kali-malone-167"
   }
  ],
  "kind": "rss",
  "name": "Flow State",
- "updatedAt": "2026-12-02T11:35:19Z"
+ "updatedAt": "2026-12-03T20:11:48Z"
 }

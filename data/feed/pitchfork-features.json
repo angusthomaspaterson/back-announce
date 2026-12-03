@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-03T15:00:00Z",
+   "desc": "Featuring Ratboys, Greg Freeman, Westside Cowboy, Converge, Gilla Band, and more",
+   "duration": null,
+   "id": "6b0eda71c0c3f0f7b963ca41",
+   "image": "https://media.pitchfork.com/photos/6b106a08a85af94c319031e8/master/pass/P4K26_YearEnd_Best%20Rock_2x1.gif",
+   "title": "The 30 Best Rock Albums of 2026",
+   "url": "https://pitchfork.com/story/the-30-best-rock-albums-of-2026/"
+  },
+  {
+   "audio": null,
    "date": "2026-12-02T15:00:00Z",
    "desc": "Call it fate, luck, or manifestation: Popstar finally turned Tinashe into a bona fide pop star. We met up with the indefatigable artist in Los Angeles and New York to understand just what it’s like to have your one and only dream come true.",
    "duration": null,
@@ -243,19 +253,9 @@
    "image": "https://media.pitchfork.com/photos/6a77cdc74ab028e3b4b6eb5e/master/pass/P4K_Slayyyter_013%201_watermarked.jpg",
    "title": "Saint Slayyyter",
    "url": "https://pitchfork.com/story/saint-slayyyter/"
-  },
-  {
-   "audio": null,
-   "date": "2026-08-07T14:00:00Z",
-   "desc": "Blood, booze, blown budgets. From rehearsals in Nashville to headlining Lollapalooza in Chicago, we tagged along with Charli and her team leading up to the debut of her spectacular Music, Fashion, Film tour. The afterparties were off the record.",
-   "duration": null,
-   "id": "6a74f886f35b229dab413e10",
-   "image": "https://media.pitchfork.com/photos/6a750b048c91694bf159f5ce/master/pass/Photo%20Jul%2027%202026,%206%2026%2048%20PM.jpg",
-   "title": "The Life of the Party: A Week on Tour With Charli xcx",
-   "url": "https://pitchfork.com/story/the-life-of-the-party-a-week-on-tour-with-charli-xcx/"
   }
  ],
  "kind": "rss",
  "name": "Pitchfork: Features",
- "updatedAt": "2026-12-02T15:39:16Z"
+ "updatedAt": "2026-12-03T20:11:48Z"
 }
