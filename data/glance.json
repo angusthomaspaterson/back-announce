@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "d": "2026-12-03T02:00:30Z",
+   "g": "Radio",
+   "s": "RTRFM / RTR2 mixes",
+   "sid": "rtr2",
+   "t": "50 Years of RRR in Melbourne w/ Beat Orgy",
+   "u": "https://soundcloud.com/rtrfm-92-1/50-years-of-rrr-in-melbourne-w"
+  },
+  {
+   "d": "2026-12-03T01:00:00Z",
+   "g": "Double J",
+   "s": "Take 5 with Zan Rowe",
+   "sid": "doublej-take-5",
+   "t": "Best of 2025: Peter Garrett, Poh Ling Yeow, Tim Rogers + more",
+   "u": "https://www.abc.net.au/listen/programs/take-5/best-of-2026-take-5-peter-garrett-poh-ling-yeow-tim-rogers/107454358"
+  },
+  {
+   "d": "2026-12-03T01:00:00Z",
+   "g": "BBC",
+   "s": "Benji B",
+   "sid": "bbc-benji-b",
+   "t": "Gabriels In 3",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034p2b"
+  },
+  {
    "d": "2026-12-02T23:17:18Z",
    "g": "Writing",
    "s": "First Floor",
@@ -15,6 +39,14 @@
    "sid": "bandcamp-daily",
    "t": "The Best Punk on Bandcamp, November 2026",
    "u": "https://daily.bandcamp.com/best-punk/the-best-punk-on-bandcamp-november-2026"
+  },
+  {
+   "d": "2026-12-02T16:49:30Z",
+   "g": "Writing",
+   "s": "Crack Magazine: Long Reads",
+   "sid": "crack-magazine-long-reads",
+   "t": "“You can hear the pixels”: Three artists on how Pokémon shaped their music",
+   "u": "https://crackmagazine.net/article/long-reads/pokemon-influence-music-shoplifting-ikonika-kero-kero-bonito/?utm_source=rss&utm_medium=rss&utm_campaign=pokemon-influence-music-shoplifting-ikonika-kero-kero-bonito"
   },
   {
    "d": "2026-12-02T15:00:00Z",
@@ -42,7 +74,7 @@
    "u": "https://shows.acast.com/raexchange/episodes/ex821-pinch-carre"
   },
   {
-   "d": "2026-12-02T12:00:46Z",
+   "d": "2026-12-02T12:00:53Z",
    "g": "Writing",
    "s": "RA Features",
    "sid": "ra-features",
@@ -130,43 +162,10 @@
    "sid": "mixmag-anz",
    "t": "The swamp remembers: BRACT & BAYANG (tha Bushranger)'s 'Mangrove City Blues'",
    "u": "https://mixmag.net.au/feature/the-swamp-remembers-bract-bayang-tha-bushrangers-mangrove-city-blues"
-  },
-  {
-   "d": "2026-12-02T02:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1 Dance Drum & Bass Mix",
-   "sid": "bbc-radio-1-dance-drum-and-bass-mix",
-   "t": "DNB60",
-   "u": "https://www.bbc.co.uk/sounds/play/m0031vr4"
-  },
-  {
-   "d": "2026-12-02T01:28:05Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "Soup Activists, “Where the Rubbish Goes”",
-   "u": "https://daily.bandcamp.com/album-of-the-day/soup-activists-where-the-rubbish-goes-review"
-  },
-  {
-   "d": "2026-12-02T00:00:00Z",
-   "g": "Podcasts",
-   "s": "Tape Notes",
-   "sid": "tape-notes",
-   "sp": "Tape Notes TN:195 MK",
-   "t": "TN:195 MK",
-   "u": "https://pscrb.fm/rss/p/traffic.megaphone.fm/TNL9265936365.mp3"
-  },
-  {
-   "d": "2026-12-01T22:00:00Z",
-   "g": "NTS",
-   "s": "Circuits w/ Olly Chubb",
-   "sid": "nts-circuits",
-   "t": "Circuits w/ Olly Chubb",
-   "u": "https://www.nts.live/shows/circuits/episodes/circuits-1st-december-2026"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 277,
+ "newCount": 281,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -232,5 +231,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-03T03:23:29Z"
+ "updated": "2026-12-03T03:23:51Z"
 }

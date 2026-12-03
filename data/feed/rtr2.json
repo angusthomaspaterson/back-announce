@@ -5,6 +5,16 @@
  "id": "rtr2",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2441547912-rtrfm-92-1-50-years-of-rrr-in-melbourne-w.mp3",
+   "date": "2026-12-03T02:00:30Z",
+   "desc": "Steve Cross presents the last episode of our series celebrating 50 years of Triple R in Melbourne. He is the co-founder of Australia's Remote Control Records and has these words to offer on his mix: \"I’ve been presenting Beat Orgy on RRR in Melbourne since the dawn of time. Saturday night kitchen dance parties, songs from under the floorboards, quiet life playlists, a few sea shanties and the occasional Stolen Orgy collaborations with my friend John Bailey who kindly produced this mix (cos that is way beyond my capabilities).\"",
+   "duration": "01:51:25",
+   "id": "tag:soundcloud-2010:tracks-2441547912",
+   "image": "https://i1.sndcdn.com/artworks-CgqbVO7PSBDhLSqI-jmxXPw-t3000x3000.jpg",
+   "title": "50 Years of RRR in Melbourne w/ Beat Orgy",
+   "url": "https://soundcloud.com/rtrfm-92-1/50-years-of-rrr-in-melbourne-w"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2439778068-rtrfm-92-1-50-years-rrr-in-melbourne-full-circle-mill.mp3",
    "date": "2026-11-24T05:50:18Z",
    "desc": "Millú hosts Full Circle on Triple R in Melbourne. It's an ever evolving transmissions of forward-thinking electronics, organic grooves, psychedelic moods and beyond. Settle in for a neverending trip. This RTR2 mix is an hour of deep, immersive listening, weaving transportive textures, celestial ambient, brain-dance IDM, dub, and slow churning downtempo electronica from near and far. It features a number of tracks from Companion, a long form listening label I co-run with PBS's Pjenne, including some unreleased and forthcoming tracks.",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-IKo9mmTOFYPLyjrS-y3H4eQ-t3000x3000.jpg",
    "title": "Vertigo Ep. 2 w/ Bowen",
    "url": "https://soundcloud.com/rtrfm-92-1/vertigo-ep-2-w-bowen"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2362461437-rtrfm-92-1-c-brom-ep-1.mp3",
-   "date": "2026-07-17T04:05:54Z",
-   "desc": "Boorloo-based DJ, creative and longtime RTRFM volunteer Cody, aka c.brom, hops onto the RTR2 airwaves for a very special guest mix! Over the course of two hours, Cody dives into musical rabbit holes permeating dub techno and pieces of prog, all while drawing on a wide range of organic influences from nature, bugs and the ocean. A constant theme runs throughout; learning to slow down, inspiration from friends and navigating the depths of one's brain!",
-   "duration": "01:52:48",
-   "id": "tag:soundcloud-2010:tracks-2362461437",
-   "image": "https://i1.sndcdn.com/artworks-wge2zuPpvjZOoaXU-wCtiWg-t3000x3000.jpg",
-   "title": "c.brom Ep. 1",
-   "url": "https://soundcloud.com/rtrfm-92-1/c-brom-ep-1"
   }
  ],
  "kind": "rss",
  "name": "RTRFM / RTR2 mixes",
- "updatedAt": "2026-11-25T01:53:13Z"
+ "updatedAt": "2026-12-03T03:23:51Z"
 }

@@ -5,6 +5,17 @@
  "id": "doublej-take-5",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r0/Z/hg.mp3",
+   "date": "2026-12-03T01:00:00Z",
+   "desc": "2026 was a massive year for Take 5. There were rock 'n' roll legends, Australian icons and a few bucket-list guests as well. Recorded everywhere from New York and LA, to tiny record stores around Australia, it was a fitting way to mark 20 years of the show. In this bumper episode, Zan Rowe looks back at the most popular episodes of 2026. Sophie Ellis-Bextor talks about falling into disco by accident, being dropped by her label as a teenager and finding the magic \"in the gaps.\" Tim Rogers is brutally honest about the money side of being an artist today, even as a Hall of Famer, and about the q…",
+   "duration": "3410",
+   "id": "107454358",
+   "image": "https://live-production.wcms.abc-cdn.net.au/86678515a81342c02f7cf3917c872527?impolicy=wcms_watermark_abc&cropH=1238&cropW=2200&xPos=0&yPos=115&width=862&height=485&imformat=generic",
+   "title": "Best of 2025: Peter Garrett, Poh Ling Yeow, Tim Rogers + more",
+   "until": "2026-12-31T01:00:00Z",
+   "url": "https://www.abc.net.au/listen/programs/take-5/best-of-2026-take-5-peter-garrett-poh-ling-yeow-tim-rogers/107454358"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/qp/Z/ng.mp3",
    "date": "2026-11-26T01:00:00Z",
    "desc": "30 years ago, John Butler was busking at Fremantle Markets selling cassettes of his songs. They sold in the thousands, and would begin a career that has seen multiple Number 1 records, worldwide tours, and an endless passion for music and activism. For his first-ever Take 5, John joined Zan Rowe at SoundMerch in Collingwood, on Wurundjeri Country, for the final conversation in a month-long series of live recordings celebrating 20 years of the show. He arrived fresh from sharing a stage with Jack Johnson and Ben Harper at Sydney's Domain, surrounded by fans, family, and a few people who knew h…",
@@ -36,20 +47,9 @@
    "title": "Take 5 with Dan Sultan",
    "until": "2026-12-10T01:00:00Z",
    "url": "https://www.abc.net.au/listen/programs/take-5/take-5-dan-sultan-little-miracle-songs/107374860"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/q4/Z/pp.mp3",
-   "date": "2026-11-05T01:00:00Z",
-   "desc": "The Presets are Australian electronic music royalty. From their beginnings as classically trained percussion students at the Sydney Conservatorium of Music to their breakthrough as synth-wielding dancefloor destroyers, Julian Hamilton and Kim Moyes have spent three decades making music that refuses to sit still. Their 2008 album Apocalypso made them the first electronic act to win the ARIA for Album of the Year, and singles like \"My People\" became anthems for a generation. Before The Presets, there was Prop: a minimalist percussion ensemble blending Steve Reich with spacey synths. The transfo…",
-   "duration": "3091",
-   "id": "107349882",
-   "image": "https://live-production.wcms.abc-cdn.net.au/5b26fc1ce74c28ffbff8607d9113d48b?impolicy=wcms_watermark_abc&cropH=1152&cropW=2048&xPos=0&yPos=107&width=862&height=485&imformat=generic",
-   "title": "The Presets Take 5",
-   "until": "2026-12-03T01:00:00Z",
-   "url": "https://www.abc.net.au/listen/programs/take-5/take-5-the-presets-first-contact-songs/107349882"
   }
  ],
  "kind": "abc",
  "name": "Take 5 with Zan Rowe",
- "updatedAt": "2026-11-26T21:30:28Z"
+ "updatedAt": "2026-12-03T03:23:51Z"
 }
