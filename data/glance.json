@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "d": "2026-12-02T23:17:18Z",
+   "g": "Writing",
+   "s": "First Floor",
+   "sid": "first-floor",
+   "t": "First Floor recommendations, 2 Dec: 8 records",
+   "u": "https://firstfloor.substack.com/p/psalm-star-electric-zero-sand"
+  },
+  {
+   "d": "2026-12-02T20:56:05Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "The Best Punk on Bandcamp, November 2026",
+   "u": "https://daily.bandcamp.com/best-punk/the-best-punk-on-bandcamp-november-2026"
+  },
+  {
    "d": "2026-12-02T15:00:00Z",
    "g": "Writing",
    "s": "Pitchfork: Features",
@@ -34,6 +50,14 @@
    "u": "https://ra.co/features/4533"
   },
   {
+   "d": "2026-12-02T11:53:05Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "The Best Ambient Music on Bandcamp, November 2026",
+   "u": "https://daily.bandcamp.com/best-ambient/the-best-ambient-music-on-bandcamp-november-2026"
+  },
+  {
    "d": "2026-12-02T11:50:08Z",
    "g": "Mixes",
    "s": "RA Podcast",
@@ -56,6 +80,14 @@
    "sid": "bandcamp-daily",
    "t": "Costa Rica’s Never-Ending Death Metal Renaissance, Mapped",
    "u": "https://daily.bandcamp.com/scene-report/costa-rica-death-metal-scene-report"
+  },
+  {
+   "d": "2026-12-02T10:12:05Z",
+   "g": "Radio",
+   "s": "Bandcamp Radio",
+   "sid": "bandcamp-radio",
+   "t": "Bandcamp Electronic: UNIIQU3",
+   "u": "https://bandcamp.com/radio/bandcamp-electronic/1023"
   },
   {
    "d": "2026-12-02T10:00:00Z",
@@ -131,42 +163,10 @@
    "sid": "nts-circuits",
    "t": "Circuits w/ Olly Chubb",
    "u": "https://www.nts.live/shows/circuits/episodes/circuits-1st-december-2026"
-  },
-  {
-   "d": "2026-12-01T22:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Classic Essential Mix",
-   "sid": "bbc-radio-1s-classic-essential-mix",
-   "t": "Subjective (Goldie & James Davidson) 2018",
-   "u": "https://www.bbc.co.uk/sounds/play/m00338bh"
-  },
-  {
-   "d": "2026-12-01T22:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Future Artists with Sian Eleri",
-   "sid": "bbc-radio-1s-future-artists-with-sian-eleri",
-   "t": "Future Artist of the Month: underscores",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034kxv"
-  },
-  {
-   "d": "2026-12-01T21:00:00Z",
-   "g": "Rinse FM",
-   "s": "Hodge",
-   "sid": "rinse-hodge",
-   "t": "Hodge, 1 Dec 2026",
-   "u": "https://www.rinse.fm/episodes/hodge-01-12-2026-2100"
-  },
-  {
-   "d": "2026-12-01T20:03:05Z",
-   "g": "Radio",
-   "s": "Bandcamp Radio",
-   "sid": "bandcamp-radio",
-   "t": "Los Bitchos",
-   "u": "https://bandcamp.com/radio/1027"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 275,
+ "newCount": 277,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -232,5 +232,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-02T15:39:16Z"
+ "updated": "2026-12-03T03:23:29Z"
 }
