@@ -1027,6 +1027,16 @@
    "items": [
     {
      "audio": null,
+     "date": "2026-12-04T18:02:00Z",
+     "desc": "Thank you for another year!",
+     "duration": null,
+     "id": "https:--bandcamp.substack.com-p-a-note-from-camp-2027",
+     "image": "https://substackcdn.com/image/fetch/$s_!HC8T!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F75e468eb-f286-42ca-8a42-06988bd7a332_1200x1200.jpeg",
+     "title": "A Note From Camp 2026",
+     "url": "https://bandcamp.substack.com/p/a-note-from-camp-2027"
+    },
+    {
+     "audio": null,
      "date": "2026-11-28T15:30:50Z",
      "desc": "Cool gifts for music enjoyers",
      "duration": null,
@@ -1107,9 +1117,9 @@
     }
    ],
    "kind": "rss",
-   "more": 12,
+   "more": 11,
    "name": "Bandcamp Notes (Bandcamp Daily)",
-   "updatedAt": "2026-11-28T21:30:09Z"
+   "updatedAt": "2026-12-05T04:13:05Z"
   },
   "bandcamp-radio": {
    "home": "https://bandcamp.com/radio",
@@ -4056,6 +4066,16 @@
    "items": [
     {
      "audio": null,
+     "date": "2026-12-04T17:39:34Z",
+     "desc": "But is that enough?",
+     "duration": null,
+     "id": "https:--futurismrestated.substack.com-p-fr-205-burials-new-ep-is-just-as",
+     "image": "https://substackcdn.com/image/fetch/$s_!-gvp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbfb03c52-fa51-42c5-9c11-c9cb3e957ec8_1200x1200.jpeg",
+     "title": "FR 205: Burial’s New EP Is Just as Turbulent as You’d Expect",
+     "url": "https://futurismrestated.substack.com/p/fr-205-burials-new-ep-is-just-as"
+    },
+    {
+     "audio": null,
      "date": "2026-12-01T11:02:53Z",
      "desc": "The songwriting duo discusses its supernaturally inspired new song, “Cross Whisper”",
      "duration": null,
@@ -4156,9 +4176,9 @@
     }
    ],
    "kind": "rss",
-   "more": 10,
+   "more": 9,
    "name": "Futurism Restated (Philip Sherburne)",
-   "updatedAt": "2026-12-01T12:52:52Z"
+   "updatedAt": "2026-12-05T04:13:05Z"
   },
   "gai-barone-patterns": {
    "about": "💥Taking Credits 💥",
@@ -8137,20 +8157,10 @@
      "image": "https://media.pitchfork.com/photos/6ada38d1f00eb0165f8135ae/master/pass/Amy%20Winehouse%20-%20Back%20to%20Black%2020th%20anniversary%20edition%20album%20art.jpg",
      "title": "Amy Winehouse: Back to Black (20th Anniversary Edition)",
      "url": "https://pitchfork.com/reviews/albums/amy-winehouse-back-to-black-20th-anniversary-edition/"
-    },
-    {
-     "audio": null,
-     "date": "2026-10-21T04:02:00Z",
-     "desc": "Tracing the events of a single evening, the Canadian songwriter’s cult-favorite concept album gets a new reissue with demos and outtakes that add darker shades to its intimate, soft-rock vignettes.",
-     "duration": null,
-     "id": "6ad7bb87b9675e3c8c53e802",
-     "image": "https://media.pitchfork.com/photos/6ad7c55a0684aacfe7e8b107/master/pass/TheParty_AndyShauf_1600x1600.jpg",
-     "title": "Andy Shauf: The Party (10th Anniversary Edition)",
-     "url": "https://pitchfork.com/reviews/albums/andy-shauf-the-party-10th-anniversary-edition/"
     }
    ],
    "kind": "rss",
-   "more": 21,
+   "more": 22,
    "name": "Pitchfork: Best New Reissues",
    "updatedAt": "2026-12-02T11:54:08Z"
   },
@@ -14124,7 +14134,7 @@
   }
  ],
  "status": {
-  "lastRun": "2026-12-05T01:51:42Z",
+  "lastRun": "2026-12-05T04:13:05Z",
   "sources": {
    "21c-progressive": {
     "at": "2026-12-05T01:51:42Z",
@@ -14164,9 +14174,9 @@
     "ok": true
    },
    "bandcamp-notes": {
-    "at": "2026-12-03T21:30:07Z",
+    "at": "2026-12-05T04:13:05Z",
     "count": 20,
-    "newest": "2026-11-28T15:30:50Z",
+    "newest": "2026-12-04T18:02:00Z",
     "ok": true
    },
    "bandcamp-radio": {
@@ -14363,7 +14373,7 @@
     "ok": true
    },
    "erratic-aesthetic": {
-    "at": "2026-12-03T21:30:07Z",
+    "at": "2026-12-05T04:13:05Z",
     "count": 20,
     "newest": "2026-08-03T07:31:36Z",
     "ok": true
@@ -14375,7 +14385,7 @@
     "ok": true
    },
    "first-floor": {
-    "at": "2026-12-03T21:30:07Z",
+    "at": "2026-12-05T04:13:05Z",
     "count": 6,
     "newest": "2026-12-03T11:30:49Z",
     "ok": true
@@ -14387,9 +14397,9 @@
     "ok": true
    },
    "futurism-restated": {
-    "at": "2026-12-03T21:30:07Z",
+    "at": "2026-12-05T04:13:05Z",
     "count": 20,
-    "newest": "2026-12-01T11:02:53Z",
+    "newest": "2026-12-04T17:39:34Z",
     "ok": true
    },
    "gai-barone-patterns": {
@@ -14417,7 +14427,7 @@
     "ok": true
    },
    "herb-sundays": {
-    "at": "2026-12-03T21:30:07Z",
+    "at": "2026-12-05T04:13:05Z",
     "count": 20,
     "newest": "2026-11-29T15:35:39Z",
     "ok": true
@@ -14471,7 +14481,7 @@
     "ok": true
    },
    "money-4-nothing": {
-    "at": "2026-12-03T21:30:07Z",
+    "at": "2026-12-05T04:13:05Z",
     "count": 20,
     "newest": "2026-11-09T21:26:19Z",
     "ok": true
@@ -14495,7 +14505,7 @@
     "ok": true
    },
    "no-tags": {
-    "at": "2026-12-03T21:30:07Z",
+    "at": "2026-12-05T04:13:05Z",
     "count": 25,
     "newest": "2026-11-25T14:02:16Z",
     "ok": true
@@ -15191,7 +15201,7 @@
     "ok": true
    },
    "tone-glow": {
-    "at": "2026-12-03T21:30:07Z",
+    "at": "2026-12-05T04:13:05Z",
     "count": 20,
     "newest": "2026-11-29T19:41:40Z",
     "ok": true
@@ -15263,13 +15273,13 @@
     "ok": true
    },
    "underground-live-forever": {
-    "at": "2026-12-03T21:30:07Z",
+    "at": "2026-12-05T04:13:05Z",
     "count": 10,
     "newest": "2026-12-01T19:00:07Z",
     "ok": true
    },
    "zensounds": {
-    "at": "2026-12-03T21:30:07Z",
+    "at": "2026-12-05T04:13:05Z",
     "count": 20,
     "newest": "2026-12-01T10:36:47Z",
     "ok": true

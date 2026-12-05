@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-04T18:02:00Z",
+   "desc": "Thank you for another year!",
+   "duration": null,
+   "id": "https:--bandcamp.substack.com-p-a-note-from-camp-2027",
+   "image": "https://substackcdn.com/image/fetch/$s_!HC8T!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F75e468eb-f286-42ca-8a42-06988bd7a332_1200x1200.jpeg",
+   "title": "A Note From Camp 2026",
+   "url": "https://bandcamp.substack.com/p/a-note-from-camp-2027"
+  },
+  {
+   "audio": null,
    "date": "2026-11-28T15:30:50Z",
    "desc": "Cool gifts for music enjoyers",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!fY91!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4c33aee5-1da0-4917-b541-9af554873f62_1456x1048.jpeg",
    "title": "Cool Band Alert - The Odyssey Cult",
    "url": "https://bandcamp.substack.com/p/cool-band-alert-the-odyssey-cult"
-  },
-  {
-   "audio": null,
-   "date": "2026-08-07T17:46:48Z",
-   "desc": "\"I didn’t realize it then, but Heavy Vegetable helped get me through my rock years.\"",
-   "duration": null,
-   "id": "https:--bandcamp.substack.com-p-i-love-this-record-the-amazing-undersea",
-   "image": "https://substackcdn.com/image/fetch/$s_!fiU2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd857710-e4ec-4c59-8ef1-a5e90cefe711_1456x1048.jpeg",
-   "title": "I Love This Record - \"The Amazing Undersea Adventures of Aqua Kitty and Friends\" by Heavy Vegetable",
-   "url": "https://bandcamp.substack.com/p/i-love-this-record-the-amazing-undersea"
   }
  ],
  "kind": "rss",
  "name": "Bandcamp Notes (Bandcamp Daily)",
- "updatedAt": "2026-11-28T21:30:09Z"
+ "updatedAt": "2026-12-05T04:13:05Z"
 }

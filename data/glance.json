@@ -41,6 +41,22 @@
    "u": "https://www.mixcloud.com/aboveandbeyond/group-therapy-706-with-above-beyond-and-station2station/"
   },
   {
+   "d": "2026-12-04T18:02:00Z",
+   "g": "Writing",
+   "s": "Bandcamp Notes (Bandcamp Daily)",
+   "sid": "bandcamp-notes",
+   "t": "A Note From Camp 2026",
+   "u": "https://bandcamp.substack.com/p/a-note-from-camp-2027"
+  },
+  {
+   "d": "2026-12-04T17:39:34Z",
+   "g": "Writing",
+   "s": "Futurism Restated (Philip Sherburne)",
+   "sid": "futurism-restated",
+   "t": "FR 205: Burial’s New EP Is Just as Turbulent as You’d Expect",
+   "u": "https://futurismrestated.substack.com/p/fr-205-burials-new-ep-is-just-as"
+  },
+  {
    "d": "2026-12-04T16:00:37Z",
    "g": "Progressive & Trance",
    "s": "John Digweed: Transitions",
@@ -146,26 +162,10 @@
    "sp": "Indiecast What All The Year End Lists This Year Are Missing",
    "t": "What All The Year End Lists This Year Are Missing",
    "u": "https://rss.art19.com/episodes/bddd9859-f0b3-46cd-9467-42a76ad191de.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
-  },
-  {
-   "d": "2026-12-04T08:02:01Z",
-   "g": "Writing",
-   "s": "Flow State",
-   "sid": "flow-state",
-   "t": "Jamaica Suk",
-   "u": "https://www.flowstate.fm/p/jamaica-suk"
-  },
-  {
-   "d": "2026-12-04T08:00:00Z",
-   "g": "Double J",
-   "s": "The Block Party with Hau Latukefu",
-   "sid": "doublej-the-block-party",
-   "t": "The Block Party, 4 Dec",
-   "u": "https://www.abc.net.au/listen/programs/the-block-party/the-block-party/107413214"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 342,
+ "newCount": 344,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -231,5 +231,5 @@
   }
  ],
  "sources": 191,
- "updated": "2026-12-05T01:51:42Z"
+ "updated": "2026-12-05T04:13:05Z"
 }
