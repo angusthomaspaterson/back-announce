@@ -6,6 +6,26 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-04T15:00:00Z",
+   "desc": "Featuring Shygirl, Robyn, underscores, Olivia Rodrigo, Jae Stephens, Kim Petras, and more",
+   "duration": null,
+   "id": "6b1036e45264dc712246d47f",
+   "image": "https://media.pitchfork.com/photos/6b1080ac698e3de917dda97d/master/pass/P4K26_YearEnd_Best%20Pop_2x1.gif",
+   "title": "The 30 Best Pop Albums of 2026",
+   "url": "https://pitchfork.com/story/the-30-best-pop-albums-of-2026/"
+  },
+  {
+   "audio": null,
+   "date": "2026-12-04T15:00:00Z",
+   "desc": "Featuring your picks for the best albums and songs of the year",
+   "duration": null,
+   "id": "6b106e9713e5b38f1608989c",
+   "image": "https://media.pitchfork.com/photos/6b1084559a82f14f78b3e1a5/master/pass/P4K26_YearEnd_Readers'%20Poll%20Results_2x1.gif",
+   "title": "The Best Music of 2026, According to Pitchfork Readers",
+   "url": "https://pitchfork.com/story/2026-readers-poll-results/"
+  },
+  {
+   "audio": null,
    "date": "2026-12-03T15:00:00Z",
    "desc": "Featuring Ratboys, Greg Freeman, Westside Cowboy, Converge, Gilla Band, and more",
    "duration": null,
@@ -233,29 +253,9 @@
    "image": "https://media.pitchfork.com/photos/6a85c64bedc528bf078d4b80/master/pass/P4K26_Electroclash%20List_2x1.gif",
    "title": "The 37 Greatest Electroclash Songs of All Time",
    "url": "https://pitchfork.com/story/the-37-greatest-electroclash-songs-of-all-time/"
-  },
-  {
-   "audio": null,
-   "date": "2026-08-10T16:32:07Z",
-   "desc": "A rolling list of our favorite albums of the year, updated somewhat frequently.",
-   "duration": null,
-   "id": "69dd0492ac5c9731f2940d09",
-   "image": "https://media.pitchfork.com/photos/6a79f8587d6262c5bb97ba1d/master/pass/P4K26_Best%20of%202026%20So%20Far_2x1.gif",
-   "title": "The Best Music of 2026 So Far",
-   "url": "https://pitchfork.com/features/the-best-music-of-2026-so-far/"
-  },
-  {
-   "audio": null,
-   "date": "2026-08-10T14:00:23Z",
-   "desc": "It’s the American Dream, Slayyyter Edition: Flop, flop again, then tap into your inner Cookie Monster Pajama Pants Girl and make a trash-pop masterpiece. While rifling through feathers and fringe, Catherine Grace Garner told us all about the making of WOR$T GIRL IN AMERICA, her follow-up album on the way, and her jagged, 2026-as-hell path to pop stardom.",
-   "duration": null,
-   "id": "6a74e9728c91694bf159f50a",
-   "image": "https://media.pitchfork.com/photos/6a77cdc74ab028e3b4b6eb5e/master/pass/P4K_Slayyyter_013%201_watermarked.jpg",
-   "title": "Saint Slayyyter",
-   "url": "https://pitchfork.com/story/saint-slayyyter/"
   }
  ],
  "kind": "rss",
  "name": "Pitchfork: Features",
- "updatedAt": "2026-12-03T20:11:48Z"
+ "updatedAt": "2026-12-05T01:51:42Z"
 }

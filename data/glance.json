@@ -1,173 +1,192 @@
 {
  "items": [
   {
-   "d": "2026-12-03T17:41:12Z",
+   "d": "2026-12-05T01:00:00Z",
+   "g": "BBC",
+   "s": "6 Music's Rave Forever",
+   "sid": "bbc-6-musics-rave-forever",
+   "t": "(Disco) House Party!",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034n84"
+  },
+  {
+   "d": "2026-12-05T00:00:00Z",
+   "g": "BBC",
+   "s": "The 6 Mix with Mary Anne Hobbs",
+   "sid": "bbc-the-6-mix-with-mary-anne-hobbs",
+   "t": "Queermas takeover with Alex Chapman",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034bt6"
+  },
+  {
+   "d": "2026-12-05T00:00:00Z",
+   "g": "BBC",
+   "s": "Pete Tong",
+   "sid": "bbc-pete-tong",
+   "t": "David Mackay",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034n59"
+  },
+  {
+   "d": "2026-12-04T22:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Future Dance with Sarah Story",
+   "sid": "bbc-radio-1s-future-dance-with-sarah-story",
+   "t": "Larry Latenight and Marlie",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034n57"
+  },
+  {
+   "d": "2026-12-04T21:10:00Z",
+   "g": "Progressive & Trance",
+   "s": "Above & Beyond: Group Therapy",
+   "sid": "group-therapy",
+   "t": "Group Therapy 706 with Above & Beyond and station2station",
+   "u": "https://www.mixcloud.com/aboveandbeyond/group-therapy-706-with-above-beyond-and-station2station/"
+  },
+  {
+   "d": "2026-12-04T16:00:37Z",
    "g": "Progressive & Trance",
    "s": "John Digweed: Transitions",
    "sid": "transitions",
-   "t": "Quattro IV - Charlie May - No Memory No Fx (Mini-Mix)",
-   "u": "https://www.mixcloud.com/johndigweed/quattro-iv-charlie-may-no-memory-no-fx/"
+   "t": "Transitions with John Digweed and Ranj Kaler",
+   "u": "https://www.mixcloud.com/johndigweed/transitions-with-john-digweed-and-ranj-kaler/"
   },
   {
-   "d": "2026-12-03T17:38:11Z",
-   "g": "Progressive & Trance",
-   "s": "John Digweed: Transitions",
-   "sid": "transitions",
-   "t": "John Digweed Quattro IV Tempo (Mini-Mix)",
-   "u": "https://www.mixcloud.com/johndigweed/john-digweed-quattro-iv-tempo-mini-mix/"
-  },
-  {
-   "d": "2026-12-03T17:33:44Z",
-   "g": "Progressive & Trance",
-   "s": "John Digweed: Transitions",
-   "sid": "transitions",
-   "t": "John Digweed Quattro IV Redux (Mini- Mix)",
-   "u": "https://www.mixcloud.com/johndigweed/john-digweed-quattro-iv-redux-mini-mix/"
-  },
-  {
-   "d": "2026-12-03T16:05:55Z",
-   "g": "Progressive & Trance",
-   "s": "The Anjunadeep Edition",
-   "sid": "anjunadeep-edition",
-   "t": "The Anjunadeep Edition 622 with Parallel Voices",
-   "u": "https://www.mixcloud.com/anjunadeep/the-anjunadeep-edition-622-with-parallel-voices/"
-  },
-  {
-   "d": "2026-12-03T15:56:36Z",
-   "g": "Mixes",
-   "s": "Crack Mix",
-   "sid": "crack-mix",
-   "t": "Crack Mix 617: Radio alHara",
-   "u": "https://soundcloud.com/crackmagazine/radio-alhara-crack-mix"
-  },
-  {
-   "d": "2026-12-03T15:41:00Z",
-   "g": "Progressive & Trance",
-   "s": "Joris Voorn: Spectrum Radio",
-   "sid": "spectrum-radio",
-   "sp": "Joris Voorn: Spectrum Radio Spectrum Radio 501",
-   "t": "Spectrum Radio 501",
-   "u": "https://jorisvoornspectrum.libsyn.com/spectrum-radio-501"
-  },
-  {
-   "d": "2026-12-03T15:00:00Z",
+   "d": "2026-12-04T15:00:00Z",
    "g": "Writing",
    "s": "Pitchfork: Features",
    "sid": "pitchfork-features",
-   "t": "The 30 Best Rock Albums of 2026",
-   "u": "https://pitchfork.com/story/the-30-best-rock-albums-of-2026/"
+   "t": "The 30 Best Pop Albums of 2026",
+   "u": "https://pitchfork.com/story/the-30-best-pop-albums-of-2026/"
   },
   {
-   "d": "2026-12-03T13:46:15Z",
+   "d": "2026-12-04T15:00:00Z",
    "g": "Writing",
-   "s": "Crack Magazine: Profiles",
-   "sid": "crack-magazine",
-   "t": "Rising: Ceebo wanted Bloccstar to sound larger than life",
-   "u": "https://crackmagazine.net/article/profiles/rising-ceebo-wanted-bloccstar-to-sound-larger-than-life/?utm_source=rss&utm_medium=rss&utm_campaign=rising-ceebo-wanted-bloccstar-to-sound-larger-than-life"
+   "s": "Pitchfork: Features",
+   "sid": "pitchfork-features",
+   "t": "The Best Music of 2026, According to Pitchfork Readers",
+   "u": "https://pitchfork.com/story/2026-readers-poll-results/"
   },
   {
-   "d": "2026-12-03T11:30:49Z",
+   "d": "2026-12-04T13:45:15Z",
    "g": "Writing",
-   "s": "First Floor",
-   "sid": "first-floor",
-   "t": "First Floor recommendations, 3 Dec: 1 record",
-   "u": "https://firstfloor.substack.com/p/first-floor-339-thinking-about-other"
+   "s": "Crack Magazine: Long Reads",
+   "sid": "crack-magazine-long-reads",
+   "t": "Listen to Tiakola’s mélo playlist",
+   "u": "https://crackmagazine.net/article/long-reads/tiakola-melo-playlist/?utm_source=rss&utm_medium=rss&utm_campaign=tiakola-melo-playlist"
   },
   {
-   "d": "2026-12-03T11:00:49Z",
+   "d": "2026-12-04T12:24:05Z",
    "g": "Writing",
-   "s": "RA Features",
-   "sid": "ra-features",
-   "t": "The Best Mixes of 2026",
-   "u": "https://ra.co/features/4534"
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "Rosetta, “Temporal Lapse”",
+   "u": "https://daily.bandcamp.com/album-of-the-day/rosetta-temporal-lapse-review"
   },
   {
-   "d": "2026-12-03T10:15:00Z",
-   "g": "BBC",
-   "s": "Benji B",
-   "sid": "bbc-benji-b",
-   "t": "The 2026 Mixtape: Part Two",
-   "u": "https://www.bbc.co.uk/sounds/play/m00354y4"
+   "d": "2026-12-04T12:00:32Z",
+   "g": "Progressive & Trance",
+   "s": "John Digweed: Transitions",
+   "sid": "transitions",
+   "t": "Compiled & Mixed 047",
+   "u": "https://www.mixcloud.com/johndigweed/compiled-mixed-047/"
   },
   {
-   "d": "2026-12-03T10:00:00Z",
+   "d": "2026-12-04T12:00:00Z",
+   "g": "Radio",
+   "s": "BBC Music Introducing Mixtape (6 Music)",
+   "sid": "bbc-introducing-mixtape",
+   "sp": "BBC Music Introducing Mixtape (6 Music) BBC Introducing Live in Leeds special!",
+   "t": "BBC Introducing Live in Leeds special!",
+   "u": "http://www.bbc.co.uk/programmes/p0pr90q7"
+  },
+  {
+   "d": "2026-12-04T11:24:35Z",
+   "g": "Progressive & Trance",
+   "s": "SkyTop Residency (Alexey Sonar)",
+   "sid": "skytop-residency",
+   "t": "Alexey Sonar - Asphalt Classics Tribute  (Trance)",
+   "u": "https://promodj.com/alexeysonar/mixes/8004795/Alexey_Sonar_Asphalt_Classics_Tribute_Trance"
+  },
+  {
+   "d": "2026-12-04T11:20:46Z",
+   "g": "Progressive & Trance",
+   "s": "SkyTop Residency (Alexey Sonar)",
+   "sid": "skytop-residency",
+   "t": "Alexey Sonar - Asphalt Classics Tribute (House)",
+   "u": "https://promodj.com/alexeysonar/mixes/8004794/Alexey_Sonar_Asphalt_Classics_Tribute_House"
+  },
+  {
+   "d": "2026-12-04T11:00:00Z",
+   "g": "NTS",
+   "s": "NTS In Focus",
+   "sid": "nts-in-focus",
+   "t": "In Focus: Dorothy Ashby",
+   "u": "https://www.nts.live/shows/in-focus/episodes/in-focus-dorothy-ashby-4th-december-2026"
+  },
+  {
+   "d": "2026-12-04T11:00:00Z",
    "g": "triple j",
-   "s": "Hip Hop Show with A.Girl",
-   "sid": "triplej-hip-hop-show",
-   "t": "Hip Hop Show, 3 Dec",
-   "u": "https://www.abc.net.au/triplej/programs/hip-hop-show/hip-hop-show/107437304"
+   "s": "Doof with Latifa Tee",
+   "sid": "triplej-doof",
+   "t": "Doof, 4 Dec",
+   "u": "https://www.abc.net.au/triplej/programs/doof/doof/107438912"
   },
   {
-   "d": "2026-12-03T09:15:31Z",
+   "d": "2026-12-04T10:00:00Z",
+   "g": "Podcasts",
+   "s": "Popcast (New York Times)",
+   "sid": "popcast",
+   "sp": "Popcast (New York Times) Why \"Chicken Shop Date\" Made Amelia Dimoldenberg's Love Life More Complicated",
+   "t": "Why \"Chicken Shop Date\" Made Amelia Dimoldenberg's Love Life More Complicated",
+   "u": "https://www.nytimes.com/column/popcast-pop-music-podcast"
+  },
+  {
+   "d": "2026-12-04T09:00:00Z",
+   "g": "Podcasts",
+   "s": "Indiecast",
+   "sid": "indiecast",
+   "sp": "Indiecast What All The Year End Lists This Year Are Missing",
+   "t": "What All The Year End Lists This Year Are Missing",
+   "u": "https://rss.art19.com/episodes/bddd9859-f0b3-46cd-9467-42a76ad191de.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
+  },
+  {
+   "d": "2026-12-04T08:02:01Z",
    "g": "Writing",
    "s": "Flow State",
    "sid": "flow-state",
-   "t": "Greg Foat",
-   "u": "https://www.flowstate.fm/p/greg-foat-6b2"
+   "t": "Jamaica Suk",
+   "u": "https://www.flowstate.fm/p/jamaica-suk"
   },
   {
-   "d": "2026-12-03T08:00:00Z",
-   "g": "Radio",
-   "s": "KEXP: In Our Headphones",
-   "sid": "in-our-headphones",
-   "sp": "KEXP: In Our Headphones JJUUJJUU on Art Feynman and His Pandemic Soundtrack",
-   "t": "JJUUJJUU on Art Feynman and His Pandemic Soundtrack",
-   "u": "https://omny.fm/shows/kexp-song-of-the-day/jjuujjuu-on-art-feynman-and-his-pandemic-soundtrack"
-  },
-  {
-   "d": "2026-12-03T07:00:00Z",
-   "g": "NTS",
-   "s": "The Early Bird Show w/ PAM",
-   "sid": "nts-early-bird-pam",
-   "t": "The Early Bird Show w/ PAM - 10 year special",
-   "u": "https://www.nts.live/shows/early-bird-show-w-pam/episodes/early-bird-show-w-pam-3rd-december-2026"
-  },
-  {
-   "d": "2026-12-03T03:34:05Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "RÓIS, “MO LÉAN”",
-   "u": "https://daily.bandcamp.com/album-of-the-day/rois-mo-lean-review"
-  },
-  {
-   "d": "2026-12-03T02:00:30Z",
-   "g": "Radio",
-   "s": "RTRFM / RTR2 mixes",
-   "sid": "rtr2",
-   "t": "50 Years of RRR in Melbourne w/ Beat Orgy",
-   "u": "https://soundcloud.com/rtrfm-92-1/50-years-of-rrr-in-melbourne-w"
-  },
-  {
-   "d": "2026-12-03T01:17:05Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "FREER Records and the Art of Liberation",
-   "u": "https://daily.bandcamp.com/features/freer-records-label-profile"
-  },
-  {
-   "d": "2026-12-03T01:00:00Z",
+   "d": "2026-12-04T08:00:00Z",
    "g": "Double J",
-   "s": "Take 5 with Zan Rowe",
-   "sid": "doublej-take-5",
-   "t": "Best of 2025: Peter Garrett, Poh Ling Yeow, Tim Rogers + more",
-   "u": "https://www.abc.net.au/listen/programs/take-5/best-of-2026-take-5-peter-garrett-poh-ling-yeow-tim-rogers/107454358"
-  },
-  {
-   "d": "2026-12-03T01:00:00Z",
-   "g": "BBC",
-   "s": "Benji B",
-   "sid": "bbc-benji-b",
-   "t": "Gabriels In 3",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034p2b"
+   "s": "The Block Party with Hau Latukefu",
+   "sid": "doublej-the-block-party",
+   "t": "The Block Party, 4 Dec",
+   "u": "https://www.abc.net.au/listen/programs/the-block-party/the-block-party/107413214"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 306,
+ "newCount": 342,
  "paused": 0,
  "releases": [],
  "saved": [
+  {
+   "at": "2026-12-04T16:19:34Z",
+   "s": "Benji B",
+   "t": "The 2026 Mixtape: Part One",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034yff"
+  },
+  {
+   "at": "2026-12-04T16:19:32Z",
+   "s": "Daniel Avery",
+   "t": "Daniel Avery",
+   "u": "https://www.nts.live/shows/daniel-avery/episodes/daniel-avery-2nd-december-2026"
+  },
+  {
+   "at": "2026-12-04T16:19:28Z",
+   "s": "GiGi FM",
+   "t": "GiGi FM presents Poësia",
+   "u": "https://www.nts.live/shows/gigi-fm/episodes/gigi-fm-2nd-december-2026"
+  },
   {
    "at": "2026-12-01T02:24:22Z",
    "s": "Stuart Maconie's Freak Zone",
@@ -209,26 +228,8 @@
    "s": "BBC Introducing on Radio 1 Dance",
    "t": "with Jaguar: Dark 'n Dubby",
    "u": "https://www.bbc.co.uk/sounds/play/m0034kdn"
-  },
-  {
-   "at": "2026-11-18T09:11:34Z",
-   "s": "CORE with Jack Bergin",
-   "t": "Thy Art Is Murder Interview",
-   "u": "https://www.abc.net.au/triplej/programs/core/thy-art-is-murder-iv/107394650"
-  },
-  {
-   "at": "2026-11-17T13:13:14Z",
-   "s": "Precious Stones Radio w/ Emerald",
-   "t": "Precious Stones Radio w/ Emerald, 14 Nov 2026",
-   "u": "https://www.rinse.fm/episodes/emerald-14-11-2026-1900"
-  },
-  {
-   "at": "2026-11-17T12:58:48Z",
-   "s": "Radio 1's Drum & Bass Show",
-   "t": "with Charlie Tee: 1991 & Grace Barton Drop of the Week!",
-   "u": "https://www.bbc.co.uk/sounds/play/m003427m"
   }
  ],
  "sources": 191,
- "updated": "2026-12-03T21:30:07Z"
+ "updated": "2026-12-05T01:51:42Z"
 }

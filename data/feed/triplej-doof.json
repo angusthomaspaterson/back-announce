@@ -5,6 +5,17 @@
  "id": "triplej-doof",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r4/Z/8e.aac",
+   "date": "2026-12-04T11:00:00Z",
+   "desc": "Doof is the home of Australian electronic music on triple j. Available until 3 Jan. Tracklist: PARDEYPARDEY – AFTER 3; Sweatbaby & DEVAURA – YOU MAKE ME; Alison Wonderland & WINK – RESCUE U; Ninajirachi feat. Slayr – Battery Death / Took It Too Far; Cosmo's Midnight & Sofia D'Angelo – Feelin You; Pretty Girl – We Know You; RONA. – In Movement; CYRIL & Baker Boy – Go; Genesis Owusu feat. KYE – HUMAN AGAIN; Justice feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard – Flower In A Hurricane; The Avalanches – I Give Everything I Have 2 U; 5 Seconds Of Summer – Everyone's a Star!; Hayden Jame…",
+   "duration": "10800",
+   "id": "107438912",
+   "image": "https://live-production.wcms.abc-cdn.net.au/9ae9bb87290891b45bde725f31c874c4?impolicy=wcms_crop_resize&cropH=1125&cropW=1500&xPos=0&yPos=188&width=862&height=647&imformat=generic",
+   "title": "Doof, 4 Dec",
+   "until": "2027-01-03T11:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/doof/doof/107438912"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/qs/Z/71.aac",
    "date": "2026-11-27T11:00:00Z",
    "desc": "Doof is the home of Australian electronic music on triple j. Available until 27 Dec. Tracklist: Travis Scott – RHYNO",
@@ -36,20 +47,9 @@
    "title": "Doof, 13 Nov",
    "until": "2026-12-13T11:00:00Z",
    "url": "https://www.abc.net.au/triplej/programs/doof/doof/107360000"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/q6/Z/o0.aac",
-   "date": "2026-11-06T11:00:00Z",
-   "desc": "Doof is the home of Australian electronic music on triple j. Available until 6 Dec. Tracklist: Blanke – Genesis; Soul Wun – How Will I Know; Logic1000 feat. Christine and the Queens – The Only One; Pretty Girl – Satisfy; Troye Sivan – Party; Levi – Genie in a Bottle (Levi Mix); Rromarin – Erase; 5 Seconds of Summer – Evolve (CLUBSOS VOL. 1); RONA. – In Movement; Tobiahs – Stay With Me Through The Night; Justice feat. Tame Impala, SZA & King Gizzard & the Lizard Wizard – Flower In A Hurricane; The Avalanches & Loaded Honey – I Give Everything I Have 2 U; Hutcher – Law of Motion; Alyzée & Tente…",
-   "duration": "10800",
-   "id": "107332484",
-   "image": "https://live-production.wcms.abc-cdn.net.au/9ae9bb87290891b45bde725f31c874c4?impolicy=wcms_crop_resize&cropH=1125&cropW=1500&xPos=0&yPos=188&width=862&height=647&imformat=generic",
-   "title": "Doof, 6 Nov",
-   "until": "2026-12-06T11:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/doof/doof/107332484"
   }
  ],
  "kind": "abc",
  "name": "Doof with Latifa Tee",
- "updatedAt": "2026-11-28T02:01:25Z"
+ "updatedAt": "2026-12-05T01:51:42Z"
 }

@@ -5,6 +5,17 @@
  "id": "triplej-friday-mix",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r2/Z/4m.mp3",
+   "date": "2026-12-04T03:30:00Z",
+   "desc": "London-based Aussie icon Juicy Romance celebrates her new EP ‘Not Your Baby’ with a heaving Friday Mix! Available until 3 Jan.",
+   "duration": "1507",
+   "id": "107446116",
+   "image": "https://live-production.wcms.abc-cdn.net.au/2ca25e89afaff27631f7f304ce34d321?impolicy=wcms_crop_resize&cropH=1061&cropW=1887&xPos=0&yPos=168&width=862&height=485&imformat=generic",
+   "title": "Friday Mix: Juicy Romance",
+   "until": "2027-01-03T03:30:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/friday-mix/juicyromance-djset-2026/107446116"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/qr/Z/aa.mp3",
    "date": "2026-11-27T03:30:00Z",
    "desc": "Aussie club queen Anna Lunoe launches her new EP ‘Everything’ with a mix full of party pumpers and bass bumpers! Available until 27 Dec.",
@@ -51,5 +62,5 @@
  ],
  "kind": "abc",
  "name": "Friday Mix with Dave Woodhead and Kailyn Crabbe",
- "updatedAt": "2026-11-29T08:29:15Z"
+ "updatedAt": "2026-12-05T01:51:42Z"
 }

@@ -5,6 +5,16 @@
  "id": "nts-shanti-celeste",
  "items": [
   {
+   "date": "2026-12-03T13:00:00Z",
+   "desc": "Shanti is a veteran and expert in four to the floor dance music - tune in once a month for a considered two-hour selection of the best house and techno around, transmitting direct from the NTS studio.",
+   "id": "shanticeleste-3rd-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/1c16c025-b6f7-4ada-9666-5230eec5e598_1796256000.jpeg",
+   "location": "London",
+   "tags": "Deep House, House, Tech House",
+   "title": "Shanti Celeste",
+   "url": "https://www.nts.live/shows/shanticeleste/episodes/shanticeleste-3rd-december-2026"
+  },
+  {
    "date": "2026-11-05T13:00:00Z",
    "desc": "Shanti is a veteran and expert in four to the floor dance music - tune in once a month for a considered two-hour selection of the best house and techno around, transmitting direct from the NTS studio.",
    "id": "shanticeleste-5th-november-2026",
@@ -113,19 +123,9 @@
    "tags": "Deep House, Tech House",
    "title": "Shanti Celeste",
    "url": "https://www.nts.live/shows/shanticeleste/episodes/shanticeleste-4th-december-2025"
-  },
-  {
-   "date": "2025-11-06T13:00:00Z",
-   "desc": "Shanti is a veteran and expert in four to the floor dance music - tune in once a month for a considered two-hour selection of the best house and techno around, transmitting direct from the NTS studio. From the host: \"Shanti is joined by friend and co founder of Bonanza Festival and El Rio Hostel in Colombia. Enjoy the dreamy guest mix!!\"",
-   "id": "shanticeleste-6th-november-2025",
-   "image": "https://media.ntslive.co.uk/resize/400x400/0c24ec6a-210c-487d-bfa8-45d9f1a59f33_1762300800.jpeg",
-   "location": "London",
-   "tags": "Deep House, House",
-   "title": "Shanti Celeste w/ Benny",
-   "url": "https://www.nts.live/shows/shanticeleste/episodes/shanticeleste-6th-november-2025"
   }
  ],
  "kind": "nts",
  "name": "Shanti Celeste",
- "updatedAt": "2026-11-06T23:44:12Z"
+ "updatedAt": "2026-12-05T01:51:42Z"
 }

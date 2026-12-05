@@ -5,6 +5,16 @@
  "id": "nts-in-focus",
  "items": [
   {
+   "date": "2026-12-04T11:00:00Z",
+   "desc": "Dorothy Ashby almost single-handedly popularised the harp – an instrument frequently dismissed as unsuitable in the early days of jazz – in the 1950s. Detroit-born Ashby could play the delicate instrument with the dexterity and swing that bebop demanded. Her style was rooted in jazz, but she took her harp to R&B, world music, and beyond over the course of her long career.",
+   "id": "in-focus-dorothy-ashby-4th-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/46452525-fdf0-4520-9a36-4952c587e17a_1796256000.png",
+   "location": "Detroit",
+   "tags": "Post Bop, Soul Jazz, Spiritual Jazz",
+   "title": "In Focus: Dorothy Ashby",
+   "url": "https://www.nts.live/shows/in-focus/episodes/in-focus-dorothy-ashby-4th-december-2026"
+  },
+  {
    "date": "2026-11-27T11:00:00Z",
    "desc": "Baltimore-born producer Maurice Fulton has cut a rogue path through the dance music industry since his first work in the early 1990s, notably being involved in the production of Crystal Waters house mega-smash \"Gypsy Woman\". Unlike many of his peers who stayed put, Fulton left the US, living variously in the UK, Germany and Australia. This breadth of travel appears to be reflected in his wildly adventurous and eccentric production style across countless aliases. Experimental, off-kilter, and novel, his own music and unpredictable DJ sets have garnered him a cult following as one of house musi…",
    "id": "in-focus-maurice-fulton-27th-november-2026",
@@ -113,19 +123,9 @@
    "tags": "Dancehall, Dub",
    "title": "In Focus: Gavsborg",
    "url": "https://www.nts.live/shows/in-focus/episodes/in-focus-gavsborg-18th-september-2026"
-  },
-  {
-   "date": "2026-09-11T10:00:00Z",
-   "desc": "John Martyn, known to his family as Iain David McCready, first rose to prominence in the British folk revival scene of the mid-1960s, alongside artists like Nick Drake and Fairport Convention. \"Folk\" was a label Martyn always rejected, and his expansive style reflected this – there are touches of Debussy in his compositions, and his echoplex-led sustained notes were famously inspired by jazz artist Pharoah Sanders. It's perhaps ironic that Martyn's music was often so delicate - he was not. A notorious carouser, Martyn drank, and fought, and badly mistreated the women and children in his life.…",
-   "id": "in-focus-john-martyn-11th-september-2026",
-   "image": "https://media.ntslive.co.uk/resize/400x400/e27515fe-ebde-43ff-a4ca-c6cd082c3e77_1789084800.jpeg",
-   "location": "",
-   "tags": "Folk, Soft Rock",
-   "title": "In Focus: John Martyn",
-   "url": "https://www.nts.live/shows/in-focus/episodes/in-focus-john-martyn-11th-september-2026"
   }
  ],
  "kind": "nts",
  "name": "NTS In Focus",
- "updatedAt": "2026-11-27T21:30:34Z"
+ "updatedAt": "2026-12-05T01:51:42Z"
 }

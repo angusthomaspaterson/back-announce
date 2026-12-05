@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-04T08:02:01Z",
+   "desc": "It’s Friday so we’re listening to something more upbeat.",
+   "duration": null,
+   "id": "https:--www.flowstate.fm-p-jamaica-suk",
+   "image": "https://substackcdn.com/image/fetch/$s_!EiZx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F123845cd-4835-47a1-8862-4fcc85c459fa_2380x1340.png",
+   "title": "Jamaica Suk",
+   "url": "https://www.flowstate.fm/p/jamaica-suk"
+  },
+  {
+   "audio": null,
    "date": "2026-12-03T09:15:31Z",
    "desc": "Today we’re listening to Greg Foat, a British jazz pianist and composer from Ventnor on Isle of Wight. He started playing piano at age ten and quickly began composing original music, eventually going on to study jazz piano at Middlesex.",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!GJyK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff61d7ff4-b890-48ef-94ef-82da80d8a5b9_1592x1576.png",
    "title": "Modern Mandolin Quartet",
    "url": "https://www.flowstate.fm/p/modern-mandolin-quartet"
-  },
-  {
-   "audio": "https://api.substack.com/feed/podcast/223278887/299c6448a2246c78667e3f3344a7d422.mp3",
-   "date": "2026-11-03T08:02:43Z",
-   "desc": "Today’s mix is available to everyone.",
-   "duration": null,
-   "id": "https:--www.flowstate.fm-p-flow-state-episode-350",
-   "image": "https://substackcdn.com/image/fetch/$s_!AOrD!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71381723-ba9a-49d2-9939-47b26b709019_888x888.png",
-   "title": "Flow State Episode 350",
-   "url": "https://www.flowstate.fm/p/flow-state-episode-350"
   }
  ],
  "kind": "rss",
  "name": "Flow State",
- "updatedAt": "2026-12-03T20:11:48Z"
+ "updatedAt": "2026-12-05T01:51:42Z"
 }

@@ -5,6 +5,16 @@
  "id": "rinse-tom-ravenscroft",
  "items": [
   {
+   "audio": "https://replay.rinse.fm/TomRavenscroft03122026.mp3",
+   "date": "2026-12-03T15:00:00Z",
+   "desc": "",
+   "duration": "7200",
+   "id": "tom-ravenscroft-03-12-2026-1500",
+   "image": "https://image.rinse.fm/_/Tom-Ravenscroft-June-2025-2.jpg?w=1200&h=630&fp=0.5834%2C0.3084",
+   "title": "Tom Ravenscroft, 3 Dec 2026",
+   "url": "https://www.rinse.fm/episodes/tom-ravenscroft-03-12-2026-1500"
+  },
+  {
    "audio": "https://replay.rinse.fm/uk/TomRavenscroft121126.mp3",
    "date": "2026-11-12T15:00:00Z",
    "desc": "",
@@ -243,19 +253,9 @@
    "image": "https://image.rinse.fm/_/Tom-Ravenscroft-June-2025-2.jpg?w=1200&h=630&fp=0.5834%2C0.3084",
    "title": "Tom Ravenscroft, 9 Apr 2026",
    "url": "https://www.rinse.fm/episodes/tom-ravenscroft-09-04-2026-1500"
-  },
-  {
-   "audio": "https://replay.rinse.fm/uk/TomRavenscroft020426.mp3",
-   "date": "2026-04-02T14:00:00Z",
-   "desc": "",
-   "duration": "7200",
-   "id": "tom-ravenscroft-02-04-2026-1500",
-   "image": "https://image.rinse.fm/_/Tom-Ravenscroft-June-2025-2.jpg?w=1200&h=630&fp=0.5834%2C0.3084",
-   "title": "Tom Ravenscroft, 2 Apr 2026",
-   "url": "https://www.rinse.fm/episodes/tom-ravenscroft-02-04-2026-1500"
   }
  ],
  "kind": "rinse",
  "name": "Tom Ravenscroft",
- "updatedAt": "2026-11-18T09:27:00Z"
+ "updatedAt": "2026-12-05T01:51:42Z"
 }

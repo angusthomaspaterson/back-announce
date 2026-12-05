@@ -5,6 +5,16 @@
  "id": "indiecast",
  "items": [
   {
+   "audio": "https://rss.art19.com/episodes/bddd9859-f0b3-46cd-9467-42a76ad191de.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+   "date": "2026-12-04T09:00:00Z",
+   "desc": "After a Sportscast on the Aaron Rodgers/Mike McCarthy drama (0:41), the guys discuss the legacy of Mike Love of the Beach Boys, who passed away last weekend at the age of 85 (11:57). Then they discuss this year's round of year-end albums lists, and take stock of what's hitting and what's missing (21:46). Then, in Recommendation Corner, they discuss new releases by Hour and King Gizzard & The Lizard Wizard (52:31). See Privacy Policy at https://art19.com/privacy and California Privacy Notice at https://art19.com/privacy#do-not-sell-my-info .",
+   "duration": "00:57:57",
+   "id": "gid:--art19-episode-locator-V0-3_4RI5D41AIIntt8lV_OSd_yMvJ9J71eECKFvLK9Bz4",
+   "image": "https://content.production.cdn.art19.com/images/da/43/75/92/da437592-56cf-4ffe-a3f7-b4ea9c09763f/36e5f1f0a5699816a44ee7ea00782df6fe78647d2c584ccaa453da6870288d8d6b1148ee3f3226374e794c86bdd8c9fd5931dfa77dd40adbf9b5407425bd7271.jpeg",
+   "title": "What All The Year End Lists This Year Are Missing",
+   "url": "https://rss.art19.com/episodes/bddd9859-f0b3-46cd-9467-42a76ad191de.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
+  },
+  {
    "audio": "https://rss.art19.com/episodes/6dfc33f5-a18b-425f-bd88-12cc3c6e7f92.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
    "date": "2026-11-27T09:00:00Z",
    "desc": "After discussion of Thanksgiving and Steven's recent interview with Sheryl Crow (available as a special bonus episode on Amazon Music) (0:40), the guys talk about the upcoming Justin Timberlake documentary and which actually artists deserve an absurdly long doc (7:56). Then the conversation turns to \"Weird Era,\" the new book by Pitchfork founder Ryan Schreiber (17:53) and \"Thanatos,\" the first album by Bradford Cox of Atlas Sound in many years (45:19). In Recommendation Corner (54:27) they discuss new albums by Font and The Slow Death. See Privacy Policy at https://art19.com/privacy and Calif…",
@@ -243,19 +253,9 @@
    "image": "https://content.production.cdn.art19.com/images/da/43/75/92/da437592-56cf-4ffe-a3f7-b4ea9c09763f/36e5f1f0a5699816a44ee7ea00782df6fe78647d2c584ccaa453da6870288d8d6b1148ee3f3226374e794c86bdd8c9fd5931dfa77dd40adbf9b5407425bd7271.jpeg",
    "title": "New Music From Phoebe Bridgers + This Is Lorelei, Plus: An Old Deftones Album Leaks and The Most \"Relevant\" Music Critic Ever Is ...",
    "url": "https://rss.art19.com/episodes/62318367-3b42-4a67-abeb-d113f3d6c626.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
-  },
-  {
-   "audio": "https://rss.art19.com/episodes/75a6f0ee-0681-4bd7-a27a-4da2e78aa065.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-   "date": "2026-06-19T05:00:00Z",
-   "desc": "After a brief tangent on Steve's experience this week recording an audiobook and a review of the week's scant slate of new releases, the guys get into a deep conversation about the music of 2016, a fascinating year of transition in a tumultuous time. Steven and Ian talk about the year, what it meant for the future, and share their top five albums lists. See Privacy Policy at https://art19.com/privacy and California Privacy Notice at https://art19.com/privacy#do-not-sell-my-info .",
-   "duration": "01:11:14",
-   "id": "gid:--art19-episode-locator-V0-lUBayu0IYWWgYGwW1YZAaRxAsSGfVVpjR3nwLxGP-y8",
-   "image": "https://content.production.cdn.art19.com/images/da/43/75/92/da437592-56cf-4ffe-a3f7-b4ea9c09763f/36e5f1f0a5699816a44ee7ea00782df6fe78647d2c584ccaa453da6870288d8d6b1148ee3f3226374e794c86bdd8c9fd5931dfa77dd40adbf9b5407425bd7271.jpeg",
-   "title": "Our Favorite Albums of 2016",
-   "url": "https://rss.art19.com/episodes/75a6f0ee-0681-4bd7-a27a-4da2e78aa065.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
   }
  ],
  "kind": "rss",
  "name": "Indiecast",
- "updatedAt": "2026-11-27T11:23:12Z"
+ "updatedAt": "2026-12-05T01:51:42Z"
 }

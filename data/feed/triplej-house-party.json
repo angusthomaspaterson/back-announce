@@ -5,6 +5,17 @@
  "id": "triplej-house-party",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r4/Z/7a.aac",
+   "date": "2026-12-04T07:00:00Z",
+   "desc": "Boorloo party, Syber which has launched the careers of Baby J, Ty Turner, Baddiejuice, Bodie and a heap more has been celebrating their third birthday with a national tour, Dasboy, Ty and Zero Sugar pull up to play some tunes and chat world domination. Available until 3 Jan.",
+   "duration": "14399",
+   "id": "107438856",
+   "image": "https://live-production.wcms.abc-cdn.net.au/a2082ac2f55142809c4249bd1c8d82a9?impolicy=wcms_crop_resize&cropH=1701&cropW=3024&xPos=0&yPos=1166&width=862&height=485&imformat=generic",
+   "title": "House Party, 4 Dec",
+   "until": "2027-01-03T07:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/house-party/house-party/107438856"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/qs/Z/n6.aac",
    "date": "2026-11-28T07:00:00Z",
    "desc": "Non-stop party mixing and mashups to get your night in gear. Available until 28 Dec.",
@@ -18,10 +29,10 @@
   {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/qs/Z/60.aac",
    "date": "2026-11-27T07:00:00Z",
-   "desc": "Non-stop party mixing and mashups to get your night in gear. Available until 27 Dec. Tracklist: Shantan Wantan Ichiban – House Party Mix #1; Shantan Wantan Ichiban – House Party Mix #2; Shantan Wantan Ichiban – House Party Mix #3; Shantan Wantan Ichiban – House Party Mix #4",
+   "desc": "Belgium producer, Miro building a world-wide following for his GQOM, Amapaino and Afro House remixes joins us. Available until 27 Dec. Tracklist: Shantan Wantan Ichiban – House Party Mix #1; Shantan Wantan Ichiban – House Party Mix #2; Shantan Wantan Ichiban – House Party Mix #3; Shantan Wantan Ichiban – House Party Mix #4",
    "duration": "14399",
    "id": "107413196",
-   "image": "https://live-production.wcms.abc-cdn.net.au/a10effe92f6126e262696f57897564a1?impolicy=wcms_crop_resize&cropH=2250&cropW=3000&xPos=0&yPos=375&width=862&height=647&imformat=generic",
+   "image": "https://live-production.wcms.abc-cdn.net.au/37641f77770326eaaa478502a9d674bb?impolicy=wcms_crop_resize&cropH=608&cropW=1080&xPos=0&yPos=265&width=862&height=485&imformat=generic",
    "title": "House Party, 27 Nov",
    "until": "2026-12-27T07:00:00Z",
    "url": "https://www.abc.net.au/triplej/programs/house-party/house-party/107413196"
@@ -80,20 +91,9 @@
    "title": "House Party, 7 Nov",
    "until": "2026-12-07T07:00:00Z",
    "url": "https://www.abc.net.au/triplej/programs/house-party/house-party/107334326"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/q6/Z/lf.aac",
-   "date": "2026-11-06T07:00:00Z",
-   "desc": "A true blue dinky di all Australian Dance Mega-mix to kick off Aus Music Month. You ripper!! Available until 6 Dec. Tracklist: Shantan Wantan Ichiban – Aus Dance Music Mix; FISHER – Losing It; Justice – Flower In A Hurricane [Ft. Tame Impala, SZA, King Gizzard, The Lizard Wizard]; Tobiahs & VV-Ace – Where You Really Come From; Shantan Wantan Ichiban – House Party Mix #2; PinkPantheress – Stateside [with Zara Larsson]; Srirachi – BBM; Shantan Wantan Ichiban – House Party Mix #3; Sampa The Great – Location; Nerve – SexyBack [triple j Like A Version 2026]; Brazen Brabie – Cut Sick [Ft. thatboykw…",
-   "duration": "14399",
-   "id": "107332574",
-   "image": "https://live-production.wcms.abc-cdn.net.au/a68d9943e6ed665670e0a028b7edb38d?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-   "title": "House Party, 6 Nov",
-   "until": "2026-12-06T07:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/house-party/house-party/107332574"
   }
  ],
  "kind": "abc",
  "name": "House Party with Shantan Wantan Ichiban and Latifa Tee",
- "updatedAt": "2026-11-29T00:41:27Z"
+ "updatedAt": "2026-12-05T01:51:42Z"
 }
