@@ -5,6 +5,16 @@
  "id": "nts-courtesy",
  "items": [
   {
+   "date": "2026-12-04T15:00:00Z",
+   "desc": "Regular techno, electro, and house missives from the Against Interpretation labelhead and powerhouse-club selector Courtesy…",
+   "id": "courtesy-4th-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/1a52cfeb-9cb1-4e8a-bf39-f9c6b6322da2_1796256000.jpeg",
+   "location": "Berlin",
+   "tags": "Electro, Tech House",
+   "title": "dj vodka",
+   "url": "https://www.nts.live/shows/courtesy/episodes/courtesy-4th-december-2026"
+  },
+  {
    "date": "2026-11-06T15:00:00Z",
    "desc": "Regular techno, electro, and house missives from the Against Interpretation labelhead and powerhouse-club selector Courtesy…",
    "id": "courtesy-6th-november-2026",
@@ -113,19 +123,9 @@
    "tags": "House",
    "title": "Courtesy",
    "url": "https://www.nts.live/shows/courtesy/episodes/courtesy-30th-january-2026"
-  },
-  {
-   "date": "2025-12-05T15:00:00Z",
-   "desc": "Regular techno, electro, and house missives from the Against Interpretation labelhead and powerhouse-club selector Courtesy…",
-   "id": "courtesy-5th-december-2025",
-   "image": "https://media.ntslive.co.uk/resize/400x400/896a0b0b-641e-4adf-9133-fbff2b816e07_1764806400.jpeg",
-   "location": "Berlin",
-   "tags": "Electronica, Breaks, House",
-   "title": "Courtesy",
-   "url": "https://www.nts.live/shows/courtesy/episodes/courtesy-5th-december-2025"
   }
  ],
  "kind": "nts",
  "name": "Courtesy",
- "updatedAt": "2026-11-07T22:46:59Z"
+ "updatedAt": "2026-12-06T00:59:02Z"
 }

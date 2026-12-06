@@ -5,6 +5,16 @@
  "id": "nts-introspekt",
  "items": [
   {
+   "date": "2026-12-04T23:00:00Z",
+   "desc": "From the host:'This mix lives in the collision between guitars and dance music: an hour of dub and dubstep in dialogue with industrial, post-punk, metal and trip-hop.'",
+   "id": "introspekt-4th-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/09645a79-1c45-4a98-a7db-7a9e9f1a99fb_1796256000.jpeg",
+   "location": "Los Angeles",
+   "tags": "Industrial , Trip Hop, Dubstep",
+   "title": "Spaces In Between w/ Compliments",
+   "url": "https://www.nts.live/shows/introspekt/episodes/introspekt-4th-december-2026"
+  },
+  {
    "date": "2026-11-06T23:00:00Z",
    "desc": "LA-based DJ and producer Introspekt delivers a monthly missive of UK garage, 2-step and more.",
    "id": "introspekt-6th-november-2026",
@@ -113,19 +123,9 @@
    "tags": "Techno, Bass, Garage",
    "title": "Spaces In Between w/ Introspekt",
    "url": "https://www.nts.live/shows/introspekt/episodes/introspekt-30th-january-2026"
-  },
-  {
-   "date": "2025-12-05T23:00:00Z",
-   "desc": "LA-based DJ and producer Introspekt delivers a monthly missive of UK garage, 2-step and more. From the host: \"For her final broadcast of the year, Introspekt plays back a segment from the recording of one of her more notable sets this year. Taken from her set at CCL's stellar party -- Subglow, Berlin; she pulls us into a spell of format subverting, digital-vinyl shapeshifting bassology.\"",
-   "id": "introspekt-5th-december-2025",
-   "image": "https://media.ntslive.co.uk/resize/400x400/9690c2b5-0805-4156-ae57-9a6e2db488c8_1764806400.jpeg",
-   "location": "Los Angeles",
-   "tags": "Bass, Dubstep",
-   "title": "Spaces In Between w/ Introspekt",
-   "url": "https://www.nts.live/shows/introspekt/episodes/introspekt-5th-december-2025"
   }
  ],
  "kind": "nts",
  "name": "Spaces In Between w/ Introspekt",
- "updatedAt": "2026-11-07T22:46:59Z"
+ "updatedAt": "2026-12-06T00:59:02Z"
 }

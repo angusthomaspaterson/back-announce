@@ -5,6 +5,50 @@
  "id": "triplej-mix-up",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r3/Z/vq.mp3",
+   "date": "2026-12-05T14:00:00Z",
+   "desc": "Lock in with Sydney-raised, Austria-based selector COZi for a set of unreleased IDs and old school house heat! Available until 4 Jan.",
+   "duration": "3404",
+   "id": "107446132",
+   "image": "https://live-production.wcms.abc-cdn.net.au/173eef6a6272d523bf16eb59a44610a5?impolicy=wcms_crop_resize&cropH=1565&cropW=2782&xPos=0&yPos=1210&width=862&height=485&imformat=generic",
+   "title": "Mix Up: COZi",
+   "until": "2027-01-04T14:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/mix-up/cozi-djset-2026/107446132"
+  },
+  {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r3/Z/vg.mp3",
+   "date": "2026-12-05T13:00:00Z",
+   "desc": "Meanjin/Brisbane’s NOE drops minimal, tech house, and garage rollers in his Mix Up debut. Available until 4 Jan.",
+   "duration": "3625",
+   "id": "107446128",
+   "image": "https://live-production.wcms.abc-cdn.net.au/698eea7f9ce08255ad0a994d693bf4b2?impolicy=wcms_crop_resize&cropH=608&cropW=1080&xPos=0&yPos=481&width=862&height=485&imformat=generic",
+   "title": "Mix Up: NOE",
+   "until": "2027-01-04T13:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/mix-up/noe-djset-2026/107446128"
+  },
+  {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r3/Z/v7.mp3",
+   "date": "2026-12-05T12:00:00Z",
+   "desc": "London’s Saint Ludo throws down the finest UKG, bassline and breakbeat from her USB ahead of her summer festival szn takeover! Available until 4 Jan.",
+   "duration": "3612",
+   "id": "107446126",
+   "image": "https://live-production.wcms.abc-cdn.net.au/7a59c14e96dabe05cc0265cdbd8d3121?impolicy=wcms_crop_resize&cropH=1125&cropW=2000&xPos=0&yPos=239&width=862&height=485&imformat=generic",
+   "title": "Mix Up: Saint Ludo",
+   "until": "2027-01-04T12:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/mix-up/saintludo-djset-2026/107446126"
+  },
+  {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r3/Z/uu.mp3",
+   "date": "2026-12-05T11:00:00Z",
+   "desc": "California-based DJ and producer Jackie Hollander brings driving melodies and club bangers to the booth ahead of her Aus shows! Available until 4 Jan.",
+   "duration": "3465",
+   "id": "107446122",
+   "image": "https://live-production.wcms.abc-cdn.net.au/16d6e9828484d69ce8bdee0a5b3cd88c?impolicy=wcms_crop_resize&cropH=2184&cropW=3883&xPos=62&yPos=446&width=862&height=485&imformat=generic",
+   "title": "Mix Up: Jackie Hollander",
+   "until": "2027-01-04T11:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/mix-up/jackiehollander-djset-2026/107446122"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/qr/Z/rg.mp3",
    "date": "2026-11-28T14:00:00Z",
    "desc": "Naarm/Melbourne’s Lex joins Mix Up for a deep dive into dub, tech house and percussion. Available until 28 Dec.",
@@ -69,53 +113,9 @@
    "title": "Mix Up: NewTone",
    "until": "2026-12-21T13:00:00Z",
    "url": "https://www.abc.net.au/triplej/programs/mix-up/newtone-djset-2026/107394030"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qk/Z/ig.mp3",
-   "date": "2026-11-21T12:00:00Z",
-   "desc": "London’s TSHA serves up groovy house dancefloor fillers ahead of her Aussie shows! Available until 21 Dec.",
-   "duration": "3613",
-   "id": "107394002",
-   "image": "https://live-production.wcms.abc-cdn.net.au/f7042681410381def0a923676a2beafa?impolicy=wcms_crop_resize&cropH=1125&cropW=2000&xPos=0&yPos=321&width=862&height=485&imformat=generic",
-   "title": "Mix Up: TSHA",
-   "until": "2026-12-21T12:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/mix-up/tsha-djset-2026/107394002"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qk/Z/ib.mp3",
-   "date": "2026-11-21T11:00:00Z",
-   "desc": "Naarm/Melbourne’s IsGwan is bumping a huge mix full of ragga-inspired UKG cuts on Mix Up! Available until 21 Dec.",
-   "duration": "3616",
-   "id": "107394000",
-   "image": "https://live-production.wcms.abc-cdn.net.au/1e02b84ff6035c86938c6e895423aae0?impolicy=wcms_crop_resize&cropH=1874&cropW=3332&xPos=0&yPos=1716&width=862&height=485&imformat=generic",
-   "title": "Mix Up Resident: IsGwan",
-   "until": "2026-12-21T11:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/mix-up/isgwan-w3-djset-2026/107394000"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qd/Z/fr.mp3",
-   "date": "2026-11-14T14:00:00Z",
-   "desc": "Lock in for an hour of tech house power from Berlin’s Bambi-S! Available until 14 Dec.",
-   "duration": "3613",
-   "id": "107367680",
-   "image": "https://live-production.wcms.abc-cdn.net.au/734a5f77ec351fd0c3b40d3dcb01c3bd?impolicy=wcms_crop_resize&cropH=2249&cropW=3999&xPos=0&yPos=132&width=862&height=485&imformat=generic",
-   "title": "Mix Up: Bambi-S",
-   "until": "2026-12-14T14:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/mix-up/bambis-djset-2026/107367680"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qd/Z/fp.mp3",
-   "date": "2026-11-14T13:00:00Z",
-   "desc": "London’s bbyclose stays iconic with banging house & garage tunes! Available until 14 Dec.",
-   "duration": "3568",
-   "id": "107367682",
-   "image": "https://live-production.wcms.abc-cdn.net.au/9523a4b89d031d184923534652aa0503?impolicy=wcms_crop_resize&cropH=1875&cropW=3333&xPos=0&yPos=1563&width=862&height=485&imformat=generic",
-   "title": "Mix Up: bbyclose",
-   "until": "2026-12-14T13:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/mix-up/bbyclose-djset-2026/107367682"
   }
  ],
  "kind": "abc",
  "name": "Mix Up with Kailyn Crabbe",
- "updatedAt": "2026-12-01T12:59:54Z"
+ "updatedAt": "2026-12-06T00:59:02Z"
 }

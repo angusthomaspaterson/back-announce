@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-06T00:20:31Z",
+   "desc": "And hat",
+   "duration": null,
+   "id": "https:--www.flowstate.fm-p-flow-state-x-sound-mass-tee",
+   "image": "https://substackcdn.com/image/fetch/$s_!weyv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dda87c2-5852-4e57-8436-06cfeaf69058_3464x3464.jpeg",
+   "title": "Flow State x Sound Mass Tee",
+   "url": "https://www.flowstate.fm/p/flow-state-x-sound-mass-tee"
+  },
+  {
+   "audio": null,
    "date": "2026-12-04T08:02:01Z",
    "desc": "It’s Friday so we’re listening to something more upbeat.",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!toTc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F67c55ead-ed74-4c56-a172-ae3d2d3f9a31_800x530.jpeg",
    "title": "Nisennenmondai",
    "url": "https://www.flowstate.fm/p/nisennenmondai"
-  },
-  {
-   "audio": null,
-   "date": "2026-11-04T08:02:47Z",
-   "desc": "Today we’re listening to the Modern Mandolin Quartet, a quartet founded in San Francisco in 1985.",
-   "duration": null,
-   "id": "https:--www.flowstate.fm-p-modern-mandolin-quartet",
-   "image": "https://substackcdn.com/image/fetch/$s_!GJyK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff61d7ff4-b890-48ef-94ef-82da80d8a5b9_1592x1576.png",
-   "title": "Modern Mandolin Quartet",
-   "url": "https://www.flowstate.fm/p/modern-mandolin-quartet"
   }
  ],
  "kind": "rss",
  "name": "Flow State",
- "updatedAt": "2026-12-05T01:51:42Z"
+ "updatedAt": "2026-12-06T00:59:02Z"
 }
