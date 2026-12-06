@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-06T17:02:36Z",
+   "desc": "DAWN PATROL: music to spend the sunrise hours to from the 40 year overnight sensation, Steven Hall aka Ulyssa’s Nirosta Steel",
+   "duration": null,
+   "id": "https:--herbsundays.substack.com-p-herb-sundays-205-nirosta-steel",
+   "image": "https://substackcdn.com/image/fetch/$s_!r25u!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F75ad3f61-367e-43dd-8989-3fe95935ea4b_2576x2576.jpeg",
+   "title": "Herb Sundays 205: Nirosta Steel",
+   "url": "https://herbsundays.substack.com/p/herb-sundays-205-nirosta-steel"
+  },
+  {
+   "audio": null,
    "date": "2026-11-29T15:35:39Z",
    "desc": "A HERB SUNDAYS™ genre study from the acclaimed Glasgow-born, London-based writer.",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!AU5x!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F034c5a5e-d9a5-410a-98b2-5a6015c9a04e_3000x3000.png",
    "title": "Herb Sundays 192: CFCF",
    "url": "https://herbsundays.substack.com/p/herb-sundays-192-cfcf"
-  },
-  {
-   "audio": null,
-   "date": "2026-06-21T17:27:40Z",
-   "desc": "feat. Veronica Vasicka, Lovefingers, The Hacker, Jeffrey Sfire, Dan Selzer, and more.",
-   "duration": null,
-   "id": "https:--herbsundays.substack.com-p-herb-sundays-191-italo-disco-2-rites",
-   "image": "https://substackcdn.com/image/fetch/$s_!ExT-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd84b0d41-5c11-49b1-bdb8-bed0963eb071_800x800.jpeg",
-   "title": "Herb Sundays 191: Italo Disco 2: Rites of Italo",
-   "url": "https://herbsundays.substack.com/p/herb-sundays-191-italo-disco-2-rites"
   }
  ],
  "kind": "rss",
  "name": "Herb Sundays",
- "updatedAt": "2026-12-01T12:52:52Z"
+ "updatedAt": "2026-12-06T21:30:06Z"
 }

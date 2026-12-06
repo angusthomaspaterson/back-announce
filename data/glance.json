@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "d": "2026-12-06T17:02:36Z",
+   "g": "Writing",
+   "s": "Herb Sundays",
+   "sid": "herb-sundays",
+   "t": "Herb Sundays 205: Nirosta Steel",
+   "u": "https://herbsundays.substack.com/p/herb-sundays-205-nirosta-steel"
+  },
+  {
+   "d": "2026-12-06T10:10:55Z",
+   "g": "Writing",
+   "s": "zensounds (Stephan Kunze)",
+   "sid": "zensounds",
+   "t": "The Barbershop Simulator Trilogy is Complete",
+   "u": "https://www.zensounds.de/p/the-barbershop-simulator-trilogy"
+  },
+  {
    "d": "2026-12-06T00:30:00Z",
    "g": "BBC",
    "s": "SHERELLE",
@@ -39,6 +55,14 @@
    "sid": "bbc-gilles-peterson",
    "t": "Zakia Sewell sits in: Valentina Magaletti in conversation",
    "u": "https://www.bbc.co.uk/sounds/play/m0035f9n"
+  },
+  {
+   "d": "2026-12-05T16:38:05Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "Underground Medicine #9",
+   "u": "https://daily.bandcamp.com/underground-medicine/underground-medicine-9"
   },
   {
    "d": "2026-12-05T15:00:00Z",
@@ -135,34 +159,10 @@
    "sid": "bbc-6-musics-rave-forever",
    "t": "(Disco) House Party!",
    "u": "https://www.bbc.co.uk/sounds/play/m0034n84"
-  },
-  {
-   "d": "2026-12-05T00:00:00Z",
-   "g": "BBC",
-   "s": "The 6 Mix with Mary Anne Hobbs",
-   "sid": "bbc-the-6-mix-with-mary-anne-hobbs",
-   "t": "Queermas takeover with Alex Chapman",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034bt6"
-  },
-  {
-   "d": "2026-12-05T00:00:00Z",
-   "g": "BBC",
-   "s": "Pete Tong",
-   "sid": "bbc-pete-tong",
-   "t": "David Mackay",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034n59"
-  },
-  {
-   "d": "2026-12-04T23:00:00Z",
-   "g": "Bass & DnB",
-   "s": "Spaces In Between w/ Introspekt",
-   "sid": "nts-introspekt",
-   "t": "Spaces In Between w/ Compliments",
-   "u": "https://www.nts.live/shows/introspekt/episodes/introspekt-4th-december-2026"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 363,
+ "newCount": 366,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -228,5 +228,5 @@
   }
  ],
  "sources": 191,
- "updated": "2026-12-06T00:59:02Z"
+ "updated": "2026-12-06T21:30:06Z"
 }
