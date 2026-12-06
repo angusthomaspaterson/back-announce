@@ -5,6 +5,17 @@
  "id": "triplej-blak-out",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r5/Z/5p.aac",
+   "date": "2026-12-06T06:00:00Z",
+   "desc": "Playing nothing but slappers from Indigenous artists, Nooky is doing laps and spinning tracks. Available until 5 Jan. Tracklist: Black Lyrical Kinnection – Fly Our Flag; Yothu Yindi – Treaty; No Fixed Address – We Have Survived; Thelma Plum – Better In Blak [Ft. Barkaa] [triple j Live Recording, One Night Stand Warrnambool, 2024]; Kayps – Tieduprightnow [triple j Like A Version 2026]; trials – pollywaffle; Birdz – Aussie Aussie; Emma Donovan – Blak Nation; Rebecca Hatch – Brown Girl Chronicles.; Baker Boy – THICK SKIN [Ft. Thelma Plum, Emma Donovan, Kee’ahn, Jada Weazel]; Ziggy Ramo – Little …",
+   "duration": "3599",
+   "id": "107442694",
+   "image": "https://live-production.wcms.abc-cdn.net.au/ff64764ab8cec9411ddce5daba680b08?impolicy=wcms_crop_resize&cropH=1125&cropW=1500&xPos=250&yPos=0&width=862&height=647&imformat=generic",
+   "title": "Blak Out, 6 Dec",
+   "until": "2027-01-05T06:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/blak-out/blak-out/107442694"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/qt/Z/6h.aac",
    "date": "2026-11-29T06:00:00Z",
    "desc": "Playing nothing but slappers from Indigenous artists, Nooky is doing laps and spinning tracks. Available until 29 Dec.",
@@ -51,5 +62,5 @@
  ],
  "kind": "abc",
  "name": "Blak Out with Nooky",
- "updatedAt": "2026-11-30T01:23:35Z"
+ "updatedAt": "2026-12-06T21:30:26Z"
 }

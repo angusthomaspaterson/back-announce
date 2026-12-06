@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "d": "2026-12-06T20:00:00Z",
+   "g": "BBC",
+   "s": "Mary Anne Hobbs",
+   "sid": "bbc-mary-anne-hobbs",
+   "t": "Nils Frahm + serpentwithfeet",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034vj6"
+  },
+  {
    "d": "2026-12-06T17:02:36Z",
    "g": "Writing",
    "s": "Herb Sundays",
@@ -15,6 +23,55 @@
    "sid": "zensounds",
    "t": "The Barbershop Simulator Trilogy is Complete",
    "u": "https://www.zensounds.de/p/the-barbershop-simulator-trilogy"
+  },
+  {
+   "d": "2026-12-06T06:00:00Z",
+   "g": "Progressive & Trance",
+   "s": "Resident by Hernan Cattaneo",
+   "sid": "resident",
+   "sp": "Resident by Hernan Cattaneo Resident / Episode 813 / December 05 2026",
+   "t": "Resident / Episode 813 / December 05 2026",
+   "u": "https://podcast.hernancattaneo.com/e/resident-episode-813-december-05-2026/"
+  },
+  {
+   "d": "2026-12-06T06:00:00Z",
+   "g": "triple j",
+   "s": "Blak Out with Nooky",
+   "sid": "triplej-blak-out",
+   "t": "Blak Out, 6 Dec",
+   "u": "https://www.abc.net.au/triplej/programs/blak-out/blak-out/107442694"
+  },
+  {
+   "d": "2026-12-06T04:00:00Z",
+   "g": "BBC",
+   "s": "Pete Tong's Hot Mix",
+   "sid": "bbc-pete-tongs-hot-mix",
+   "t": "Bontan",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034ztm"
+  },
+  {
+   "d": "2026-12-06T03:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Classic Essential Mix",
+   "sid": "bbc-radio-1s-classic-essential-mix",
+   "t": "Jeff Mills 1998",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034zth"
+  },
+  {
+   "d": "2026-12-06T01:00:00Z",
+   "g": "BBC",
+   "s": "SHERELLE",
+   "sid": "bbc-sherelle",
+   "t": "The Sweatbox - with MARTELO",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034vtm"
+  },
+  {
+   "d": "2026-12-06T01:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1 Dance Drum & Bass Mix",
+   "sid": "bbc-radio-1-dance-drum-and-bass-mix",
+   "t": "Chilled D&B with Nasz",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034ztf"
   },
   {
    "d": "2026-12-06T00:30:00Z",
@@ -103,66 +160,10 @@
    "sid": "triplej-mix-up",
    "t": "Mix Up: Saint Ludo",
    "u": "https://www.abc.net.au/triplej/programs/mix-up/saintludo-djset-2026/107446126"
-  },
-  {
-   "d": "2026-12-05T11:00:00Z",
-   "g": "triple j",
-   "s": "Mix Up with Kailyn Crabbe",
-   "sid": "triplej-mix-up",
-   "t": "Mix Up: Jackie Hollander",
-   "u": "https://www.abc.net.au/triplej/programs/mix-up/jackiehollander-djset-2026/107446122"
-  },
-  {
-   "d": "2026-12-05T08:32:05Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "Purple Pilgrims, “Given To The Night”",
-   "u": "https://daily.bandcamp.com/album-of-the-day/purple-pilgrims-given-to-the-night-review"
-  },
-  {
-   "d": "2026-12-05T07:00:00Z",
-   "g": "triple j",
-   "s": "House Party with Shantan Wantan Ichiban and Latifa Tee",
-   "sid": "triplej-house-party",
-   "t": "House Party, 5 Dec",
-   "u": "https://www.abc.net.au/triplej/programs/house-party/house-party/107440452"
-  },
-  {
-   "d": "2026-12-05T04:19:05Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "The Best Latin Music on Bandcamp, November 2026",
-   "u": "https://daily.bandcamp.com/best-latin/the-best-latin-music-on-bandcamp-november-2026"
-  },
-  {
-   "d": "2026-12-05T02:54:05Z",
-   "g": "Radio",
-   "s": "Bandcamp Radio",
-   "sid": "bandcamp-radio",
-   "t": "Post Present Medium",
-   "u": "https://bandcamp.com/radio/1025"
-  },
-  {
-   "d": "2026-12-05T02:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Essential Mix",
-   "sid": "bbc-radio-1s-essential-mix",
-   "t": "Dusky",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034n5c"
-  },
-  {
-   "d": "2026-12-05T01:00:00Z",
-   "g": "BBC",
-   "s": "6 Music's Rave Forever",
-   "sid": "bbc-6-musics-rave-forever",
-   "t": "(Disco) House Party!",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034n84"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 366,
+ "newCount": 373,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -228,5 +229,5 @@
   }
  ],
  "sources": 191,
- "updated": "2026-12-06T21:30:06Z"
+ "updated": "2026-12-06T21:30:26Z"
 }
