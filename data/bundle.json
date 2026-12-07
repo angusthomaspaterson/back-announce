@@ -428,8 +428,140 @@
   "bandcamp-daily": {
    "home": "https://daily.bandcamp.com/",
    "id": "bandcamp-daily",
-   "inboxAt": "2026-11-29T09:06:05Z",
+   "inboxAt": "2026-12-07T01:29:44Z",
    "items": [
+    {
+     "date": "2026-12-12T22:08:44Z",
+     "desc": "The rap duo share their strategies for surviving life on the road.",
+     "id": "features-tour-tips-from-armand-hammer",
+     "image": "https://f4.bcbits.com/img/0048764642_180",
+     "published": "2026-12-04T00:00:00Z",
+     "releaseAt": "2026-12-13T11:29:44Z",
+     "tags": "Features · published 4 Dec",
+     "title": "Tour Tips From Armand Hammer",
+     "url": "https://daily.bandcamp.com/features/tour-tips-from-armand-hammer"
+    },
+    {
+     "date": "2026-12-12T02:39:44Z",
+     "desc": "",
+     "id": "features-lorenzo-senni-persona-interview",
+     "image": "https://f4.bcbits.com/img/0048764545_150.jpg",
+     "published": "2026-12-04T00:00:00Z",
+     "releaseAt": "2026-12-12T21:29:44Z",
+     "tags": "Features · published 4 Dec",
+     "title": "On “All Ages,” Lorenzo Senni Relives His Punk-Rock Past",
+     "url": "https://daily.bandcamp.com/features/lorenzo-senni-persona-interview"
+    },
+    {
+     "date": "2026-12-11T21:24:44Z",
+     "desc": "",
+     "id": "album-of-the-day-morphine-cocoon-review",
+     "image": "https://f4.bcbits.com/img/0048920522_2.jpg",
+     "published": "2026-12-04T00:00:00Z",
+     "releaseAt": "2026-12-12T07:29:44Z",
+     "tags": "Album Of The Day · published 4 Dec",
+     "title": "Morphine, “Cocoon”",
+     "url": "https://daily.bandcamp.com/album-of-the-day/morphine-cocoon-review"
+    },
+    {
+     "date": "2026-12-11T08:15:44Z",
+     "desc": "",
+     "id": "scene-report-mexico-city-rock-scene-report",
+     "image": "https://f4.bcbits.com/img/0048936500_150.jpg",
+     "published": "2026-12-03T00:00:00Z",
+     "releaseAt": "2026-12-11T17:29:44Z",
+     "tags": "Scene Report · published 3 Dec",
+     "title": "The Noisy New Era of Chilango Rock",
+     "url": "https://daily.bandcamp.com/scene-report/mexico-city-rock-scene-report"
+    },
+    {
+     "date": "2026-12-10T10:34:44Z",
+     "desc": "",
+     "id": "album-of-the-day-damon-locks-d-composed-dawning-review",
+     "image": "https://f4.bcbits.com/img/0048917566_2.jpg",
+     "published": "2026-12-03T00:00:00Z",
+     "releaseAt": "2026-12-11T03:29:44Z",
+     "tags": "Album Of The Day · published 3 Dec",
+     "title": "Damon Locks & D-Composed, “Dawning”",
+     "url": "https://daily.bandcamp.com/album-of-the-day/damon-locks-d-composed-dawning-review"
+    },
+    {
+     "date": "2026-12-10T10:00:44Z",
+     "desc": "",
+     "id": "tape-label-report-the-tape-label-report-november-2026",
+     "image": "https://f4.bcbits.com/img/0048921195_150.jpg",
+     "published": "2026-12-02T00:00:00Z",
+     "releaseAt": "2026-12-10T13:29:44Z",
+     "tags": "Tape Label Report · published 2 Dec",
+     "title": "The Tape Label Report, November 2026",
+     "url": "https://daily.bandcamp.com/tape-label-report/the-tape-label-report-november-2026"
+    },
+    {
+     "date": "2026-12-09T12:00:44Z",
+     "desc": "",
+     "id": "album-of-the-day-various-artists-sound-city-joburg-south-africas-township-soul-1969-1981-review",
+     "image": "https://f4.bcbits.com/img/0048807960_2.jpg",
+     "published": "2026-12-02T00:00:00Z",
+     "releaseAt": "2026-12-09T23:29:44Z",
+     "tags": "Album Of The Day · published 2 Dec",
+     "title": "Various Artists, “Sound City Joburg: South Africa’s Township Soul 1969-1981”",
+     "url": "https://daily.bandcamp.com/album-of-the-day/various-artists-sound-city-joburg-south-africas-township-soul-1969-1981-review"
+    },
+    {
+     "date": "2026-12-08T22:54:44Z",
+     "desc": "",
+     "id": "features-cuban-beat-and-fantasia-feature",
+     "image": "https://f4.bcbits.com/img/0048804125_150.jpg",
+     "published": "2026-12-01T00:00:00Z",
+     "releaseAt": "2026-12-09T09:29:44Z",
+     "tags": "Features · published 1 Dec",
+     "title": "“Cuban Funk” Is A Myth. “Beat & Fantasia” Has the Receipts.",
+     "url": "https://daily.bandcamp.com/features/cuban-beat-and-fantasia-feature"
+    },
+    {
+     "date": "2026-12-08T04:35:44Z",
+     "desc": "",
+     "id": "album-of-the-day-anton-anishchanka-imsara-review",
+     "image": "https://f4.bcbits.com/img/0048790500_2.jpg",
+     "published": "2026-12-01T00:00:00Z",
+     "releaseAt": "2026-12-08T19:29:44Z",
+     "tags": "Album Of The Day · published 1 Dec",
+     "title": "Anton Anishchanka, “IMŠARA”",
+     "url": "https://daily.bandcamp.com/album-of-the-day/anton-anishchanka-imsara-review"
+    },
+    {
+     "date": "2026-12-07T13:42:44Z",
+     "desc": "",
+     "id": "features-the-hopes-and-fears-of-bethlehem",
+     "image": "https://f4.bcbits.com/img/0048804069_150.jpg",
+     "published": "2026-11-30T00:00:00Z",
+     "releaseAt": "2026-12-08T05:29:44Z",
+     "tags": "Features · published 30 Nov",
+     "title": "The Hopes and Fears of “Bethlehem”",
+     "url": "https://daily.bandcamp.com/features/the-hopes-and-fears-of-bethlehem"
+    },
+    {
+     "date": "2026-12-06T23:40:00Z",
+     "desc": "",
+     "id": "album-of-the-day-saba-lou-nothing-but-love",
+     "image": "https://f4.bcbits.com/img/0048766887_2.jpg",
+     "published": "2026-11-30T00:00:00Z",
+     "releaseAt": "2026-12-07T01:29:44Z",
+     "tags": "Album Of The Day · published 30 Nov",
+     "title": "Saba Lou, “Nothing But Love”",
+     "url": "https://daily.bandcamp.com/album-of-the-day/saba-lou-nothing-but-love"
+    },
+    {
+     "date": "2026-12-06T21:06:44Z",
+     "desc": "",
+     "id": "lists-dead-moon-rising",
+     "image": "https://f4.bcbits.com/img/0048765747_150.jpg",
+     "published": "2026-11-30T00:00:00Z",
+     "releaseAt": "2026-12-07T15:29:44Z",
+     "tags": "Lists · published 30 Nov",
+     "title": "Dead Moon Rising",
+     "url": "https://daily.bandcamp.com/lists/dead-moon-rising"
+    },
     {
      "date": "2026-12-05T16:38:05Z",
      "desc": "Ingrid Kerr of legendary '80s/'90s DIY punk collective Konkurrent and hardcore punk band Nog Watt tells all.",
@@ -921,74 +1053,11 @@
      "tags": "Best Punk",
      "title": "The Best Punk on Bandcamp, October 2026",
      "url": "https://daily.bandcamp.com/best-punk/the-best-punk-on-bandcamp-october-2026"
-    },
-    {
-     "date": "2026-11-02T00:00:00Z",
-     "desc": "",
-     "id": "best-hip-hop-the-best-hip-hop-on-bandcamp-october-2026",
-     "image": "https://f4.bcbits.com/img/0048327069_150.jpg",
-     "tags": "Best Hip-Hop",
-     "title": "The Best Hip-Hop on Bandcamp, October 2026",
-     "url": "https://daily.bandcamp.com/best-hip-hop/the-best-hip-hop-on-bandcamp-october-2026"
-    },
-    {
-     "date": "2026-11-02T00:00:00Z",
-     "desc": "",
-     "id": "features-bandcamp-fridays",
-     "image": "https://f4.bcbits.com/img/0047631843_150.jpg",
-     "tags": "Features",
-     "title": "This Friday is Bandcamp Friday",
-     "url": "https://daily.bandcamp.com/features/bandcamp-fridays"
-    },
-    {
-     "date": "2026-10-30T00:00:00Z",
-     "desc": "",
-     "id": "scene-report-manila-philippines-underground-scene-report",
-     "image": "https://f4.bcbits.com/img/0048271725_150.jpg",
-     "tags": "Scene Report",
-     "title": "Diego Mapa’s Guide to the Manila Underground",
-     "url": "https://daily.bandcamp.com/scene-report/manila-philippines-underground-scene-report"
-    },
-    {
-     "date": "2026-10-30T00:00:00Z",
-     "desc": "",
-     "id": "essential-releases-essential-releases-october-30-2026",
-     "image": "https://f4.bcbits.com/img/0048230463_150.jpg",
-     "tags": "Essential Releases",
-     "title": "Essential Releases, October 30, 2026",
-     "url": "https://daily.bandcamp.com/essential-releases/essential-releases-october-30-2026"
-    },
-    {
-     "date": "2026-10-30T00:00:00Z",
-     "desc": "",
-     "id": "album-of-the-day-or-music-for-empty-stadiums-review",
-     "image": "https://f4.bcbits.com/img/0048230912_2.jpg",
-     "tags": "Album Of The Day",
-     "title": "OR, “Music for Empty Stadiums”",
-     "url": "https://daily.bandcamp.com/album-of-the-day/or-music-for-empty-stadiums-review"
-    },
-    {
-     "date": "2026-10-29T00:00:00Z",
-     "desc": "",
-     "id": "scene-report-uruguay-indie-scene-report",
-     "image": "https://f4.bcbits.com/img/0048230363_150.jpg",
-     "tags": "Scene Report",
-     "title": "In Uruguay, A Treasure Trove of Indie Rock, Synth-Pop, and Candombe",
-     "url": "https://daily.bandcamp.com/scene-report/uruguay-indie-scene-report"
-    },
-    {
-     "date": "2026-10-29T00:00:00Z",
-     "desc": "",
-     "id": "features-andy-shauf-the-party-interview",
-     "image": "https://f4.bcbits.com/img/0048194067_150.jpg",
-     "tags": "Features",
-     "title": "Andy Shauf on Ten Years of “The Party”",
-     "url": "https://daily.bandcamp.com/features/andy-shauf-the-party-interview"
     }
    ],
    "kind": "manual",
    "name": "Bandcamp Daily",
-   "updatedAt": "2026-11-29T09:06:05Z"
+   "updatedAt": "2026-12-07T01:29:44Z"
   },
   "bandcamp-notes": {
    "about": "Discover new music and directly support the artists who make it.",
@@ -1084,8 +1153,52 @@
   "bandcamp-radio": {
    "home": "https://bandcamp.com/radio",
    "id": "bandcamp-radio",
-   "inboxAt": "2026-11-29T09:06:05Z",
+   "inboxAt": "2026-12-07T01:29:44Z",
    "items": [
+    {
+     "date": "2026-12-12T01:21:44Z",
+     "desc": "Matt Weed and Eric Jernigan send their long-running post-metal band Rosetta off into the sunset with one final album, the deeply moving grief meditation 'Temporal Lapse.' Hosted by Brad Sanders . Featuring Rosetta .",
+     "id": "radio-the-metal-show-1032",
+     "image": "https://f4.bcbits.com/img/0048896636_170.jpg",
+     "published": "2026-12-04T00:00:00Z",
+     "releaseAt": "2026-12-12T07:29:44Z",
+     "tags": "The Metal Show · published 4 Dec",
+     "title": "The Metal Show: Rosetta",
+     "url": "https://bandcamp.com/radio/the-metal-show/1032"
+    },
+    {
+     "date": "2026-12-10T04:09:44Z",
+     "desc": "Bristol legend Pinch celebrates 20 years of Tectonic, with the release of the second volume of a compilation showcasing new and longtime collaborators of the label, including Roska, Jay Carder and Beatrice M. Plus Kikelomo reflects on her recent trip to Nyege Nyege festival. Hosted by Emily Dust . Featuring Pinch , and Kikelomo.",
+     "id": "radio-bandcamp-electronic-1030",
+     "image": "https://f4.bcbits.com/img/0048896293_170.jpg",
+     "published": "2026-12-02T00:00:00Z",
+     "releaseAt": "2026-12-10T13:29:44Z",
+     "tags": "Bandcamp Electronic · published 2 Dec",
+     "title": "Bandcamp Electronic: Pinch: 20 Years of Tectonic",
+     "url": "https://bandcamp.com/radio/bandcamp-electronic/1030"
+    },
+    {
+     "date": "2026-12-08T00:01:44Z",
+     "desc": "Producer, turntablist and DJ NikNak walks us through her high concept new album, Azul",
+     "id": "radio-1026",
+     "image": "https://f4.bcbits.com/img/0048688594_170.jpg",
+     "published": "2026-11-29T00:00:00Z",
+     "releaseAt": "2026-12-08T19:29:44Z",
+     "tags": "published 29 Nov",
+     "title": "NikNak",
+     "url": "https://bandcamp.com/radio/1026"
+    },
+    {
+     "date": "2026-12-06T22:50:00Z",
+     "desc": "The Swiss post-doom duo E-L-R join the show to discuss the tumult and triumph of making their new album, 'Atropa.' Hosted by Brad Sanders . Featuring E-L-R .",
+     "id": "radio-the-metal-show-1021",
+     "image": "https://f4.bcbits.com/img/0048330093_170.jpg",
+     "published": "2026-11-20T00:00:00Z",
+     "releaseAt": "2026-12-07T01:29:44Z",
+     "tags": "The Metal Show · published 20 Nov",
+     "title": "The Metal Show: E-L-R",
+     "url": "https://bandcamp.com/radio/the-metal-show/1021"
+    },
     {
      "date": "2026-12-05T02:54:05Z",
      "desc": "Guest DJ Martin Douglas interviews Dean Spunt of Post Present Medium about the underground label's 20 years of existence. Hosted by Martin Douglas . Featuring Post Present Medium .",
@@ -1230,9 +1343,9 @@
     }
    ],
    "kind": "manual",
-   "more": 11,
+   "more": 7,
    "name": "Bandcamp Radio",
-   "updatedAt": "2026-11-29T09:06:05Z"
+   "updatedAt": "2026-12-07T01:29:44Z"
   },
   "bbc-6-musics-rave-forever": {
    "about": "A wall-to-wall celebration of dance music from across the decades.",
@@ -14110,10 +14223,10 @@
     "ok": true
    },
    "bandcamp-daily": {
-    "at": "2026-11-29T09:06:05Z",
-    "count": 55,
+    "at": "2026-12-07T01:29:44Z",
+    "count": 60,
     "inbox": true,
-    "newest": "2026-11-29T09:06:05Z",
+    "newest": "2026-12-06T10:31:44Z",
     "ok": true
    },
    "bandcamp-notes": {
@@ -14123,10 +14236,10 @@
     "ok": true
    },
    "bandcamp-radio": {
-    "at": "2026-11-29T09:06:05Z",
+    "at": "2026-12-07T01:29:44Z",
     "count": 25,
     "inbox": true,
-    "newest": "2026-11-29T09:06:05Z",
+    "newest": "2026-12-06T08:38:44Z",
     "ok": true
    },
    "bbc-6-musics-rave-forever": {

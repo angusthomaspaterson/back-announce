@@ -1,8 +1,52 @@
 {
  "home": "https://bandcamp.com/radio",
  "id": "bandcamp-radio",
- "inboxAt": "2026-11-29T09:06:05Z",
+ "inboxAt": "2026-12-07T01:29:44Z",
  "items": [
+  {
+   "date": "2026-12-12T01:21:44Z",
+   "desc": "Matt Weed and Eric Jernigan send their long-running post-metal band Rosetta off into the sunset with one final album, the deeply moving grief meditation 'Temporal Lapse.' Hosted by Brad Sanders . Featuring Rosetta .",
+   "id": "radio-the-metal-show-1032",
+   "image": "https://f4.bcbits.com/img/0048896636_170.jpg",
+   "published": "2026-12-04T00:00:00Z",
+   "releaseAt": "2026-12-12T07:29:44Z",
+   "tags": "The Metal Show · published 4 Dec",
+   "title": "The Metal Show: Rosetta",
+   "url": "https://bandcamp.com/radio/the-metal-show/1032"
+  },
+  {
+   "date": "2026-12-10T04:09:44Z",
+   "desc": "Bristol legend Pinch celebrates 20 years of Tectonic, with the release of the second volume of a compilation showcasing new and longtime collaborators of the label, including Roska, Jay Carder and Beatrice M. Plus Kikelomo reflects on her recent trip to Nyege Nyege festival. Hosted by Emily Dust . Featuring Pinch , and Kikelomo.",
+   "id": "radio-bandcamp-electronic-1030",
+   "image": "https://f4.bcbits.com/img/0048896293_170.jpg",
+   "published": "2026-12-02T00:00:00Z",
+   "releaseAt": "2026-12-10T13:29:44Z",
+   "tags": "Bandcamp Electronic · published 2 Dec",
+   "title": "Bandcamp Electronic: Pinch: 20 Years of Tectonic",
+   "url": "https://bandcamp.com/radio/bandcamp-electronic/1030"
+  },
+  {
+   "date": "2026-12-08T00:01:44Z",
+   "desc": "Producer, turntablist and DJ NikNak walks us through her high concept new album, Azul",
+   "id": "radio-1026",
+   "image": "https://f4.bcbits.com/img/0048688594_170.jpg",
+   "published": "2026-11-29T00:00:00Z",
+   "releaseAt": "2026-12-08T19:29:44Z",
+   "tags": "published 29 Nov",
+   "title": "NikNak",
+   "url": "https://bandcamp.com/radio/1026"
+  },
+  {
+   "date": "2026-12-06T22:50:00Z",
+   "desc": "The Swiss post-doom duo E-L-R join the show to discuss the tumult and triumph of making their new album, 'Atropa.' Hosted by Brad Sanders . Featuring E-L-R .",
+   "id": "radio-the-metal-show-1021",
+   "image": "https://f4.bcbits.com/img/0048330093_170.jpg",
+   "published": "2026-11-20T00:00:00Z",
+   "releaseAt": "2026-12-07T01:29:44Z",
+   "tags": "The Metal Show · published 20 Nov",
+   "title": "The Metal Show: E-L-R",
+   "url": "https://bandcamp.com/radio/the-metal-show/1021"
+  },
   {
    "date": "2026-12-05T02:54:05Z",
    "desc": "Guest DJ Martin Douglas interviews Dean Spunt of Post Present Medium about the underground label's 20 years of existence. Hosted by Martin Douglas . Featuring Post Present Medium .",
@@ -207,45 +251,9 @@
    "tags": "The Metal Show",
    "title": "The Metal Show: Bobbie Dazzle",
    "url": "https://bandcamp.com/radio/the-metal-show/1006"
-  },
-  {
-   "date": "2026-10-07T00:00:00Z",
-   "desc": "Zora Jones joins Emily to talk about '50 Bullets To The Heart' which is her first new album in five years, the launch of her own imprint Bellyfat, her first live performance of the album and her love of Scarface. Hosted by Emily Dust . Featuring Zora Jones and Bushbby.",
-   "id": "radio-bandcamp-electronic-1005",
-   "image": "https://f4.bcbits.com/img/0047534360_170.jpg",
-   "tags": "Bandcamp Electronic",
-   "title": "Bandcamp Electronic: Zora Jones",
-   "url": "https://bandcamp.com/radio/bandcamp-electronic/1005"
-  },
-  {
-   "date": "2026-10-05T00:00:00Z",
-   "desc": "LA's Megiapa talks to Tina Edwards about her debut on International Anthem Hosted by Tina Edwards . Featuring megiapa .",
-   "id": "radio-bandcamp-selects-1004",
-   "image": "https://f4.bcbits.com/img/0047428047_170.jpg",
-   "tags": "Bandcamp Selects",
-   "title": "Bandcamp Selects: Megiapa",
-   "url": "https://bandcamp.com/radio/bandcamp-selects/1004"
-  },
-  {
-   "date": "2026-10-02T00:00:00Z",
-   "desc": "JIREH joins the show to talk Rope Burn — an one of one project from the baton rouge native. We discuss the project in full, along with his trajectory as an artist. This is what he was destined for. Hosted by Stoney Creation . Featuring JIREH .",
-   "id": "radio-the-hip-hop-show-1007",
-   "image": "https://f4.bcbits.com/img/0047632685_170.jpg",
-   "tags": "The Hip Hop Show",
-   "title": "The Hip Hop Show: JIREH",
-   "url": "https://bandcamp.com/radio/the-hip-hop-show/1007"
-  },
-  {
-   "date": "2026-09-30T00:00:00Z",
-   "desc": "Dummy talk about new LP \"do you love the color of the sky?\" plus favorite tracks from April Magazine, Windy & Carl, and more. Hosted by Mariana Timony . Featuring Dummy .",
-   "id": "radio-the-indie-show-988",
-   "image": "https://f4.bcbits.com/img/0046863042_170.jpg",
-   "tags": "The Indie Show",
-   "title": "The Indie Show: Dummy",
-   "url": "https://bandcamp.com/radio/the-indie-show/988"
   }
  ],
  "kind": "manual",
  "name": "Bandcamp Radio",
- "updatedAt": "2026-11-29T09:06:05Z"
+ "updatedAt": "2026-12-07T01:29:44Z"
 }

@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "d": "2026-12-06T23:40:00Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "Saba Lou, “Nothing But Love”",
+   "u": "https://daily.bandcamp.com/album-of-the-day/saba-lou-nothing-but-love"
+  },
+  {
    "d": "2026-12-06T23:21:00Z",
    "g": "Writing",
    "s": "Mixmag Australia/Asia",
@@ -23,6 +31,14 @@
    "sid": "bbc-radio-1s-chillest-show-with-sian-eleri",
    "t": "BICEP Chill Mix",
    "u": "https://www.bbc.co.uk/sounds/play/m0034zvv"
+  },
+  {
+   "d": "2026-12-06T22:50:00Z",
+   "g": "Radio",
+   "s": "Bandcamp Radio",
+   "sid": "bandcamp-radio",
+   "t": "The Metal Show: E-L-R",
+   "u": "https://bandcamp.com/radio/the-metal-show/1021"
   },
   {
    "d": "2026-12-06T22:00:49Z",
@@ -144,26 +160,10 @@
    "sid": "bbc-radio-1s-drum-and-bass-show",
    "t": "with Charlie Tee: Drop of the Week from GRiZ and A Little Sound!",
    "u": "https://www.bbc.co.uk/sounds/play/m0034zt9"
-  },
-  {
-   "d": "2026-12-05T18:00:00Z",
-   "g": "BBC",
-   "s": "Gilles Peterson on 6 Music",
-   "sid": "bbc-gilles-peterson",
-   "t": "Zakia Sewell sits in: Valentina Magaletti in conversation",
-   "u": "https://www.bbc.co.uk/sounds/play/m0035f9n"
-  },
-  {
-   "d": "2026-12-05T16:38:05Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "Underground Medicine #9",
-   "u": "https://daily.bandcamp.com/underground-medicine/underground-medicine-9"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 378,
+ "newCount": 380,
  "paused": 0,
  "releases": [],
  "saved": [
