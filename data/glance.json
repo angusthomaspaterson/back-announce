@@ -57,6 +57,14 @@
    "u": "https://www.bbc.co.uk/sounds/play/m0034vj8"
   },
   {
+   "d": "2026-12-06T21:06:44Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "Dead Moon Rising",
+   "u": "https://daily.bandcamp.com/lists/dead-moon-rising"
+  },
+  {
    "d": "2026-12-06T20:00:00Z",
    "g": "BBC",
    "s": "Mary Anne Hobbs",
@@ -152,18 +160,10 @@
    "sid": "flow-state",
    "t": "Flow State x Sound Mass Tee",
    "u": "https://www.flowstate.fm/p/flow-state-x-sound-mass-tee"
-  },
-  {
-   "d": "2026-12-06T00:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Drum & Bass Show",
-   "sid": "bbc-radio-1s-drum-and-bass-show",
-   "t": "with Charlie Tee: Drop of the Week from GRiZ and A Little Sound!",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034zt9"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 380,
+ "newCount": 382,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -229,5 +229,5 @@
   }
  ],
  "sources": 191,
- "updated": "2026-12-07T01:14:05Z"
+ "updated": "2026-12-07T21:30:06Z"
 }
