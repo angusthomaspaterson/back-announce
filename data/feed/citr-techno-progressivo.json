@@ -5,6 +5,16 @@
  "id": "citr-techno-progressivo",
  "items": [
   {
+   "audio": "https://api.spreaker.com/download/episode/76892559/techno_progressivo_55374_171048_december_06_20_00_00.mp3",
+   "date": "2026-12-07T03:00:00Z",
+   "desc": "Line.y Interview + Guest mix",
+   "duration": "3601",
+   "id": "https:--playlist.citr.ca-podcasting-audio-2026-Techno-Progressivo-55374-171048-December-06-20-00-00.mp3",
+   "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/afafa78131b8ffa09273ae30bbd41445.jpg",
+   "title": "Line.y Interview + Guest mix",
+   "url": "https://www.spreaker.com/episode/line-y-interview-guest-mix--76892559"
+  },
+  {
    "audio": "https://api.spreaker.com/download/episode/76129856/techno_progressivo_55373_171047_november_01_20_00_00.mp3",
    "date": "2026-11-02T03:00:00Z",
    "desc": "Chris Larson Interview",
@@ -243,19 +253,9 @@
    "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/afafa78131b8ffa09273ae30bbd41445.jpg",
    "title": "apaull Guest Mix",
    "url": "https://www.spreaker.com/episode/apaull-guest-mix--66145498"
-  },
-  {
-   "audio": "https://api.spreaker.com/download/episode/66062987/techno_progressivo_52018_167692_may_11_20_00_00.mp3",
-   "date": "2025-05-12T03:00:00Z",
-   "desc": "XIE Guest Mix",
-   "duration": "3601",
-   "id": "https:--playlist.citr.ca-podcasting-audio-2025-Techno-Progressivo-52018-167692-May-11-20-00-00.mp3",
-   "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/afafa78131b8ffa09273ae30bbd41445.jpg",
-   "title": "XIE Guest Mix",
-   "url": "https://www.spreaker.com/episode/xie-guest-mix--66062987"
   }
  ],
  "kind": "rss",
  "name": "CiTR: Techno Progressivo",
- "updatedAt": "2026-11-03T01:37:20Z"
+ "updatedAt": "2026-12-07T21:30:30Z"
 }

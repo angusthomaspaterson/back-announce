@@ -5,9 +5,20 @@
  "id": "doublej-classic-albums",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r6/Z/b7.aac",
+   "date": "2026-12-07T07:00:00Z",
+   "desc": "Between its hostility and vulnerability, dark humour and despair, its melody and noise lies the unsettling power and enduring appeal of this alternative metal touchstone. Available until 7 Dec. Tracklist: Faith No More – Land of Sunshine; Faith No More – Caffeine; Faith No More – Midlife Crisis; Faith No More – RV; Faith No More – Everything's Ruined; Faith No More – Be Aggressive; Faith No More – Jizzlobber; Faith No More – Easy; Mumford & Sons – Prizefighter; Big Thief – Paul",
+   "duration": "3600",
+   "id": "107423314",
+   "image": "https://live-production.wcms.abc-cdn.net.au/100a3e8648e8303b3a6d0f015df67026?impolicy=wcms_watermark_abc&cropH=1125&cropW=2000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+   "title": "Faith No More - Angel Dust",
+   "until": "2027-12-07T07:00:00Z",
+   "url": "https://www.abc.net.au/listen/programs/doublej-classic-albums/classic-albums-faith-no-more-angel-dust/107423314"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/qu/Z/6p.aac",
    "date": "2026-11-30T07:00:00Z",
-   "desc": "Brimming with heart, hooks and singalong immediacy - a cult classic of 1990s Australian alternative music turns 30. Available until 30 Nov. Tracklist: Rebecca's Empire – In Deep; Rebecca's Empire – So Rude; Rebecca's Empire – Way Of All Things; Rebecca's Empire – Saturn; Rebecca's Empire – Falling Star; Rebecca's Empire – Empty; Rebecca's Empire – Mirage; Eliza Hull – Hotel Room; Hermanos Gutiérrez – Elegantly Wasted [Ft. Leon Bridges]; Ricky Albeck – Famous Friends; The Hold Steady – Spinners",
+   "desc": "Brimming with heart, hooks and singalong immediacy - a cult classic of 1990s Australian alternative music turns 30. Available until 30 Nov. Tracklist: Rebecca's Empire – In Deep; Rebecca's Empire – So Rude; Rebecca's Empire – Way Of All Things; Rebecca's Empire – Saturn; Rebecca's Empire – Falling Star; Rebecca's Empire – Empty; Rebecca's Empire – Mirage; Eliza Hull – Hotel Room; Hermanos Gutiérrez – Elegantly Wasted [Ft. Leon Bridges]; Ricky Albeck, Ricky Albeck – Famous Friends; The Hold Steady – Spinners",
    "duration": "3600",
    "id": "107396908",
    "image": "https://live-production.wcms.abc-cdn.net.au/394efc7bd061ab5093abe171b7650b8b?impolicy=wcms_watermark_abc&cropH=1125&cropW=2000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
@@ -62,7 +73,7 @@
   {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/pq/Z/d6.aac",
    "date": "2026-10-26T07:00:00Z",
-   "desc": "KICK IT!! Revisit the landmark debut album that paved the way for hip hop's arrival into the mainstream. Available until 26 Oct. Tracklist: Beastie Boys – Rhymin & Stealin; Beastie Boys – She's Crafty; Beastie Boys – Posse In Effect; Beastie Boys – No Sleep Till Brooklyn; Beastie Boys – Paul Revere; Beastie Boys – Hold It Now, Hit It; Beastie Boys – Time To Get Ill; Dan Sultan – There's A River; Bumpy – Feel Good; Okkervil River – Down Down The Deep River; Ricky Albeck – Famous Friends",
+   "desc": "KICK IT!! Revisit the landmark debut album that paved the way for hip hop's arrival into the mainstream. Available until 26 Oct. Tracklist: Beastie Boys – Rhymin & Stealin; Beastie Boys – She's Crafty; Beastie Boys – Posse In Effect; Beastie Boys – No Sleep Till Brooklyn; Beastie Boys – Paul Revere; Beastie Boys – Hold It Now, Hit It; Beastie Boys – Time To Get Ill; Dan Sultan – There's A River; Bumpy – Feel Good; Okkervil River – Down Down The Deep River; Ricky Albeck, Ricky Albeck – Famous Friends",
    "duration": "3599",
    "id": "107261796",
    "image": "https://live-production.wcms.abc-cdn.net.au/d4ab04e9e0a5eea2f5953271a3f42bc2?impolicy=wcms_watermark_abc&cropH=1125&cropW=2000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
@@ -102,20 +113,9 @@
    "title": "ABBA - Arrival",
    "until": "2027-10-05T07:00:00Z",
    "url": "https://www.abc.net.au/listen/programs/doublej-classic-albums/classic-albums-abba-arrival/107183610"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/ou/Z/2n.aac",
-   "date": "2026-09-28T08:00:00Z",
-   "desc": "20 years ago Kevin Mitchell tapped into the magic of suburban life and struck gold with his breakout second solo album. Available until 28 Sep. Tracklist: Bob Evans – Don't You Think It's Time?; Bob Evans – Friend; Bob Evans – Nowhere Without You; Bob Evans – Sadness & Whiskey; Bob Evans – Flame; Bob Evans – Don't Walk Alone; Bob Evans – Rocks in My Head; Bob Evans – Comin' Around; Bob Evans – Darlin' Won't You Come?; Danielle Ponder – Sun And Moon; You Am I – Heavy Heart; Leon Bridges – Illusion; Jay Som – Float [Ft. Jim Adkins]",
-   "duration": "3600",
-   "id": "107155186",
-   "image": "https://live-production.wcms.abc-cdn.net.au/fa76bce2bc1a2a0ffa5190b6b8ee73a1?impolicy=wcms_watermark_abc&cropH=1125&cropW=2000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-   "title": "Bob Evans - Suburban Songbook",
-   "until": "2027-09-28T08:00:00Z",
-   "url": "https://www.abc.net.au/listen/programs/doublej-classic-albums/classic-albums-bob-evans-suburban-songbook/107155186"
   }
  ],
  "kind": "abc",
  "name": "Classic Albums with Caz Tran",
- "updatedAt": "2026-12-01T12:59:54Z"
+ "updatedAt": "2026-12-07T21:30:30Z"
 }

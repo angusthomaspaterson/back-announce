@@ -5,6 +5,16 @@
  "id": "balance-music",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2451313464-balance-series-danny-howells-live-balance-croatia-2026.mp3",
+   "date": "2026-12-07T00:00:00Z",
+   "desc": "Recording of Danny Howells's warm-up set from Barbarellas at Balance Croatia 2026. @user-175274758 ________________________________________________ BALANCE CROATIA 2027 Thu 5th Aug - Mon 9th Aug 2026 The Garden Resort, Tisno Early Bird and First Release tickets SOLD OUT _________________________________________________ Balance Croatia full four day festival tickets are SOLD OUT. Day Tickets coming soon. _________________________________________________ Balance x Bedrock @ Barbarellas Discotheque Thu 5th Aug w/ John DIgweed Simon Vuarambon Tickets available on Tue 8 December from Balance Croat…",
+   "duration": "02:29:12",
+   "id": "tag:soundcloud-2010:tracks-2451313464",
+   "image": "https://i1.sndcdn.com/artworks-JHJQa0cmr1RDKTLO-7UWGqg-t3000x3000.jpg",
+   "title": "Danny Howells: Live from Balance Croatia 2026",
+   "url": "https://soundcloud.com/balance-series/danny-howells-live-balance-croatia-2026"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2449800072-balance-series-balance-selections-395-kyotto.mp3",
    "date": "2026-12-04T00:00:00Z",
    "desc": "Growing up in a musical family in Sri Lanka, Jesse Joel Pollocks, better known as Kyotto, developed an appreciation for music that stretched from country and blues to the creative sound design of trance and dubstep. Today, he heads up the CRFT Music imprint and has become an integral part of Sri Lanka's thriving underground scene. On this Balance Selections mix, it's easy to hear why Kyotto is so highly regarded in a scene rich with talent. Featuring music from Maze 28 & Ricky Ryan and Matthew Sona, alongside a wealth of his own productions and remixes, this is an impressive two-hour excursio…",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-jKGDcw3OqnqsdZNL-XzFP5w-t3000x3000.jpg",
    "title": "DJ Ruby: Live from Balance Croatia 2026",
    "url": "https://soundcloud.com/balance-series/dj-ruby-live-from-balance-croatia"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2402866365-balance-series-balance-selections-384-david.mp3",
-   "date": "2026-09-18T00:00:00Z",
-   "desc": "David Mayer’s sound reflects a life spent moving between cultures. Raised across Germany, Spain and Norway before settling in Berlin in 2004, he developed an approach to dance music that has never sat comfortably inside a single genre. House and techno form the foundation, but the real through-line is rhythm: funked-up low end, muscular four-on-the-floor grooves and a sense of swing that keeps even his deeper productions firmly connected to the dancefloor. As both a DJ and producer, Mayer favours music with weight and immediacy, balancing hypnotic detail with an instinct for hooks and forward…",
-   "duration": "01:03:48",
-   "id": "tag:soundcloud-2010:tracks-2402866365",
-   "image": "https://i1.sndcdn.com/artworks-uCDo9PmqPiz7agyi-S67mVQ-t3000x3000.jpg",
-   "title": "Balance Selections 384: David Mayer",
-   "url": "https://soundcloud.com/balance-series/balance-selections-384-david"
   }
  ],
  "kind": "rss",
  "name": "Balance Music (Selections)",
- "updatedAt": "2026-12-05T01:51:42Z"
+ "updatedAt": "2026-12-07T21:30:30Z"
 }

@@ -5,6 +5,16 @@
  "id": "gilles-peterson",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2451846801-gillespeterson-gilles-peterson-thakzin-juan.mp3",
+   "date": "2026-12-07T17:54:41Z",
+   "desc": "Gilles Peterson - Thakzin + Juan Atkins - 21.11.26 by gillespeterson",
+   "duration": "02:59:46",
+   "id": "tag:soundcloud-2010:tracks-2451846801",
+   "image": "https://i1.sndcdn.com/artworks-ynvNHpbBmrCGZM3c-M84fmQ-t3000x3000.jpg",
+   "title": "Gilles Peterson - Thakzin + Juan Atkins - 21.11.26",
+   "url": "https://soundcloud.com/gillespeterson/gilles-peterson-thakzin-juan"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2441781513-gillespeterson-gilles-peterson-edu-lobo-14-11.mp3",
    "date": "2026-11-20T15:04:25Z",
    "desc": "GIlles Peterson - Edu Lobo - 14.11.26 by gillespeterson",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-QNCUuqlb9rJRk0r0-g3Xygw-t3000x3000.png",
    "title": "Gilles Peterson - Ruti  and more! - 16.05.26",
    "url": "https://soundcloud.com/gillespeterson/gilles-peterson-ruti-and-more"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2318049767-gillespeterson-gilles-peterson-shy-one-chat.mp3",
-   "date": "2026-05-10T14:21:41Z",
-   "desc": "Gilles Peterson - Shy One Chat + Music - 09.05.26 by gillespeterson",
-   "duration": "02:59:48",
-   "id": "tag:soundcloud-2010:tracks-2318049767",
-   "image": "https://i1.sndcdn.com/artworks-QNCUuqlb9rJRk0r0-g3Xygw-t3000x3000.png",
-   "title": "Gilles Peterson - Shy One Chat + Music - 09.05.26",
-   "url": "https://soundcloud.com/gillespeterson/gilles-peterson-shy-one-chat"
   }
  ],
  "kind": "rss",
  "name": "Gilles Peterson (6 Music show)",
- "updatedAt": "2026-11-21T00:49:16Z"
+ "updatedAt": "2026-12-07T21:30:30Z"
 }

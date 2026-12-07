@@ -5,6 +5,16 @@
  "id": "nts-a-colourful-storm",
  "items": [
   {
+   "date": "2026-12-06T21:00:00Z",
+   "desc": "A Colourful Storm from label head Moopie, featuring contemplative ambience, folksong and indie-pop melancholia, contemporary electronics and beyond.",
+   "id": "a-colourful-storm-6th-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/a3c1847b-ab66-47b4-8441-8a71cd312644_1796256000.jpeg",
+   "location": "Melbourne",
+   "tags": "Post Rock, Ambient, Leftfield House, Dub",
+   "title": "A Colourful Storm - L'Amour Fou",
+   "url": "https://www.nts.live/shows/a-colourful-storm/episodes/a-colourful-storm-6th-december-2026"
+  },
+  {
    "date": "2026-11-08T21:00:00Z",
    "desc": "A Colourful Storm from label head Moopie, featuring contemplative ambience, folksong and indie-pop melancholia, contemporary electronics and beyond.",
    "id": "a-colourful-storm-8th-november-2026",
@@ -113,19 +123,9 @@
    "tags": "New Wave, Folk, Indie Rock, Art Rock",
    "title": "A Colourful Storm - Wonders",
    "url": "https://www.nts.live/shows/a-colourful-storm/episodes/a-colourful-storm-1st-february-2026"
-  },
-  {
-   "date": "2025-12-01T12:00:00Z",
-   "desc": "A Colourful Storm from label head Moopie, featuring contemplative ambience, folksong and indie-pop melancholia, contemporary electronics and beyond. Photo by Jacky Hawkeswood.",
-   "id": "a-colourful-storm-1st-december-2025",
-   "image": "https://media.ntslive.co.uk/resize/400x400/f39c83b5-093a-4153-8e30-79f5fdcc1176_1764547200.jpeg",
-   "location": "Melbourne",
-   "tags": "Electronica, Folk, Ambient, Leftfield Pop",
-   "title": "A Colourful Storm - Mysterious Skin",
-   "url": "https://www.nts.live/shows/a-colourful-storm/episodes/a-colourful-storm-1st-december-2025"
   }
  ],
  "kind": "nts",
  "name": "A Colourful Storm",
- "updatedAt": "2026-11-10T02:10:50Z"
+ "updatedAt": "2026-12-07T21:30:30Z"
 }

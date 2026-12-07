@@ -5,6 +5,16 @@
  "id": "nts-field-work",
  "items": [
   {
+   "date": "2026-12-05T20:00:00Z",
+   "desc": "Experimental and intercepted transmissions every month with Field Work friends and family. Accompanied by GIFs at http://fieldworklondon.tumblr.com. From the host: \"Fieldwork's annual \"bells and smells\" yuletide show - songs for keeping warm in the big freeze.\"",
+   "id": "fieldwork-5th-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/1e69a4f9-0cd4-44c2-848e-c17030ff6b42_1796342400.jpeg",
+   "location": "London",
+   "tags": "Folk, Ambient, Modern Classical, Christmas",
+   "title": "Field Work - Yuletide special",
+   "url": "https://www.nts.live/shows/fieldwork/episodes/fieldwork-5th-december-2026"
+  },
+  {
    "date": "2026-11-07T20:00:00Z",
    "desc": "Experimental and intercepted transmissions every month with Field Work friends and family. Accompanied by GIFs at http://fieldworklondon.tumblr.com. From the host: \"Featuring guest C Voyant in the second hour. Tune in for two hours of atmospheric ambient and textured, percussive sounds @cvoyant\"_",
    "id": "fieldwork-7th-november-2026",
@@ -113,19 +123,9 @@
    "tags": "Experimental, Ambient, Drone",
    "title": "Field Work",
    "url": "https://www.nts.live/shows/fieldwork/episodes/fieldwork-31st-january-2026"
-  },
-  {
-   "date": "2025-12-06T20:00:00Z",
-   "desc": "Experimental and intercepted transmissions every month with Field Work friends and family. Accompanied by GIFs at http://fieldworklondon.tumblr.com. From the host: \"Field Work's annual winter solstice special. Featuring tracks from Markus Guertner, Sarah Davachi, Hector Zazou and many more sounds to keep you warm on cold nights.\"",
-   "id": "fieldwork-6th-december-2025",
-   "image": "https://media.ntslive.co.uk/resize/400x400/c96349cf-e378-438e-881a-5c0ed88e09f7_1764892800.jpeg",
-   "location": "London",
-   "tags": "Folk, Experimental, Ambient, Modern Classical",
-   "title": "Field Work",
-   "url": "https://www.nts.live/shows/fieldwork/episodes/fieldwork-6th-december-2025"
   }
  ],
  "kind": "nts",
  "name": "Field Work",
- "updatedAt": "2026-11-10T02:10:50Z"
+ "updatedAt": "2026-12-07T21:30:30Z"
 }

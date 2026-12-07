@@ -5,6 +5,16 @@
  "id": "rinse-planet-wax",
  "items": [
   {
+   "audio": "https://replay.rinse.fm/kool/PlanetWax041226.mp3",
+   "date": "2026-12-04T19:00:00Z",
+   "desc": "",
+   "duration": "7200",
+   "id": "planet-wax-04-12-2026-1900",
+   "image": "https://image.rinse.fm/_/Planet-Wax-May-2023-Main.jpeg?w=1200&h=630",
+   "title": "Planet Wax, 4 Dec 2026",
+   "url": "https://www.rinse.fm/episodes/planet-wax-04-12-2026-1900"
+  },
+  {
    "audio": "https://replay.rinse.fm/kool/PlanetWax061126.mp3",
    "date": "2026-11-06T19:00:00Z",
    "desc": "",
@@ -235,16 +245,6 @@
    "url": "https://www.rinse.fm/episodes/planet-wax-12-06-2025-1500"
   },
   {
-   "audio": "https://replay.rinse.fm/kool/planetwax220525.mp3",
-   "date": "2025-05-22T14:00:00Z",
-   "desc": "",
-   "duration": "7200",
-   "id": "planet-wax-22-05-2025-1500",
-   "image": "https://image.rinse.fm/_/Planet-Wax-May-2023-Main.jpeg?w=1200&h=630",
-   "title": "Planet Wax, 22 May 2025",
-   "url": "https://www.rinse.fm/episodes/planet-wax-22-05-2025-1500"
-  },
-  {
    "audio": "https://replay.rinse.fm/kool/PlanetWax270723.mp3",
    "date": "2023-07-27T14:00:00Z",
    "desc": "",
@@ -257,5 +257,5 @@
  ],
  "kind": "rinse",
  "name": "Planet Wax",
- "updatedAt": "2026-11-18T09:27:00Z"
+ "updatedAt": "2026-12-07T21:30:30Z"
 }

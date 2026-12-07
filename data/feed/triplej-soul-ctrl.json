@@ -5,6 +5,17 @@
  "id": "triplej-soul-ctrl",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r6/Z/fh.aac",
+   "date": "2026-12-07T10:00:00Z",
+   "desc": "Your weekly dose of neo-soul, RNB and smooth jams with Tanya Bunter. Available until 6 Jan. Tracklist: Majid Jordan – Cold; Qendresa – Besitos; Miles Nautu & BINA. – apple; Sycco – Tell Me When You're Home; Junior Mesa – the cops are coming; Summer Walker – Heart Of A Woman; Larissa Lambert – Yearning; Becca Hatch – Black Flower; Tinashe – Needs; Victoria Monét – Alright; Ariana Grande – Get Well Soon; SOLANGE – Almeda; Kelela & A. K. Paul – outta time; Jai Paul – Genevieve (unfinished); Arlo Parks – 2SIDED; Blood Orange – Essex_Honey.mp3; Jim Legxacy – father; Erika de Casier – Drama; iKeda …",
+   "duration": "7200",
+   "id": "107457146",
+   "image": "https://live-production.wcms.abc-cdn.net.au/1b77a6b6ec7d4449801cfec60b360ec5?impolicy=wcms_crop_resize&cropH=1125&cropW=1500&xPos=250&yPos=0&width=862&height=647&imformat=generic",
+   "title": "soul ctrl, 7 Dec",
+   "until": "2027-01-06T10:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/soul-ctrl/soul-ctrl/107457146"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/qu/Z/a7.aac",
    "date": "2026-11-30T10:00:00Z",
    "desc": "Your weekly dose of neo-soul, RNB and smooth jams with Tanya Bunter. Available until 30 Dec. Tracklist: Omar Apollo – NO ME BUSQUES; Close Counters – SOULACOASTA; Madison Avenue – DON'T CALL ME BABY; MfanaTouchLine & Blxckie – SWAGGER [Ft. Uncle Waffles, DBN Gogo]; JGrrey – deh pon; emjaysoul, Dylan Atlantis, Zion Garcia, Sollyy, Guano C, Station Hayds & Askro Ice Cold – WANNA BE THERE; Jorja Smith – I Lied, You Lied [Ft. Katy B, Malika (The Funky Remix]; Ravyn Lenae – Free Room [Ft. Appleby]; Super Tight Hoodie Pull – MAKE UP YOUR MIND; Odeal – Soh-Soh; Yvng Ev – Don’t Love You; Marlena Shaw…",
@@ -51,5 +62,5 @@
  ],
  "kind": "abc",
  "name": "soul ctrl with Tanya Bunter",
- "updatedAt": "2026-12-01T12:59:54Z"
+ "updatedAt": "2026-12-07T21:30:30Z"
 }

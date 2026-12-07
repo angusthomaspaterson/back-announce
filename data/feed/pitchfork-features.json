@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-07T15:00:00Z",
+   "desc": "Enough with the boring convos about rap being dead. Here’s a pile of great records ranging from rap nerd shit to East Coast Smack DVD music to Deep South soul-baring that showcase the genre’s remarkable breadth in 2026.",
+   "duration": null,
+   "id": "6b11ea1ac3b59bb3d2386885",
+   "image": "https://media.pitchfork.com/photos/6b130786922845a52de49e39/master/pass/P4K26_YearEnd_Best%20Rap_2x1.gif",
+   "title": "The 32 Best Rap Albums of 2026",
+   "url": "https://pitchfork.com/story/the-32-best-rap-albums-of-2026/"
+  },
+  {
+   "audio": null,
    "date": "2026-12-04T15:00:00Z",
    "desc": "Featuring Shygirl, Robyn, underscores, Olivia Rodrigo, Jae Stephens, Kim Petras, and more",
    "duration": null,
@@ -243,19 +253,9 @@
    "image": "https://media.pitchfork.com/photos/6a9097dda6997764896b997b/master/pass/P4K26_BeatlesBiopicWigs-2x1.jpg",
    "title": "The Beatles’ Longtime Hairdresser Reviews Those Biopic Wigs",
    "url": "https://pitchfork.com/story/the-beatles-longtime-hairdresser-reviews-those-biopic-wigs/"
-  },
-  {
-   "audio": null,
-   "date": "2026-08-19T14:27:49Z",
-   "desc": "Presenting the sexiest, trashiest club classics of a genre that isn’t easy to define but is undeniable on the dancefloor.",
-   "duration": null,
-   "id": "6a834581ab380b028f3a0824",
-   "image": "https://media.pitchfork.com/photos/6a85c64bedc528bf078d4b80/master/pass/P4K26_Electroclash%20List_2x1.gif",
-   "title": "The 37 Greatest Electroclash Songs of All Time",
-   "url": "https://pitchfork.com/story/the-37-greatest-electroclash-songs-of-all-time/"
   }
  ],
  "kind": "rss",
  "name": "Pitchfork: Features",
- "updatedAt": "2026-12-05T01:51:42Z"
+ "updatedAt": "2026-12-07T21:30:30Z"
 }
