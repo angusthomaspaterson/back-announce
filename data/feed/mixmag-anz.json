@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-06T23:21:00Z",
+   "desc": "Sandro Dallarmi dives into a record which seeks to build through collaboration rather than to extract in favour of its own gain. Continue reading...",
+   "duration": null,
+   "id": "https:--mixmag.net.au-feature-utilitys-futures-is-collaboration-over-extraction",
+   "image": null,
+   "title": "UTILITY's 'Futures' is collaboration over extraction",
+   "url": "https://mixmag.net.au/feature/utilitys-futures-is-collaboration-over-extraction"
+  },
+  {
+   "audio": null,
    "date": "2026-12-04T02:46:53Z",
    "desc": "The Naarm/Melbourne guitarist shares some of the inspo behind the band's 29th record 'Entropy', which is released today. Continue reading...",
    "duration": null,
@@ -243,19 +253,9 @@
    "image": null,
    "title": "Gatekeeping as care: The Door List celebrates five years",
    "url": "https://mixmag.net.au/feature/gatekeeping-as-care-the-door-list-celebrates-five-years"
-  },
-  {
-   "audio": null,
-   "date": "2026-09-16T05:19:37Z",
-   "desc": "Mixmag ANZ up with the hard bounce pioneer ahead of his all-night takeover at Boorloo/Perth’s The Vault. Continue reading...",
-   "duration": null,
-   "id": "https:--mixmag.net.au-feature-inside-francks-biggest-australian-run-yet",
-   "image": null,
-   "title": "Inside franck’s biggest Australian run yet",
-   "url": "https://mixmag.net.au/feature/inside-francks-biggest-australian-run-yet"
   }
  ],
  "kind": "rss",
  "name": "Mixmag Australia/Asia",
- "updatedAt": "2026-12-05T01:51:42Z"
+ "updatedAt": "2026-12-07T01:14:05Z"
 }

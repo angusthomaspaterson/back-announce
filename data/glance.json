@@ -1,6 +1,46 @@
 {
  "items": [
   {
+   "d": "2026-12-06T23:21:00Z",
+   "g": "Writing",
+   "s": "Mixmag Australia/Asia",
+   "sid": "mixmag-anz",
+   "t": "UTILITY's 'Futures' is collaboration over extraction",
+   "u": "https://mixmag.net.au/feature/utilitys-futures-is-collaboration-over-extraction"
+  },
+  {
+   "d": "2026-12-06T23:00:00Z",
+   "g": "BBC",
+   "s": "BBC Introducing on Radio 1 Dance",
+   "sid": "bbc-introducing-on-radio-1-dance",
+   "t": "with Jaguar: Into The Underground",
+   "u": "https://www.bbc.co.uk/sounds/play/m00355cd"
+  },
+  {
+   "d": "2026-12-06T23:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Chillest Show with Sian Eleri",
+   "sid": "bbc-radio-1s-chillest-show-with-sian-eleri",
+   "t": "BICEP Chill Mix",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034zvv"
+  },
+  {
+   "d": "2026-12-06T22:00:49Z",
+   "g": "Mixes",
+   "s": "RA Podcast",
+   "sid": "ra-podcast",
+   "t": "RA.1068 Baalti",
+   "u": "https://soundcloud.com/resident-advisor/ra-1068-baalti"
+  },
+  {
+   "d": "2026-12-06T22:00:00Z",
+   "g": "BBC",
+   "s": "Stuart Maconie's Freak Zone",
+   "sid": "bbc-stuart-maconies-freak-zone",
+   "t": "Brigitte Fontaine - Comme A La Radio",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034vj8"
+  },
+  {
    "d": "2026-12-06T20:00:00Z",
    "g": "BBC",
    "s": "Mary Anne Hobbs",
@@ -120,50 +160,10 @@
    "sid": "bandcamp-daily",
    "t": "Underground Medicine #9",
    "u": "https://daily.bandcamp.com/underground-medicine/underground-medicine-9"
-  },
-  {
-   "d": "2026-12-05T15:00:00Z",
-   "g": "BBC",
-   "s": "Jamz Supernova",
-   "sid": "bbc-jamz-supernova",
-   "t": "with Cleo Reed",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034vt2"
-  },
-  {
-   "d": "2026-12-05T14:00:00Z",
-   "g": "triple j",
-   "s": "Mix Up with Kailyn Crabbe",
-   "sid": "triplej-mix-up",
-   "t": "Mix Up: COZi",
-   "u": "https://www.abc.net.au/triplej/programs/mix-up/cozi-djset-2026/107446132"
-  },
-  {
-   "d": "2026-12-05T13:43:04Z",
-   "g": "Progressive & Trance",
-   "s": "Gai Barone: Patterns",
-   "sid": "gai-barone-patterns",
-   "t": "Patterns 729",
-   "u": "https://soundcloud.com/gai-barone/patterns-729"
-  },
-  {
-   "d": "2026-12-05T13:00:00Z",
-   "g": "triple j",
-   "s": "Mix Up with Kailyn Crabbe",
-   "sid": "triplej-mix-up",
-   "t": "Mix Up: NOE",
-   "u": "https://www.abc.net.au/triplej/programs/mix-up/noe-djset-2026/107446128"
-  },
-  {
-   "d": "2026-12-05T12:00:00Z",
-   "g": "triple j",
-   "s": "Mix Up with Kailyn Crabbe",
-   "sid": "triplej-mix-up",
-   "t": "Mix Up: Saint Ludo",
-   "u": "https://www.abc.net.au/triplej/programs/mix-up/saintludo-djset-2026/107446126"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 373,
+ "newCount": 378,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -229,5 +229,5 @@
   }
  ],
  "sources": 191,
- "updated": "2026-12-06T21:30:26Z"
+ "updated": "2026-12-07T01:14:05Z"
 }

@@ -5,6 +5,16 @@
  "id": "ra-podcast",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2450086380-resident-advisor-ra-1068-baalti.mp3",
+   "date": "2026-12-06T22:00:49Z",
+   "desc": "Two hours of wormholes, whiplash and wall-shaking dek bass. If you've been hanging around certain corners of the music internet this year, you probably saw plenty of giant rigs on mobile floats, with an innumerable amount of horns and lasers. It's why we broke convention and gave West Bengal dek bass and its sprawling collected works the #1 spot on our Best Records of 2026 list. But a sound that lives online, viral and alive, is still rarely heard on the dance floors we know and love. Baalti are changing that. New York-based duo Mihir Chauhan and Jaiveer Singh have spent the last few years tr…",
+   "duration": "02:14:01",
+   "id": "tag:soundcloud-2010:tracks-2450086380",
+   "image": "https://i1.sndcdn.com/artworks-AmdGGeyjdv69sYpU-LABGxg-t3000x3000.jpg",
+   "title": "RA.1068 Baalti",
+   "url": "https://soundcloud.com/resident-advisor/ra-1068-baalti"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2448670503-resident-advisor-ex-821-pinch-carre.mp3",
    "date": "2026-12-02T11:50:08Z",
    "desc": "Two generations of dubstep, from either side of the Atlantic, talk revival, reinvention and how a UK sound became a punchline elsewhere. In late 2003, Rob Ellis, a drum & bass head from Bristol, walked into FWD>>, the seminal dubstep party at Plastic People in London. Within an hour he was converted, and he decided he had to bring the sound to his adopted city. As Pinch, Ellis went on to start the first dedicated dubstep night outside London and to launch Tectonic Recordings, a label that has shaped the genre for two decades. In this Exchange, hosted by RA's Tom Gledhill, Ellis sits down with…",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-BQ0coAxIJMypGLvy-9Lz18g-t3000x3000.jpg",
    "title": "RA.1045 Christian AB",
    "url": "https://soundcloud.com/resident-advisor/ra-1046-christian-ab"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2339271938-resident-advisor-ra-1044-love-injection.mp3",
-   "date": "2026-06-21T21:00:42Z",
-   "desc": "A lesson in universal love, told via deep club grooves. When future heads look back at New York nightlife from the mid-2010s onwards, the name Love Injection will stand out. As historians, stewards and disciples of underground dance music, Barbie Bertisch and Paul Raffaele live and breathe the culture's inclusive, anti-commercial and anti-egotistical ideals. Underlining their myriad pursuits–DJing, promoting, publishing, curation, the list goes on–are ironclad principles destined to cement their legacy. On RA.1044, the duo keep it real. Recorded spontaneously, it shows off their core palette:…",
-   "duration": "01:26:28",
-   "id": "tag:soundcloud-2010:tracks-2339271938",
-   "image": "https://i1.sndcdn.com/artworks-2zeMEyn4ROgda4yd-2V9fhQ-t3000x3000.jpg",
-   "title": "RA.1044 Love Injection",
-   "url": "https://soundcloud.com/resident-advisor/ra-1044-love-injection"
   }
  ],
  "kind": "rss",
  "name": "RA Podcast",
- "updatedAt": "2026-12-02T11:55:31Z"
+ "updatedAt": "2026-12-07T01:14:05Z"
 }
