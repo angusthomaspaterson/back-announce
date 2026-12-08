@@ -5,6 +5,16 @@
  "id": "first-floor",
  "items": [
   {
+   "audio": null,
+   "date": "2026-12-08T12:16:09Z",
+   "desc": "Facing a tidal wave of criticism after doing business with Palantir, the Brooklyn-based cultural center is following the same crisis playbook as other embattled arts organizations.",
+   "duration": null,
+   "id": "https:--firstfloor.substack.com-p-pioneer-works-is-probably-waiting",
+   "image": "https://substack-post-media.s3.amazonaws.com/public/images/f4aa4a5d-b7d2-42c5-82ef-b24c52af65c4_3000x2000.jpeg",
+   "title": "Pioneer Works Is Probably Waiting for You to Get Bored",
+   "url": "https://firstfloor.substack.com/p/pioneer-works-is-probably-waiting"
+  },
+  {
    "date": "2026-12-03T11:30:49Z",
    "desc": "First Floor #339 – Thinking About Other Things",
    "id": "rollup-2026-12-03",
@@ -94,14 +104,10 @@
   },
   {
    "date": "2026-11-25T15:48:38Z",
-   "desc": "R+R – L’essentiel (Secret Weapon) Jan Loup – Vengus (5 hex) (Oscilla Sound) Bjarki – The Body Works (Bjarki) Sam Binga & Fracture – Bad Operation (Pineapple) PRAYER – That Which Lines the Sky (Fossss) The Bug & YL Hooi – Ladybug 5 (Pressure) Nineties Techno Redux – Leak (SK_eleven)",
+   "desc": "Jan Loup – Vengus (5 hex) (Oscilla Sound) Bjarki – The Body Works (Bjarki) Sam Binga & Fracture – Bad Operation (Pineapple) PRAYER – That Which Lines the Sky (Fossss) The Bug & YL Hooi – Ladybug 5 (Pressure) Nineties Techno Redux – Leak (SK_eleven)",
    "id": "rollup-2026-11-25",
-   "image": "https://substackcdn.com/image/fetch/$s_!gPUV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F184bb6a4-eb73-4335-9064-10f61e49d9fe_1456x1048.jpeg",
+   "image": "https://substackcdn.com/image/fetch/$s_!Ee-2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72d81178-978e-4d6d-a1ed-5440bae1d546_1456x1048.jpeg",
    "links": [
-    {
-     "t": "R+R – L’essentiel",
-     "u": "https://firstfloor.substack.com/p/rr-lessentiel"
-    },
     {
      "t": "Jan Loup – Vengus (5 hex)",
      "u": "https://firstfloor.substack.com/p/jan-loup-vengus-5-hex"
@@ -127,7 +133,7 @@
      "u": "https://firstfloor.substack.com/p/nineties-techno-redux-leak"
     }
    ],
-   "title": "First Floor recommendations, 25 Nov: 7 records",
+   "title": "First Floor recommendations, 25 Nov: 6 records",
    "url": "https://firstfloor.substack.com/p/nineties-techno-redux-leak"
   },
   {
@@ -143,5 +149,5 @@
  ],
  "kind": "rss",
  "name": "First Floor",
- "updatedAt": "2026-12-03T21:30:07Z"
+ "updatedAt": "2026-12-08T21:30:08Z"
 }

@@ -3805,6 +3805,16 @@
    "id": "first-floor",
    "items": [
     {
+     "audio": null,
+     "date": "2026-12-08T12:16:09Z",
+     "desc": "Facing a tidal wave of criticism after doing business with Palantir, the Brooklyn-based cultural center is following the same crisis playbook as other embattled arts organizations.",
+     "duration": null,
+     "id": "https:--firstfloor.substack.com-p-pioneer-works-is-probably-waiting",
+     "image": "https://substack-post-media.s3.amazonaws.com/public/images/f4aa4a5d-b7d2-42c5-82ef-b24c52af65c4_3000x2000.jpeg",
+     "title": "Pioneer Works Is Probably Waiting for You to Get Bored",
+     "url": "https://firstfloor.substack.com/p/pioneer-works-is-probably-waiting"
+    },
+    {
      "date": "2026-12-03T11:30:49Z",
      "desc": "First Floor #339 – Thinking About Other Things",
      "id": "rollup-2026-12-03",
@@ -3894,14 +3904,10 @@
     },
     {
      "date": "2026-11-25T15:48:38Z",
-     "desc": "R+R – L’essentiel (Secret Weapon) Jan Loup – Vengus (5 hex) (Oscilla Sound) Bjarki – The Body Works (Bjarki) Sam Binga & Fracture – Bad Operation (Pineapple) PRAYER – That Which Lines the Sky (Fossss) The Bug & YL Hooi – Ladybug 5 (Pressure) Nineties Techno Redux – Leak (SK_eleven)",
+     "desc": "Jan Loup – Vengus (5 hex) (Oscilla Sound) Bjarki – The Body Works (Bjarki) Sam Binga & Fracture – Bad Operation (Pineapple) PRAYER – That Which Lines the Sky (Fossss) The Bug & YL Hooi – Ladybug 5 (Pressure) Nineties Techno Redux – Leak (SK_eleven)",
      "id": "rollup-2026-11-25",
-     "image": "https://substackcdn.com/image/fetch/$s_!gPUV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F184bb6a4-eb73-4335-9064-10f61e49d9fe_1456x1048.jpeg",
+     "image": "https://substackcdn.com/image/fetch/$s_!Ee-2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72d81178-978e-4d6d-a1ed-5440bae1d546_1456x1048.jpeg",
      "links": [
-      {
-       "t": "R+R – L’essentiel",
-       "u": "https://firstfloor.substack.com/p/rr-lessentiel"
-      },
       {
        "t": "Jan Loup – Vengus (5 hex)",
        "u": "https://firstfloor.substack.com/p/jan-loup-vengus-5-hex"
@@ -3927,7 +3933,7 @@
        "u": "https://firstfloor.substack.com/p/nineties-techno-redux-leak"
       }
      ],
-     "title": "First Floor recommendations, 25 Nov: 7 records",
+     "title": "First Floor recommendations, 25 Nov: 6 records",
      "url": "https://firstfloor.substack.com/p/nineties-techno-redux-leak"
     },
     {
@@ -3943,7 +3949,7 @@
    ],
    "kind": "rss",
    "name": "First Floor",
-   "updatedAt": "2026-12-03T21:30:07Z"
+   "updatedAt": "2026-12-08T21:30:08Z"
   },
   "flow-state": {
    "about": "Every weekday, one interesting artist and two instrumental albums, hand-picked, good to work to.",
@@ -4162,6 +4168,16 @@
    "items": [
     {
      "audio": null,
+     "date": "2026-12-08T11:02:29Z",
+     "desc": "14 essential EPs from the fringes: dub techno, deep house, and more",
+     "duration": null,
+     "id": "https:--futurismrestated.substack.com-p-fr-206-charred-circuits",
+     "image": "https://substackcdn.com/image/fetch/$s_!tFQ_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F372adcf6-029a-4714-bcc6-d9cd7d481ee2_2997x2248.jpeg",
+     "title": "FR 206: Charred Circuits",
+     "url": "https://futurismrestated.substack.com/p/fr-206-charred-circuits"
+    },
+    {
+     "audio": null,
      "date": "2026-12-04T17:39:34Z",
      "desc": "But is that enough?",
      "duration": null,
@@ -4262,9 +4278,9 @@
     }
    ],
    "kind": "rss",
-   "more": 10,
+   "more": 9,
    "name": "Futurism Restated (Philip Sherburne)",
-   "updatedAt": "2026-12-05T04:13:05Z"
+   "updatedAt": "2026-12-08T21:30:08Z"
   },
   "gai-barone-patterns": {
    "about": "💥Taking Credits 💥",
@@ -4391,20 +4407,10 @@
      "image": "https://i1.sndcdn.com/artworks-ynvNHpbBmrCGZM3c-M84fmQ-t3000x3000.jpg",
      "title": "Gilles Peterson - NAO in Conversation - 24.10.2026",
      "url": "https://soundcloud.com/gillespeterson/gilles-peterson-nao-in"
-    },
-    {
-     "audio": "https://feeds.soundcloud.com/stream/2425250976-gillespeterson-gilles-peterson-tamar-osborn.mp3",
-     "date": "2026-10-24T17:44:52Z",
-     "desc": "Gilles Peterson - Tamar Osborn - 17.10.2026 by gillespeterson",
-     "duration": "02:59:32",
-     "id": "tag:soundcloud-2010:tracks-2425250976",
-     "image": "https://i1.sndcdn.com/artworks-ynvNHpbBmrCGZM3c-M84fmQ-t3000x3000.jpg",
-     "title": "Gilles Peterson - Tamar Osborn - 17.10.2026",
-     "url": "https://soundcloud.com/gillespeterson/gilles-peterson-tamar-osborn"
     }
    ],
    "kind": "rss",
-   "more": 19,
+   "more": 20,
    "name": "Gilles Peterson (6 Music show)",
    "updatedAt": "2026-12-07T21:30:30Z"
   },
@@ -10873,6 +10879,16 @@
    "items": [
     {
      "audio": null,
+     "date": "2026-12-08T16:14:21Z",
+     "desc": "An interview with the Stockholm-based composer and musician about music as premonition, singing to assuage fear, and her new album ‘Burning Song’",
+     "duration": null,
+     "id": "https:--toneglow.substack.com-p-tone-glow-250-kali-malone",
+     "image": "https://substackcdn.com/image/fetch/$s_!CNVK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0ef4d083-cb81-481f-8b7a-87a443630ccd_1200x791.jpeg",
+     "title": "Tone Glow 250: Kali Malone",
+     "url": "https://toneglow.substack.com/p/tone-glow-250-kali-malone"
+    },
+    {
+     "audio": null,
      "date": "2026-11-29T19:41:40Z",
      "desc": "An interview with the Korean filmmaker about his early avant-garde short films, how Kim Ki-young and Jang Sun-woo inspired his own works, and his new feature film ‘The Fin’ (2025)",
      "duration": null,
@@ -10953,9 +10969,9 @@
     }
    ],
    "kind": "rss",
-   "more": 12,
+   "more": 11,
    "name": "Tone Glow",
-   "updatedAt": "2026-12-01T12:52:52Z"
+   "updatedAt": "2026-12-08T21:30:08Z"
   },
   "transitions": {
    "about": "Some DJ careers are built on hype. John Digweed’s career is built on substance. One of the planet’s most popular DJs, his sets never fall out of favour with clubbers the world over, as his relentless global gig schedule testifies.",
@@ -11814,20 +11830,20 @@
    "id": "underground-live-forever",
    "items": [
     {
+     "date": "2026-12-08T19:00:10Z",
+     "desc": "Presented by Paul Thomas Tracklist [00:00:00] - Intro [00:00:39] - Maximo Lasso - Side Effect [UV] [00:03:58] - Rfaraz - Primal Need [PURRFECTION] [00:09:10] - GMJ - Ebb & Flow [Meanwhile Horizons] [00:13:05] - Sam Scheme - Ambision [Meanwhile] [00:17:46] - Nick Stoynoff - Strawberry Fields (HAFT Remix) [Vapour Recordings] [00:23:38] - Alex O'Rion & Tonaco - Kapua [SOLIS] [00:27:21] - ID - ID [UV] [00:32:58] - NAIKI (AR) - No Pressure [UV Noir] [00:37:14] - Monojoke pres. Amaare - Solace [Kitchen Recordings] [00:40:45] - Shayan Pasha & Rauschhaus - Spiral (D-SHIFT Remix) [Mango Alley] [00:44:…",
+     "id": "yt:video:PziZcpXINL4",
+     "image": "https://i1.ytimg.com/vi/PziZcpXINL4/hqdefault.jpg",
+     "title": "Underground Live Forever - ULF053",
+     "url": "https://www.youtube.com/watch?v=PziZcpXINL4"
+    },
+    {
      "date": "2026-12-01T19:00:07Z",
      "desc": "Re-live Gai Barone's wonderful 90 min set at Watt presents UV in Amsterdam during ADE. Subscribe & Turn on notifications 🛎️ https://www.youtube.com/@officialuvmusic Connect with UV https://linktr.ee/uvmusic Spotify: https://uv.streamlink.to/melodicshades Instagram: https://instagram.com/uvmusic_ofc Soundcloud: https://soundcloud.com/uvmusicofc Beatport: https://www.beatport.com/label/uv/64529",
      "id": "yt:video:OKePMiITJPU",
      "image": "https://i4.ytimg.com/vi/OKePMiITJPU/hqdefault.jpg",
      "title": "Underground Live Forever - ULF052: Live from Watt presents UV in Amsterdam with Gai Barone",
      "url": "https://www.youtube.com/watch?v=OKePMiITJPU"
-    },
-    {
-     "date": "2026-11-26T13:22:50Z",
-     "desc": "Presented by Paul Thomas Tracklist [00:00:00] - Intro [00:00:39] - Maximo Lasso - Side Effect [UV] [00:03:58] - Rfaraz - Primal Need [PURRFECTION] [00:09:10] - GMJ - Ebb & Flow [Meanwhile Horizons] [00:13:05] - Sam Scheme - Ambision [Meanwhile] [00:17:46] - Nick Stoynoff - Strawberry Fields (HAFT Remix) [Vapour Recordings] [00:23:38] - Alex O'Rion & Tonaco - Kapua [SOLIS] [00:27:21] - ID - ID [UV] [00:32:58] - NAIKI (AR) - No Pressure [UV Noir] [00:37:14] - Monojoke pres. Amaare - Solace [Kitchen Recordings] [00:40:45] - Shayan Pasha & Rauschhaus - Spiral (D-SHIFT Remix) [Mango Alley] [00:44:…",
-     "id": "yt:video:PziZcpXINL4",
-     "image": "https://i1.ytimg.com/vi/PziZcpXINL4/hqdefault.jpg",
-     "title": "Underground Live Forever - ULF053",
-     "url": "https://www.youtube.com/watch?v=PziZcpXINL4"
     },
     {
      "date": "2026-11-24T19:00:13Z",
@@ -11865,7 +11881,7 @@
    "kind": "rss",
    "more": 5,
    "name": "Underground Live Forever (Paul Thomas & Das Pharaoh)",
-   "updatedAt": "2026-12-07T21:30:06Z"
+   "updatedAt": "2026-12-08T21:30:08Z"
   },
   "zensounds": {
    "about": "newsletter on ambient and vaporwave",
@@ -14019,7 +14035,7 @@
   }
  ],
  "status": {
-  "lastRun": "2026-12-08T06:27:31Z",
+  "lastRun": "2026-12-08T21:30:08Z",
   "sources": {
    "21c-progressive": {
     "at": "2026-12-08T06:27:31Z",
@@ -14059,7 +14075,7 @@
     "ok": true
    },
    "bandcamp-notes": {
-    "at": "2026-12-07T21:30:06Z",
+    "at": "2026-12-08T21:30:08Z",
     "count": 20,
     "newest": "2026-12-04T18:02:00Z",
     "ok": true
@@ -14258,7 +14274,7 @@
     "ok": true
    },
    "erratic-aesthetic": {
-    "at": "2026-12-07T21:30:06Z",
+    "at": "2026-12-08T21:30:08Z",
     "count": 20,
     "newest": "2026-08-03T07:31:36Z",
     "ok": true
@@ -14270,9 +14286,9 @@
     "ok": true
    },
    "first-floor": {
-    "at": "2026-12-07T21:30:06Z",
-    "count": 6,
-    "newest": "2026-12-03T11:30:49Z",
+    "at": "2026-12-08T21:30:08Z",
+    "count": 7,
+    "newest": "2026-12-08T12:16:09Z",
     "ok": true
    },
    "flow-state": {
@@ -14282,9 +14298,9 @@
     "ok": true
    },
    "futurism-restated": {
-    "at": "2026-12-07T21:30:06Z",
+    "at": "2026-12-08T21:30:08Z",
     "count": 20,
-    "newest": "2026-12-04T17:39:34Z",
+    "newest": "2026-12-08T11:02:29Z",
     "ok": true
    },
    "gai-barone-patterns": {
@@ -14312,7 +14328,7 @@
     "ok": true
    },
    "herb-sundays": {
-    "at": "2026-12-07T21:30:06Z",
+    "at": "2026-12-08T21:30:08Z",
     "count": 20,
     "newest": "2026-12-06T17:02:36Z",
     "ok": true
@@ -14366,7 +14382,7 @@
     "ok": true
    },
    "money-4-nothing": {
-    "at": "2026-12-07T21:30:06Z",
+    "at": "2026-12-08T21:30:08Z",
     "count": 20,
     "newest": "2026-11-09T21:26:19Z",
     "ok": true
@@ -14390,7 +14406,7 @@
     "ok": true
    },
    "no-tags": {
-    "at": "2026-12-07T21:30:06Z",
+    "at": "2026-12-08T21:30:08Z",
     "count": 25,
     "newest": "2026-11-25T14:02:16Z",
     "ok": true
@@ -15087,9 +15103,9 @@
     "ok": true
    },
    "tone-glow": {
-    "at": "2026-12-07T21:30:06Z",
+    "at": "2026-12-08T21:30:08Z",
     "count": 20,
-    "newest": "2026-11-29T19:41:40Z",
+    "newest": "2026-12-08T16:14:21Z",
     "ok": true
    },
    "transitions": {
@@ -15159,13 +15175,13 @@
     "ok": true
    },
    "underground-live-forever": {
-    "at": "2026-12-07T21:30:06Z",
+    "at": "2026-12-08T21:30:08Z",
     "count": 11,
-    "newest": "2026-12-01T19:00:07Z",
+    "newest": "2026-12-08T19:00:10Z",
     "ok": true
    },
    "zensounds": {
-    "at": "2026-12-07T21:30:06Z",
+    "at": "2026-12-08T21:30:08Z",
     "count": 20,
     "newest": "2026-12-06T10:10:55Z",
     "ok": true

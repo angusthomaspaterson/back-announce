@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-08T11:02:29Z",
+   "desc": "14 essential EPs from the fringes: dub techno, deep house, and more",
+   "duration": null,
+   "id": "https:--futurismrestated.substack.com-p-fr-206-charred-circuits",
+   "image": "https://substackcdn.com/image/fetch/$s_!tFQ_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F372adcf6-029a-4714-bcc6-d9cd7d481ee2_2997x2248.jpeg",
+   "title": "FR 206: Charred Circuits",
+   "url": "https://futurismrestated.substack.com/p/fr-206-charred-circuits"
+  },
+  {
+   "audio": null,
    "date": "2026-12-04T17:39:34Z",
    "desc": "But is that enough?",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!l07d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a67959b-7846-4e49-ae43-e13c88403e6e_5712x4284.jpeg",
    "title": "FR 188: Melting Days",
    "url": "https://futurismrestated.substack.com/p/fr-186-melting-days"
-  },
-  {
-   "audio": null,
-   "date": "2026-09-08T16:10:19Z",
-   "desc": "“It’s better to be connected than isolated”",
-   "duration": null,
-   "id": "https:--futurismrestated.substack.com-p-fr-187-matthew-schnipper-on-grief",
-   "image": "https://substackcdn.com/image/fetch/$s_!cOkj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fff04e06c-2bf6-44f9-a003-d832e3e79c1d_2250x1500.jpeg",
-   "title": "FR 187: Matthew Schnipper on grief, art, and learning (not) to be like Henry Rollins",
-   "url": "https://futurismrestated.substack.com/p/fr-187-matthew-schnipper-on-grief"
   }
  ],
  "kind": "rss",
  "name": "Futurism Restated (Philip Sherburne)",
- "updatedAt": "2026-12-05T04:13:05Z"
+ "updatedAt": "2026-12-08T21:30:08Z"
 }

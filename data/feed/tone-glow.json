@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-08T16:14:21Z",
+   "desc": "An interview with the Stockholm-based composer and musician about music as premonition, singing to assuage fear, and her new album ‘Burning Song’",
+   "duration": null,
+   "id": "https:--toneglow.substack.com-p-tone-glow-250-kali-malone",
+   "image": "https://substackcdn.com/image/fetch/$s_!CNVK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0ef4d083-cb81-481f-8b7a-87a443630ccd_1200x791.jpeg",
+   "title": "Tone Glow 250: Kali Malone",
+   "url": "https://toneglow.substack.com/p/tone-glow-250-kali-malone"
+  },
+  {
+   "audio": null,
    "date": "2026-11-29T19:41:40Z",
    "desc": "An interview with the Korean filmmaker about his early avant-garde short films, how Kim Ki-young and Jang Sun-woo inspired his own works, and his new feature film ‘The Fin’ (2025)",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!RfkK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5282f717-e9da-4739-8edf-340383c6fabd_3000x2000.jpeg",
    "title": "Tone Glow 239: The Olivia Tremor Control",
    "url": "https://toneglow.substack.com/p/tone-glow-239-the-olivia-tremor-control"
-  },
-  {
-   "audio": null,
-   "date": "2026-08-31T21:16:14Z",
-   "desc": "An interview with the Swedish musician about the late Peter Rehberg, collaborating with Simon Fisher Turner, and how David Lynch’s ‘Inland Empire’ inspired her new album ‘Opening’ (2026)",
-   "duration": null,
-   "id": "https:--toneglow.substack.com-p-tone-glow-238-klara-lewis",
-   "image": "https://substack-post-media.s3.amazonaws.com/public/images/afd96368-15ed-4666-8d78-43ca688993be_3024x2305.jpeg",
-   "title": "Tone Glow 238: Klara Lewis",
-   "url": "https://toneglow.substack.com/p/tone-glow-238-klara-lewis"
   }
  ],
  "kind": "rss",
  "name": "Tone Glow",
- "updatedAt": "2026-12-01T12:52:52Z"
+ "updatedAt": "2026-12-08T21:30:08Z"
 }
