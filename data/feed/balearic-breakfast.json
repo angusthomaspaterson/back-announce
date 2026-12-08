@@ -5,6 +5,16 @@
  "id": "balearic-breakfast",
  "items": [
   {
+   "date": "2026-12-08T12:31:13Z",
+   "desc": "",
+   "duration": "7470",
+   "id": "-colleencosmomurphy-colleen-cosmo-murphys-balearic-breakfast-20261208-095955-",
+   "image": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/1/e/c/1/deac-1d6b-4c07-a6f9-be7e00e26072",
+   "tags": "Balearic, Acoustic soul, Deep house, Italo house",
+   "title": "Colleen 'Cosmo' Murphy's Balearic Breakfast 8.12.26",
+   "url": "https://www.mixcloud.com/colleencosmomurphy/colleen-cosmo-murphys-balearic-breakfast-20261208-095955/"
+  },
+  {
    "date": "2026-12-01T12:29:53Z",
    "desc": "",
    "duration": "7359",
@@ -243,19 +253,9 @@
    "tags": "Balearic, Latin house, Disco edits, Nu-disco",
    "title": "Colleen 'Cosmo' Murphy's Balearic Breakfast 16.6.26",
    "url": "https://www.mixcloud.com/colleencosmomurphy/colleen-cosmo-murphys-balearic-breakfast-20260616-090030/"
-  },
-  {
-   "date": "2026-06-09T11:42:13Z",
-   "desc": "",
-   "duration": "7380",
-   "id": "-colleencosmomurphy-colleen-cosmo-murphys-balearic-breakfast-20260609-085958-",
-   "image": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/0/d/e/a/82fc-eb0c-42c5-af32-ae7effd92e80",
-   "tags": "Balearic, Post-disco, Deep house, Soulful house",
-   "title": "Colleen 'Cosmo' Murphy's Balearic Breakfast 9.6.26",
-   "url": "https://www.mixcloud.com/colleencosmomurphy/colleen-cosmo-murphys-balearic-breakfast-20260609-085958/"
   }
  ],
  "kind": "mixcloud",
  "name": "Balearic Breakfast (Colleen 'Cosmo' Murphy)",
- "updatedAt": "2026-12-01T12:59:54Z"
+ "updatedAt": "2026-12-08T21:30:33Z"
 }

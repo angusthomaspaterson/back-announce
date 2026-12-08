@@ -5,6 +5,16 @@
  "id": "rinse-crucast",
  "items": [
   {
+   "audio": "https://replay.rinse.fm/kool/Crucast051226.mp3",
+   "date": "2026-12-05T21:00:00Z",
+   "desc": "",
+   "duration": "7200",
+   "id": "crucast-05-12-2026-2100",
+   "image": "https://image.rinse.fm/_/CruCast-June-2023_1.jpg?w=1200&h=630",
+   "title": "CruCast, 5 Dec 2026",
+   "url": "https://www.rinse.fm/episodes/crucast-05-12-2026-2100"
+  },
+  {
    "audio": "https://replay.rinse.fm/kool/Crucast071126.mp3",
    "date": "2026-11-07T21:00:00Z",
    "desc": "",
@@ -247,5 +257,5 @@
  ],
  "kind": "rinse",
  "name": "CruCast",
- "updatedAt": "2026-11-18T09:27:00Z"
+ "updatedAt": "2026-12-08T21:30:33Z"
 }

@@ -5,7 +5,7 @@
  "id": "rinse-planet-wax",
  "items": [
   {
-   "audio": "https://replay.rinse.fm/kool/PlanetWax041226.mp3",
+   "audio": "https://replay.rinse.fm/kool/PlanetWax041226_.mp3",
    "date": "2026-12-04T19:00:00Z",
    "desc": "",
    "duration": "7200",
@@ -257,5 +257,5 @@
  ],
  "kind": "rinse",
  "name": "Planet Wax",
- "updatedAt": "2026-12-07T21:30:30Z"
+ "updatedAt": "2026-12-08T21:30:33Z"
 }

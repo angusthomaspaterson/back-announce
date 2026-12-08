@@ -5,6 +5,16 @@
  "id": "all-songs-considered",
  "items": [
   {
+   "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-111189/npr.simplecastaudio.com/a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3/episodes/ade9cddb-5951-488b-8615-d050f46dca18/audio/128/default.mp3?awCollectionId=a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3&awEpisodeId=ade9cddb-5951-488b-8615-d050f46dca18&feed=uwsqics_&t=podcast&e=nx-s1-6068282&p=g-s1-111189&d=4093&size=130987639",
+   "date": "2026-12-08T10:00:00Z",
+   "desc": "We count down the top ten songs of the year, selected and ranked by the NPR Music team. View the complete list of 50 ranked songs from NPR Music, along with our list of the 26 best albums of the year . Tell us what you think with a review on Apple or Spotify wherever you listen to podcasts. Questions, comments, suggestions or feedback of any kind always welcome: allsongs@npr.org See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences. NPR Privacy Policy",
+   "duration": "4093",
+   "id": "ff5a2ae6-2ea7-4966-ae82-3a15f10b795d",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F28%2F52%2F6817f68944909a3bf14314994c3a%2F237f0b2e-1c76-4db1-989b-27982cbd28a4.png",
+   "title": "The best songs of 2026",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6068282/the-best-songs-of-2026"
+  },
+  {
    "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-111189/npr.simplecastaudio.com/a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3/episodes/e7e56b9a-43ea-4726-907e-69a1497ae964/audio/128/default.mp3?awCollectionId=a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3&awEpisodeId=e7e56b9a-43ea-4726-907e-69a1497ae964&feed=uwsqics_&t=podcast&e=nx-s1-6058241&p=g-s1-111189&d=2772&size=88735308",
    "date": "2026-12-01T10:00:00Z",
    "desc": "In this final 2026 update to our running list of the year’s best songs, we reconnect with the wondrously ethereal music of Atlas Sound (a.k.a. Bradford Cox), get a sneak peek of Julien Baker's upcoming 2027 album, and bask in the polyrhythms of electronic producer Jlin's collaboration with avant-garde ensemble Third Coast Percussion. Plus, the meditative and sacred music of Estonian composer Arvo Pärt and more. NPR Music’s Tom Huizenga joins host Robin Hilton. Tell us what you think with a review on Apple or Spotify wherever you listen to podcasts. Questions, comments, suggestions or feedback…",
@@ -193,19 +203,9 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Ff5%2F50%2F9326a42f4b7ca0c610645cbcdc10%2Fdead-square2.png",
    "title": "How to love the Grateful Dead",
    "url": "https://www.npr.org/2026/07/28/nx-s1-5909606/how-to-love-the-grateful-dead"
-  },
-  {
-   "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-111189/npr.simplecastaudio.com/a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3/episodes/ad2dcd7d-2187-4098-8231-e071bc80dc92/audio/128/default.mp3?awCollectionId=a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3&awEpisodeId=ad2dcd7d-2187-4098-8231-e071bc80dc92&feed=uwsqics_&t=podcast&e=nx-s1-5901154&p=g-s1-111189&d=2513&size=80437186",
-   "date": "2026-07-21T09:00:00Z",
-   "desc": "We share our picks for the best new tracks out now, including the laid-back dystopia of Sylvan Esso’s “Concrete Glen,” an acoustic take on Phoebe Bridgers’ “Lost Boys,” the glitched-out chaos of feeble little horse and more. NPR Music’s Dora Levite joins host Robin Hilton. Support the show with a review on Apple or Spotify wherever you listen to podcasts. Questions, comments, suggestions or feedback of any kind always welcome: allsongs@npr.org Featured artists and songs: (00:00) Intro (01:28) Sylvan Esso: “Concrete Glen” (07:49) feeble little horse: “DMT” (14:07) Phoebe Bridgers: “Lost Boys (…",
-   "duration": "2513",
-   "id": "9fe23734-750a-40aa-8d47-8ddc8161968a",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fad%2F20%2F6725f17c4a6a95ee71f9d4e9a1c3%2F5d764618-7c84-46da-be7d-568869345f7d.jpg",
-   "title": "Sylvan Esso, Phoebe Bridgers, feeble little horse, more",
-   "url": "https://www.npr.org/2026/07/21/nx-s1-5901154/sylvan-esso-phoebe-bridgers-feeble-little-horse-more"
   }
  ],
  "kind": "rss",
  "name": "NPR: All Songs Considered",
- "updatedAt": "2026-12-01T12:59:54Z"
+ "updatedAt": "2026-12-08T21:30:33Z"
 }

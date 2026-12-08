@@ -5,6 +5,16 @@
  "id": "dissect",
  "items": [
   {
+   "audio": "https://traffic.megaphone.fm/GLT2037027332.mp3",
+   "date": "2026-12-08T10:31:00Z",
+   "desc": "Cole reunites with Charles Holmes and Justin Sayles to discuss their favorite albums of 2026. Host: Cole Cuchna Guests: Charles Holmes & Justin Sayles Editor: Kevin Pooler Engineer: Sarah Reddy Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+   "duration": "7798",
+   "id": "3fea3ebe-f2c5-11f1-beb8-ef6b9dab2b68",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/3fea3ebe-f2c5-11f1-beb8-ef6b9dab2b68/image/177380d8cc9a35c5bc0a6187c5a61e12.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "title": "Our Favorite Albums of 2026",
+   "url": "https://traffic.megaphone.fm/GLT2037027332.mp3"
+  },
+  {
    "audio": "https://traffic.megaphone.fm/GLT8244507877.mp3",
    "date": "2026-12-01T10:34:00Z",
    "desc": "Cole breaks down his 10 favorite songs of 2026! Playlist of his picks, honorable mentions, and Dissect listener favorites. Collaborative playlist made by Dissect listeners. Host: Cole Cuchna Editor: Kevin Pooler Additional Production: Justin Sayles Learn more about your ad choices. Visit podcastchoices.com/adchoices",
@@ -243,19 +253,9 @@
    "image": "https://megaphone-images.spotifycdn.com/podcasts/a9e4901c-5a2c-11f1-a430-731bff304ec8/image/d984d665e9612d7b522401f03e16d166.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "title": "E10 - 'Random Access Memories' by Daft Punk [PART 1]",
    "url": "https://traffic.megaphone.fm/GLT5457575594.mp3"
-  },
-  {
-   "audio": "https://traffic.megaphone.fm/GLT6275622474.mp3",
-   "date": "2026-05-26T10:01:00Z",
-   "desc": "Our season-long dissection of Daft Punk continues with a turning point in their catalog, as we unpack the stark minimalism and dystopian vision of 2005's Human After All. We explore how the album’s cold, mechanical sound and Orwellian themes reframe the duo’s robot personas. Then, we trace how those ideas are expanded on stage in the groundbreaking Alive 2007 tour, where Daft Punk fuse their entire discography into a single, story-driven performance. Connecting Changes Everything.⁠⁠ https://www.att.com/connecttochange/⁠⁠ Follow @dissectpodcast on⁠⁠⁠ Instagram⁠⁠⁠,⁠⁠⁠ TikTok⁠⁠⁠, and⁠⁠⁠ Twitter⁠…",
-   "duration": "3528",
-   "id": "1057a336-5076-11f1-b82c-2f986a401970",
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/1057a336-5076-11f1-b82c-2f986a401970/image/d984d665e9612d7b522401f03e16d166.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "title": "E9 - 'Human After All' & 'Alive 2007' by Daft Punk",
-   "url": "https://traffic.megaphone.fm/GLT6275622474.mp3"
   }
  ],
  "kind": "rss",
  "name": "Dissect",
- "updatedAt": "2026-12-01T12:59:54Z"
+ "updatedAt": "2026-12-08T21:30:33Z"
 }

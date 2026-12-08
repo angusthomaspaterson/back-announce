@@ -5,6 +5,61 @@
  "id": "triplej-core",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r7/Z/7f.mp3",
+   "date": "2026-12-08T12:00:00Z",
+   "desc": "Dan and Jamie of Polaris catch up with Jack to chat all about new music, a huge year of touring and what's next for the homegrown legends in the making. Available until 7 Jan.",
+   "duration": "639",
+   "id": "107471316",
+   "image": "https://live-production.wcms.abc-cdn.net.au/519274d7453fe1751b842b33b54ccf03?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+   "title": "Polaris Interview - Good Things Festival 2026",
+   "until": "2027-01-07T12:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/core/gtf-polaris-iv/107471316"
+  },
+  {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r7/Z/cg.mp3",
+   "date": "2026-12-08T12:00:00Z",
+   "desc": "Mike and Josh of Spiritbox jump in the triple j tent with Jack to talk about the band's return to Australia before a massive set at Good Things Festival 2026. Available until 7 Jan.",
+   "duration": "526",
+   "id": "107471306",
+   "image": "https://live-production.wcms.abc-cdn.net.au/73a1e3f08850cbe8f9ecc7ed4cf94c21?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
+   "title": "Spiritbox Interview - Good Things Festival 2026",
+   "until": "2027-01-07T12:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/core/gt-spiritbox-iv/107471306"
+  },
+  {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r7/Z/7g.mp3",
+   "date": "2026-12-08T12:00:00Z",
+   "desc": "Colby and Connor from Headwreck link up with Jack before their set to reflect on a massive year for the 2026 Unearthed Forecast artists. Available until 7 Jan.",
+   "duration": "427",
+   "id": "107471318",
+   "image": "https://live-production.wcms.abc-cdn.net.au/299d22f983c2ffb0cef3ab2a5b9fd92f?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+   "title": "Headwreck Interview - Good Things Festival 2026",
+   "until": "2027-01-07T12:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/core/gtf-headwreck-iv/107471318"
+  },
+  {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r7/Z/7e.mp3",
+   "date": "2026-12-08T12:00:00Z",
+   "desc": "Jem and Josh of Speed cap off the year with Jack and drop some news about what's in the works for 2027.. Available until 7 Jan.",
+   "duration": "847",
+   "id": "107471312",
+   "image": "https://live-production.wcms.abc-cdn.net.au/c9051c9c80f3cea1608e051b2abee437?impolicy=wcms_crop_resize&cropH=1370&cropW=2436&xPos=0&yPos=404&width=862&height=485&imformat=generic",
+   "title": "Speed Interview - Good Things Festival 2026",
+   "until": "2027-01-07T12:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/core/gtf-speed-iv/107471312"
+  },
+  {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r7/Z/l6.aac",
+   "date": "2026-12-08T10:00:00Z",
+   "desc": "Jump in with Jack Bergin as he recaps a massive weekend on ground at Good Things Festival! Available until 7 Jan. Tracklist: Limp Bizkit – Break Stuff; Northlane – NEED2FEEL; One Step Closer – About a Boy; SPEED – NO LOVE BUT FOR OUR OWN; WARGASM (UK) – Violence; PeelingFlesh – Lethal Interjection [Ft. Bayway NJ]; Voice of Baceprot – GARONG; Currents – Lost; Polaris – Without You; Calva Louise – Chains; West Thebarton – Glory; Apate – Echoes; The Amity Affliction – Chasing Ghosts; Spiritbox – Mourning; Crowquill – Everything (I Need To Know); MOTHICA – Ivory; Ando San & Fred Durst – Bounce; h…",
+   "duration": "7200",
+   "id": "107457126",
+   "image": "https://live-production.wcms.abc-cdn.net.au/26f94817a83566ba175f35a449566dca?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+   "title": "CORE, 8 Dec",
+   "until": "2027-01-07T10:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/core/core/107457126"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/qt/Z/uc.mp3",
    "date": "2026-12-01T12:00:00Z",
    "desc": "Jutes jumps on the line with Jack ahead of his debut Australian tour in January supporting Dayseeker! Available until 31 Dec.",
@@ -58,42 +113,9 @@
    "title": "Thy Art Is Murder Interview",
    "until": "2026-12-17T12:00:00Z",
    "url": "https://www.abc.net.au/triplej/programs/core/thy-art-is-murder-iv/107394650"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qh/Z/4n.aac",
-   "date": "2026-11-17T10:00:00Z",
-   "desc": "Join Jack for CORE as he catches you up on what's been happening in November so far in the heavy music world! Available until 17 Dec. Tracklist: Make Them Suffer – BLACK SHEEP; Amira Elfeky – Tired; BLEACH TO DEATH – Ache; Bad Juju – Deceiver; Rev3rent – Eyes Wide Shut; Silent Planet – fangs!! [Ft. Jacob Charlton]; Justice For The Damned – Torn In Two; Car Underwater – Waiting (For The Rope To Slip); Desire – Desire; Thy Art Is Murder – Squeeze; Thy Art Is Murder – Reign Of Darkness; Spiritbox – Mourning; VOLATILE WAYS – Not For Your Eyes; thrown – don't be fooled; nightlight – SHUT//UP; Come…",
-   "duration": "7200",
-   "id": "107375588",
-   "image": "https://live-production.wcms.abc-cdn.net.au/26f94817a83566ba175f35a449566dca?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-   "title": "CORE, 17 Nov",
-   "until": "2026-12-17T10:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/core/core/107375588"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/q9/Z/qg.mp3",
-   "date": "2026-11-10T12:00:00Z",
-   "desc": "The nightlight gang jump in the studio with Jack for a first play of their latest track SHUT//UP! Available until 10 Dec.",
-   "duration": "844",
-   "id": "107365448",
-   "image": "https://live-production.wcms.abc-cdn.net.au/72885ba950ae2dd123a5e25d553250aa?impolicy=wcms_crop_resize&cropH=1875&cropW=3334&xPos=0&yPos=1277&width=862&height=485&imformat=generic",
-   "title": "Nightlight Interview",
-   "until": "2026-12-10T12:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/core/nightlight-iv/107365448"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qa/Z/75.aac",
-   "date": "2026-11-10T10:00:00Z",
-   "desc": "Nothing but heavy music from triple j Unearthed! Available until 10 Dec. Tracklist: Feel The Pain – HEART TO HEART; Excuse for an Exit – Black Cat Superstar; Elision – Critical Mass [Ft. Dregg]; Spouse – Wishing On Numbers; CHAPEL HILL – Cherry Wrist; Liasis – Dedicated to Gary; nightlight – SHUT//UP; NIGHTLIGHT – RIP//IT; jan. – the meaning of grace; Down And Out – Buried Alive; Reliqa – Your Touch; STRESSED – Control to Decay; Dreamspeed – Inverse Shadows; VOLATILE WAYS – Not For Your Eyes; blinder – chrome; Offset Vision – Calm Down; Closure – Unravel; Mournmaker – Eternal Constriction; ta…",
-   "duration": "7200",
-   "id": "107347980",
-   "image": "https://live-production.wcms.abc-cdn.net.au/26f94817a83566ba175f35a449566dca?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-   "title": "CORE, 10 Nov",
-   "until": "2026-12-10T10:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/core/core/107347980"
   }
  ],
  "kind": "abc",
  "name": "CORE with Jack Bergin",
- "updatedAt": "2026-12-03T20:11:48Z"
+ "updatedAt": "2026-12-08T21:30:33Z"
 }

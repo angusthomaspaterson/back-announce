@@ -5,6 +5,16 @@
  "id": "nts-the-trilogy-tapes",
  "items": [
   {
+   "date": "2026-12-07T17:00:00Z",
+   "desc": "Clandestine record label, The Trilogy Tapes, tear up the NTS studios once a month, ripping through the grittiest and muddiest tracks. No words on this one, just tunes.",
+   "id": "the-trilogy-tapes-7th-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/5194864d-20d9-4fae-a91e-4ae0783e78ea_1796601600.jpeg",
+   "location": "London",
+   "tags": "Experimental, Ambient, Free Jazz, Drone",
+   "title": "The Trilogy Tapes w/ MICHELE DI MARTINO",
+   "url": "https://www.nts.live/shows/the-trilogy-tapes/episodes/the-trilogy-tapes-7th-december-2026"
+  },
+  {
    "date": "2026-11-09T17:00:00Z",
    "desc": "Clandestine record label, The Trilogy Tapes, tear up the NTS studios once a month, ripping through the grittiest and muddiest tracks. No words on this one, just tunes.",
    "id": "the-trilogy-tapes-9th-november-2026",
@@ -113,19 +123,9 @@
    "tags": "Experimental, Modern Classical, Minimalism, Free Jazz",
    "title": "The Trilogy Tapes",
    "url": "https://www.nts.live/shows/the-trilogy-tapes/episodes/the-trilogy-tapes-2nd-february-2026"
-  },
-  {
-   "date": "2026-01-05T17:00:00Z",
-   "desc": "Clandestine record label, The Trilogy Tapes, tear up the NTS studios once a month, ripping through the grittiest and muddiest tracks. No words on this one, just tunes.",
-   "id": "the-trilogy-tapes-5th-january-2026",
-   "image": "https://media.ntslive.co.uk/resize/400x400/311d6932-3ab8-4b94-a0e4-75b4fd2cd474_1767571200.jpeg",
-   "location": "London",
-   "tags": "Experimental, Black Metal, Minimalism, Indian Classical",
-   "title": "The Trilogy Tapes",
-   "url": "https://www.nts.live/shows/the-trilogy-tapes/episodes/the-trilogy-tapes-5th-january-2026"
   }
  ],
  "kind": "nts",
  "name": "The Trilogy Tapes",
- "updatedAt": "2026-11-11T00:04:30Z"
+ "updatedAt": "2026-12-08T21:30:33Z"
 }
