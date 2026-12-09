@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-09T08:11:20Z",
+   "desc": "A conversation about the profound mystery and beauty hidden within Telepath's strange side project",
+   "duration": null,
+   "id": "https:--www.zensounds.de-p-virtual-dream-plaza-ghosts-of-a-forgotten",
+   "image": "https://substackcdn.com/image/fetch/$s_!K2gx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff640b0f5-daa0-49f0-8c66-860c694402b6_1000x1000.jpeg",
+   "title": "Virtual Dream Plaza: Ghosts of a Forgotten Past",
+   "url": "https://www.zensounds.de/p/virtual-dream-plaza-ghosts-of-a-forgotten"
+  },
+  {
+   "audio": null,
    "date": "2026-12-06T10:10:55Z",
    "desc": "slowerpace 音楽 released the final chapter of his popular Barber Beats mixtape saga",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!sq7I!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F05cde025-4ebc-4d78-9e92-83b28876ebbf_3024x4032.jpeg",
    "title": "My 5 Favorite Haruki Murakami Novels",
    "url": "https://www.zensounds.de/p/my-5-favorite-haruki-murakami-novels"
-  },
-  {
-   "audio": null,
-   "date": "2026-10-03T06:30:34Z",
-   "desc": "A chat with the Australian ambient artist and sound healer Phoebe Dubar",
-   "duration": null,
-   "id": "https:--www.zensounds.de-p-iksre",
-   "image": "https://substackcdn.com/image/fetch/$s_!-h3I!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8af8360-707c-4bb8-b600-743eaf135c74_8379x5597.jpeg",
-   "title": "IKSRE: Sound Meditations",
-   "url": "https://www.zensounds.de/p/iksre"
   }
  ],
  "kind": "rss",
  "name": "zensounds (Stephan Kunze)",
- "updatedAt": "2026-12-06T21:30:06Z"
+ "updatedAt": "2026-12-09T21:30:07Z"
 }

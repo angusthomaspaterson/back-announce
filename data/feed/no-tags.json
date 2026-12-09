@@ -5,6 +5,16 @@
  "id": "no-tags",
  "items": [
   {
+   "audio": "https://api.substack.com/feed/podcast/228315035/3fe7d586ff4e3922f1bb15a37c7a2544.mp3",
+   "date": "2026-12-09T16:58:54Z",
+   "desc": "For our final interview of 2026, we pinned down our Man of the Year. Kibo has been UK rap’s most reliable clip machine for some time now – maybe you first encountered him stopping Skepta in his tracks , or heard Dave calling him superhuman . Dedicated to the art of show-stealing, the North-West London MC is acutely aware that a well-timed catchphrase or pose can be just as powerful as his considerable technical ability. Can you tell he’s a wrestling fan? But conquering ciphers and radio sets is only half of the story with Kibo. On his ambitious debut album, Kwengletaria: Ragamyff, he cements …",
+   "duration": "6234",
+   "id": "substack:post:228315035",
+   "image": "https://substackcdn.com/feed/podcast/2037294/post/228315035/8370ee9d64e19bfff375c44837d41570.jpg",
+   "title": "77: An audience with Kibo: Rapper, wrestler, bard",
+   "url": "https://notagspodcast.substack.com/p/77-kibo"
+  },
+  {
    "audio": "https://api.substack.com/feed/podcast/226176815/ded5e07135019f789cae0b2ad0cae347.mp3",
    "date": "2026-11-25T14:02:16Z",
    "desc": "No Tags is supported by the hard crew. To receive new posts and support our work, consider becoming a free or paid subscriber . -- We bang on about documenting culture a lot here at No Tags – and there are few guests who fit that brief better than Tim & Barry. Tim & Barry first connected as photographers capturing London nightlife in the late ’90s, the period when UK garage transformed into grime. After becoming the scene’s go-to snappers, they set up Tim & Barry TV in 2006, one of the first YouTube channels dedicated to grime and UK rap music. Believe it or not, 20 years ago you couldn’t see…",
@@ -243,19 +253,9 @@
    "image": "https://substackcdn.com/feed/podcast/2037294/post/173298700/56195a9279690b622b6cda1851b68f0e.jpg",
    "title": "53: Holly Dicker will be the last hardcore raver standing",
    "url": "https://notagspodcast.substack.com/p/53-holly-dicker-dance-or-die"
-  },
-  {
-   "audio": "https://api.substack.com/feed/podcast/172156449/fe0264c9409fe495d3fde7f4f727542d.mp3",
-   "date": "2025-08-28T12:53:51Z",
-   "desc": "We all know what happened to the sorcerer’s apprentice, right? Mickey Mouse got hold of a spell book before he was smart enough to use it, conjured a broom that just wouldn’t quit, and nearly got sucked into a whirlpool. Yet, tragically, no one can remember what the moral of this story was supposed to be! This week we batten down the hatches in preparation for the #slopwave – at least, that was the plan a couple of months ago when we first started worrying about the volume of mass-produced AI gibberish coming down the pipes. Now it kinda feels too late? Like microplastics in the brain, we’re …",
-   "duration": "4804",
-   "id": "substack:post:172156449",
-   "image": "https://substackcdn.com/feed/podcast/2037294/post/172156449/26950c2a30a2d591b7cb570677d4ff8e.jpg",
-   "title": "52: Will the AI slopwave ruin music for good?",
-   "url": "https://notagspodcast.substack.com/p/52-will-the-ai-slopwave-ruin-music"
   }
  ],
  "kind": "rss",
  "name": "No Tags",
- "updatedAt": "2026-11-25T21:30:07Z"
+ "updatedAt": "2026-12-09T21:30:07Z"
 }
