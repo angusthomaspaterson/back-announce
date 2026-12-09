@@ -5,6 +5,16 @@
  "id": "nts-travs-presents",
  "items": [
   {
+   "date": "2026-12-04T21:00:00Z",
+   "desc": "Grime collective Travs Presents with DJ’s Chamber.45 And SI*BL bring their own variation on the sound, and as always - ending the 2-hour show with an energetic set from some of the best MC’s in the scene.",
+   "id": "travs-presents-4th-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/d5bd7c85-6c4e-4707-9cdd-a0bb365b3048_1796428800.jpeg",
+   "location": "London",
+   "tags": "Dubstep, Grime",
+   "title": "TRAVS PRESENTS w/ MJK",
+   "url": "https://www.nts.live/shows/travs-presents/episodes/travs-presents-4th-december-2026"
+  },
+  {
    "date": "2026-10-09T20:00:00Z",
    "desc": "Grime collective Travs Presents with DJ’s Chamber.45 And SI*BL bring their own variation on the sound, and as always - ending the 2-hour show with an energetic set from some of the best MC’s in the scene.",
    "id": "travs-presents-9th-october-2026",
@@ -113,19 +123,9 @@
    "tags": "Grime",
    "title": "TRAVS PRESENTS",
    "url": "https://www.nts.live/shows/travs-presents/episodes/travs-presents-31st-january-2025"
-  },
-  {
-   "date": "2024-11-08T22:00:00Z",
-   "desc": "Grime collective Travs Presents with DJ’s Chamber.45 And SI*BL bring their own variation on the sound, and as always - ending the 2-hour show with an energetic set from some of the best MC’s in the scene.",
-   "id": "travs-presents-8th-november-2024",
-   "image": "https://media.ntslive.co.uk/resize/400x400/a6b201fc-fb3f-4651-a115-7aaae8c7424d_1731110400.jpeg",
-   "location": "London",
-   "tags": "Grime",
-   "title": "TRAVS PRESENTS",
-   "url": "https://www.nts.live/shows/travs-presents/episodes/travs-presents-8th-november-2024"
   }
  ],
  "kind": "nts",
  "name": "TRAVS PRESENTS",
- "updatedAt": "2026-10-20T08:42:00Z"
+ "updatedAt": "2026-12-09T21:30:27Z"
 }

@@ -5,6 +5,16 @@
  "id": "nts-danielle",
  "items": [
   {
+   "date": "2026-12-08T21:00:00Z",
+   "desc": "Bristol based Londoner and Soft Raw label owner Danielle, takes over for an hour a month, running through a broad spectrum of dance music - from ambient to leftfield, techno, electro & beyond.",
+   "id": "danielle-8th-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/9757417b-7dfa-43da-890c-6c26a4f3573e_1796688000.jpeg",
+   "location": "London",
+   "tags": "Techno",
+   "title": "Danielle",
+   "url": "https://www.nts.live/shows/danielle/episodes/danielle-8th-december-2026"
+  },
+  {
    "date": "2026-10-13T20:00:00Z",
    "desc": "From the host:'Something different from me this month! A live excerpt from the last hour of my 3 hour warm up set before Quest at my Soft Raw presents party at Strange Brew in Bristol in April!'",
    "id": "danielle-13th-october-2026",
@@ -113,19 +123,9 @@
    "tags": "Techno, House",
    "title": "Danielle",
    "url": "https://www.nts.live/shows/danielle/episodes/danielle-4th-february-2025"
-  },
-  {
-   "date": "2025-01-07T21:00:00Z",
-   "desc": "Bristol based Londoner and Soft Raw label owner Danielle, takes over for an hour a month, running through a broad spectrum of dance music - from ambient to leftfield, techno, electro & beyond.",
-   "id": "danielle-7th-january-2025",
-   "image": "https://media.ntslive.co.uk/resize/400x400/2fabcf38-eed2-4d0f-a70c-fde902543a65_1736208000.jpeg",
-   "location": "London",
-   "tags": "Techno, House, Tech House",
-   "title": "Danielle",
-   "url": "https://www.nts.live/shows/danielle/episodes/danielle-7th-january-2025"
   }
  ],
  "kind": "nts",
  "name": "Danielle",
- "updatedAt": "2026-10-20T08:42:00Z"
+ "updatedAt": "2026-12-09T21:30:27Z"
 }

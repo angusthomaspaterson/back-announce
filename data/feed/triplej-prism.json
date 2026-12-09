@@ -5,6 +5,17 @@
  "id": "triplej-prism",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r8/Z/t3.aac",
+   "date": "2026-12-09T10:00:00Z",
+   "desc": "Bringing you the best border-transcending pop track from at home and around the globe. Available until 8 Jan. Tracklist: TAEYEON – Unspecial; Slayyyter – hey boyyy; CODE KUNST & Jung Kook – Love is Blind; LISA – Christmas Came Early; PASH – Like We Used To Dream; renforshort – die for you; frau – pupilla; Jessica Fortuin & ALIYA – Do u like scary movies?; Kevin Silvester – BRO CODE; angel princess – DO YOU MISS ME?; Molly Payton – eternity; Stilla – Broken Record Baby; Ama – Easy; Bread Club – Lay Down; Donatachi – wish you were here; LILY – QOTB; AMARNI – 2 SXC; Maina Doe – Won't Say; Audrey…",
+   "duration": "7200",
+   "id": "107457168",
+   "image": "https://live-production.wcms.abc-cdn.net.au/890e75aaa0b2ae63e7fc2e3bacf548cf?impolicy=wcms_crop_resize&cropH=169&cropW=300&xPos=0&yPos=32&width=862&height=485&imformat=generic",
+   "title": "Prism: DO YOU HATE XMAS MUSIC? CUZ I KINDA DO,,..,..,.,,. & a big announcement <3",
+   "until": "2027-01-08T10:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/prism/prism-9-12-26/107457168"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/r0/Z/hj.aac",
    "date": "2026-12-02T10:00:00Z",
    "desc": "Join tiffi tonight to chat all the new music that has graced us this past week from the likes of YOASOBI, Dani Enli, ROX LAVI, Sophie Powers and more; as well as a little refresher of the Aussie pop tracks that defined PRISM in 2026, all eligible to vote for in the Hottest 100! Available until 1 Jan. Tracklist: YOASOBI – KILLA; KWON EUNBI – DEJAVU; Stray Kids – Lonely Night; PLAVE & RIIZE – Lowkey; Tilly Fenton – Boys in Bars; EARTH TO EMILY – GIRL IN MY PHONE; XG – DEPENDS; Perfectworld – Real Love [Ft. Cat, Calmell]; Sharny – Miss Demeanour; Bella Kay – Like a Dog; Gracie Abrams – Lost in I…",
@@ -51,5 +62,5 @@
  ],
  "kind": "abc",
  "name": "Prism with tiffi",
- "updatedAt": "2026-12-05T01:51:42Z"
+ "updatedAt": "2026-12-09T21:30:27Z"
 }

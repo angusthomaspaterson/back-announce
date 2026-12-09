@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-09T16:00:00Z",
+   "desc": "To round out our Best of 2026 coverage, we're sharing personal year-end lists from Pitchfork staff.",
+   "duration": null,
+   "id": "6b185451e45a4a7db51e524a",
+   "image": "https://media.pitchfork.com/photos/6b1978f3e85a98fe1271afa4/master/pass/P4K26_YearEnd_Staff%20Picks_2x1.gif",
+   "title": "The Best Albums of 2026 That Didn’t Make Our List",
+   "url": "https://pitchfork.com/story/the-best-albums-of-2026-that-didnt-make-our-list/"
+  },
+  {
+   "audio": null,
    "date": "2026-12-08T15:00:00Z",
    "desc": "A year of classic sounds given new life, established styles undergoing wild mutations, and upstart subgenres brewed up far from dance music’s customary hubs.",
    "duration": null,
@@ -243,19 +253,9 @@
    "image": "https://media.pitchfork.com/photos/6aada01c0bd44f61e66f797a/master/pass/P4K26_GrammysPredictions_2x1.gif",
    "title": "Who Should Be Nominated at the 2027 Grammy Awards",
    "url": "https://pitchfork.com/story/who-should-be-nominated-at-the-2027-grammy-awards/"
-  },
-  {
-   "audio": null,
-   "date": "2026-09-15T17:36:40Z",
-   "desc": "The singer’s taste is just as eclectic as her own work",
-   "duration": null,
-   "id": "6aa053bd8d0e68a455bb9134",
-   "image": "https://media.pitchfork.com/photos/6aa98fa0cfdc3057be077ddc/master/pass/P4K26_5-10-15-20_Kelela_2x1.png",
-   "title": "Kelela on the Music That Made Her",
-   "url": "https://pitchfork.com/story/the-music-that-made-kelela/"
   }
  ],
  "kind": "rss",
  "name": "Pitchfork: Features",
- "updatedAt": "2026-12-08T21:30:33Z"
+ "updatedAt": "2026-12-09T21:30:27Z"
 }

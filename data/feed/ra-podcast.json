@@ -5,6 +5,16 @@
  "id": "ra-podcast",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2453214726-resident-advisor-ex-822-richie-hawtin.mp3",
+   "date": "2026-12-09T10:12:25Z",
+   "desc": "The doyen of minimal techno talks equity and credit, the limits of technology and why the scene needs to slow down. In the late '80s, a nerdy kid from Windsor, Ontario, named Richie Hawtin kept crossing the river into Detroit. He hung around the studios on Gratiot Avenue where Juan Atkins, Derrick May and Kevin Saunderson were building techno, and learned from the people who invented it. More than 30 years later, he's still at the top of the scene he fell in love with as a teenager. Hawtin returns to the RA Exchange for an impassioned conversation about Detroit's early days, Juan Atkins' lega…",
+   "duration": "01:04:27",
+   "id": "tag:soundcloud-2010:tracks-2453214726",
+   "image": "https://i1.sndcdn.com/artworks-YvnAmXtdiozTWBpa-knAGWA-t3000x3000.jpg",
+   "title": "EX.822 Richie Hawtin",
+   "url": "https://soundcloud.com/resident-advisor/ex-822-richie-hawtin"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2450086380-resident-advisor-ra-1068-baalti.mp3",
    "date": "2026-12-06T22:00:49Z",
    "desc": "Two hours of wormholes, whiplash and wall-shaking dek bass. If you've been hanging around certain corners of the music internet this year, you probably saw plenty of giant rigs on mobile floats, with an innumerable amount of horns and lasers. It's why we broke convention and gave West Bengal dek bass and its sprawling collected works the #1 spot on our Best Records of 2026 list. But a sound that lives online, viral and alive, is still rarely heard on the dance floors we know and love. Baalti are changing that. New York-based duo Mihir Chauhan and Jaiveer Singh have spent the last few years tr…",
@@ -13,16 +23,6 @@
    "image": "https://i1.sndcdn.com/artworks-AmdGGeyjdv69sYpU-LABGxg-t3000x3000.jpg",
    "title": "RA.1068 Baalti",
    "url": "https://soundcloud.com/resident-advisor/ra-1068-baalti"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2448670503-resident-advisor-ex-821-pinch-carre.mp3",
-   "date": "2026-12-02T11:50:08Z",
-   "desc": "Two generations of dubstep, from either side of the Atlantic, talk revival, reinvention and how a UK sound became a punchline elsewhere. In late 2003, Rob Ellis, a drum & bass head from Bristol, walked into FWD>>, the seminal dubstep party at Plastic People in London. Within an hour he was converted, and he decided he had to bring the sound to his adopted city. As Pinch, Ellis went on to start the first dedicated dubstep night outside London and to launch Tectonic Recordings, a label that has shaped the genre for two decades. In this Exchange, hosted by RA's Tom Gledhill, Ellis sits down with…",
-   "duration": "00:53:01",
-   "id": "tag:soundcloud-2010:tracks-2448670503",
-   "image": "https://i1.sndcdn.com/artworks-zYnYuobfRfrMMYMR-dvOvPQ-t3000x3000.jpg",
-   "title": "EX.821 Pinch & Carré",
-   "url": "https://soundcloud.com/resident-advisor/ex-821-pinch-carre"
   },
   {
    "audio": "https://feeds.soundcloud.com/stream/2445848127-resident-advisor-ra-1067-psyk.mp3",
@@ -257,5 +257,5 @@
  ],
  "kind": "rss",
  "name": "RA Podcast",
- "updatedAt": "2026-12-07T01:14:05Z"
+ "updatedAt": "2026-12-09T21:30:27Z"
 }

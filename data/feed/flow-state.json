@@ -5,6 +5,16 @@
  "id": "flow-state",
  "items": [
   {
+   "audio": "https://api.substack.com/feed/podcast/228502564/c25b4b8aee8f80a6f828f0d93043d950.mp3",
+   "date": "2026-12-09T08:02:29Z",
+   "desc": "On today’s episode of Across the Horizon, Bob Holmes (of SUSS) is joined by co-host Stephen Brower, Head of Amazon Music, US and curator of Amazon Music's “Cosmic Strings” playlist.",
+   "duration": null,
+   "id": "https:--www.flowstate.fm-p-across-the-horizon-ep-76-best-of",
+   "image": "https://substackcdn.com/image/fetch/$s_!T1PT!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7d36acdb-ad2f-4f24-afbf-b3aba4e28c7a_1515x557.png",
+   "title": "Across the Horizon Ep. 76: Best of 2026 w/ Stephen Brower",
+   "url": "https://www.flowstate.fm/p/across-the-horizon-ep-76-best-of"
+  },
+  {
    "audio": "https://api.substack.com/feed/podcast/228366433/5331f7d8dafcb54ea1b3078d9c560563.mp3",
    "date": "2026-12-08T08:01:54Z",
    "desc": "Today’s mix opens with new ambient by Alanna Crouch & Freya Arde, Felix Rösch, Alaskan Tapes, and Isaiah Mitchell.",
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!AOrD!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71381723-ba9a-49d2-9939-47b26b709019_888x888.png",
    "title": "Flow State Episode 351",
    "url": "https://www.flowstate.fm/p/flow-state-episode-351"
-  },
-  {
-   "audio": null,
-   "date": "2026-11-09T08:03:33Z",
-   "desc": "Today we’re listening to Maxime Denuc, a French electronic musician based in Brussels.",
-   "duration": null,
-   "id": "https:--www.flowstate.fm-p-maxime-denuc",
-   "image": "https://substackcdn.com/image/fetch/$s_!RmGQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc4602ef6-0c26-46f0-89ee-2f8c35848d2c_2388x1694.png",
-   "title": "Maxime Denuc",
-   "url": "https://www.flowstate.fm/p/maxime-denuc"
   }
  ],
  "kind": "rss",
  "name": "Flow State",
- "updatedAt": "2026-12-08T21:30:33Z"
+ "updatedAt": "2026-12-09T21:30:27Z"
 }

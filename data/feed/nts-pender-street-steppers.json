@@ -5,6 +5,16 @@
  "id": "nts-pender-street-steppers",
  "items": [
   {
+   "date": "2026-12-08T18:00:00Z",
+   "desc": "The breezy sound of the Canadian Riviera, from Mood Hut's Pender Street Steppers. From the host: \"Merry christmas to everyone over at NTS, here's to another great year of music, cheer, and laughter. Catch you in 2027!\"",
+   "id": "pender-street-steppers-8th-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/63cf924a-2735-40d7-80ff-3781d4e1c2dc_1796688000.png",
+   "location": "Vancouver",
+   "tags": "Synth Pop, Ambient, Ambient Techno, Dub",
+   "title": "Pender Street Steppers",
+   "url": "https://www.nts.live/shows/pender-street-steppers/episodes/pender-street-steppers-8th-december-2026"
+  },
+  {
    "date": "2026-11-10T18:00:00Z",
    "desc": "The breezy sound of the Canadian Riviera, from Mood Hut's Pender Street Steppers.",
    "id": "pender-street-steppers-10th-november-2026",
@@ -113,19 +123,9 @@
    "tags": "Electronica, Trip Hop, Ambient, Indie Rock",
    "title": "Pender Street Steppers",
    "url": "https://www.nts.live/shows/pender-street-steppers/episodes/pender-street-steppers-3rd-february-2026"
-  },
-  {
-   "date": "2026-01-06T18:00:00Z",
-   "desc": "The breezy sound of the Canadian Riviera, from Mood Hut's Pender Street Steppers.",
-   "id": "pender-street-steppers-6th-january-2026",
-   "image": "https://media.ntslive.co.uk/resize/400x400/aa6a6c03-ad97-4438-8656-54ea57c5e8f2_1767571200.png",
-   "location": "Vancouver",
-   "tags": "Dub Techno, Trip Hop, Ambient, Leftfield House",
-   "title": "Pender Street Steppers",
-   "url": "https://www.nts.live/shows/pender-street-steppers/episodes/pender-street-steppers-6th-january-2026"
   }
  ],
  "kind": "nts",
  "name": "Pender Street Steppers",
- "updatedAt": "2026-11-12T01:33:18Z"
+ "updatedAt": "2026-12-09T21:30:27Z"
 }

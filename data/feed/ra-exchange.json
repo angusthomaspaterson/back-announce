@@ -5,6 +5,16 @@
  "id": "ra-exchange",
  "items": [
   {
+   "audio": "https://sphinx.acast.com/p/open/s/68adcb4f19edea8a0a083a60/e/6b1929218d20e76836034232/media.mp3",
+   "date": "2026-12-09T10:10:41Z",
+   "desc": "The doyen of minimal techno talks equity and credit, the limits of technology and why the scene needs to slow down. In the late '80s, a nerdy kid from Windsor, Ontario, named Richie Hawtin kept crossing the river into Detroit. He hung around the studios on Gratiot Avenue where Juan Atkins, Derrick May and Kevin Saunderson were building techno, and learned from the people who invented it. More than 30 years later, he's still at the top of the scene he fell in love with as a teenager. Hawtin returns to the RA Exchange for an impassioned conversation about Detroit's early days, Juan Atkins' lega…",
+   "duration": "1:04:27",
+   "id": "6b1929218d20e76836034232",
+   "image": "https://assets.pippa.io/shows/68adcb4f19edea8a0a083a60/1796810948016-74eb5f65-297c-4154-8291-26dd271d6fc4.jpeg",
+   "title": "EX.822 Richie Hawtin",
+   "url": "https://shows.acast.com/raexchange/episodes/ex822-richie-hawtin"
+  },
+  {
    "audio": "https://sphinx.acast.com/p/open/s/68adcb4f19edea8a0a083a60/e/6b101642999d920bf3b78b2c/media.mp3",
    "date": "2026-12-02T12:59:45Z",
    "desc": "Two generations of dubstep, from either side of the Atlantic, talk revival, reinvention and how a UK sound became a punchline elsewhere. In late 2003, Rob Ellis, a drum & bass head from Bristol, walked into FWD>>, the seminal dubstep party at Plastic People in London. Within an hour he was converted, and he decided he had to bring the sound to his adopted city. As Pinch, Ellis went on to start the first dedicated dubstep night outside London and to launch Tectonic Recordings, a label that has shaped the genre for two decades. In this Exchange, hosted by RA's Tom Gledhill, Ellis sits down with…",
@@ -243,19 +253,9 @@
    "image": "https://assets.pippa.io/shows/68adcb4f19edea8a0a083a60/1780496407140-4469a472-9581-484d-9675-973cf452f9ba.jpeg",
    "title": "EX.798 Suzanne Ciani",
    "url": "https://shows.acast.com/raexchange/episodes/ex798-suzanne-ciani"
-  },
-  {
-   "audio": "https://sphinx.acast.com/p/open/s/68adcb4f19edea8a0a083a60/e/6a045b050cdbf0d1ff5b519b/media.mp3",
-   "date": "2026-05-13T11:05:41Z",
-   "desc": "The Radiohead guitarist talks about finding spirituality, life inside one of the most mythologised (and occasionally polarising) bands of the last 40 years, and his second solo album, Blue Morpho . Ed O'Brien has been a guitarist in Radiohead since the band formed at Abingdon School in the mid '80s, playing a supporting role across a catalogue largely written by Thom Yorke. He comes from a guitar tradition that runs through Johnny Marr, John McGeoch and Will Sergeant—players who serve the music rather than themselves. His second solo record, Blue Morpho , is his most fully realised statement …",
-   "duration": "1:01:30",
-   "id": "6a045b050cdbf0d1ff5b519b",
-   "image": "https://assets.pippa.io/shows/68adcb4f19edea8a0a083a60/1778670274255-3cbf7e53-652b-42de-878a-da0a2a873837.jpeg",
-   "title": "EX.797 Ed O'Brien",
-   "url": "https://shows.acast.com/raexchange/episodes/ex797-ed-obrien"
   }
  ],
  "kind": "rss",
  "name": "RA Exchange",
- "updatedAt": "2026-12-02T13:59:04Z"
+ "updatedAt": "2026-12-09T21:30:27Z"
 }

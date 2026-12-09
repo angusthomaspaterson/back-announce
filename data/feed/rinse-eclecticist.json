@@ -5,6 +5,16 @@
  "id": "rinse-eclecticist",
  "items": [
   {
+   "audio": "https://replay.rinse.fm/uk/Eclectist091226.mp3",
+   "date": "2026-12-09T13:00:00Z",
+   "desc": "",
+   "duration": "3600",
+   "id": "eclecticist-09-12-2026-1300",
+   "image": "https://image.rinse.fm/_/Eclectivity-October-2023.jpeg?w=1200&h=630&fp=0.5268%2C0.3145",
+   "title": "Eclecticist, 9 Dec 2026",
+   "url": "https://www.rinse.fm/episodes/eclecticist-09-12-2026-1300"
+  },
+  {
    "audio": "https://replay.rinse.fm/uk/Eclecticist021226.mp3",
    "date": "2026-12-02T13:00:00Z",
    "desc": "",
@@ -243,19 +253,9 @@
    "image": "https://image.rinse.fm/_/Eclectivity-October-2023.jpeg?w=1200&h=630&fp=0.5268%2C0.3145",
    "title": "Eclecticist, 20 May 2026",
    "url": "https://www.rinse.fm/episodes/eclecticist-20-05-2026-1200"
-  },
-  {
-   "audio": "https://replay.rinse.fm/uk/Eclecticist290426.mp3",
-   "date": "2026-04-29T11:00:00Z",
-   "desc": "",
-   "duration": "3600",
-   "id": "eclecticist-29-04-2026-1200",
-   "image": "https://image.rinse.fm/_/Eclectivity-October-2023.jpeg?w=1200&h=630&fp=0.5268%2C0.3145",
-   "title": "Eclecticist, 29 Apr 2026",
-   "url": "https://www.rinse.fm/episodes/eclecticist-29-04-2026-1200"
   }
  ],
  "kind": "rinse",
  "name": "Eclecticist",
- "updatedAt": "2026-12-03T20:11:48Z"
+ "updatedAt": "2026-12-09T21:30:27Z"
 }

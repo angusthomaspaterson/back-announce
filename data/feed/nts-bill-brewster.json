@@ -5,6 +5,16 @@
  "id": "nts-bill-brewster",
  "items": [
   {
+   "date": "2026-12-08T13:00:00Z",
+   "desc": "Writer, historian and DJ Bill Brewster showcasing two hours of love, laughter, and music.",
+   "id": "bill-brewster-8th-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/25299f8d-fc62-4386-8a00-00fde5a1fa23_1796688000.jpeg",
+   "location": "London",
+   "tags": "Soul, House, Boogie, Classic Disco",
+   "title": "Low Life Loves You w/ Bill Brewster",
+   "url": "https://www.nts.live/shows/bill-brewster/episodes/bill-brewster-8th-december-2026"
+  },
+  {
    "date": "2026-11-10T13:00:00Z",
    "desc": "Writer, historian and DJ Bill Brewster showcasing two hours of love, laughter, and music.",
    "id": "bill-brewster-10th-november-2026",
@@ -113,19 +123,9 @@
    "tags": "Balearic House, Funk, Leftfield Disco",
    "title": "Low Life Loves You w/ Bill Brewster",
    "url": "https://www.nts.live/shows/bill-brewster/episodes/bill-brewster-3rd-february-2026"
-  },
-  {
-   "date": "2026-01-06T13:00:00Z",
-   "desc": "Writer, historian and DJ Bill Brewster showcasing two hours of love, laughter, and music.",
-   "id": "bill-brewster-6th-january-2026",
-   "image": "https://media.ntslive.co.uk/resize/400x400/f4b3b688-5662-48d4-9cb0-e1d1bc074a01_1767657600.jpeg",
-   "location": "London",
-   "tags": "Balearic House, Synth Pop, Classic Disco, Jazz Fusion",
-   "title": "Low Life Loves You w/ Bill Brewster",
-   "url": "https://www.nts.live/shows/bill-brewster/episodes/bill-brewster-6th-january-2026"
   }
  ],
  "kind": "nts",
  "name": "Low Life Loves You w/ Bill Brewster",
- "updatedAt": "2026-11-12T01:33:18Z"
+ "updatedAt": "2026-12-09T21:30:27Z"
 }
