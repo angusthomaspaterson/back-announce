@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "d": "2026-12-10T12:34:14Z",
+   "g": "Writing",
+   "s": "First Floor",
+   "sid": "first-floor",
+   "t": "First Floor recommendations, 10 Dec: 1 record",
+   "u": "https://firstfloor.substack.com/p/first-floor-340-the-shrinking-appeal"
+  },
+  {
+   "d": "2026-12-10T11:02:32Z",
+   "g": "Writing",
+   "s": "Money 4 Nothing (Sam Backer and Saxon Baird)",
+   "sid": "money-4-nothing",
+   "t": "We Did It! We Beat the AI Slop!",
+   "u": "https://money4nothing.substack.com/p/we-did-it-we-beat-the-ai-slop"
+  },
+  {
+   "d": "2026-12-10T10:00:44Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "The Tape Label Report, November 2026",
+   "u": "https://daily.bandcamp.com/tape-label-report/the-tape-label-report-november-2026"
+  },
+  {
    "d": "2026-12-10T08:01:52Z",
    "g": "Writing",
    "s": "Flow State",
@@ -17,12 +41,28 @@
    "u": "https://pitchfork.com/reviews/albums/happydranker-the-clean-up-crew-volume-1/"
   },
   {
-   "d": "2026-12-09T20:07:02Z",
+   "d": "2026-12-10T04:09:44Z",
+   "g": "Radio",
+   "s": "Bandcamp Radio",
+   "sid": "bandcamp-radio",
+   "t": "Bandcamp Electronic: Pinch: 20 Years of Tectonic",
+   "u": "https://bandcamp.com/radio/bandcamp-electronic/1030"
+  },
+  {
+   "d": "2026-12-09T22:15:07Z",
    "g": "Writing",
    "s": "First Floor",
    "sid": "first-floor",
-   "t": "First Floor recommendations, 9 Dec: 9 records",
-   "u": "https://firstfloor.substack.com/p/soccer-committee-and-fergus-jones"
+   "t": "First Floor recommendations, 9 Dec: 10 records",
+   "u": "https://firstfloor.substack.com/p/margaux-gazur-over-there"
+  },
+  {
+   "d": "2026-12-09T21:43:55Z",
+   "g": "Writing",
+   "s": "Tone Glow",
+   "sid": "tone-glow",
+   "t": "Tone Glow 251: gyrofield",
+   "u": "https://toneglow.substack.com/p/tone-glow-251-gyrofield"
   },
   {
    "d": "2026-12-09T18:00:00Z",
@@ -123,52 +163,10 @@
    "sp": "RA Exchange EX.822 Richie Hawtin",
    "t": "EX.822 Richie Hawtin",
    "u": "https://shows.acast.com/raexchange/episodes/ex822-richie-hawtin"
-  },
-  {
-   "d": "2026-12-09T10:00:00Z",
-   "g": "triple j",
-   "s": "Prism with tiffi",
-   "sid": "triplej-prism",
-   "t": "Prism: DO YOU HATE XMAS MUSIC? CUZ I KINDA DO,,..,..,.,,. & a big announcement <3",
-   "u": "https://www.abc.net.au/triplej/programs/prism/prism-9-12-26/107457168"
-  },
-  {
-   "d": "2026-12-09T08:11:20Z",
-   "g": "Writing",
-   "s": "zensounds (Stephan Kunze)",
-   "sid": "zensounds",
-   "t": "Virtual Dream Plaza: Ghosts of a Forgotten Past",
-   "u": "https://www.zensounds.de/p/virtual-dream-plaza-ghosts-of-a-forgotten"
-  },
-  {
-   "d": "2026-12-09T08:02:29Z",
-   "g": "Writing",
-   "s": "Flow State",
-   "sid": "flow-state",
-   "sp": "Flow State Across the Horizon Ep. 76: Best of 2026 w/ Stephen Brower",
-   "t": "Across the Horizon Ep. 76: Best of 2026 w/ Stephen Brower",
-   "u": "https://www.flowstate.fm/p/across-the-horizon-ep-76-best-of"
-  },
-  {
-   "d": "2026-12-09T06:00:00Z",
-   "g": "Podcasts",
-   "s": "Sound Opinions",
-   "sid": "sound-opinions",
-   "sp": "Sound Opinions RIP Country Singer John Anderson",
-   "t": "RIP Country Singer John Anderson",
-   "u": "https://sound-opinions-0YBNbAs3.simplecast.com/episodes/rip-country-singer-john-anderson-kCN65_WR"
-  },
-  {
-   "d": "2026-12-09T04:00:35Z",
-   "g": "Radio",
-   "s": "RTRFM / RTR2 mixes",
-   "sid": "rtr2",
-   "t": "Miris Gala Ep. 4 w/ Dinuli",
-   "u": "https://soundcloud.com/rtrfm-92-1/miris-gala-ep-4-dinuli"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 449,
+ "newCount": 453,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -234,5 +232,5 @@
   }
  ],
  "sources": 191,
- "updated": "2026-12-10T08:19:05Z"
+ "updated": "2026-12-10T21:30:06Z"
 }

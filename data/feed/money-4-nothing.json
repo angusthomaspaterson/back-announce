@@ -5,6 +5,16 @@
  "id": "money-4-nothing",
  "items": [
   {
+   "audio": null,
+   "date": "2026-12-10T11:02:32Z",
+   "desc": "(The “I have a bridge in Brooklyn to sell you” edition)",
+   "duration": null,
+   "id": "https:--money4nothing.substack.com-p-we-did-it-we-beat-the-ai-slop",
+   "image": "https://substackcdn.com/image/fetch/$s_!07Bz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F24e886a4-cf69-4717-8a0f-9633b733b4f6_315x316.png",
+   "title": "We Did It! We Beat the AI Slop!",
+   "url": "https://money4nothing.substack.com/p/we-did-it-we-beat-the-ai-slop"
+  },
+  {
    "audio": "https://api.substack.com/feed/podcast/224215956/5f7c98320593af6584da9ee2df31263c.mp3",
    "date": "2026-11-09T21:26:19Z",
    "desc": "A peak behind the curtains....",
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!BJUW!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fd587bb3e-50a5-4ddf-9ae0-5b66134d87ee_315x315.png",
    "title": "WTF is Tidal + Musk Vs. The Publishers",
    "url": "https://money4nothing.substack.com/p/wtf-is-tidal-musk-vs-the-publishers"
-  },
-  {
-   "audio": "https://api.substack.com/feed/podcast/183829629/689d44adb0644294ad9cca99ddf38bfe.mp3",
-   "date": "2026-01-08T18:29:12Z",
-   "desc": "Trends, Predictions, & General Kibbitzing",
-   "duration": null,
-   "id": "https:--money4nothing.substack.com-p-new-year-same-us",
-   "image": "https://substackcdn.com/image/fetch/$s_!BJUW!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fd587bb3e-50a5-4ddf-9ae0-5b66134d87ee_315x315.png",
-   "title": "New Year, Same Us",
-   "url": "https://money4nothing.substack.com/p/new-year-same-us"
   }
  ],
  "kind": "rss",
  "name": "Money 4 Nothing (Sam Backer and Saxon Baird)",
- "updatedAt": "2026-11-27T11:22:47Z"
+ "updatedAt": "2026-12-10T21:30:06Z"
 }

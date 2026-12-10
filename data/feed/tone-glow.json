@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-09T21:43:55Z",
+   "desc": "An interview with the Hong Kong-born, Netherlands-based electronic music producer about finding community on the internet, embracing imperfections, and their new album ‘Great Jobs’",
+   "duration": null,
+   "id": "https:--toneglow.substack.com-p-tone-glow-251-gyrofield",
+   "image": "https://substackcdn.com/image/fetch/$s_!Y6cH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4bdba7cb-16c4-4468-81eb-30333263e021_4724x3543.jpeg",
+   "title": "Tone Glow 251: gyrofield",
+   "url": "https://toneglow.substack.com/p/tone-glow-251-gyrofield"
+  },
+  {
+   "audio": null,
    "date": "2026-12-08T16:14:21Z",
    "desc": "An interview with the Stockholm-based composer and musician about music as premonition, singing to assuage fear, and her new album ‘Burning Song’",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!dPmc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba1ea0d9-ab40-4b25-8603-ad03467d2915_1200x600.jpeg",
    "title": "Tone Glow is Cancelling its Upcoming Nirosta Steel Shows",
    "url": "https://toneglow.substack.com/p/tone-glow-is-cancelling-its-upcoming"
-  },
-  {
-   "audio": null,
-   "date": "2026-09-01T23:26:08Z",
-   "desc": "An interview with Derek Almstead and Jason NeSmith about completing the final Olivia Tremor Control album, ‘The Same Place’ (2026)",
-   "duration": null,
-   "id": "https:--toneglow.substack.com-p-tone-glow-239-the-olivia-tremor-control",
-   "image": "https://substackcdn.com/image/fetch/$s_!RfkK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5282f717-e9da-4739-8edf-340383c6fabd_3000x2000.jpeg",
-   "title": "Tone Glow 239: The Olivia Tremor Control",
-   "url": "https://toneglow.substack.com/p/tone-glow-239-the-olivia-tremor-control"
   }
  ],
  "kind": "rss",
  "name": "Tone Glow",
- "updatedAt": "2026-12-08T21:30:08Z"
+ "updatedAt": "2026-12-10T21:30:06Z"
 }
