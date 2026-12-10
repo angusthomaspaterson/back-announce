@@ -5,6 +5,16 @@
  "id": "indiecast",
  "items": [
   {
+   "audio": "https://rss.art19.com/episodes/7cc00c2e-3b98-45f7-b403-cd715f6d7a7d.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+   "date": "2026-12-10T09:00:00Z",
+   "desc": "In this special bonus episode, the legendary singer-songwriter speaks with Steven Hyden See Privacy Policy at https://art19.com/privacy and California Privacy Notice at https://art19.com/privacy#do-not-sell-my-info .",
+   "duration": "00:48:48",
+   "id": "gid:--art19-episode-locator-V0--waQqPQZeJp53vhnZ2wOWxUxJn_RMnObufNUb9pKSqc",
+   "image": "https://content.production.cdn.art19.com/images/da/43/75/92/da437592-56cf-4ffe-a3f7-b4ea9c09763f/36e5f1f0a5699816a44ee7ea00782df6fe78647d2c584ccaa453da6870288d8d6b1148ee3f3226374e794c86bdd8c9fd5931dfa77dd40adbf9b5407425bd7271.jpeg",
+   "title": "Indiecast Talks To Sheryl Crow",
+   "url": "https://rss.art19.com/episodes/7cc00c2e-3b98-45f7-b403-cd715f6d7a7d.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
+  },
+  {
    "audio": "https://rss.art19.com/episodes/bddd9859-f0b3-46cd-9467-42a76ad191de.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
    "date": "2026-12-04T09:00:00Z",
    "desc": "After a Sportscast on the Aaron Rodgers/Mike McCarthy drama (0:41), the guys discuss the legacy of Mike Love of the Beach Boys, who passed away last weekend at the age of 85 (11:57). Then they discuss this year's round of year-end albums lists, and take stock of what's hitting and what's missing (21:46). Then, in Recommendation Corner, they discuss new releases by Hour and King Gizzard & The Lizard Wizard (52:31). See Privacy Policy at https://art19.com/privacy and California Privacy Notice at https://art19.com/privacy#do-not-sell-my-info .",
@@ -243,19 +253,9 @@
    "image": "https://content.production.cdn.art19.com/images/da/43/75/92/da437592-56cf-4ffe-a3f7-b4ea9c09763f/36e5f1f0a5699816a44ee7ea00782df6fe78647d2c584ccaa453da6870288d8d6b1148ee3f3226374e794c86bdd8c9fd5931dfa77dd40adbf9b5407425bd7271.jpeg",
    "title": "The Best American Indie Bands Of All Time",
    "url": "https://rss.art19.com/episodes/586e1d02-d01d-4103-9850-a5b753a830ce.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
-  },
-  {
-   "audio": "https://rss.art19.com/episodes/62318367-3b42-4a67-abeb-d113f3d6c626.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-   "date": "2026-06-26T08:00:00Z",
-   "desc": "The conversation begins with speculation about the leak of the historic \"lost\" Deftones album \"Eros\" (1:27), as well as a brief Sportscast on Giannis leaving Steve's one-time home of Milwaukee (7:17). After a quick Fantasy Album Draft update (16:37), the guys talk about new album announcements from Phoebe Bridgers and This Is Lorelei and how they feel about their respective prospects this year (19:22). Then they look at the week's new releases, including albums (33:40) before reviewing an online controversy this week involving Anthony Fantano (39:49). Finally, in Recommendation Corner Ian rec…",
-   "duration": "01:01:15",
-   "id": "gid:--art19-episode-locator-V0-R4ZS9b7KOnAmghXvNsuuV-yqfJkTbEwtXsWOf6mqeQw",
-   "image": "https://content.production.cdn.art19.com/images/da/43/75/92/da437592-56cf-4ffe-a3f7-b4ea9c09763f/36e5f1f0a5699816a44ee7ea00782df6fe78647d2c584ccaa453da6870288d8d6b1148ee3f3226374e794c86bdd8c9fd5931dfa77dd40adbf9b5407425bd7271.jpeg",
-   "title": "New Music From Phoebe Bridgers + This Is Lorelei, Plus: An Old Deftones Album Leaks and The Most \"Relevant\" Music Critic Ever Is ...",
-   "url": "https://rss.art19.com/episodes/62318367-3b42-4a67-abeb-d113f3d6c626.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
   }
  ],
  "kind": "rss",
  "name": "Indiecast",
- "updatedAt": "2026-12-05T01:51:42Z"
+ "updatedAt": "2026-12-10T21:30:27Z"
 }

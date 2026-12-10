@@ -3,6 +3,14 @@
  "id": "ra-features",
  "items": [
   {
+   "date": "2026-12-10T11:00:44Z",
+   "desc": "For our series with AlphaTheta, Chloé Caillet, Main Phase, Dr Dubplate and Lady Shaka came to our London office and played outside their usual lane.",
+   "id": "ra-feature-4536",
+   "image": "https://static.ra.co/images/features/2027/at-ghs-headersartboard-1-list.jpg",
+   "title": "Greenhouse Sessions: Four DJs Go Off-Script at RA HQ",
+   "url": "https://ra.co/features/4536"
+  },
+  {
    "date": "2026-12-03T11:00:49Z",
    "desc": "This year's mixes chased feelings, rewrote histories and paid tribute to entire genres. Here are our top 25, taking in baile funk, downtempo, freaky electro, Jersey club and more.",
    "id": "ra-feature-4534",
@@ -75,7 +83,7 @@
    "url": "https://ra.co/features/4529"
   },
   {
-   "date": "2026-10-27T15:00:09Z",
+   "date": "2026-10-27T15:00:15Z",
    "desc": "The Cult of Dresden exploded in 2026. How? In our latest film and feature, the duo talk to Rachel Grace Almeida about punk, trust and how they slow-burned to beloved status the right way.",
    "id": "ra-feature-4527",
    "image": "https://static.ra.co/images/features/2027/aodj-head-desk_dresden-list.jpg",
@@ -193,17 +201,9 @@
    "image": "https://static.ra.co/images/features/2026/jeffmills-feature-headers-ipsheaderxl-list.jpg",
    "title": "Jeff Mills: Seeing Is Believing",
    "url": "https://ra.co/features/4512"
-  },
-  {
-   "date": "2026-07-02T14:00:09Z",
-   "desc": "The 808 architecture and attention-grabbing filth of ghettotech has made it the ultimate floor-filler for decades. DJ Godfather, pioneer of the quintessential Detroit sound, lays it down.",
-   "id": "ra-feature-4511",
-   "image": "https://static.ra.co/images/features/2026/ahitt_ghetto_headreg_-list.jpg",
-   "title": "A History of Ghettotech in Ten Tracks",
-   "url": "https://ra.co/features/4511"
   }
  ],
  "kind": "ra",
  "name": "RA Features",
- "updatedAt": "2026-12-07T21:30:30Z"
+ "updatedAt": "2026-12-10T21:30:27Z"
 }

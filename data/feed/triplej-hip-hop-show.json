@@ -5,6 +5,17 @@
  "id": "triplej-hip-hop-show",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/ra/Z/5k.aac",
+   "date": "2026-12-10T10:00:00Z",
+   "desc": "Go underground and all over town to source the best local and international hip hop. Available until 9 Jan. Tracklist: 61eepy – 1 Of A Kind; Baby Bash [Feat. Frankie J] – Suga Suga; 2 Chainz & Leon Thomas – Mirror; Church & AP – Church on a Sunday; The 046 – I.S.P.; MALI JO$E & REMI – WWALLACE; Hallcat Speedracer & Kobie Dee – Flow At?; the browns, Aywy & L-FRESH The LION – Fortitude Gully; TBISH – SILLY [feat. Sez on the beat]; J Emz – Crossed Out; Nogs – ROUND THA WORLD; JugJug & Marlow P – BUSY; Chief Keef – Hate Bein' Sober [feat. 50 Cent & Wiz Khalifa]; Don Toliver – VOGUE [Ft. Tame Impa…",
+   "duration": "7200",
+   "id": "107464710",
+   "image": "https://live-production.wcms.abc-cdn.net.au/0e63c4c13e63f11d98bff427e1e9f8de?impolicy=wcms_crop_resize&cropH=1125&cropW=1500&xPos=250&yPos=0&width=862&height=647&imformat=generic",
+   "title": "Hip Hop Show, 10 Dec",
+   "until": "2027-01-09T10:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/hip-hop-show/hip-hop-show/107464710"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/r2/Z/og.aac",
    "date": "2026-12-03T10:00:00Z",
    "desc": "Go underground and all over town to source the best local and international hip hop. Available until 2 Jan. Tracklist: Jessica Mauboy – Running Back [Ft. Flo Rida]; A Boogie Wit Da Hoodie – Look Back At It; Chingy & Amerie – Fly Like Me; Ryan Leslie – Gibberish; DJ Jazzy Jeff & The Fresh Prince – Summertime (Album Version); DJ Discretion, Hooligan Hefs & Youngn Lipz – Lifestyle; Dolly Babe – Pink Blush; YFN Lucci & Rod Wave – I just realized. [feat. Future]; 6LACK – WWYG (Where Would You Go); BIG30 – Allegations [feat. Pooh Shiesty]; Vado & Dave East – Fast Life; Pretty Ricky – I Want You (Gi…",
@@ -51,5 +62,5 @@
  ],
  "kind": "abc",
  "name": "Hip Hop Show with A.Girl",
- "updatedAt": "2026-12-05T01:51:42Z"
+ "updatedAt": "2026-12-10T21:30:27Z"
 }

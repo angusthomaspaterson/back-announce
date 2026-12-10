@@ -5,6 +5,16 @@
  "id": "rinse-tim-garcia",
  "items": [
   {
+   "audio": "https://replay.rinse.fm/uk/TimGarcia071226_.mp3",
+   "date": "2026-12-07T10:00:00Z",
+   "desc": "",
+   "duration": "7200",
+   "id": "tim-garcia-07-12-2026-1000",
+   "image": "https://image.rinse.fm/_/IMG-6961-Tim-Garcia.jpeg?w=1200&h=630",
+   "title": "Tim Garcia, 7 Dec 2026",
+   "url": "https://www.rinse.fm/episodes/tim-garcia-07-12-2026-1000"
+  },
+  {
    "audio": "https://replay.rinse.fm/uk/TimGarcia301126.mp3",
    "date": "2026-11-30T10:00:00Z",
    "desc": "",
@@ -243,19 +253,9 @@
    "image": "https://image.rinse.fm/_/IMG-6961-Tim-Garcia.jpeg?w=1200&h=630",
    "title": "Tim Garcia, 30 Mar 2026",
    "url": "https://www.rinse.fm/episodes/tim-garcia-30-03-2026-0900"
-  },
-  {
-   "audio": "https://replay.rinse.fm/uk/TimGarcia230326.mp3",
-   "date": "2026-03-23T09:00:00Z",
-   "desc": "",
-   "duration": "7200",
-   "id": "tim-garcia-23-03-2026-0900",
-   "image": "https://image.rinse.fm/_/IMG-6961-Tim-Garcia.jpeg?w=1200&h=630",
-   "title": "Tim Garcia, 23 Mar 2026",
-   "url": "https://www.rinse.fm/episodes/tim-garcia-23-03-2026-0900"
   }
  ],
  "kind": "rinse",
  "name": "Tim Garcia",
- "updatedAt": "2026-12-01T20:13:53Z"
+ "updatedAt": "2026-12-10T21:30:27Z"
 }

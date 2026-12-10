@@ -5,6 +5,16 @@
  "id": "spectrum-radio",
  "items": [
   {
+   "audio": "https://traffic.libsyn.com/secure/jorisvoornspectrum/Spectrum_Radio_502__Joris_Voorn_sc.mp3?dest-id=504876",
+   "date": "2026-12-10T14:32:00Z",
+   "desc": "Live from Lab, Madrid",
+   "duration": "01:03:15",
+   "id": "5af2f192-55f3-415a-8534-e4d142d1a9f2",
+   "image": "https://static.libsyn.com/p/assets/f/a/a/4/faa4b612a6dad580a04421dee9605cbd/Spectrum_Radio_502.jpg",
+   "title": "Spectrum Radio 502",
+   "url": "https://jorisvoornspectrum.libsyn.com/spectrum-radio-502"
+  },
+  {
    "audio": "https://traffic.libsyn.com/secure/jorisvoornspectrum/Spectrum_Radio_501__Joris_Voorn_sc.mp3?dest-id=504876",
    "date": "2026-12-03T15:41:00Z",
    "desc": "Live from Óbuda Bay, Budapest",
@@ -243,19 +253,9 @@
    "image": "https://static.libsyn.com/p/assets/d/8/e/b/d8ebf4825fe2e2bcd959afa2a1bf1c87/Spectrum_Radio_478.jpg",
    "title": "Spectrum Radio 478",
    "url": "https://jorisvoornspectrum.libsyn.com/spectrum-radio-478"
-  },
-  {
-   "audio": "https://traffic.libsyn.com/secure/jorisvoornspectrum/Spectrum_Radio_477__Joris_Voorn_sc.mp3?dest-id=504876",
-   "date": "2026-06-18T10:52:00Z",
-   "desc": "Live from Upclose Festival, Amsterdam (Vinyl set)",
-   "duration": "01:02:06",
-   "id": "db1a4f99-8f67-4df6-9d73-395bb9206720",
-   "image": "https://static.libsyn.com/p/assets/5/c/1/0/5c1049e500b112a0d959afa2a1bf1c87/Spectrum_Radio_477.jpg",
-   "title": "Spectrum Radio 477",
-   "url": "https://jorisvoornspectrum.libsyn.com/spectrum-radio-477"
   }
  ],
  "kind": "rss",
  "name": "Joris Voorn: Spectrum Radio",
- "updatedAt": "2026-12-03T20:11:48Z"
+ "updatedAt": "2026-12-10T21:30:27Z"
 }

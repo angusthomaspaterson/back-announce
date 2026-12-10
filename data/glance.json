@@ -1,12 +1,70 @@
 {
  "items": [
   {
+   "d": "2026-12-10T18:37:57Z",
+   "g": "Radio",
+   "s": "KEXP: In Our Headphones",
+   "sid": "in-our-headphones",
+   "sp": "KEXP: In Our Headphones Serafima & The Shakedowns on the Inevitability of Gem Stark",
+   "t": "Serafima & The Shakedowns on the Inevitability of Gem Stark",
+   "u": "https://omny.fm/shows/kexp-song-of-the-day/serafima-the-shakedowns-on-the-inevitability-of-gem-stark"
+  },
+  {
+   "d": "2026-12-10T17:37:13Z",
+   "g": "Writing",
+   "s": "Pitchfork: Features",
+   "sid": "pitchfork-features",
+   "t": "101 Things That Happened in 2026, Ranked on the Pitchfork Scale",
+   "u": "https://pitchfork.com/story/101-things-that-happened-in-2026/"
+  },
+  {
+   "d": "2026-12-10T16:05:52Z",
+   "g": "Progressive & Trance",
+   "s": "The Anjunadeep Edition",
+   "sid": "anjunadeep-edition",
+   "t": "The Anjunadeep Edition 623 with Chris Luno",
+   "u": "https://www.mixcloud.com/anjunadeep/the-anjunadeep-edition-623-with-chris-luno/"
+  },
+  {
+   "d": "2026-12-10T15:00:00Z",
+   "g": "Rinse FM",
+   "s": "Tom Ravenscroft",
+   "sid": "rinse-tom-ravenscroft",
+   "t": "Tom Ravenscroft, 10 Dec 2026",
+   "u": "https://www.rinse.fm/episodes/tom-ravenscroft-10-12-2026-1500"
+  },
+  {
+   "d": "2026-12-10T14:32:00Z",
+   "g": "Progressive & Trance",
+   "s": "Joris Voorn: Spectrum Radio",
+   "sid": "spectrum-radio",
+   "sp": "Joris Voorn: Spectrum Radio Spectrum Radio 502",
+   "t": "Spectrum Radio 502",
+   "u": "https://jorisvoornspectrum.libsyn.com/spectrum-radio-502"
+  },
+  {
+   "d": "2026-12-10T13:59:35Z",
+   "g": "Writing",
+   "s": "Crack Magazine: Profiles",
+   "sid": "crack-magazine",
+   "t": "300SkullsAndCounting & Jenny Sparks: Something in the Water",
+   "u": "https://crackmagazine.net/article/profiles/300skullsandcounting-jenny-sparks-cover-story-interview/?utm_source=rss&utm_medium=rss&utm_campaign=300skullsandcounting-jenny-sparks-cover-story-interview"
+  },
+  {
    "d": "2026-12-10T12:34:14Z",
    "g": "Writing",
    "s": "First Floor",
    "sid": "first-floor",
    "t": "First Floor recommendations, 10 Dec: 1 record",
    "u": "https://firstfloor.substack.com/p/first-floor-340-the-shrinking-appeal"
+  },
+  {
+   "d": "2026-12-10T12:00:00Z",
+   "g": "Rinse FM",
+   "s": "Hi-Fidelity",
+   "sid": "rinse-hi-fidelity",
+   "t": "Hi-Fidelity, 10 Dec 2026",
+   "u": "https://www.rinse.fm/episodes/hi-fidelity-10-12-2026-1200"
   },
   {
    "d": "2026-12-10T11:02:32Z",
@@ -17,12 +75,45 @@
    "u": "https://money4nothing.substack.com/p/we-did-it-we-beat-the-ai-slop"
   },
   {
+   "d": "2026-12-10T11:00:44Z",
+   "g": "Writing",
+   "s": "RA Features",
+   "sid": "ra-features",
+   "t": "Greenhouse Sessions: Four DJs Go Off-Script at RA HQ",
+   "u": "https://ra.co/features/4536"
+  },
+  {
    "d": "2026-12-10T10:00:44Z",
    "g": "Writing",
    "s": "Bandcamp Daily",
    "sid": "bandcamp-daily",
    "t": "The Tape Label Report, November 2026",
    "u": "https://daily.bandcamp.com/tape-label-report/the-tape-label-report-november-2026"
+  },
+  {
+   "d": "2026-12-10T10:00:00Z",
+   "g": "Rinse FM",
+   "s": "Yazmin Lacey: Morning Matters",
+   "sid": "rinse-yazmin-lacey",
+   "t": "Yazmin Lacey: Morning Matters, 10 Dec 2026",
+   "u": "https://www.rinse.fm/episodes/yazmin-lacey-10-12-2026-1000"
+  },
+  {
+   "d": "2026-12-10T10:00:00Z",
+   "g": "triple j",
+   "s": "Hip Hop Show with A.Girl",
+   "sid": "triplej-hip-hop-show",
+   "t": "Hip Hop Show, 10 Dec",
+   "u": "https://www.abc.net.au/triplej/programs/hip-hop-show/hip-hop-show/107464710"
+  },
+  {
+   "d": "2026-12-10T09:00:00Z",
+   "g": "Podcasts",
+   "s": "Indiecast",
+   "sid": "indiecast",
+   "sp": "Indiecast Indiecast Talks To Sheryl Crow",
+   "t": "Indiecast Talks To Sheryl Crow",
+   "u": "https://rss.art19.com/episodes/7cc00c2e-3b98-45f7-b403-cd715f6d7a7d.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
   },
   {
    "d": "2026-12-10T08:01:52Z",
@@ -57,116 +148,24 @@
    "u": "https://firstfloor.substack.com/p/margaux-gazur-over-there"
   },
   {
+   "d": "2026-12-09T22:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Essential Mix",
+   "sid": "bbc-radio-1s-essential-mix",
+   "t": "The Essential Mix 30",
+   "u": "https://www.bbc.co.uk/sounds/play/m000v6w5"
+  },
+  {
    "d": "2026-12-09T21:43:55Z",
    "g": "Writing",
    "s": "Tone Glow",
    "sid": "tone-glow",
    "t": "Tone Glow 251: gyrofield",
    "u": "https://toneglow.substack.com/p/tone-glow-251-gyrofield"
-  },
-  {
-   "d": "2026-12-09T18:00:00Z",
-   "g": "Progressive & Trance",
-   "s": "Yotto: Odd One Out Radio",
-   "sid": "odd-one-out",
-   "sp": "Yotto: Odd One Out Radio ODD ONE OUT #107",
-   "t": "ODD ONE OUT #107",
-   "u": "https://podtoo.com/@oddoneoutradio/6b1790171a59a9c4e000813b"
-  },
-  {
-   "d": "2026-12-09T16:58:54Z",
-   "g": "Podcasts",
-   "s": "No Tags",
-   "sid": "no-tags",
-   "sp": "No Tags 77: An audience with Kibo: Rapper, wrestler, bard",
-   "t": "77: An audience with Kibo: Rapper, wrestler, bard",
-   "u": "https://notagspodcast.substack.com/p/77-kibo"
-  },
-  {
-   "d": "2026-12-09T16:57:39Z",
-   "g": "Writing",
-   "s": "Crack Magazine: Long Reads",
-   "sid": "crack-magazine-long-reads",
-   "t": "Decoding… Trash",
-   "u": "https://crackmagazine.net/article/long-reads/decoding-trash/?utm_source=rss&utm_medium=rss&utm_campaign=decoding-trash"
-  },
-  {
-   "d": "2026-12-09T16:00:00Z",
-   "g": "Writing",
-   "s": "Pitchfork: Features",
-   "sid": "pitchfork-features",
-   "t": "The Best Albums of 2026 That Didn’t Make Our List",
-   "u": "https://pitchfork.com/story/the-best-albums-of-2026-that-didnt-make-our-list/"
-  },
-  {
-   "d": "2026-12-09T15:00:00Z",
-   "g": "Podcasts",
-   "s": "Song Exploder",
-   "sid": "song-exploder",
-   "sp": "Song Exploder Madison Cunningham - My Full Name",
-   "t": "Madison Cunningham - My Full Name",
-   "u": "https://play.prx.org/listen?ge=prx_93_bd9245c3-a279-4232-9491-0714cb6e8507&uf=http%3A%2F%2Ffeed.songexploder.net%2FSongExploder"
-  },
-  {
-   "d": "2026-12-09T15:00:00Z",
-   "g": "Rinse FM",
-   "s": "Utopia Presents",
-   "sid": "rinse-utopia",
-   "t": "Utopia Presents, 9 Dec 2026",
-   "u": "https://www.rinse.fm/episodes/utopia-presents-09-12-2026-1500"
-  },
-  {
-   "d": "2026-12-09T13:00:00Z",
-   "g": "Rinse FM",
-   "s": "Eclecticist",
-   "sid": "rinse-eclecticist",
-   "t": "Eclecticist, 9 Dec 2026",
-   "u": "https://www.rinse.fm/episodes/eclecticist-09-12-2026-1300"
-  },
-  {
-   "d": "2026-12-09T12:00:44Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "Various Artists, “Sound City Joburg: South Africa’s Township Soul 1969-1981”",
-   "u": "https://daily.bandcamp.com/album-of-the-day/various-artists-sound-city-joburg-south-africas-township-soul-1969-1981-review"
-  },
-  {
-   "d": "2026-12-09T10:19:54Z",
-   "g": "Writing",
-   "s": "Crack Magazine: Profiles",
-   "sid": "crack-magazine",
-   "t": "D Double E: “We’re on the world stage now”",
-   "u": "https://crackmagazine.net/article/profiles/d-double-e-interview-noughties-nostalgia/?utm_source=rss&utm_medium=rss&utm_campaign=d-double-e-interview-noughties-nostalgia"
-  },
-  {
-   "d": "2026-12-09T10:12:25Z",
-   "g": "Mixes",
-   "s": "RA Podcast",
-   "sid": "ra-podcast",
-   "t": "EX.822 Richie Hawtin",
-   "u": "https://soundcloud.com/resident-advisor/ex-822-richie-hawtin"
-  },
-  {
-   "d": "2026-12-09T10:12:05Z",
-   "g": "Writing",
-   "s": "Crack Magazine: Long Reads",
-   "sid": "crack-magazine-long-reads",
-   "t": "Listen to Hitsujibungaku’s current rotation",
-   "u": "https://crackmagazine.net/article/long-reads/listen-to-hitsujibungakus-current-rotation/?utm_source=rss&utm_medium=rss&utm_campaign=listen-to-hitsujibungakus-current-rotation"
-  },
-  {
-   "d": "2026-12-09T10:10:41Z",
-   "g": "Podcasts",
-   "s": "RA Exchange",
-   "sid": "ra-exchange",
-   "sp": "RA Exchange EX.822 Richie Hawtin",
-   "t": "EX.822 Richie Hawtin",
-   "u": "https://shows.acast.com/raexchange/episodes/ex822-richie-hawtin"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 453,
+ "newCount": 473,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -232,5 +231,5 @@
   }
  ],
  "sources": 191,
- "updated": "2026-12-10T21:30:06Z"
+ "updated": "2026-12-10T21:30:27Z"
 }

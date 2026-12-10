@@ -5,6 +5,16 @@
  "id": "bbc-radio-1s-essential-mix",
  "items": [
   {
+   "date": "2026-12-09T22:00:00Z",
+   "desc": "On BBC Sounds until 9 Jan. A groundbreaking mix that inspired Soulwax's 2018 album Essential. Part One was made up of 14 tracks written and produced especially for this Essential Mix, all called Essential. Part Two featured an exclusive 2manydjs mixtape.",
+   "duration": "7200",
+   "id": "m000v6w5",
+   "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0gvhryr.jpg",
+   "title": "The Essential Mix 30",
+   "until": "2027-01-08T22:00:00Z",
+   "url": "https://www.bbc.co.uk/sounds/play/m000v6w5"
+  },
+  {
    "date": "2026-12-05T02:00:00Z",
    "desc": "On BBC Sounds until 30 Jan. Dusky return to the Essential Mix turntables for a fresh two hour session. Featuring music from their latest album Signals, alongside tracks by Midland, Aphex Twin, Enzo Siragusa and more. Produced by BBC Audio for BBC Radio 1.",
    "duration": "7200",
@@ -13,6 +23,16 @@
    "title": "Dusky",
    "until": "2027-01-30T02:00:00Z",
    "url": "https://www.bbc.co.uk/sounds/play/m0034n5c"
+  },
+  {
+   "date": "2026-12-02T22:00:00Z",
+   "desc": "On BBC Sounds until 2 Jan. Relive Bicep's classic 2017 Essential Mix for Radio 1, their second outing for the show.",
+   "duration": "7200",
+   "id": "m0018p3v",
+   "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0gtswyh.jpg",
+   "title": "The Essential Mix 30",
+   "until": "2027-01-01T22:00:00Z",
+   "url": "https://www.bbc.co.uk/sounds/play/m0018p3v"
   },
   {
    "date": "2026-11-28T02:00:00Z",
@@ -25,13 +45,23 @@
    "url": "https://www.bbc.co.uk/sounds/play/m00348v7"
   },
   {
+   "date": "2026-11-25T22:00:00Z",
+   "desc": "On BBC Sounds until 26 Dec. Another chance to hear Jamie xx's debut Essential Mix, which featured music from the album We're New Here.",
+   "duration": "7200",
+   "id": "m000n5qn",
+   "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0gvhxh0.jpg",
+   "title": "The Essential Mix 30",
+   "until": "2026-12-25T22:00:00Z",
+   "url": "https://www.bbc.co.uk/sounds/play/m000n5qn"
+  },
+  {
    "date": "2026-11-21T02:00:00Z",
-   "desc": "On BBC Sounds until 16 Jan. Lady Shaka brings the Pacific island vibes to the Essential Mix. Produced by BBC Audio for BBC Radio 1.",
+   "desc": "On BBC Sounds until 10 Feb. Lady Shaka brings the Pacific island vibes to the Essential Mix. Produced by BBC Audio for BBC Radio 1.",
    "duration": "7200",
    "id": "m00340df",
    "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0pp00xl.jpg",
    "title": "Lady Shaka",
-   "until": "2027-01-16T02:00:00Z",
+   "until": "2027-02-10T02:00:00Z",
    "url": "https://www.bbc.co.uk/sounds/play/m00340df"
   },
   {
@@ -117,5 +147,5 @@
  ],
  "kind": "bbc",
  "name": "Radio 1's Essential Mix",
- "updatedAt": "2026-12-07T21:30:30Z"
+ "updatedAt": "2026-12-10T21:30:27Z"
 }

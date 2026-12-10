@@ -5,6 +5,16 @@
  "id": "rinse-dj-flight",
  "items": [
   {
+   "audio": "https://replay.rinse.fm/kool/DJFlight091226.mp3",
+   "date": "2026-12-09T19:00:00Z",
+   "desc": "",
+   "duration": "7200",
+   "id": "dj-flight-09-12-2026-1900",
+   "image": "https://image.rinse.fm/_/DJ-Flight-April-2023.jpeg?w=1200&h=630",
+   "title": "DJ Flight, 9 Dec 2026",
+   "url": "https://www.rinse.fm/episodes/dj-flight-09-12-2026-1900"
+  },
+  {
    "audio": "https://replay.rinse.fm/kool/DJFlight111126.mp3",
    "date": "2026-11-11T19:00:00Z",
    "desc": "",
@@ -235,16 +245,6 @@
    "url": "https://www.rinse.fm/episodes/dj-flight-20-12-2023-2100"
   },
   {
-   "audio": "https://replay.rinse.fm/kool/DJFlight151123v2.mp3",
-   "date": "2023-11-15T21:00:00Z",
-   "desc": "",
-   "duration": "7200",
-   "id": "dj-flight-15-11-2023-2100",
-   "image": "https://image.rinse.fm/_/DJ-Flight-April-2023.jpeg?w=1200&h=630",
-   "title": "DJ Flight, 15 Nov 2023",
-   "url": "https://www.rinse.fm/episodes/dj-flight-15-11-2023-2100"
-  },
-  {
    "audio": "https://replay.rinse.fm/kool/DJFlight200923.mp3",
    "date": "2023-09-20T20:00:00Z",
    "desc": "",
@@ -257,5 +257,5 @@
  ],
  "kind": "rinse",
  "name": "DJ Flight",
- "updatedAt": "2026-11-18T09:27:00Z"
+ "updatedAt": "2026-12-10T21:30:27Z"
 }

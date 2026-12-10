@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-10T17:37:13Z",
+   "desc": "Featuring psy-ops, The Odyssey, AI allegations, Sombr’s sex belt, and more.",
+   "duration": null,
+   "id": "6b19b2f182ce901b37d66613",
+   "image": "https://media.pitchfork.com/photos/6b19cbcfac796f1917133f9e/master/pass/P4K26_YearEnd_101%20Things_2x1.gif",
+   "title": "101 Things That Happened in 2026, Ranked on the Pitchfork Scale",
+   "url": "https://pitchfork.com/story/101-things-that-happened-in-2026/"
+  },
+  {
+   "audio": null,
    "date": "2026-12-09T16:00:00Z",
    "desc": "To round out our Best of 2026 coverage, we're sharing personal year-end lists from Pitchfork staff.",
    "duration": null,
@@ -243,19 +253,9 @@
    "image": "https://media.pitchfork.com/photos/6ab2e472460d9566ff76e9ed/master/pass/P4K26_Anticipated-Albums_Fall26_2x1.gif",
    "title": "The 34 Most Anticipated Albums of Fall 2026",
    "url": "https://pitchfork.com/story/the-34-most-anticipated-albums-of-fall-2026/"
-  },
-  {
-   "audio": null,
-   "date": "2026-09-18T19:21:19Z",
-   "desc": "Here are some far-too-early predictions—starring Geese, Kelela, Robyn, and more",
-   "duration": null,
-   "id": "6aa958b017d62e9f9eff525c",
-   "image": "https://media.pitchfork.com/photos/6aada01c0bd44f61e66f797a/master/pass/P4K26_GrammysPredictions_2x1.gif",
-   "title": "Who Should Be Nominated at the 2027 Grammy Awards",
-   "url": "https://pitchfork.com/story/who-should-be-nominated-at-the-2027-grammy-awards/"
   }
  ],
  "kind": "rss",
  "name": "Pitchfork: Features",
- "updatedAt": "2026-12-09T21:30:27Z"
+ "updatedAt": "2026-12-10T21:30:27Z"
 }

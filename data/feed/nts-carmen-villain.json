@@ -5,6 +5,16 @@
  "id": "nts-carmen-villain",
  "items": [
   {
+   "date": "2026-12-09T14:00:00Z",
+   "desc": "Norwegian-Mexican artist and producer Carmen Villain takes us on borderless explorations through a world of music new and old, touching on jazz, subtle electronic productions, atmospheric field and spoken word recordings, minimalism, and original pieces. From the host: \"Slightly mysterious mood for this one to go with the dark season we're having up in the northern hemisphere. Minimal, strings, flutes, voice, ambient… enjoy <3\"",
+   "id": "carmen-villain-9th-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/ba780465-a502-451c-865d-64ae739306fc_1796688000.jpeg",
+   "location": "Oslo",
+   "tags": "Ambient, Modern Classical, Minimalism",
+   "title": "Omriss w/ Carmen Villain",
+   "url": "https://www.nts.live/shows/carmen-villain/episodes/carmen-villain-9th-december-2026"
+  },
+  {
    "date": "2026-11-11T14:00:00Z",
    "desc": "Norwegian-Mexican artist and producer Carmen Villain takes us on borderless explorations through a world of music new and old, touching on jazz, subtle electronic productions, atmospheric field and spoken word recordings, minimalism, and original pieces. From the host: \"A bit of a November mood… some contemporary classical, voice, strings, dubs, fourth world… enjoy!\"",
    "id": "carmen-villain-11th-november-2026",
@@ -107,5 +117,5 @@
  ],
  "kind": "nts",
  "name": "Omriss w/ Carmen Villain",
- "updatedAt": "2026-11-13T00:30:22Z"
+ "updatedAt": "2026-12-10T21:30:27Z"
 }
