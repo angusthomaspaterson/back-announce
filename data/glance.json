@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "d": "2026-12-10T08:01:52Z",
+   "g": "Writing",
+   "s": "Flow State",
+   "sid": "flow-state",
+   "t": "Dream Crease (Interview)",
+   "u": "https://www.flowstate.fm/p/dream-crease-interview"
+  },
+  {
+   "d": "2026-12-10T05:03:00Z",
+   "g": "Writing",
+   "s": "Pitchfork: Best New Albums",
+   "sid": "pitchfork-bna",
+   "t": "Happydranker: The Clean Up Crew - Volume 1",
+   "u": "https://pitchfork.com/reviews/albums/happydranker-the-clean-up-crew-volume-1/"
+  },
+  {
    "d": "2026-12-09T20:07:02Z",
    "g": "Writing",
    "s": "First Floor",
@@ -66,6 +82,14 @@
    "sid": "rinse-eclecticist",
    "t": "Eclecticist, 9 Dec 2026",
    "u": "https://www.rinse.fm/episodes/eclecticist-09-12-2026-1300"
+  },
+  {
+   "d": "2026-12-09T12:00:44Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "Various Artists, “Sound City Joburg: South Africa’s Township Soul 1969-1981”",
+   "u": "https://daily.bandcamp.com/album-of-the-day/various-artists-sound-city-joburg-south-africas-township-soul-1969-1981-review"
   },
   {
    "d": "2026-12-09T10:19:54Z",
@@ -141,34 +165,10 @@
    "sid": "rtr2",
    "t": "Miris Gala Ep. 4 w/ Dinuli",
    "u": "https://soundcloud.com/rtrfm-92-1/miris-gala-ep-4-dinuli"
-  },
-  {
-   "d": "2026-12-08T22:54:44Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "“Cuban Funk” Is A Myth. “Beat & Fantasia” Has the Receipts.",
-   "u": "https://daily.bandcamp.com/features/cuban-beat-and-fantasia-feature"
-  },
-  {
-   "d": "2026-12-08T22:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Classic Essential Mix",
-   "sid": "bbc-radio-1s-classic-essential-mix",
-   "t": "Justice 2007",
-   "u": "https://www.bbc.co.uk/sounds/play/m0033sbh"
-  },
-  {
-   "d": "2026-12-08T22:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Future Artists with Sian Eleri",
-   "sid": "bbc-radio-1s-future-artists-with-sian-eleri",
-   "t": "Break Out the Banger with Sam MacGregor",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034yg6"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 446,
+ "newCount": 449,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -234,5 +234,5 @@
   }
  ],
  "sources": 191,
- "updated": "2026-12-09T21:30:27Z"
+ "updated": "2026-12-10T08:19:05Z"
 }

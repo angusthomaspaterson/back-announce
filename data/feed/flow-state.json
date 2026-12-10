@@ -5,6 +5,16 @@
  "id": "flow-state",
  "items": [
   {
+   "audio": null,
+   "date": "2026-12-10T08:01:52Z",
+   "desc": "Today we’re listening to Dream Crease, an Argentine-American electronic musician based in Los Angeles.",
+   "duration": null,
+   "id": "https:--www.flowstate.fm-p-dream-crease-interview",
+   "image": "https://substackcdn.com/image/fetch/$s_!p8Mk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd0ab80c8-0ec4-42ca-9fa3-cf9ca603db73_1840x1414.png",
+   "title": "Dream Crease (Interview)",
+   "url": "https://www.flowstate.fm/p/dream-crease-interview"
+  },
+  {
    "audio": "https://api.substack.com/feed/podcast/228502564/c25b4b8aee8f80a6f828f0d93043d950.mp3",
    "date": "2026-12-09T08:02:29Z",
    "desc": "On today’s episode of Across the Horizon, Bob Holmes (of SUSS) is joined by co-host Stephen Brower, Head of Amazon Music, US and curator of Amazon Music's “Cosmic Strings” playlist.",
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!GGxk!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F20160612-20a8-4393-9232-a6b6a646d672_1200x800.png",
    "title": "Across the Horizon Ep. 74: Jeffrey Silverstein",
    "url": "https://www.flowstate.fm/p/across-the-horizon-ep-74-jeffrey"
-  },
-  {
-   "audio": "https://api.substack.com/feed/podcast/224263936/e4eb8504f645d2a63dfbc7f099d8e4da.mp3",
-   "date": "2026-11-10T08:17:12Z",
-   "desc": "Today’s mix opens with new ambient music by Exportion, JWPaton, and Hayes Bradley.",
-   "duration": null,
-   "id": "https:--www.flowstate.fm-p-flow-state-episode-351",
-   "image": "https://substackcdn.com/image/fetch/$s_!AOrD!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71381723-ba9a-49d2-9939-47b26b709019_888x888.png",
-   "title": "Flow State Episode 351",
-   "url": "https://www.flowstate.fm/p/flow-state-episode-351"
   }
  ],
  "kind": "rss",
  "name": "Flow State",
- "updatedAt": "2026-12-09T21:30:27Z"
+ "updatedAt": "2026-12-10T08:19:05Z"
 }

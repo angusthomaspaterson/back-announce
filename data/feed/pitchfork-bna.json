@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-10T05:03:00Z",
+   "desc": "The 34-track showcase from the masked Philly rapper is the work of a true original: heartfelt yet abstract, disarmingly funny and pit-in-your-stomach bleak.",
+   "duration": null,
+   "id": "6b199391faf6eab2424828f1",
+   "image": "https://media.pitchfork.com/photos/6b1992ed70eb4d285279143f/master/pass/Happy%20Dranker%20The%20Clean%20Up%20Crew%20-%20Volume%201.jpg",
+   "title": "Happydranker: The Clean Up Crew - Volume 1",
+   "url": "https://pitchfork.com/reviews/albums/happydranker-the-clean-up-crew-volume-1/"
+  },
+  {
+   "audio": null,
    "date": "2026-11-23T05:02:00Z",
    "desc": "Bradford Cox’s first solo album in 15 years is a haunted, autumnal meditation on all forms of decay: bodily, spiritual, political, and sonic.",
    "duration": null,
@@ -243,19 +253,9 @@
    "image": "https://media.pitchfork.com/photos/6a42a44b70798f2594513ffc/master/pass/SML%20-%20Spontaneous%20Music%20Live.jpg",
    "title": "Sml: Spontaneous Music Live",
    "url": "https://pitchfork.com/reviews/albums/sml-spontaneous-music-live/"
-  },
-  {
-   "audio": null,
-   "date": "2026-06-12T04:03:00Z",
-   "desc": "The pop star’s third album is a heartbreaking account of an intense romance and its demise. Its mood is perfectly reflected in the music, and her evolution as a songwriter is a sight to behold.",
-   "duration": null,
-   "id": "6a2b065c604582f71fef55a4",
-   "image": "https://media.pitchfork.com/photos/6a1064f4cdd971dc49dbe97b/master/pass/Olivia%20Rodrigo%20-%20You%20Seem%20Pretty%20Sad%20for%20a%20Girl%20So%20in%20Love%20album%20art%20(no%20sticker).png",
-   "title": "Olivia Rodrigo: you seem pretty sad for a girl so in love",
-   "url": "https://pitchfork.com/reviews/albums/olivia-rodrigo-you-seem-pretty-sad-for-a-girl-so-in-love/"
   }
  ],
  "kind": "rss",
  "name": "Pitchfork: Best New Albums",
- "updatedAt": "2026-12-02T11:54:08Z"
+ "updatedAt": "2026-12-10T08:19:05Z"
 }
