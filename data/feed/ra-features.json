@@ -3,7 +3,15 @@
  "id": "ra-features",
  "items": [
   {
-   "date": "2026-12-10T11:00:44Z",
+   "date": "2026-12-10T12:00:06Z",
+   "desc": "Each month, we highlight ten of the best festivals happening around the world.",
+   "id": "ra-feature-4538",
+   "image": "https://static.ra.co/images/features/2027/ttf_2027-headers_reg-list.jpg",
+   "title": "Top Ten Festivals: January 2027",
+   "url": "https://ra.co/features/4538"
+  },
+  {
+   "date": "2026-12-10T11:00:50Z",
    "desc": "For our series with AlphaTheta, Chloé Caillet, Main Phase, Dr Dubplate and Lady Shaka came to our London office and played outside their usual lane.",
    "id": "ra-feature-4536",
    "image": "https://static.ra.co/images/features/2027/at-ghs-headersartboard-1-list.jpg",
@@ -193,17 +201,9 @@
    "image": "https://static.ra.co/images/features/2026/sunra-headerxl-list.jpg",
    "title": "Inside the Universe of When There Is No Sun",
    "url": "https://ra.co/features/4514"
-  },
-  {
-   "date": "2026-07-07T14:00:52Z",
-   "desc": "What is techno? Is it a sound, style, way of life? And is it even in good health? In the first of our summer cover stories, Jeff Mills proposes a new answer to the age-old question.",
-   "id": "ra-feature-4512",
-   "image": "https://static.ra.co/images/features/2026/jeffmills-feature-headers-ipsheaderxl-list.jpg",
-   "title": "Jeff Mills: Seeing Is Believing",
-   "url": "https://ra.co/features/4512"
   }
  ],
  "kind": "ra",
  "name": "RA Features",
- "updatedAt": "2026-12-10T21:30:27Z"
+ "updatedAt": "2026-12-11T09:46:01Z"
 }

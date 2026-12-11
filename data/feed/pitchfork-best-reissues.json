@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-11T05:02:00Z",
+   "desc": "A new archival release gathers pieces from the late Swiss pianist, a prolific but relatively unknown artist whose captivating music fuses 20th-century minimalism with homegrown spiritualism.",
+   "duration": null,
+   "id": "6b1b037582a973814a79b824",
+   "image": "https://media.pitchfork.com/photos/6b1b02fabe1ad41f0e4e2be9/master/pass/Lotti%20Tauber-Concern%20and%20Simplicity%20Volume%201-%20Original%20Recordings,%201981%E2%80%931986.jpg",
+   "title": "Concern and Simplicity Volume 1: Original Recordings, 1981–1986",
+   "url": "https://pitchfork.com/reviews/albums/lotti-tauber-concern-and-simplicity-volume-1-original-recordings-1981-1986/"
+  },
+  {
+   "audio": null,
    "date": "2026-11-07T05:00:00Z",
    "desc": "For half a century, the spring 1976 leg of the Rolling Thunder Revue was overshadowed by the mayhem of the year before. An electrifying 39-disc box set corrects the record.",
    "duration": null,
@@ -243,19 +253,9 @@
    "image": "https://media.pitchfork.com/photos/68d561f7e0521f5b8408d24f/master/pass/Moodymann_%20Black%20Mahogani.jpg",
    "title": "Moodymann: Black Mahogani",
    "url": "https://pitchfork.com/reviews/albums/moodymann-black-mahogani/"
-  },
-  {
-   "audio": null,
-   "date": "2025-09-09T04:02:00Z",
-   "desc": "Drolly titled and curiously sequenced, the London electro-pop quintet’s best-of collection highlights the group’s deadpan humor, winning tenderness, and remarkable consistency.",
-   "duration": null,
-   "id": "68b9f830c24747587bba0694",
-   "image": "https://media.pitchfork.com/photos/6866ee859fae87fd8a466bef/master/pass/Hot-Chip-Joy-in-Repetition.jpeg",
-   "title": "Hot Chip: Joy in Repetition",
-   "url": "https://pitchfork.com/reviews/albums/hot-chip-joy-in-repetition/"
   }
  ],
  "kind": "rss",
  "name": "Pitchfork: Best New Reissues",
- "updatedAt": "2026-12-02T11:54:08Z"
+ "updatedAt": "2026-12-11T09:46:01Z"
 }

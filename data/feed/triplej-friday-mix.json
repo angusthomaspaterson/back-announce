@@ -5,6 +5,17 @@
  "id": "triplej-friday-mix",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r9/Z/8p.mp3",
+   "date": "2026-12-11T03:30:00Z",
+   "desc": "We’re bringing the House Party vibes early today, with Shantan Wantan Ichiban on the tools for a filthy Friday Mix! Available until 10 Jan.",
+   "duration": "1606",
+   "id": "107469354",
+   "image": "https://live-production.wcms.abc-cdn.net.au/b87d4733a9ff93c924e1c87e3c74dec1?impolicy=wcms_crop_resize&cropH=631&cropW=1121&xPos=0&yPos=167&width=862&height=485&imformat=generic",
+   "title": "Friday Mix: Shantan Wantan Ichiban",
+   "until": "2027-01-10T03:30:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/friday-mix/shantanwantanichiban-djset-2026/107469354"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/r2/Z/4m.mp3",
    "date": "2026-12-04T03:30:00Z",
    "desc": "London-based Aussie icon Juicy Romance celebrates her new EP ‘Not Your Baby’ with a heaving Friday Mix! Available until 3 Jan.",
@@ -51,5 +62,5 @@
  ],
  "kind": "abc",
  "name": "Friday Mix with Dave Woodhead and Kailyn Crabbe",
- "updatedAt": "2026-12-06T21:30:26Z"
+ "updatedAt": "2026-12-11T09:46:01Z"
 }

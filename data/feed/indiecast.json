@@ -5,6 +5,16 @@
  "id": "indiecast",
  "items": [
   {
+   "audio": "https://rss.art19.com/episodes/d379419f-aac6-4e2d-8f0c-d6658fb60903.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+   "date": "2026-12-11T09:00:00Z",
+   "desc": "After a brief conversation about Phoebe Bridgers likening Cameron Winter to Jesus (1:20), the guys talk about their favorite albums of the year (12:17). See Privacy Policy at https://art19.com/privacy and California Privacy Notice at https://art19.com/privacy#do-not-sell-my-info .",
+   "duration": "01:12:01",
+   "id": "gid:--art19-episode-locator-V0-gLJD0P9eRkLfyauFH10zNWjDaxZ8rzBG6tEiIEwEYe0",
+   "image": "https://content.production.cdn.art19.com/images/da/43/75/92/da437592-56cf-4ffe-a3f7-b4ea9c09763f/36e5f1f0a5699816a44ee7ea00782df6fe78647d2c584ccaa453da6870288d8d6b1148ee3f3226374e794c86bdd8c9fd5931dfa77dd40adbf9b5407425bd7271.jpeg",
+   "title": "Our Favorite Albums of 2026",
+   "url": "https://rss.art19.com/episodes/d379419f-aac6-4e2d-8f0c-d6658fb60903.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
+  },
+  {
    "audio": "https://rss.art19.com/episodes/7cc00c2e-3b98-45f7-b403-cd715f6d7a7d.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
    "date": "2026-12-10T09:00:00Z",
    "desc": "In this special bonus episode, the legendary singer-songwriter speaks with Steven Hyden See Privacy Policy at https://art19.com/privacy and California Privacy Notice at https://art19.com/privacy#do-not-sell-my-info .",
@@ -243,19 +253,9 @@
    "image": "https://content.production.cdn.art19.com/images/da/43/75/92/da437592-56cf-4ffe-a3f7-b4ea9c09763f/36e5f1f0a5699816a44ee7ea00782df6fe78647d2c584ccaa453da6870288d8d6b1148ee3f3226374e794c86bdd8c9fd5931dfa77dd40adbf9b5407425bd7271.jpeg",
    "title": "Is Nirosta Steel The \"Underdog\" Indie Phenom Of 2026? Plus: The Fantasy Albums Draft for Q3",
    "url": "https://rss.art19.com/episodes/d37d7387-7a85-4da2-b17f-66bab5f42d0a.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
-  },
-  {
-   "audio": "https://rss.art19.com/episodes/586e1d02-d01d-4103-9850-a5b753a830ce.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-   "date": "2026-07-03T08:00:00Z",
-   "desc": "After a quick Sportscast about a big recent trade affecting Ian's favorite NBA team, Steven and Ian settle in to talk about America's 250th birthday — or the lack of talk about America's 250th birthday. Then they get some festivities going of their own with a conversation about the best American indie bands, focusing on four categories — the best of the 20th century, the best of the 21st century, the best of the last 10 years, and the best to never sign to a major label. In Recommendation Corner, Ian recommends The Ritornello Form and Steven goes for SML. See Privacy Policy at https://art19.c…",
-   "duration": "00:57:56",
-   "id": "gid:--art19-episode-locator-V0-fTqgpNM0cED-AfDWYHMhZ-U6lABN-BTLg-vdYWUX6co",
-   "image": "https://content.production.cdn.art19.com/images/da/43/75/92/da437592-56cf-4ffe-a3f7-b4ea9c09763f/36e5f1f0a5699816a44ee7ea00782df6fe78647d2c584ccaa453da6870288d8d6b1148ee3f3226374e794c86bdd8c9fd5931dfa77dd40adbf9b5407425bd7271.jpeg",
-   "title": "The Best American Indie Bands Of All Time",
-   "url": "https://rss.art19.com/episodes/586e1d02-d01d-4103-9850-a5b753a830ce.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
   }
  ],
  "kind": "rss",
  "name": "Indiecast",
- "updatedAt": "2026-12-10T21:30:27Z"
+ "updatedAt": "2026-12-11T09:46:01Z"
 }

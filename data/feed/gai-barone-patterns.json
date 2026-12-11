@@ -5,6 +5,16 @@
  "id": "gai-barone-patterns",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2454792027-gai-barone-patterns-730.mp3",
+   "date": "2026-12-11T06:18:52Z",
+   "desc": "This week Patterns is taken from the last set I played in Mexico at Time and Space Festival Enjoy it Please Support Patterns: https://buymeacoffee.com/gaibarone",
+   "duration": "01:57:51",
+   "id": "tag:soundcloud-2010:tracks-2454792027",
+   "image": "https://i1.sndcdn.com/artworks-wmBiyId2HD8CXCf6-tqoWDQ-t3000x3000.jpg",
+   "title": "Patterns 730",
+   "url": "https://soundcloud.com/gai-barone/patterns-730"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2450601204-gai-barone-patterns-729.mp3",
    "date": "2026-12-05T13:43:04Z",
    "desc": "Please Support Patterns: https://buymeacoffee.com/gaibarone TRACKLIST : Sammy Legs - Reaching (Sarkis Mikael Remix) Brisker, Magitman - Currents Stefan Cordery - Flow Gai Barone - Malacarne (Sinkix Remix) Dublew, goodkidd, STEREO MUNK - Kronik McKeown & Bassiray - Gravitational (Juan Buitrago Remix) Hobin Rude - The Shifting Resonance goodkidd, Shady Vibes - Monsters (Dmitry Molosh Remix) Uccelli - Future God (Maydan & Lonya Remix) Berdu - Cosmic Warp:",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-LRHFnbQ4c5chy1Zk-fe7mpg-t3000x3000.png",
    "title": "Patterns 706",
    "url": "https://soundcloud.com/gai-barone/patterns-706"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2342316371-gai-barone-patterns-705.mp3",
-   "date": "2026-06-19T04:03:27Z",
-   "desc": "Please Support Patterns: https://buymeacoffee.com/gaibarone",
-   "duration": "01:14:37",
-   "id": "tag:soundcloud-2010:tracks-2342316371",
-   "image": "https://i1.sndcdn.com/artworks-sPwSI7c7DIay6a4K-LsdyBg-t3000x3000.png",
-   "title": "Patterns 705",
-   "url": "https://soundcloud.com/gai-barone/patterns-705"
   }
  ],
  "kind": "rss",
  "name": "Gai Barone: Patterns",
- "updatedAt": "2026-12-06T00:59:02Z"
+ "updatedAt": "2026-12-11T09:46:01Z"
 }

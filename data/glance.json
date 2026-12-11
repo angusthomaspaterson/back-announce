@@ -1,6 +1,80 @@
 {
  "items": [
   {
+   "d": "2026-12-11T09:00:00Z",
+   "g": "Podcasts",
+   "s": "Indiecast",
+   "sid": "indiecast",
+   "sp": "Indiecast Our Favorite Albums of 2026",
+   "t": "Our Favorite Albums of 2026",
+   "u": "https://rss.art19.com/episodes/d379419f-aac6-4e2d-8f0c-d6658fb60903.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
+  },
+  {
+   "d": "2026-12-11T08:02:08Z",
+   "g": "Writing",
+   "s": "Flow State",
+   "sid": "flow-state",
+   "t": "Ibrahim Alfa Jnr",
+   "u": "https://www.flowstate.fm/p/ibrahim-alfa-jnr"
+  },
+  {
+   "d": "2026-12-11T06:18:52Z",
+   "g": "Progressive & Trance",
+   "s": "Gai Barone: Patterns",
+   "sid": "gai-barone-patterns",
+   "t": "Patterns 730",
+   "u": "https://soundcloud.com/gai-barone/patterns-730"
+  },
+  {
+   "d": "2026-12-11T06:00:00Z",
+   "g": "Podcasts",
+   "s": "Sound Opinions",
+   "sid": "sound-opinions",
+   "sp": "Sound Opinions Sound Opinions' Holiday Spectacular 2026",
+   "t": "Sound Opinions' Holiday Spectacular 2026",
+   "u": "https://sound-opinions-0YBNbAs3.simplecast.com/episodes/sound-opinions-holiday-spectacular-2026-nIj_upeo"
+  },
+  {
+   "d": "2026-12-11T05:02:00Z",
+   "g": "Writing",
+   "s": "Pitchfork: Best New Reissues",
+   "sid": "pitchfork-best-reissues",
+   "t": "Concern and Simplicity Volume 1: Original Recordings, 1981–1986",
+   "u": "https://pitchfork.com/reviews/albums/lotti-tauber-concern-and-simplicity-volume-1-original-recordings-1981-1986/"
+  },
+  {
+   "d": "2026-12-11T03:30:00Z",
+   "g": "triple j",
+   "s": "Friday Mix with Dave Woodhead and Kailyn Crabbe",
+   "sid": "triplej-friday-mix",
+   "t": "Friday Mix: Shantan Wantan Ichiban",
+   "u": "https://www.abc.net.au/triplej/programs/friday-mix/shantanwantanichiban-djset-2026/107469354"
+  },
+  {
+   "d": "2026-12-11T01:00:00Z",
+   "g": "BBC",
+   "s": "The Residency on Radio 1 Dance",
+   "sid": "bbc-the-residency-on-radio-1-dance",
+   "t": "Kepler - Contact",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034zyc"
+  },
+  {
+   "d": "2026-12-11T00:00:00Z",
+   "g": "Radio",
+   "s": "Dr Packer: Street Sounds Radio",
+   "sid": "dr-packer",
+   "t": "Open Spaces (Collection Of Dr Packer Remixes) *Out Now*",
+   "u": "https://soundcloud.com/dr-packer/open-spaces-collection-of-dr"
+  },
+  {
+   "d": "2026-12-10T23:00:00Z",
+   "g": "BBC",
+   "s": "BBC Introducing on Radio 1 Dance",
+   "sid": "bbc-introducing-on-radio-1-dance",
+   "t": "with Jaguar: Muki feat. Wolf Cutt & Switch Angel Dancefloor Moment",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034zy9"
+  },
+  {
    "d": "2026-12-10T18:37:57Z",
    "g": "Radio",
    "s": "KEXP: In Our Headphones",
@@ -59,6 +133,14 @@
    "u": "https://firstfloor.substack.com/p/first-floor-340-the-shrinking-appeal"
   },
   {
+   "d": "2026-12-10T12:00:06Z",
+   "g": "Writing",
+   "s": "RA Features",
+   "sid": "ra-features",
+   "t": "Top Ten Festivals: January 2027",
+   "u": "https://ra.co/features/4538"
+  },
+  {
    "d": "2026-12-10T12:00:00Z",
    "g": "Rinse FM",
    "s": "Hi-Fidelity",
@@ -75,97 +157,16 @@
    "u": "https://money4nothing.substack.com/p/we-did-it-we-beat-the-ai-slop"
   },
   {
-   "d": "2026-12-10T11:00:44Z",
+   "d": "2026-12-10T11:00:50Z",
    "g": "Writing",
    "s": "RA Features",
    "sid": "ra-features",
    "t": "Greenhouse Sessions: Four DJs Go Off-Script at RA HQ",
    "u": "https://ra.co/features/4536"
-  },
-  {
-   "d": "2026-12-10T10:00:44Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "The Tape Label Report, November 2026",
-   "u": "https://daily.bandcamp.com/tape-label-report/the-tape-label-report-november-2026"
-  },
-  {
-   "d": "2026-12-10T10:00:00Z",
-   "g": "Rinse FM",
-   "s": "Yazmin Lacey: Morning Matters",
-   "sid": "rinse-yazmin-lacey",
-   "t": "Yazmin Lacey: Morning Matters, 10 Dec 2026",
-   "u": "https://www.rinse.fm/episodes/yazmin-lacey-10-12-2026-1000"
-  },
-  {
-   "d": "2026-12-10T10:00:00Z",
-   "g": "triple j",
-   "s": "Hip Hop Show with A.Girl",
-   "sid": "triplej-hip-hop-show",
-   "t": "Hip Hop Show, 10 Dec",
-   "u": "https://www.abc.net.au/triplej/programs/hip-hop-show/hip-hop-show/107464710"
-  },
-  {
-   "d": "2026-12-10T09:00:00Z",
-   "g": "Podcasts",
-   "s": "Indiecast",
-   "sid": "indiecast",
-   "sp": "Indiecast Indiecast Talks To Sheryl Crow",
-   "t": "Indiecast Talks To Sheryl Crow",
-   "u": "https://rss.art19.com/episodes/7cc00c2e-3b98-45f7-b403-cd715f6d7a7d.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
-  },
-  {
-   "d": "2026-12-10T08:01:52Z",
-   "g": "Writing",
-   "s": "Flow State",
-   "sid": "flow-state",
-   "t": "Dream Crease (Interview)",
-   "u": "https://www.flowstate.fm/p/dream-crease-interview"
-  },
-  {
-   "d": "2026-12-10T05:03:00Z",
-   "g": "Writing",
-   "s": "Pitchfork: Best New Albums",
-   "sid": "pitchfork-bna",
-   "t": "Happydranker: The Clean Up Crew - Volume 1",
-   "u": "https://pitchfork.com/reviews/albums/happydranker-the-clean-up-crew-volume-1/"
-  },
-  {
-   "d": "2026-12-10T04:09:44Z",
-   "g": "Radio",
-   "s": "Bandcamp Radio",
-   "sid": "bandcamp-radio",
-   "t": "Bandcamp Electronic: Pinch: 20 Years of Tectonic",
-   "u": "https://bandcamp.com/radio/bandcamp-electronic/1030"
-  },
-  {
-   "d": "2026-12-09T22:15:07Z",
-   "g": "Writing",
-   "s": "First Floor",
-   "sid": "first-floor",
-   "t": "First Floor recommendations, 9 Dec: 10 records",
-   "u": "https://firstfloor.substack.com/p/margaux-gazur-over-there"
-  },
-  {
-   "d": "2026-12-09T22:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Essential Mix",
-   "sid": "bbc-radio-1s-essential-mix",
-   "t": "The Essential Mix 30",
-   "u": "https://www.bbc.co.uk/sounds/play/m000v6w5"
-  },
-  {
-   "d": "2026-12-09T21:43:55Z",
-   "g": "Writing",
-   "s": "Tone Glow",
-   "sid": "tone-glow",
-   "t": "Tone Glow 251: gyrofield",
-   "u": "https://toneglow.substack.com/p/tone-glow-251-gyrofield"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 473,
+ "newCount": 484,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -231,5 +232,5 @@
   }
  ],
  "sources": 191,
- "updated": "2026-12-10T21:30:27Z"
+ "updated": "2026-12-11T09:46:01Z"
 }

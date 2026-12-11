@@ -5,6 +5,16 @@
  "id": "dr-packer",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2454712488-dr-packer-open-spaces-collection-of-dr.mp3",
+   "date": "2026-12-11T00:00:00Z",
+   "desc": "Full Length Album Available Now https://www.traxsource.com/title/2920020/open-spaces-collection-of-dr-packer-remixes",
+   "duration": "00:02:29",
+   "id": "tag:soundcloud-2010:tracks-2454712488",
+   "image": "https://i1.sndcdn.com/artworks-T2jjJyd1fEKrZyFG-0ahl4w-t3000x3000.jpg",
+   "title": "Open Spaces (Collection Of Dr Packer Remixes) *Out Now*",
+   "url": "https://soundcloud.com/dr-packer/open-spaces-collection-of-dr"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2443673520-dr-packer-street-sounds-radio-show-66-dr.mp3",
    "date": "2026-11-24T01:35:56Z",
    "desc": "Street Sounds Radio Show #66 - Dr Packer Show [23-11-2026]",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-xRr90wMLz4rSaL9y-duuK6A-t3000x3000.png",
    "title": "Chimmi [Dr Packer & Michael Gray Remix]",
    "url": "https://soundcloud.com/dr-packer/chimmi-dr-packer-michael-gray-remix"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2124642366-dr-packer-lets-lovedance-tonight-dr-packer-rework.mp3",
-   "date": "2025-07-04T16:56:44Z",
-   "desc": "Let's Lovedance Tonight [Dr Packer Rework] by Dr Packer",
-   "duration": "00:03:49",
-   "id": "tag:soundcloud-2010:tracks-2124642366",
-   "image": "https://i1.sndcdn.com/artworks-l3FUyWyUWsxPTviz-rDrjsw-t3000x3000.png",
-   "title": "Let's Lovedance Tonight [Dr Packer Rework]",
-   "url": "https://soundcloud.com/dr-packer/lets-lovedance-tonight-dr-packer-rework"
   }
  ],
  "kind": "rss",
  "name": "Dr Packer: Street Sounds Radio",
- "updatedAt": "2026-11-24T04:18:31Z"
+ "updatedAt": "2026-12-11T09:46:01Z"
 }

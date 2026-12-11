@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-11T08:02:08Z",
+   "desc": "Today we’re listening to Ibrahim Alfa Jnr, a Nigerian electronic musician based in Brighton.",
+   "duration": null,
+   "id": "https:--www.flowstate.fm-p-ibrahim-alfa-jnr",
+   "image": "https://substackcdn.com/image/fetch/$s_!txmE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F695cf8e3-47d2-4a1d-a4fc-9295980c5d21_1200x1200.jpeg",
+   "title": "Ibrahim Alfa Jnr",
+   "url": "https://www.flowstate.fm/p/ibrahim-alfa-jnr"
+  },
+  {
+   "audio": null,
    "date": "2026-12-10T08:01:52Z",
    "desc": "Today we’re listening to Dream Crease, an Argentine-American electronic musician based in Los Angeles.",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!TRLk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76a66881-77ab-49cb-9aad-c9a895d7ad78_1354x938.png",
    "title": "Anita Tatlow (Interview)",
    "url": "https://www.flowstate.fm/p/anita-tatlow-interview"
-  },
-  {
-   "audio": "https://api.substack.com/feed/podcast/224397137/dff3a528f7a5979a32802c72e5c1e749.mp3",
-   "date": "2026-11-11T08:02:45Z",
-   "desc": "On today’s episode of Across the Horizon, host Bob Holmes of the band SUSS is joined by one of the leading practitioners of a style of music that might best be called \"cosmic country”: the Portland, Oregon-based artist Jeffrey Silverstein.",
-   "duration": null,
-   "id": "https:--www.flowstate.fm-p-across-the-horizon-ep-74-jeffrey",
-   "image": "https://substackcdn.com/image/fetch/$s_!GGxk!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F20160612-20a8-4393-9232-a6b6a646d672_1200x800.png",
-   "title": "Across the Horizon Ep. 74: Jeffrey Silverstein",
-   "url": "https://www.flowstate.fm/p/across-the-horizon-ep-74-jeffrey"
   }
  ],
  "kind": "rss",
  "name": "Flow State",
- "updatedAt": "2026-12-10T08:19:05Z"
+ "updatedAt": "2026-12-11T09:46:01Z"
 }
