@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-12T05:00:00Z",
+   "desc": "Full of dazzling guitarwork and murky barfly narratives, the Montana band’s fourth album was the peak of a career-long exploration of indie rock sensibilities and old-school rock’n’roll debauchery.",
+   "duration": null,
+   "id": "6b1c34078011902d23248d18",
+   "image": "https://media.pitchfork.com/photos/6b1c3310e4675b56f5bcde74/master/pass/Silkworm%20Firewater.jpg",
+   "title": "Silkworm: Firewater (30th Anniversary Edition)",
+   "url": "https://pitchfork.com/reviews/albums/silkworm-firewater-30th-anniversary-edition/"
+  },
+  {
+   "audio": null,
    "date": "2026-12-11T05:02:00Z",
    "desc": "A new archival release gathers pieces from the late Swiss pianist, a prolific but relatively unknown artist whose captivating music fuses 20th-century minimalism with homegrown spiritualism.",
    "duration": null,
@@ -243,19 +253,9 @@
    "image": "https://media.pitchfork.com/photos/68a5cca62c69d94a9902b2c1/master/pass/Carly-Rae-Jepsen-EMOTION.jpeg",
    "title": "Carly Rae Jepsen: E•mo•tion (10th Anniversary Edition)",
    "url": "https://pitchfork.com/reviews/albums/carly-rae-jepsen-emotion-10th-anniversary-edition/"
-  },
-  {
-   "audio": null,
-   "date": "2025-10-14T04:01:00Z",
-   "desc": "Newly pressed on vinyl, the elusive producer’s 2004 masterpiece is a love letter to Black Detroit and one of the most ambitious house records of all time.",
-   "duration": null,
-   "id": "68d56276327f00ed7d962e7d",
-   "image": "https://media.pitchfork.com/photos/68d561f7e0521f5b8408d24f/master/pass/Moodymann_%20Black%20Mahogani.jpg",
-   "title": "Moodymann: Black Mahogani",
-   "url": "https://pitchfork.com/reviews/albums/moodymann-black-mahogani/"
   }
  ],
  "kind": "rss",
  "name": "Pitchfork: Best New Reissues",
- "updatedAt": "2026-12-11T09:46:01Z"
+ "updatedAt": "2026-12-12T05:37:10Z"
 }

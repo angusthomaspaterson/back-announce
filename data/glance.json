@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "d": "2026-12-12T05:00:00Z",
+   "g": "Writing",
+   "s": "Pitchfork: Best New Reissues",
+   "sid": "pitchfork-best-reissues",
+   "t": "Silkworm: Firewater (30th Anniversary Edition)",
+   "u": "https://pitchfork.com/reviews/albums/silkworm-firewater-30th-anniversary-edition/"
+  },
+  {
    "d": "2026-12-12T02:00:05Z",
    "g": "Radio",
    "s": "RTRFM / RTR2 mixes",
@@ -153,14 +161,6 @@
    "sid": "triplej-house-party",
    "t": "House Party, 11 Dec",
    "u": "https://www.abc.net.au/triplej/programs/house-party/house-party/107466388"
-  },
-  {
-   "d": "2026-12-11T06:18:52Z",
-   "g": "Progressive & Trance",
-   "s": "Gai Barone: Patterns",
-   "sid": "gai-barone-patterns",
-   "t": "Patterns 730",
-   "u": "https://soundcloud.com/gai-barone/patterns-730"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
@@ -229,6 +229,6 @@
    "u": "https://www.nts.live/shows/space-afrika/episodes/space-afrika-24th-november-2026"
   }
  ],
- "sources": 191,
- "updated": "2026-12-12T04:31:25Z"
+ "sources": 190,
+ "updated": "2026-12-12T05:37:10Z"
 }
