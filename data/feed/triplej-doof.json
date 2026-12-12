@@ -5,6 +5,17 @@
  "id": "triplej-doof",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rb/Z/an.aac",
+   "date": "2026-12-11T11:00:00Z",
+   "desc": "Doof is the home of Australian electronic music on triple j. Available until 10 Jan. Tracklist: Cosmo's Midnight & Sofia D'Angelo – Feelin You; Pretty Girl – We Know You; CYRIL & Baker Boy – Go; Justice feat. Tame Impala, SZA & King Gizzard and the Lizard Wizard – Flower In A Hurricane; The Avalanches – I Give Everything I Have 2 U; PNAU – Change (sometimes jah Remix); Sumner – Set It Free; Hayden James feat. Maria Hazell – Here & Now; Juicy Romance – Rush; Loods & Hayden James – In My Dreams; Yes Boone – Supernova; Hutcher & Tentendo – Law of Motion; FISHER & Laurel – Staring At The Sun; Jui…",
+   "duration": "10800",
+   "id": "107466410",
+   "image": "https://live-production.wcms.abc-cdn.net.au/9ae9bb87290891b45bde725f31c874c4?impolicy=wcms_crop_resize&cropH=1125&cropW=1500&xPos=0&yPos=188&width=862&height=647&imformat=generic",
+   "title": "Doof, 11 Dec",
+   "until": "2027-01-10T11:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/doof/doof/107466410"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/r4/Z/8e.aac",
    "date": "2026-12-04T11:00:00Z",
    "desc": "Doof is the home of Australian electronic music on triple j. Available until 3 Jan. Tracklist: PARDEYPARDEY – AFTER 3; Sweatbaby & DEVAURA – YOU MAKE ME; Alison Wonderland & WINK – RESCUE U; Ninajirachi feat. Slayr – Battery Death / Took It Too Far; Cosmo's Midnight & Sofia D'Angelo – Feelin You; Pretty Girl – We Know You; RONA. – In Movement; CYRIL & Baker Boy – Go; Genesis Owusu feat. KYE – HUMAN AGAIN; Justice feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard – Flower In A Hurricane; The Avalanches – I Give Everything I Have 2 U; 5 Seconds Of Summer – Everyone's a Star!; Hayden Jame…",
@@ -36,20 +47,9 @@
    "title": "Doof with Dewbs",
    "until": "2026-12-20T11:00:00Z",
    "url": "https://www.abc.net.au/triplej/programs/doof/doof/107386666"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qd/Z/s3.aac",
-   "date": "2026-11-13T11:00:00Z",
-   "desc": "Doof is the home of Australian electronic music on triple j. Available until 13 Dec. Tracklist: Pretty Girl – We Know You; RONA. – In Movement; Tobiahs – Stay With Me Through The Night; Genesis Owusu feat. KYE – HUMAN AGAIN; Justice feat. Tame Impala, SZA & King Gizzard and the Lizard Wizard – Flower In A Hurricane; Luke Alessi – Sex Machine; The Avalanches & Loaded Honey – I Give Everything I Have 2 U; PNAU & sometimes jah – Change (sometimes jah Remix); 1tbsp & miki – Carottes; Anna Lunoe feat. Rush Davis – Bad Impression; Club Angel – Killing Me; Confidence Man – Young London (Ben Sterling…",
-   "duration": "10800",
-   "id": "107360000",
-   "image": "https://live-production.wcms.abc-cdn.net.au/9ae9bb87290891b45bde725f31c874c4?impolicy=wcms_crop_resize&cropH=1125&cropW=1500&xPos=0&yPos=188&width=862&height=647&imformat=generic",
-   "title": "Doof, 13 Nov",
-   "until": "2026-12-13T11:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/doof/doof/107360000"
   }
  ],
  "kind": "abc",
  "name": "Doof with Latifa Tee",
- "updatedAt": "2026-12-05T01:51:42Z"
+ "updatedAt": "2026-12-12T04:31:25Z"
 }

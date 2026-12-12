@@ -1,6 +1,119 @@
 {
  "items": [
   {
+   "d": "2026-12-12T02:00:05Z",
+   "g": "Radio",
+   "s": "RTRFM / RTR2 mixes",
+   "sid": "rtr2",
+   "t": "Rapid Electrical Impulses Ep. 2 w Recycler & Kailyn Crabbe",
+   "u": "https://soundcloud.com/rtrfm-92-1/rapid-electrical-impulses-ep-2-recycler-kailyn-crabbe"
+  },
+  {
+   "d": "2026-12-12T02:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Essential Mix",
+   "sid": "bbc-radio-1s-essential-mix",
+   "t": "Carlita",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034yvn"
+  },
+  {
+   "d": "2026-12-12T01:00:00Z",
+   "g": "BBC",
+   "s": "6 Music's Rave Forever",
+   "sid": "bbc-6-musics-rave-forever",
+   "t": "A Night Out With Magda At M_Nus",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034zgf"
+  },
+  {
+   "d": "2026-12-12T00:00:00Z",
+   "g": "BBC",
+   "s": "The 6 Mix with Mary Anne Hobbs",
+   "sid": "bbc-the-6-mix-with-mary-anne-hobbs",
+   "t": "Queermas takeover with Maude Vôs",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034zg9"
+  },
+  {
+   "d": "2026-12-12T00:00:00Z",
+   "g": "BBC",
+   "s": "Pete Tong",
+   "sid": "bbc-pete-tong",
+   "t": "Brunello & Rooleh",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034yvl"
+  },
+  {
+   "d": "2026-12-11T22:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Future Dance with Sarah Story",
+   "sid": "bbc-radio-1s-future-dance-with-sarah-story",
+   "t": "Prunk",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034yvj"
+  },
+  {
+   "d": "2026-12-11T21:10:48Z",
+   "g": "Progressive & Trance",
+   "s": "Above & Beyond: Group Therapy",
+   "sid": "group-therapy",
+   "t": "Group Therapy 707 with Above & Beyond and AVNT",
+   "u": "https://www.mixcloud.com/aboveandbeyond/group-therapy-707-with-above-beyond-and-avnt/"
+  },
+  {
+   "d": "2026-12-11T16:00:00Z",
+   "g": "Progressive & Trance",
+   "s": "John Digweed: Transitions",
+   "sid": "transitions",
+   "t": "Transitions with John Digweed and Doc Martin",
+   "u": "https://www.mixcloud.com/johndigweed/transitions-with-john-digweed-and-doc-martin/"
+  },
+  {
+   "d": "2026-12-11T15:28:42Z",
+   "g": "Radio",
+   "s": "Soulection Radio",
+   "sid": "soulection",
+   "t": "Show #756 (Wilfy D Takeover) | (House, Soulful House, Tribal House, UK Funky)",
+   "u": "https://soundcloud.com/soulection/show-756"
+  },
+  {
+   "d": "2026-12-11T13:02:00Z",
+   "g": "BBC",
+   "s": "Pete Tong",
+   "sid": "bbc-pete-tong",
+   "t": "2026: The Year in Dance",
+   "u": "https://www.bbc.co.uk/sounds/play/m003564p"
+  },
+  {
+   "d": "2026-12-11T12:39:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Drum & Bass Show",
+   "sid": "bbc-radio-1s-drum-and-bass-show",
+   "t": "with Charlie Tee: Best of 2026!",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035fp6"
+  },
+  {
+   "d": "2026-12-11T12:00:00Z",
+   "g": "Radio",
+   "s": "BBC Music Introducing Mixtape (6 Music)",
+   "sid": "bbc-introducing-mixtape",
+   "sp": "BBC Music Introducing Mixtape (6 Music) With a new Track of the Week by Tanzana",
+   "t": "With a new Track of the Week by Tanzana",
+   "u": "http://www.bbc.co.uk/programmes/p0psc5vk"
+  },
+  {
+   "d": "2026-12-11T11:00:00Z",
+   "g": "NTS",
+   "s": "NTS In Focus",
+   "sid": "nts-in-focus",
+   "t": "In Focus: La Monte Young",
+   "u": "https://www.nts.live/shows/in-focus/episodes/in-focus-la-monte-young-11th-december-2026"
+  },
+  {
+   "d": "2026-12-11T11:00:00Z",
+   "g": "triple j",
+   "s": "Doof with Latifa Tee",
+   "sid": "triplej-doof",
+   "t": "Doof, 11 Dec",
+   "u": "https://www.abc.net.au/triplej/programs/doof/doof/107466410"
+  },
+  {
    "d": "2026-12-11T09:00:00Z",
    "g": "Podcasts",
    "s": "Indiecast",
@@ -8,6 +121,14 @@
    "sp": "Indiecast Our Favorite Albums of 2026",
    "t": "Our Favorite Albums of 2026",
    "u": "https://rss.art19.com/episodes/d379419f-aac6-4e2d-8f0c-d6658fb60903.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
+  },
+  {
+   "d": "2026-12-11T08:15:44Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "The Noisy New Era of Chilango Rock",
+   "u": "https://daily.bandcamp.com/scene-report/mexico-city-rock-scene-report"
   },
   {
    "d": "2026-12-11T08:02:08Z",
@@ -18,155 +139,32 @@
    "u": "https://www.flowstate.fm/p/ibrahim-alfa-jnr"
   },
   {
+   "d": "2026-12-11T08:00:00Z",
+   "g": "Double J",
+   "s": "The Block Party with Hau Latukefu",
+   "sid": "doublej-the-block-party",
+   "t": "The Block Party, 11 Dec",
+   "u": "https://www.abc.net.au/listen/programs/the-block-party/the-block-party/107438850"
+  },
+  {
+   "d": "2026-12-11T07:00:00Z",
+   "g": "triple j",
+   "s": "House Party with Shantan Wantan Ichiban and Latifa Tee",
+   "sid": "triplej-house-party",
+   "t": "House Party, 11 Dec",
+   "u": "https://www.abc.net.au/triplej/programs/house-party/house-party/107466388"
+  },
+  {
    "d": "2026-12-11T06:18:52Z",
    "g": "Progressive & Trance",
    "s": "Gai Barone: Patterns",
    "sid": "gai-barone-patterns",
    "t": "Patterns 730",
    "u": "https://soundcloud.com/gai-barone/patterns-730"
-  },
-  {
-   "d": "2026-12-11T06:00:00Z",
-   "g": "Podcasts",
-   "s": "Sound Opinions",
-   "sid": "sound-opinions",
-   "sp": "Sound Opinions Sound Opinions' Holiday Spectacular 2026",
-   "t": "Sound Opinions' Holiday Spectacular 2026",
-   "u": "https://sound-opinions-0YBNbAs3.simplecast.com/episodes/sound-opinions-holiday-spectacular-2026-nIj_upeo"
-  },
-  {
-   "d": "2026-12-11T05:02:00Z",
-   "g": "Writing",
-   "s": "Pitchfork: Best New Reissues",
-   "sid": "pitchfork-best-reissues",
-   "t": "Concern and Simplicity Volume 1: Original Recordings, 1981–1986",
-   "u": "https://pitchfork.com/reviews/albums/lotti-tauber-concern-and-simplicity-volume-1-original-recordings-1981-1986/"
-  },
-  {
-   "d": "2026-12-11T03:30:00Z",
-   "g": "triple j",
-   "s": "Friday Mix with Dave Woodhead and Kailyn Crabbe",
-   "sid": "triplej-friday-mix",
-   "t": "Friday Mix: Shantan Wantan Ichiban",
-   "u": "https://www.abc.net.au/triplej/programs/friday-mix/shantanwantanichiban-djset-2026/107469354"
-  },
-  {
-   "d": "2026-12-11T01:00:00Z",
-   "g": "BBC",
-   "s": "The Residency on Radio 1 Dance",
-   "sid": "bbc-the-residency-on-radio-1-dance",
-   "t": "Kepler - Contact",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034zyc"
-  },
-  {
-   "d": "2026-12-11T00:00:00Z",
-   "g": "Radio",
-   "s": "Dr Packer: Street Sounds Radio",
-   "sid": "dr-packer",
-   "t": "Open Spaces (Collection Of Dr Packer Remixes) *Out Now*",
-   "u": "https://soundcloud.com/dr-packer/open-spaces-collection-of-dr"
-  },
-  {
-   "d": "2026-12-10T23:00:00Z",
-   "g": "BBC",
-   "s": "BBC Introducing on Radio 1 Dance",
-   "sid": "bbc-introducing-on-radio-1-dance",
-   "t": "with Jaguar: Muki feat. Wolf Cutt & Switch Angel Dancefloor Moment",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034zy9"
-  },
-  {
-   "d": "2026-12-10T18:37:57Z",
-   "g": "Radio",
-   "s": "KEXP: In Our Headphones",
-   "sid": "in-our-headphones",
-   "sp": "KEXP: In Our Headphones Serafima & The Shakedowns on the Inevitability of Gem Stark",
-   "t": "Serafima & The Shakedowns on the Inevitability of Gem Stark",
-   "u": "https://omny.fm/shows/kexp-song-of-the-day/serafima-the-shakedowns-on-the-inevitability-of-gem-stark"
-  },
-  {
-   "d": "2026-12-10T17:37:13Z",
-   "g": "Writing",
-   "s": "Pitchfork: Features",
-   "sid": "pitchfork-features",
-   "t": "101 Things That Happened in 2026, Ranked on the Pitchfork Scale",
-   "u": "https://pitchfork.com/story/101-things-that-happened-in-2026/"
-  },
-  {
-   "d": "2026-12-10T16:05:52Z",
-   "g": "Progressive & Trance",
-   "s": "The Anjunadeep Edition",
-   "sid": "anjunadeep-edition",
-   "t": "The Anjunadeep Edition 623 with Chris Luno",
-   "u": "https://www.mixcloud.com/anjunadeep/the-anjunadeep-edition-623-with-chris-luno/"
-  },
-  {
-   "d": "2026-12-10T15:00:00Z",
-   "g": "Rinse FM",
-   "s": "Tom Ravenscroft",
-   "sid": "rinse-tom-ravenscroft",
-   "t": "Tom Ravenscroft, 10 Dec 2026",
-   "u": "https://www.rinse.fm/episodes/tom-ravenscroft-10-12-2026-1500"
-  },
-  {
-   "d": "2026-12-10T14:32:00Z",
-   "g": "Progressive & Trance",
-   "s": "Joris Voorn: Spectrum Radio",
-   "sid": "spectrum-radio",
-   "sp": "Joris Voorn: Spectrum Radio Spectrum Radio 502",
-   "t": "Spectrum Radio 502",
-   "u": "https://jorisvoornspectrum.libsyn.com/spectrum-radio-502"
-  },
-  {
-   "d": "2026-12-10T13:59:35Z",
-   "g": "Writing",
-   "s": "Crack Magazine: Profiles",
-   "sid": "crack-magazine",
-   "t": "300SkullsAndCounting & Jenny Sparks: Something in the Water",
-   "u": "https://crackmagazine.net/article/profiles/300skullsandcounting-jenny-sparks-cover-story-interview/?utm_source=rss&utm_medium=rss&utm_campaign=300skullsandcounting-jenny-sparks-cover-story-interview"
-  },
-  {
-   "d": "2026-12-10T12:34:14Z",
-   "g": "Writing",
-   "s": "First Floor",
-   "sid": "first-floor",
-   "t": "First Floor recommendations, 10 Dec: 1 record",
-   "u": "https://firstfloor.substack.com/p/first-floor-340-the-shrinking-appeal"
-  },
-  {
-   "d": "2026-12-10T12:00:06Z",
-   "g": "Writing",
-   "s": "RA Features",
-   "sid": "ra-features",
-   "t": "Top Ten Festivals: January 2027",
-   "u": "https://ra.co/features/4538"
-  },
-  {
-   "d": "2026-12-10T12:00:00Z",
-   "g": "Rinse FM",
-   "s": "Hi-Fidelity",
-   "sid": "rinse-hi-fidelity",
-   "t": "Hi-Fidelity, 10 Dec 2026",
-   "u": "https://www.rinse.fm/episodes/hi-fidelity-10-12-2026-1200"
-  },
-  {
-   "d": "2026-12-10T11:02:32Z",
-   "g": "Writing",
-   "s": "Money 4 Nothing (Sam Backer and Saxon Baird)",
-   "sid": "money-4-nothing",
-   "t": "We Did It! We Beat the AI Slop!",
-   "u": "https://money4nothing.substack.com/p/we-did-it-we-beat-the-ai-slop"
-  },
-  {
-   "d": "2026-12-10T11:00:50Z",
-   "g": "Writing",
-   "s": "RA Features",
-   "sid": "ra-features",
-   "t": "Greenhouse Sessions: Four DJs Go Off-Script at RA HQ",
-   "u": "https://ra.co/features/4536"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 484,
+ "newCount": 503,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -232,5 +230,5 @@
   }
  ],
  "sources": 191,
- "updated": "2026-12-11T09:46:01Z"
+ "updated": "2026-12-12T04:31:25Z"
 }

@@ -5,6 +5,16 @@
  "id": "nts-dark-entries-record",
  "items": [
   {
+   "date": "2026-12-10T20:00:00Z",
+   "desc": "From the host:'Dark Entires Records 2026 releases and reissues'",
+   "id": "dark-entries-record-10th-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/22ef9a88-197e-46a9-9b97-0915ce28acfe_1796774400.jpeg",
+   "location": "San Francisco",
+   "tags": "Electro, Minimal Synth, New Wave, Synth Pop",
+   "title": "DARK ENTRIES w/ Josh Cheon",
+   "url": "https://www.nts.live/shows/dark-entries-record/episodes/dark-entries-record-10th-december-2026"
+  },
+  {
    "date": "2026-11-12T20:00:00Z",
    "desc": "Dark Entries reissues archival and contemporary gems that prove to be crucial to our modern idea of bodily music that exists out of time. Electro, italo, cold wave, new beat, house, techno from a one-of-a-kind digger who visits dusty basements to rescue lost tapes.",
    "id": "dark-entries-record-12th-november-2026",
@@ -113,19 +123,9 @@
    "tags": "Minimal Synth, New Wave, Post Punk",
    "title": "DARK ENTRIES w/ Josh Cheon",
    "url": "https://www.nts.live/shows/dark-entries-record/episodes/dark-entries-record-5th-february-2026"
-  },
-  {
-   "date": "2026-01-08T20:00:00Z",
-   "desc": "Dark Entries reissues archival and contemporary gems that prove to be crucial to our modern idea of bodily music that exists out of time. Electro, italo, cold wave, new beat, house, techno from a one-of-a-kind digger who visits dusty basements to rescue lost tapes. From the host: \"Tribute to Perry Bamonte of The Cure\"",
-   "id": "dark-entries-record-8th-january-2026",
-   "image": "https://media.ntslive.co.uk/resize/400x400/2a3249a5-391c-448b-8f14-96faf7f50150_1767830400.jpeg",
-   "location": "San Francisco",
-   "tags": "New Wave, Indie Rock, Goth Rock",
-   "title": "DARK ENTRIES: Perry Bamonte Tribute w/ Josh Cheon",
-   "url": "https://www.nts.live/shows/dark-entries-record/episodes/dark-entries-record-8th-january-2026"
   }
  ],
  "kind": "nts",
  "name": "DARK ENTRIES w/ Josh Cheon",
- "updatedAt": "2026-11-14T00:21:30Z"
+ "updatedAt": "2026-12-12T04:31:25Z"
 }

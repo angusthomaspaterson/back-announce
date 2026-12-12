@@ -5,6 +5,16 @@
  "id": "bbc-introducing-mixtape",
  "items": [
   {
+   "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0psc5m2.mp3",
+   "date": "2026-12-11T12:00:00Z",
+   "desc": "Emily Pilbeam presents a mixtape of her personal selection of tracks from BBC Introducing, with new music by Flood Maritime, The Healing Power of Horses, Minor Dents, Heidi Curtis, Slate, Jackson Roy, Amber Stays Late, So Only, TYNE, cosign, VERA SACRA, Dermot Henry, Ceitidh Mac feat. Junior Brother, Joyce, and a new Track of the Week by Tanzana. Produced in Salford by BBC Audio for BBC Radio 6 Music.",
+   "duration": "3601",
+   "id": "urn:bbc:podcast:p0psc5vk",
+   "image": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0d7j1yy.jpg",
+   "title": "With a new Track of the Week by Tanzana",
+   "url": "http://www.bbc.co.uk/programmes/p0psc5vk"
+  },
+  {
    "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pr90jy.mp3",
    "date": "2026-12-04T12:00:00Z",
    "desc": "Emily Pilbeam presents a mixtape of her personal selection of tracks from BBC Introducing, with live highlights and interviews from her BBC Introducing Live in Leeds night. Music from GANS, Group A.D., holybones, Sandhouse, La Rissa, and Fashion Tips, as well as behind-the-scenes chats with GANS, Group A.D, and holybones. Produced in Salford by BBC Audio for BBC Radio 6 Music.",
@@ -107,5 +117,5 @@
  ],
  "kind": "rss",
  "name": "BBC Music Introducing Mixtape (6 Music)",
- "updatedAt": "2026-12-06T21:30:26Z"
+ "updatedAt": "2026-12-12T04:31:25Z"
 }

@@ -5,6 +5,17 @@
  "id": "triplej-house-party",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rb/Z/9l.aac",
+   "date": "2026-12-11T07:00:00Z",
+   "desc": "Shantan's second last show on triple j, and he invites some guests for a mix. We shine light on M87 a event, touring and artist agency doing big things in Naarm, they enlist one of their acts Deaf Toucan for a mix. Plus Varnan the guy behind Meanjin's Family Tree hops behind the decks. Available until 10 Jan. Tracklist: Shantan Wantan Ichiban – House Party Mix #1; Tyler, The Creator – See You Again [Ft. Kali Uchis]; Shantan Wantan Ichiban – House Party Mix #2; Benny Benassi & The Biz – Satisfaction; Silva Bumpa – On 2nite; Central Cee – BAND4BAND [Ft. Lil Baby]; John Summit – LIGHTS GO OUT; C…",
+   "duration": "14398",
+   "id": "107466388",
+   "image": "https://live-production.wcms.abc-cdn.net.au/5c8b20c4a73d3df4041dd7d1331d0aad?impolicy=wcms_crop_resize&cropH=2763&cropW=4912&xPos=0&yPos=583&width=862&height=485&imformat=generic",
+   "title": "House Party, 11 Dec",
+   "until": "2027-01-10T07:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/house-party/house-party/107466388"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/r4/Z/ou.aac",
    "date": "2026-12-05T07:00:00Z",
    "desc": "Non-stop party mixing and mashups to get your night in gear. Available until 4 Jan. Tracklist: Jackie Hollander – triple j Mix Up",
@@ -80,20 +91,9 @@
    "title": "House Party, 14 Nov",
    "until": "2026-12-14T07:00:00Z",
    "url": "https://www.abc.net.au/triplej/programs/house-party/house-party/107361570"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qd/Z/qv.aac",
-   "date": "2026-11-13T07:00:00Z",
-   "desc": "Your weekly dose of high energy club traxx alongside new tunes from Juicy Romance, Snoh Aalegra and Jayteehazard. Available until 13 Dec. Tracklist: Shantan Wantan Ichiban – House Party Mix #1; Azealia Banks – 212 [Ft. Lazy Jay]; Soul Wun – Beautiful Noise In My Head; Mylo Vs Miami Sound Machine – Doctor Pressure; Doechii – Alter Ego [Ft. JT]; Sam Alfred, Luuk Van Dijk & Storm Mollison – Connected By Light; Shantan Wantan Ichiban – House Party Mix #3; Fred again.., Skepta & PlaqueBoyMax – Victory Lap; The Avalanches – Every Single Weekend [Ft. Jamie xx]; Pania – Heaven Can Wait; Pretty Girl –…",
-   "duration": "14399",
-   "id": "107359990",
-   "image": "https://live-production.wcms.abc-cdn.net.au/c29420d9da72d27574583ead368b2132?impolicy=wcms_crop_resize&cropH=270&cropW=480&xPos=0&yPos=131&width=862&height=485&imformat=generic",
-   "title": "House Party, 13 Nov",
-   "until": "2026-12-13T07:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/house-party/house-party/107359990"
   }
  ],
  "kind": "abc",
  "name": "House Party with Shantan Wantan Ichiban and Latifa Tee",
- "updatedAt": "2026-12-06T00:59:02Z"
+ "updatedAt": "2026-12-12T04:31:25Z"
 }

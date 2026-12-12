@@ -5,6 +5,26 @@
  "id": "bbc-pete-tong",
  "items": [
   {
+   "date": "2026-12-12T00:00:00Z",
+   "desc": "On BBC Sounds until 4 Feb. Welcome to Global Dance HQ. Pete rounds off 2026 with his final new music show of the year, featuring fresh tracks from Justice, Jamie Jones, Rampa, Franky Rizardo, Alok, Archie Holmes and more. Rampa, Samm and AN21 pick up the Essential New Tune accolade for a record that's been tearing up dance floors all summer long. Plus, Pete revisits two of the year's best guest mixes, courtesy of Dutchman Rooleh and US rising star Brunello. Produced by We Are Grape for BBC Radio 1.",
+   "duration": "7200",
+   "id": "m0034yvl",
+   "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0lyg6dr.jpg",
+   "title": "Brunello & Rooleh",
+   "until": "2027-02-03T20:00:00Z",
+   "url": "https://www.bbc.co.uk/sounds/play/m0034yvl"
+  },
+  {
+   "date": "2026-12-11T13:02:00Z",
+   "desc": "On BBC Sounds until 10 Jan. Join Pete as he celebrates the tracks that have dominated dance floors, soundtracked your playlists and taken over the algorithms over the past 12 months. This is your essential guide to the year in dance music. He’ll be looking back at the moments that mattered, celebrating the artists and records that have defined the sound of 2026, and counting down his Top 20 Essential New Tunes. And, of course, there’s the big reveal still to come: Pete’s Essential New Tune of the Year! Produced by We Are Grape for BBC Radio 1.",
+   "duration": "7210",
+   "id": "m003564p",
+   "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0lyg6dr.jpg",
+   "title": "2026: The Year in Dance",
+   "until": "2027-01-10T13:02:00Z",
+   "url": "https://www.bbc.co.uk/sounds/play/m003564p"
+  },
+  {
    "date": "2026-12-05T00:00:00Z",
    "desc": "On BBC Sounds until 16 Jan. Championed by the likes of Keinemusik and WhoMadeWho, David Mackay debuts in the Hot Mix - previewing a lot of unreleased music. Plus, a highly addictive penultimate Essential New Tune of the year is revealed and there's new music from the likes of Omar+, ChaseWest, Hilel Lev, Adam Ten, Vintage Culture, Rampa x Samm x AN21, Hardt Antoine and more. Produced by We Are Grape for BBC Radio 1.",
    "duration": "7200",
@@ -77,5 +97,5 @@
  ],
  "kind": "bbc",
  "name": "Pete Tong",
- "updatedAt": "2026-12-10T21:30:27Z"
+ "updatedAt": "2026-12-12T04:31:25Z"
 }

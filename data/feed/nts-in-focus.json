@@ -5,6 +5,16 @@
  "id": "nts-in-focus",
  "items": [
   {
+   "date": "2026-12-11T11:00:00Z",
+   "desc": "One of the principal architects of the minimalist aesthetic, La Monte Young was among the true innovators of 20th century music, his rejection of traditional melody and structure in favor of hypnotic drone epics influencing not only the avant-garde music created in his wake, but also proving seminal in the development of punk, Krautrock and ambient. - Jason Arkenny (Allmusic)",
+   "id": "in-focus-la-monte-young-11th-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/07ad8bb2-dd29-4a9f-bcb0-690a5d70f115_1796774400.jpeg",
+   "location": "",
+   "tags": "Drone, Modern Classical, Minimalism",
+   "title": "In Focus: La Monte Young",
+   "url": "https://www.nts.live/shows/in-focus/episodes/in-focus-la-monte-young-11th-december-2026"
+  },
+  {
    "date": "2026-12-04T11:00:00Z",
    "desc": "Dorothy Ashby almost single-handedly popularised the harp – an instrument frequently dismissed as unsuitable in the early days of jazz – in the 1950s. Detroit-born Ashby could play the delicate instrument with the dexterity and swing that bebop demanded. Her style was rooted in jazz, but she took her harp to R&B, world music, and beyond over the course of her long career.",
    "id": "in-focus-dorothy-ashby-4th-december-2026",
@@ -113,19 +123,9 @@
    "tags": "Psychedelic Rock",
    "title": "In Focus: Kourosh Yaghmaei",
    "url": "https://www.nts.live/shows/in-focus/episodes/in-focus-kourosh-yaghmaei-25th-september-2026"
-  },
-  {
-   "date": "2026-09-18T10:00:00Z",
-   "desc": "An hour of sounds from one of Jamaica's most exciting modern innovators: producer, DJ, vocalist, and founding member of Equiknoxx.",
-   "id": "in-focus-gavsborg-18th-september-2026",
-   "image": "https://media.ntslive.co.uk/resize/400x400/7fd4d792-8470-401f-aa10-1e32851b3284_1789603200.jpeg",
-   "location": "Kingston",
-   "tags": "Dancehall, Dub",
-   "title": "In Focus: Gavsborg",
-   "url": "https://www.nts.live/shows/in-focus/episodes/in-focus-gavsborg-18th-september-2026"
   }
  ],
  "kind": "nts",
  "name": "NTS In Focus",
- "updatedAt": "2026-12-05T01:51:42Z"
+ "updatedAt": "2026-12-12T04:31:25Z"
 }
