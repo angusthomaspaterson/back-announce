@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "d": "2026-12-12T18:01:18Z",
+   "g": "Writing",
+   "s": "zensounds (Stephan Kunze)",
+   "sid": "zensounds",
+   "t": "Everyone Has an Opinion About Burial's New EP, and so Do I",
+   "u": "https://www.zensounds.de/p/everyone-has-an-opinion-about-burials"
+  },
+  {
    "d": "2026-12-12T06:33:14Z",
    "g": "Radio",
    "s": "Dr Packer: Street Sounds Radio",
@@ -15,6 +23,14 @@
    "sid": "pitchfork-best-reissues",
    "t": "Silkworm: Firewater (30th Anniversary Edition)",
    "u": "https://pitchfork.com/reviews/albums/silkworm-firewater-30th-anniversary-edition/"
+  },
+  {
+   "d": "2026-12-12T02:39:44Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "On “All Ages,” Lorenzo Senni Relives His Punk-Rock Past",
+   "u": "https://daily.bandcamp.com/features/lorenzo-senni-persona-interview"
   },
   {
    "d": "2026-12-12T02:00:05Z",
@@ -144,27 +160,10 @@
    "sid": "triplej-doof",
    "t": "Doof, 11 Dec",
    "u": "https://www.abc.net.au/triplej/programs/doof/doof/107466410"
-  },
-  {
-   "d": "2026-12-11T09:00:00Z",
-   "g": "Podcasts",
-   "s": "Indiecast",
-   "sid": "indiecast",
-   "sp": "Indiecast Our Favorite Albums of 2026",
-   "t": "Our Favorite Albums of 2026",
-   "u": "https://rss.art19.com/episodes/d379419f-aac6-4e2d-8f0c-d6658fb60903.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
-  },
-  {
-   "d": "2026-12-11T08:15:44Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "The Noisy New Era of Chilango Rock",
-   "u": "https://daily.bandcamp.com/scene-report/mexico-city-rock-scene-report"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 506,
+ "newCount": 508,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -230,5 +229,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-12T10:08:27Z"
+ "updated": "2026-12-12T21:30:07Z"
 }

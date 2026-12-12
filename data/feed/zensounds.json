@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-12T18:01:18Z",
+   "desc": "About failing as a critic, but winning as a fan",
+   "duration": null,
+   "id": "https:--www.zensounds.de-p-everyone-has-an-opinion-about-burials",
+   "image": "https://substackcdn.com/image/fetch/$s_!WfXh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c72a6e3-4f9a-4dd6-96ab-4912a0243e3f_3024x4032.jpeg",
+   "title": "Everyone Has an Opinion About Burial's New EP, and so Do I",
+   "url": "https://www.zensounds.de/p/everyone-has-an-opinion-about-burials"
+  },
+  {
+   "audio": null,
    "date": "2026-12-09T08:11:20Z",
    "desc": "A conversation about the profound mystery and beauty hidden within Telepath's strange side project",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!zshB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa47c5e9e-4bd3-4a23-a003-57be49fdf084_1024x768.jpeg",
    "title": "Vapor Talks #45: Dreamcastle™",
    "url": "https://www.zensounds.de/p/vapor-talks-45-dreamcastle"
-  },
-  {
-   "audio": null,
-   "date": "2026-10-06T07:10:46Z",
-   "desc": "His core ‘80s/’90s works and their influence on vaporwave culture",
-   "duration": null,
-   "id": "https:--www.zensounds.de-p-my-5-favorite-haruki-murakami-novels",
-   "image": "https://substackcdn.com/image/fetch/$s_!sq7I!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F05cde025-4ebc-4d78-9e92-83b28876ebbf_3024x4032.jpeg",
-   "title": "My 5 Favorite Haruki Murakami Novels",
-   "url": "https://www.zensounds.de/p/my-5-favorite-haruki-murakami-novels"
   }
  ],
  "kind": "rss",
  "name": "zensounds (Stephan Kunze)",
- "updatedAt": "2026-12-09T21:30:07Z"
+ "updatedAt": "2026-12-12T21:30:07Z"
 }
