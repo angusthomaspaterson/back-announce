@@ -9,6 +9,62 @@
    "u": "https://www.zensounds.de/p/everyone-has-an-opinion-about-burials"
   },
   {
+   "d": "2026-12-12T18:00:00Z",
+   "g": "BBC",
+   "s": "Gilles Peterson on 6 Music",
+   "sid": "bbc-gilles-peterson",
+   "t": "Down Under Finds",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035j1n"
+  },
+  {
+   "d": "2026-12-12T15:00:00Z",
+   "g": "BBC",
+   "s": "Jamz Supernova",
+   "sid": "bbc-jamz-supernova",
+   "t": "with CCCC",
+   "u": "https://www.bbc.co.uk/sounds/play/m00354jh"
+  },
+  {
+   "d": "2026-12-12T14:00:00Z",
+   "g": "triple j",
+   "s": "Mix Up with Kailyn Crabbe",
+   "sid": "triplej-mix-up",
+   "t": "Mix Up Rewind: TSHA",
+   "u": "https://www.abc.net.au/triplej/programs/mix-up/tshareplay-djset-2026/107480426"
+  },
+  {
+   "d": "2026-12-12T13:00:00Z",
+   "g": "triple j",
+   "s": "Mix Up with Kailyn Crabbe",
+   "sid": "triplej-mix-up",
+   "t": "Mix Up: Love, Jess",
+   "u": "https://www.abc.net.au/triplej/programs/mix-up/lovejess-djset-2026/107469338"
+  },
+  {
+   "d": "2026-12-12T12:00:00Z",
+   "g": "triple j",
+   "s": "Mix Up with Kailyn Crabbe",
+   "sid": "triplej-mix-up",
+   "t": "Mix Up: Soul Mass Transit System",
+   "u": "https://www.abc.net.au/triplej/programs/mix-up/soulmasstransitsystem-djset-2026/107469332"
+  },
+  {
+   "d": "2026-12-12T11:00:00Z",
+   "g": "triple j",
+   "s": "Mix Up with Kailyn Crabbe",
+   "sid": "triplej-mix-up",
+   "t": "Mix Up: Helena Lauwaert",
+   "u": "https://www.abc.net.au/triplej/programs/mix-up/helenalauwaert-djset-2026/107469330"
+  },
+  {
+   "d": "2026-12-12T07:00:00Z",
+   "g": "triple j",
+   "s": "House Party with Shantan Wantan Ichiban and Latifa Tee",
+   "sid": "triplej-house-party",
+   "t": "House Party, 12 Dec",
+   "u": "https://www.abc.net.au/triplej/programs/house-party/house-party/107468028"
+  },
+  {
    "d": "2026-12-12T06:33:14Z",
    "g": "Radio",
    "s": "Dr Packer: Street Sounds Radio",
@@ -103,67 +159,10 @@
    "sid": "group-therapy",
    "t": "Group Therapy 707 with Above & Beyond and AVNT",
    "u": "https://www.mixcloud.com/aboveandbeyond/group-therapy-707-with-above-beyond-and-avnt/"
-  },
-  {
-   "d": "2026-12-11T16:00:00Z",
-   "g": "Progressive & Trance",
-   "s": "John Digweed: Transitions",
-   "sid": "transitions",
-   "t": "Transitions with John Digweed and Doc Martin",
-   "u": "https://www.mixcloud.com/johndigweed/transitions-with-john-digweed-and-doc-martin/"
-  },
-  {
-   "d": "2026-12-11T15:28:42Z",
-   "g": "Radio",
-   "s": "Soulection Radio",
-   "sid": "soulection",
-   "t": "Show #756 (Wilfy D Takeover) | (House, Soulful House, Tribal House, UK Funky)",
-   "u": "https://soundcloud.com/soulection/show-756"
-  },
-  {
-   "d": "2026-12-11T13:02:00Z",
-   "g": "BBC",
-   "s": "Pete Tong",
-   "sid": "bbc-pete-tong",
-   "t": "2026: The Year in Dance",
-   "u": "https://www.bbc.co.uk/sounds/play/m003564p"
-  },
-  {
-   "d": "2026-12-11T12:39:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Drum & Bass Show",
-   "sid": "bbc-radio-1s-drum-and-bass-show",
-   "t": "with Charlie Tee: Best of 2026!",
-   "u": "https://www.bbc.co.uk/sounds/play/m0035fp6"
-  },
-  {
-   "d": "2026-12-11T12:00:00Z",
-   "g": "Radio",
-   "s": "BBC Music Introducing Mixtape (6 Music)",
-   "sid": "bbc-introducing-mixtape",
-   "sp": "BBC Music Introducing Mixtape (6 Music) With a new Track of the Week by Tanzana",
-   "t": "With a new Track of the Week by Tanzana",
-   "u": "http://www.bbc.co.uk/programmes/p0psc5vk"
-  },
-  {
-   "d": "2026-12-11T11:00:00Z",
-   "g": "NTS",
-   "s": "NTS In Focus",
-   "sid": "nts-in-focus",
-   "t": "In Focus: La Monte Young",
-   "u": "https://www.nts.live/shows/in-focus/episodes/in-focus-la-monte-young-11th-december-2026"
-  },
-  {
-   "d": "2026-12-11T11:00:00Z",
-   "g": "triple j",
-   "s": "Doof with Latifa Tee",
-   "sid": "triplej-doof",
-   "t": "Doof, 11 Dec",
-   "u": "https://www.abc.net.au/triplej/programs/doof/doof/107466410"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 508,
+ "newCount": 511,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -229,5 +228,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-12T21:30:07Z"
+ "updated": "2026-12-12T21:30:30Z"
 }

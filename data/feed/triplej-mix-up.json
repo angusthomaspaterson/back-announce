@@ -5,6 +5,50 @@
  "id": "triplej-mix-up",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r9/Z/pb.mp3",
+   "date": "2026-12-12T14:00:00Z",
+   "desc": "This set from London’s TSHA was so nice, we had to play it twice! Available until 11 Jan.",
+   "duration": "3613",
+   "id": "107480426",
+   "image": "https://live-production.wcms.abc-cdn.net.au/f7042681410381def0a923676a2beafa?impolicy=wcms_crop_resize&cropH=1125&cropW=2000&xPos=0&yPos=330&width=862&height=485&imformat=generic",
+   "title": "Mix Up Rewind: TSHA",
+   "until": "2027-01-11T14:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/mix-up/tshareplay-djset-2026/107480426"
+  },
+  {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r9/Z/ot.mp3",
+   "date": "2026-12-12T13:00:00Z",
+   "desc": "Naarm/Melbourne’s Love, Jess lays down techno, grooves & breaks. Available until 11 Jan.",
+   "duration": "3781",
+   "id": "107469338",
+   "image": "https://live-production.wcms.abc-cdn.net.au/8c831f990be87e520942e0d762ced62e?impolicy=wcms_crop_resize&cropH=1865&cropW=3315&xPos=0&yPos=776&width=862&height=485&imformat=generic",
+   "title": "Mix Up: Love, Jess",
+   "until": "2027-01-11T13:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/mix-up/lovejess-djset-2026/107469338"
+  },
+  {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r9/Z/os.mp3",
+   "date": "2026-12-12T12:00:00Z",
+   "desc": "Ahead of his Aussie festival run, Leeds-based legend Soul Mass Transit System drops a mix full of bass belters. Available until 11 Jan.",
+   "duration": "3727",
+   "id": "107469332",
+   "image": "https://live-production.wcms.abc-cdn.net.au/f1e028883a688c0cf4c9dbaa3f1fbffa?impolicy=wcms_crop_resize&cropH=608&cropW=1080&xPos=0&yPos=1014&width=862&height=485&imformat=generic",
+   "title": "Mix Up: Soul Mass Transit System",
+   "until": "2027-01-11T12:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/mix-up/soulmasstransitsystem-djset-2026/107469332"
+  },
+  {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r9/Z/oq.mp3",
+   "date": "2026-12-12T11:00:00Z",
+   "desc": "Belgian DJ and producer Helena Lauwaert delivers an hour peak time house and garage on Mix Up! Available until 11 Jan.",
+   "duration": "3664",
+   "id": "107469330",
+   "image": "https://live-production.wcms.abc-cdn.net.au/aa4d646395d9313a318ec618a0d470c5?impolicy=wcms_crop_resize&cropH=960&cropW=1707&xPos=0&yPos=608&width=862&height=485&imformat=generic",
+   "title": "Mix Up: Helena Lauwaert",
+   "until": "2027-01-11T11:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/mix-up/helenalauwaert-djset-2026/107469330"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/r3/Z/vq.mp3",
    "date": "2026-12-05T14:00:00Z",
    "desc": "Lock in with Sydney-raised, Austria-based selector COZi for a set of unreleased IDs and old school house heat! Available until 4 Jan.",
@@ -69,53 +113,9 @@
    "title": "Mix Up: Silkie",
    "until": "2026-12-28T13:00:00Z",
    "url": "https://www.abc.net.au/triplej/programs/mix-up/silkie-djset-2026/107421160"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qr/Z/qb.mp3",
-   "date": "2026-11-28T12:00:00Z",
-   "desc": "Before she heads Down Under, Manila-based DJ Baby Oliv gets us pumped with a dfloor-ready mix spanning budots, guaracha, and hard house! Available until 28 Dec.",
-   "duration": "3146",
-   "id": "107421166",
-   "image": "https://live-production.wcms.abc-cdn.net.au/8bde7f71573448ff94eb683fc68cc76d?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=37&width=862&height=485&imformat=generic",
-   "title": "Mix Up: Baby Oliv",
-   "until": "2026-12-28T12:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/mix-up/babyoliv-djset-2026/107421166"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qr/Z/qa.mp3",
-   "date": "2026-11-28T11:00:00Z",
-   "desc": "IsGwan’s throwing down a peak time festival set for his final week as our Mix Up Resident! Available until 28 Dec.",
-   "duration": "3705",
-   "id": "107421156",
-   "image": "https://live-production.wcms.abc-cdn.net.au/5cc43588c11d7b42184eb561c38bcd62?impolicy=wcms_crop_resize&cropH=1758&cropW=3125&xPos=0&yPos=1766&width=862&height=485&imformat=generic",
-   "title": "Mix Up Resident: IsGwan",
-   "until": "2026-12-28T11:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/mix-up/isgwan-w4-djset-2026/107421156"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/ql/Z/ni.mp3",
-   "date": "2026-11-21T14:00:00Z",
-   "desc": "Berlin’s Andre Zimmer brings deep techy rollers to the booth ahead of his Aus tour. Available until 21 Dec.",
-   "duration": "3599",
-   "id": "107394032",
-   "image": "https://live-production.wcms.abc-cdn.net.au/82ff1c08cf9e5bcd174314a1aa20c438?impolicy=wcms_crop_resize&cropH=1744&cropW=3100&xPos=0&yPos=1455&width=862&height=485&imformat=generic",
-   "title": "Mix Up: Andre Zimmer",
-   "until": "2026-12-21T14:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/mix-up/andrezimmer-djset-2026/107394032"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qk/Z/im.mp3",
-   "date": "2026-11-21T13:00:00Z",
-   "desc": "Rip the lid off your weekend with this whopping set from Amsterdam-based duo NewTone! Available until 21 Dec.",
-   "duration": "3646",
-   "id": "107394030",
-   "image": "https://live-production.wcms.abc-cdn.net.au/4b9a4b1a491235282c8da91af2f20029?impolicy=wcms_crop_resize&cropH=1875&cropW=3333&xPos=0&yPos=1563&width=862&height=485&imformat=generic",
-   "title": "Mix Up: NewTone",
-   "until": "2026-12-21T13:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/mix-up/newtone-djset-2026/107394030"
   }
  ],
  "kind": "abc",
  "name": "Mix Up with Kailyn Crabbe",
- "updatedAt": "2026-12-06T00:59:02Z"
+ "updatedAt": "2026-12-12T21:30:30Z"
 }
