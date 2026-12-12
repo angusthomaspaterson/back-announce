@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "d": "2026-12-12T06:33:14Z",
+   "g": "Radio",
+   "s": "Dr Packer: Street Sounds Radio",
+   "sid": "dr-packer",
+   "t": "D3EP Radio - Dr Packer v Greg Packer 11-12-2026 - Ozzy Breakfast Show",
+   "u": "https://soundcloud.com/dr-packer/d3ep-radio-dr-packer-v-greg"
+  },
+  {
    "d": "2026-12-12T05:00:00Z",
    "g": "Writing",
    "s": "Pitchfork: Best New Reissues",
@@ -23,6 +31,14 @@
    "sid": "bbc-radio-1s-essential-mix",
    "t": "Carlita",
    "u": "https://www.bbc.co.uk/sounds/play/m0034yvn"
+  },
+  {
+   "d": "2026-12-12T01:21:44Z",
+   "g": "Radio",
+   "s": "Bandcamp Radio",
+   "sid": "bandcamp-radio",
+   "t": "The Metal Show: Rosetta",
+   "u": "https://bandcamp.com/radio/the-metal-show/1032"
   },
   {
    "d": "2026-12-12T01:00:00Z",
@@ -55,6 +71,14 @@
    "sid": "bbc-radio-1s-future-dance-with-sarah-story",
    "t": "Prunk",
    "u": "https://www.bbc.co.uk/sounds/play/m0034yvj"
+  },
+  {
+   "d": "2026-12-11T21:24:44Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "Morphine, “Cocoon”",
+   "u": "https://daily.bandcamp.com/album-of-the-day/morphine-cocoon-review"
   },
   {
    "d": "2026-12-11T21:10:48Z",
@@ -137,34 +161,10 @@
    "sid": "bandcamp-daily",
    "t": "The Noisy New Era of Chilango Rock",
    "u": "https://daily.bandcamp.com/scene-report/mexico-city-rock-scene-report"
-  },
-  {
-   "d": "2026-12-11T08:02:08Z",
-   "g": "Writing",
-   "s": "Flow State",
-   "sid": "flow-state",
-   "t": "Ibrahim Alfa Jnr",
-   "u": "https://www.flowstate.fm/p/ibrahim-alfa-jnr"
-  },
-  {
-   "d": "2026-12-11T08:00:00Z",
-   "g": "Double J",
-   "s": "The Block Party with Hau Latukefu",
-   "sid": "doublej-the-block-party",
-   "t": "The Block Party, 11 Dec",
-   "u": "https://www.abc.net.au/listen/programs/the-block-party/the-block-party/107438850"
-  },
-  {
-   "d": "2026-12-11T07:00:00Z",
-   "g": "triple j",
-   "s": "House Party with Shantan Wantan Ichiban and Latifa Tee",
-   "sid": "triplej-house-party",
-   "t": "House Party, 11 Dec",
-   "u": "https://www.abc.net.au/triplej/programs/house-party/house-party/107466388"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 503,
+ "newCount": 506,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -230,5 +230,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-12T05:38:07Z"
+ "updated": "2026-12-12T10:08:27Z"
 }

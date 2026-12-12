@@ -5,6 +5,16 @@
  "id": "dr-packer",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2455370823-dr-packer-d3ep-radio-dr-packer-v-greg.mp3",
+   "date": "2026-12-12T06:33:14Z",
+   "desc": "D3EP Radio - Dr Packer v Greg Packer 11-12-2026 - Ozzy Breakfast Show",
+   "duration": "00:50:39",
+   "id": "tag:soundcloud-2010:tracks-2455370823",
+   "image": "https://i1.sndcdn.com/artworks-adW0LG7NttycRABO-43swyg-t3000x3000.jpg",
+   "title": "D3EP Radio - Dr Packer v Greg Packer 11-12-2026 - Ozzy Breakfast Show",
+   "url": "https://soundcloud.com/dr-packer/d3ep-radio-dr-packer-v-greg"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2454712488-dr-packer-open-spaces-collection-of-dr.mp3",
    "date": "2026-12-11T00:00:00Z",
    "desc": "Full Length Album Available Now https://www.traxsource.com/title/2920020/open-spaces-collection-of-dr-packer-remixes",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-yy061YBQIliECbpS-y5ZXQQ-t3000x3000.png",
    "title": "Dr Packer Live In Ibiza August 2025 - Hard Rock Hotel",
    "url": "https://soundcloud.com/dr-packer/dr-packer-live-in-ibiza-august-2025-hard-rock-hotel"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2152881567-dr-packer-chimmi-dr-packer-michael-gray-remix.mp3",
-   "date": "2025-08-14T06:30:03Z",
-   "desc": "Chimmi [Dr Packer & Michael Gray Remix] by Dr Packer",
-   "duration": "00:05:33",
-   "id": "tag:soundcloud-2010:tracks-2152881567",
-   "image": "https://i1.sndcdn.com/artworks-xRr90wMLz4rSaL9y-duuK6A-t3000x3000.png",
-   "title": "Chimmi [Dr Packer & Michael Gray Remix]",
-   "url": "https://soundcloud.com/dr-packer/chimmi-dr-packer-michael-gray-remix"
   }
  ],
  "kind": "rss",
  "name": "Dr Packer: Street Sounds Radio",
- "updatedAt": "2026-12-11T09:46:01Z"
+ "updatedAt": "2026-12-12T10:08:27Z"
 }
