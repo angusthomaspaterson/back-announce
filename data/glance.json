@@ -1,6 +1,79 @@
 {
  "items": [
   {
+   "d": "2026-12-13T06:00:00Z",
+   "g": "Progressive & Trance",
+   "s": "Resident by Hernan Cattaneo",
+   "sid": "resident",
+   "sp": "Resident by Hernan Cattaneo Resident / Episode 814 / December 12 2026",
+   "t": "Resident / Episode 814 / December 12 2026",
+   "u": "https://podcast.hernancattaneo.com/e/resident-episode-814-dec-12-2026/"
+  },
+  {
+   "d": "2026-12-13T06:00:00Z",
+   "g": "triple j",
+   "s": "Blak Out with Nooky",
+   "sid": "triplej-blak-out",
+   "t": "Blak Out, 13 Dec",
+   "u": "https://www.abc.net.au/triplej/programs/blak-out/blak-out/107470846"
+  },
+  {
+   "d": "2026-12-13T04:00:00Z",
+   "g": "BBC",
+   "s": "Pete Tong's Hot Mix",
+   "sid": "bbc-pete-tongs-hot-mix",
+   "t": "David Mackay",
+   "u": "https://www.bbc.co.uk/sounds/play/m00354h2"
+  },
+  {
+   "d": "2026-12-13T03:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Classic Essential Mix",
+   "sid": "bbc-radio-1s-classic-essential-mix",
+   "t": "Mall Grab 2017",
+   "u": "https://www.bbc.co.uk/sounds/play/m00354gy"
+  },
+  {
+   "d": "2026-12-13T01:00:00Z",
+   "g": "BBC",
+   "s": "SHERELLE",
+   "sid": "bbc-sherelle",
+   "t": "The Sweatbox - with Sully",
+   "u": "https://www.bbc.co.uk/sounds/play/m00354js"
+  },
+  {
+   "d": "2026-12-13T01:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1 Dance Drum & Bass Mix",
+   "sid": "bbc-radio-1-dance-drum-and-bass-mix",
+   "t": "Chilled D&B with BOP",
+   "u": "https://www.bbc.co.uk/sounds/play/m00354gw"
+  },
+  {
+   "d": "2026-12-13T00:30:00Z",
+   "g": "BBC",
+   "s": "SHERELLE",
+   "sid": "bbc-sherelle",
+   "t": "Up all night",
+   "u": "https://www.bbc.co.uk/sounds/play/m00354jp"
+  },
+  {
+   "d": "2026-12-13T00:30:00Z",
+   "g": "BBC",
+   "s": "Radio 1 Dance Drum & Bass Mix",
+   "sid": "bbc-radio-1-dance-drum-and-bass-mix",
+   "t": "Toby Ross",
+   "u": "https://www.bbc.co.uk/sounds/play/m00354gt"
+  },
+  {
+   "d": "2026-12-13T00:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Drum & Bass Show",
+   "sid": "bbc-radio-1s-drum-and-bass-show",
+   "t": "with Charlie Tee: Christmas party 2026!",
+   "u": "https://www.bbc.co.uk/sounds/play/m00354gr"
+  },
+  {
    "d": "2026-12-12T18:01:18Z",
    "g": "Writing",
    "s": "zensounds (Stephan Kunze)",
@@ -87,82 +160,10 @@
    "sid": "bandcamp-daily",
    "t": "On “All Ages,” Lorenzo Senni Relives His Punk-Rock Past",
    "u": "https://daily.bandcamp.com/features/lorenzo-senni-persona-interview"
-  },
-  {
-   "d": "2026-12-12T02:00:05Z",
-   "g": "Radio",
-   "s": "RTRFM / RTR2 mixes",
-   "sid": "rtr2",
-   "t": "Rapid Electrical Impulses Ep. 2 w Recycler & Kailyn Crabbe",
-   "u": "https://soundcloud.com/rtrfm-92-1/rapid-electrical-impulses-ep-2-recycler-kailyn-crabbe"
-  },
-  {
-   "d": "2026-12-12T02:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Essential Mix",
-   "sid": "bbc-radio-1s-essential-mix",
-   "t": "Carlita",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034yvn"
-  },
-  {
-   "d": "2026-12-12T01:21:44Z",
-   "g": "Radio",
-   "s": "Bandcamp Radio",
-   "sid": "bandcamp-radio",
-   "t": "The Metal Show: Rosetta",
-   "u": "https://bandcamp.com/radio/the-metal-show/1032"
-  },
-  {
-   "d": "2026-12-12T01:00:00Z",
-   "g": "BBC",
-   "s": "6 Music's Rave Forever",
-   "sid": "bbc-6-musics-rave-forever",
-   "t": "A Night Out With Magda At M_Nus",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034zgf"
-  },
-  {
-   "d": "2026-12-12T00:00:00Z",
-   "g": "BBC",
-   "s": "The 6 Mix with Mary Anne Hobbs",
-   "sid": "bbc-the-6-mix-with-mary-anne-hobbs",
-   "t": "Queermas takeover with Maude Vôs",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034zg9"
-  },
-  {
-   "d": "2026-12-12T00:00:00Z",
-   "g": "BBC",
-   "s": "Pete Tong",
-   "sid": "bbc-pete-tong",
-   "t": "Brunello & Rooleh",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034yvl"
-  },
-  {
-   "d": "2026-12-11T22:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Future Dance with Sarah Story",
-   "sid": "bbc-radio-1s-future-dance-with-sarah-story",
-   "t": "Prunk",
-   "u": "https://www.bbc.co.uk/sounds/play/m0034yvj"
-  },
-  {
-   "d": "2026-12-11T21:24:44Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "Morphine, “Cocoon”",
-   "u": "https://daily.bandcamp.com/album-of-the-day/morphine-cocoon-review"
-  },
-  {
-   "d": "2026-12-11T21:10:48Z",
-   "g": "Progressive & Trance",
-   "s": "Above & Beyond: Group Therapy",
-   "sid": "group-therapy",
-   "t": "Group Therapy 707 with Above & Beyond and AVNT",
-   "u": "https://www.mixcloud.com/aboveandbeyond/group-therapy-707-with-above-beyond-and-avnt/"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 511,
+ "newCount": 520,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -228,5 +229,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-12T21:30:30Z"
+ "updated": "2026-12-13T07:59:16Z"
 }
