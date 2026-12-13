@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "d": "2026-12-13T20:00:00Z",
+   "g": "BBC",
+   "s": "Mary Anne Hobbs",
+   "sid": "bbc-mary-anne-hobbs",
+   "t": "Blackhaine exclusive mix",
+   "u": "https://www.bbc.co.uk/sounds/play/m00354f8"
+  },
+  {
    "d": "2026-12-13T06:00:00Z",
    "g": "Progressive & Trance",
    "s": "Resident by Hernan Cattaneo",
@@ -74,6 +82,14 @@
    "u": "https://www.bbc.co.uk/sounds/play/m00354gr"
   },
   {
+   "d": "2026-12-12T22:08:44Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "Tour Tips From Armand Hammer",
+   "u": "https://daily.bandcamp.com/features/tour-tips-from-armand-hammer"
+  },
+  {
    "d": "2026-12-12T18:01:18Z",
    "g": "Writing",
    "s": "zensounds (Stephan Kunze)",
@@ -144,26 +160,10 @@
    "sid": "dr-packer",
    "t": "D3EP Radio - Dr Packer v Greg Packer 11-12-2026 - Ozzy Breakfast Show",
    "u": "https://soundcloud.com/dr-packer/d3ep-radio-dr-packer-v-greg"
-  },
-  {
-   "d": "2026-12-12T05:00:00Z",
-   "g": "Writing",
-   "s": "Pitchfork: Best New Reissues",
-   "sid": "pitchfork-best-reissues",
-   "t": "Silkworm: Firewater (30th Anniversary Edition)",
-   "u": "https://pitchfork.com/reviews/albums/silkworm-firewater-30th-anniversary-edition/"
-  },
-  {
-   "d": "2026-12-12T02:39:44Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "On “All Ages,” Lorenzo Senni Relives His Punk-Rock Past",
-   "u": "https://daily.bandcamp.com/features/lorenzo-senni-persona-interview"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 520,
+ "newCount": 522,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -229,5 +229,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-13T07:59:16Z"
+ "updated": "2026-12-13T21:30:24Z"
 }
