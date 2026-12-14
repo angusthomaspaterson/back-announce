@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-14T05:03:00Z",
+   "desc": "The Midwest band’s debut full-length is one of the year’s best rock albums, spilling over with hooks, harmonies, and feelings that can’t be faked.",
+   "duration": null,
+   "id": "6b1c54ab64ca11b9d752bebe",
+   "image": "https://media.pitchfork.com/photos/6b1c3d99be1ad41f0e4e2fba/master/pass/Able%20Baker%20Able%20Baker.jpg",
+   "title": "Able Baker: Able Baker",
+   "url": "https://pitchfork.com/reviews/albums/able-baker-able-baker/"
+  },
+  {
+   "audio": null,
    "date": "2026-12-10T05:03:00Z",
    "desc": "The 34-track showcase from the masked Philly rapper is the work of a true original: heartfelt yet abstract, disarmingly funny and pit-in-your-stomach bleak.",
    "duration": null,
@@ -243,19 +253,9 @@
    "image": "https://media.pitchfork.com/photos/6a4ea158145e5bc58a483445/master/pass/Nirosta%20Steel%20-%20My%20Skyscraper%20album%20art.jpg",
    "title": "Nirosta Steel: My Skyscraper",
    "url": "https://pitchfork.com/reviews/albums/nirosta-steel-my-skyscraper/"
-  },
-  {
-   "audio": null,
-   "date": "2026-06-30T04:03:00Z",
-   "desc": "The L.A. improv quintet made its first two LPs by remixing key moments from its gigs; now, on a pair of astonishing unedited live takes, the group proves that performance is the heart of its music.",
-   "duration": null,
-   "id": "6a42a56800462b0bf2b738a8",
-   "image": "https://media.pitchfork.com/photos/6a42a44b70798f2594513ffc/master/pass/SML%20-%20Spontaneous%20Music%20Live.jpg",
-   "title": "Sml: Spontaneous Music Live",
-   "url": "https://pitchfork.com/reviews/albums/sml-spontaneous-music-live/"
   }
  ],
  "kind": "rss",
  "name": "Pitchfork: Best New Albums",
- "updatedAt": "2026-12-10T08:19:05Z"
+ "updatedAt": "2026-12-14T08:37:14Z"
 }

@@ -5,6 +5,16 @@
  "id": "ra-podcast",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2454854031-resident-advisor-ra-1069-eddie-fowlkes-norm.mp3",
+   "date": "2026-12-13T22:00:55Z",
+   "desc": "In what's been a crushing year for Detroit, two of its favourite sons pay tribute to the late, great Juan Atkins and Delano Smith. On October 31st, we lost Juan Atkins. Just 23 days later, his contemporary Delano Smith also died. The grief is vast, felt by those who loved their music, those who knew them as people, mentors and peers, and those who loved them as family. RA.1069 is a celebratory tribute from two of the late legends' best friends. Eddie \"Flashin'\" Fowlkes was Atkins's buddy, while Norm Talley was Smith's fellow Beatdown Brother (alongside Mike Clark, too). Atkins was Detroit's f…",
+   "duration": "01:32:52",
+   "id": "tag:soundcloud-2010:tracks-2454854031",
+   "image": "https://i1.sndcdn.com/artworks-v7kqNPyifYYFGrFi-z6NPVQ-t3000x3000.jpg",
+   "title": "RA.1069 Eddie Fowlkes & Norm Talley (A Tribute to Juan & Delano)",
+   "url": "https://soundcloud.com/resident-advisor/ra-1069-eddie-fowlkes-norm"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2453214726-resident-advisor-ex-822-richie-hawtin.mp3",
    "date": "2026-12-09T10:12:25Z",
    "desc": "The doyen of minimal techno talks equity and credit, the limits of technology and why the scene needs to slow down. In the late '80s, a nerdy kid from Windsor, Ontario, named Richie Hawtin kept crossing the river into Detroit. He hung around the studios on Gratiot Avenue where Juan Atkins, Derrick May and Kevin Saunderson were building techno, and learned from the people who invented it. More than 30 years later, he's still at the top of the scene he fell in love with as a teenager. Hawtin returns to the RA Exchange for an impassioned conversation about Detroit's early days, Juan Atkins' lega…",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-GmcEsTSmCAW9juIO-yOSEbg-t3000x3000.jpg",
    "title": "RA.1046 Jennifer Loveless",
    "url": "https://soundcloud.com/resident-advisor/ra-1046-jennifer-loveless"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2339275214-resident-advisor-ra-1046-christian-ab.mp3",
-   "date": "2026-06-28T22:00:02Z",
-   "desc": "Two sublime hours of house and techno from the Berlin-based DJ and producer, making his long-awaited RA Mix debut. Before clubs shut down in 2020, Christian AB was one of the underground's best-kept secrets. The London-born DJ built a cult following through sets that fused deep house, techno and impossibly rare records, earning a reputation as an IYKYK selector with encyclopaedic taste. Now based in Berlin, Christian Browne has stepped into the spotlight, releasing on Francesco Del Garda's Timeless and Ryan Elliott's Faith Beat, while touring alongside Jeff Mills in support of Live at Liquid …",
-   "duration": "01:51:10",
-   "id": "tag:soundcloud-2010:tracks-2339275214",
-   "image": "https://i1.sndcdn.com/artworks-BQ0coAxIJMypGLvy-9Lz18g-t3000x3000.jpg",
-   "title": "RA.1045 Christian AB",
-   "url": "https://soundcloud.com/resident-advisor/ra-1046-christian-ab"
   }
  ],
  "kind": "rss",
  "name": "RA Podcast",
- "updatedAt": "2026-12-09T21:30:27Z"
+ "updatedAt": "2026-12-14T08:37:14Z"
 }

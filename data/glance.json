@@ -1,6 +1,62 @@
 {
  "items": [
   {
+   "d": "2026-12-14T08:02:19Z",
+   "g": "Writing",
+   "s": "Flow State",
+   "sid": "flow-state",
+   "t": "Isabel Pine",
+   "u": "https://www.flowstate.fm/p/isabel-pine"
+  },
+  {
+   "d": "2026-12-14T07:00:00Z",
+   "g": "Double J",
+   "s": "Classic Albums with Caz Tran",
+   "sid": "doublej-classic-albums",
+   "t": "Black Box - Dreamland",
+   "u": "https://www.abc.net.au/listen/programs/doublej-classic-albums/classic-albums-black-box-dreamland/107449564"
+  },
+  {
+   "d": "2026-12-14T05:03:00Z",
+   "g": "Writing",
+   "s": "Pitchfork: Best New Albums",
+   "sid": "pitchfork-bna",
+   "t": "Able Baker: Able Baker",
+   "u": "https://pitchfork.com/reviews/albums/able-baker-able-baker/"
+  },
+  {
+   "d": "2026-12-13T23:00:00Z",
+   "g": "BBC",
+   "s": "BBC Introducing on Radio 1 Dance",
+   "sid": "bbc-introducing-on-radio-1-dance",
+   "t": "with Jaguar: Dark 'n Dubby",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035fgk"
+  },
+  {
+   "d": "2026-12-13T23:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Chillest Show with Sian Eleri",
+   "sid": "bbc-radio-1s-chillest-show-with-sian-eleri",
+   "t": "Nectar Woode covers Donny Hathaway",
+   "u": "https://www.bbc.co.uk/sounds/play/m00354ms"
+  },
+  {
+   "d": "2026-12-13T22:00:55Z",
+   "g": "Mixes",
+   "s": "RA Podcast",
+   "sid": "ra-podcast",
+   "t": "RA.1069 Eddie Fowlkes & Norm Talley (A Tribute to Juan & Delano)",
+   "u": "https://soundcloud.com/resident-advisor/ra-1069-eddie-fowlkes-norm"
+  },
+  {
+   "d": "2026-12-13T22:00:00Z",
+   "g": "BBC",
+   "s": "Stuart Maconie's Freak Zone",
+   "sid": "bbc-stuart-maconies-freak-zone",
+   "t": "Electronic Special with Jean-Michel Jarre",
+   "u": "https://www.bbc.co.uk/sounds/play/m00354fb"
+  },
+  {
    "d": "2026-12-13T20:00:00Z",
    "g": "BBC",
    "s": "Mary Anne Hobbs",
@@ -104,66 +160,10 @@
    "sid": "bbc-gilles-peterson",
    "t": "Down Under Finds",
    "u": "https://www.bbc.co.uk/sounds/play/m0035j1n"
-  },
-  {
-   "d": "2026-12-12T15:00:00Z",
-   "g": "BBC",
-   "s": "Jamz Supernova",
-   "sid": "bbc-jamz-supernova",
-   "t": "with CCCC",
-   "u": "https://www.bbc.co.uk/sounds/play/m00354jh"
-  },
-  {
-   "d": "2026-12-12T14:00:00Z",
-   "g": "triple j",
-   "s": "Mix Up with Kailyn Crabbe",
-   "sid": "triplej-mix-up",
-   "t": "Mix Up Rewind: TSHA",
-   "u": "https://www.abc.net.au/triplej/programs/mix-up/tshareplay-djset-2026/107480426"
-  },
-  {
-   "d": "2026-12-12T13:00:00Z",
-   "g": "triple j",
-   "s": "Mix Up with Kailyn Crabbe",
-   "sid": "triplej-mix-up",
-   "t": "Mix Up: Love, Jess",
-   "u": "https://www.abc.net.au/triplej/programs/mix-up/lovejess-djset-2026/107469338"
-  },
-  {
-   "d": "2026-12-12T12:00:00Z",
-   "g": "triple j",
-   "s": "Mix Up with Kailyn Crabbe",
-   "sid": "triplej-mix-up",
-   "t": "Mix Up: Soul Mass Transit System",
-   "u": "https://www.abc.net.au/triplej/programs/mix-up/soulmasstransitsystem-djset-2026/107469332"
-  },
-  {
-   "d": "2026-12-12T11:00:00Z",
-   "g": "triple j",
-   "s": "Mix Up with Kailyn Crabbe",
-   "sid": "triplej-mix-up",
-   "t": "Mix Up: Helena Lauwaert",
-   "u": "https://www.abc.net.au/triplej/programs/mix-up/helenalauwaert-djset-2026/107469330"
-  },
-  {
-   "d": "2026-12-12T07:00:00Z",
-   "g": "triple j",
-   "s": "House Party with Shantan Wantan Ichiban and Latifa Tee",
-   "sid": "triplej-house-party",
-   "t": "House Party, 12 Dec",
-   "u": "https://www.abc.net.au/triplej/programs/house-party/house-party/107468028"
-  },
-  {
-   "d": "2026-12-12T06:33:14Z",
-   "g": "Radio",
-   "s": "Dr Packer: Street Sounds Radio",
-   "sid": "dr-packer",
-   "t": "D3EP Radio - Dr Packer v Greg Packer 11-12-2026 - Ozzy Breakfast Show",
-   "u": "https://soundcloud.com/dr-packer/d3ep-radio-dr-packer-v-greg"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 522,
+ "newCount": 530,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -229,5 +229,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-13T21:30:24Z"
+ "updated": "2026-12-14T08:37:14Z"
 }

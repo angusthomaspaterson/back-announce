@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-14T08:02:19Z",
+   "desc": "Today we’re listening to Isabel Pine, a Canadian violist and composer based in British Columbia.",
+   "duration": null,
+   "id": "https:--www.flowstate.fm-p-isabel-pine",
+   "image": "https://substackcdn.com/image/fetch/$s_!RvMV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba79d3d7-9c3f-4309-b908-85da79a3872b_2288x1802.png",
+   "title": "Isabel Pine",
+   "url": "https://www.flowstate.fm/p/isabel-pine"
+  },
+  {
+   "audio": null,
    "date": "2026-12-11T08:02:08Z",
    "desc": "Today we’re listening to Ibrahim Alfa Jnr, a Nigerian electronic musician based in Brighton.",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!UcaA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ca0b03b-8e8a-4399-b0f1-c5423940a7f4_1200x1200.jpeg",
    "title": "Fling II",
    "url": "https://www.flowstate.fm/p/fling-ii"
-  },
-  {
-   "audio": null,
-   "date": "2026-11-12T08:02:29Z",
-   "desc": "Today we’re listening to Anita Tatlow, a British ambient musician based in Hong Kong.",
-   "duration": null,
-   "id": "https:--www.flowstate.fm-p-anita-tatlow-interview",
-   "image": "https://substackcdn.com/image/fetch/$s_!TRLk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76a66881-77ab-49cb-9aad-c9a895d7ad78_1354x938.png",
-   "title": "Anita Tatlow (Interview)",
-   "url": "https://www.flowstate.fm/p/anita-tatlow-interview"
   }
  ],
  "kind": "rss",
  "name": "Flow State",
- "updatedAt": "2026-12-11T09:46:01Z"
+ "updatedAt": "2026-12-14T08:37:14Z"
 }
