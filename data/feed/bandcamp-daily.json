@@ -1,8 +1,85 @@
 {
  "home": "https://daily.bandcamp.com/",
  "id": "bandcamp-daily",
- "inboxAt": "2026-12-07T01:29:44Z",
+ "inboxAt": "2026-12-14T09:02:23Z",
  "items": [
+  {
+   "date": "2026-12-20T05:23:23Z",
+   "desc": "",
+   "id": "album-of-the-day-justice-grand-theft-auto-vi-original-score-review",
+   "image": "https://f4.bcbits.com/img/0049132955_2.jpg",
+   "published": "2026-12-11T00:00:00Z",
+   "releaseAt": "2026-12-20T09:02:23Z",
+   "tags": "Album Of The Day · published 11 Dec",
+   "title": "Justice, “Grand Theft Auto VI: Original Score”",
+   "url": "https://daily.bandcamp.com/album-of-the-day/justice-grand-theft-auto-vi-original-score-review"
+  },
+  {
+   "date": "2026-12-18T16:17:23Z",
+   "desc": "",
+   "id": "album-of-the-day-shane-butler-heavy-debt-review",
+   "image": "https://f4.bcbits.com/img/0048937543_2.jpg",
+   "published": "2026-12-10T00:00:00Z",
+   "releaseAt": "2026-12-19T09:02:23Z",
+   "tags": "Album Of The Day · published 10 Dec",
+   "title": "Shane Butler, “Heavy Debt”",
+   "url": "https://daily.bandcamp.com/album-of-the-day/shane-butler-heavy-debt-review"
+  },
+  {
+   "date": "2026-12-17T17:18:23Z",
+   "desc": "",
+   "id": "album-of-the-day-penpals-penp4ls-review",
+   "image": "https://f4.bcbits.com/img/0048968183_2.jpg",
+   "published": "2026-12-09T00:00:00Z",
+   "releaseAt": "2026-12-18T09:02:23Z",
+   "tags": "Album Of The Day · published 9 Dec",
+   "title": "PENPALS, “PENP4LS”",
+   "url": "https://daily.bandcamp.com/album-of-the-day/penpals-penp4ls-review"
+  },
+  {
+   "date": "2026-12-16T14:32:23Z",
+   "desc": "",
+   "id": "best-of-2026-other-notable-albums-of-2026",
+   "image": "https://f4.bcbits.com/img/0049074468_150.jpg",
+   "published": "2026-12-08T00:00:00Z",
+   "releaseAt": "2026-12-17T09:02:23Z",
+   "tags": "Best Of 2026 · published 8 Dec",
+   "title": "Other Notable Albums of 2026",
+   "url": "https://daily.bandcamp.com/best-of-2026/other-notable-albums-of-2026"
+  },
+  {
+   "date": "2026-12-15T18:02:23Z",
+   "desc": "",
+   "id": "album-of-the-day-scotch-rolex-kuzureta-kiroku-review",
+   "image": "https://f4.bcbits.com/img/0048942359_2.jpg",
+   "published": "2026-12-08T00:00:00Z",
+   "releaseAt": "2026-12-16T09:02:23Z",
+   "tags": "Album Of The Day · published 8 Dec",
+   "title": "Scotch Rolex, “崩れた記録 Kuzureta Kiroku”",
+   "url": "https://daily.bandcamp.com/album-of-the-day/scotch-rolex-kuzureta-kiroku-review"
+  },
+  {
+   "date": "2026-12-14T16:40:23Z",
+   "desc": "Here are the most crucial albums of the past 12 months.",
+   "id": "best-of-2026-the-best-albums-of-2026",
+   "image": "https://f4.bcbits.com/img/0049067202_180",
+   "published": "2026-12-07T00:00:00Z",
+   "releaseAt": "2026-12-15T09:02:23Z",
+   "tags": "Best Of 2026 · published 7 Dec",
+   "title": "The Best Albums of 2026",
+   "url": "https://daily.bandcamp.com/best-of-2026/the-best-albums-of-2026"
+  },
+  {
+   "date": "2026-12-14T09:02:23Z",
+   "desc": "",
+   "id": "features-bandcamp-fridays",
+   "image": "https://f4.bcbits.com/img/0047631843_150.jpg",
+   "published": "2026-11-29T00:00:00Z",
+   "releaseAt": "2026-12-14T09:02:23Z",
+   "tags": "Features · published 29 Nov",
+   "title": "This Friday is Bandcamp Friday, Plus An Update On Bandcamp Fridays in 2027",
+   "url": "https://daily.bandcamp.com/features/bandcamp-fridays"
+  },
   {
    "date": "2026-12-12T22:08:44Z",
    "desc": "The rap duo share their strategies for surviving life on the road.",
@@ -563,72 +640,9 @@
    "tags": "Prog Is A State Of Mind",
    "title": "Prog Is A State of Mind #4",
    "url": "https://daily.bandcamp.com/prog-state-mind/prog-is-a-state-of-mind-4"
-  },
-  {
-   "date": "2026-11-03T00:00:00Z",
-   "desc": "",
-   "id": "scene-report-nepal-metal-scene-report",
-   "image": "https://f4.bcbits.com/img/0048271626_150.jpg",
-   "tags": "Scene Report",
-   "title": "Extreme Conditions: Inside Nepal’s Metal Underground",
-   "url": "https://daily.bandcamp.com/scene-report/nepal-metal-scene-report"
-  },
-  {
-   "date": "2026-11-03T00:00:00Z",
-   "desc": "",
-   "id": "best-ambient-the-best-ambient-music-on-bandcamp-october-2026",
-   "image": "https://f4.bcbits.com/img/0048349304_150.jpg",
-   "tags": "Best Ambient",
-   "title": "The Best Ambient Music on Bandcamp, October 2026",
-   "url": "https://daily.bandcamp.com/best-ambient/the-best-ambient-music-on-bandcamp-october-2026"
-  },
-  {
-   "date": "2026-11-03T00:00:00Z",
-   "desc": "",
-   "id": "best-jazz-the-best-jazz-on-bandcamp-october-2026",
-   "image": "https://f4.bcbits.com/img/0048255830_150.jpg",
-   "tags": "Best Jazz",
-   "title": "The Best Jazz on Bandcamp, October 2026",
-   "url": "https://daily.bandcamp.com/best-jazz/the-best-jazz-on-bandcamp-october-2026"
-  },
-  {
-   "date": "2026-11-03T00:00:00Z",
-   "desc": "",
-   "id": "album-of-the-day-moses-boyd-songs-for-sinners-review",
-   "image": "https://f4.bcbits.com/img/0048274228_2.jpg",
-   "tags": "Album Of The Day",
-   "title": "Moses Boyd, “Songs For Sinners”",
-   "url": "https://daily.bandcamp.com/album-of-the-day/moses-boyd-songs-for-sinners-review"
-  },
-  {
-   "date": "2026-11-02T00:00:00Z",
-   "desc": "",
-   "id": "features-gdp-rapper-run-for-cover-interview",
-   "image": "https://f4.bcbits.com/img/0048230428_150.jpg",
-   "tags": "Features",
-   "title": "GDP Had to Disappear to Find Himself",
-   "url": "https://daily.bandcamp.com/features/gdp-rapper-run-for-cover-interview"
-  },
-  {
-   "date": "2026-11-02T00:00:00Z",
-   "desc": "",
-   "id": "album-of-the-day-various-artists-a-la-altura-visionary-mexican-music-1977-1999-volume-1-review",
-   "image": "https://f4.bcbits.com/img/0048255562_2.jpg",
-   "tags": "Album Of The Day",
-   "title": "Various Artists, “A La Altura: Visionary Mexican Music 1977–1999, Volume 1”",
-   "url": "https://daily.bandcamp.com/album-of-the-day/various-artists-a-la-altura-visionary-mexican-music-1977-1999-volume-1-review"
-  },
-  {
-   "date": "2026-11-02T00:00:00Z",
-   "desc": "",
-   "id": "best-punk-the-best-punk-on-bandcamp-october-2026",
-   "image": "https://f4.bcbits.com/img/0048212485_150.jpg",
-   "tags": "Best Punk",
-   "title": "The Best Punk on Bandcamp, October 2026",
-   "url": "https://daily.bandcamp.com/best-punk/the-best-punk-on-bandcamp-october-2026"
   }
  ],
  "kind": "manual",
  "name": "Bandcamp Daily",
- "updatedAt": "2026-12-07T01:29:44Z"
+ "updatedAt": "2026-12-14T09:02:23Z"
 }
