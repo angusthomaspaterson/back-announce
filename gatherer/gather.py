@@ -29,7 +29,7 @@ Optional on any source:
   "inbox":  true for a source fed by hand: Angus saves its page from his browser into the inbox
             folder and --inbox reads the file. It is never fetched (Bandcamp Daily and Radio).
   "keep":   how many items to keep instead of the usual 25.
-  "drip":   for an inbox source, stagger newly read items over up to this many days.
+  "drip":   for an inbox source, stagger newly read items over this many days, the first now.
 
 A source that fails keeps its previous feed file and the error is written to
 status.json. Only the standard library is used. Each source keeps its newest 25.
@@ -950,23 +950,18 @@ def scatter(i):
     return i
 
 
-def drip(fresh, now, last, days):
+def drip(fresh, now, days):
     """Stagger newly read items so a week's worth doesn't land in the feed at once.
 
-    They are released oldest first, evenly spaced from now over the time since the last save
-    (at most `days`, and `days` the first time). An item's "releaseAt" is that release time, and
-    the front ends hide it until then; its "date" is set a little earlier (see scatter). Its real
+    They are released oldest first, evenly spaced over the next `days` from now, however long
+    it has been since the last save (Angus, 14 Dec 2026). The first is published at once and
+    dated now, so it heads today's feed. An item's "releaseAt" is its release time, and the front
+    ends hide it until then; the later ones get a "date" a little earlier (see scatter). Its real
     date is kept as "published" and, when the day differs, shown in its tags ("Features ·
     published 25 Nov").
     """
     start = datetime.datetime.fromisoformat(now.replace("Z", "+00:00"))
     span = datetime.timedelta(days=days)
-    if last:
-        try:
-            since = start - datetime.datetime.fromisoformat(last.replace("Z", "+00:00"))
-            span = min(span, max(since, datetime.timedelta(0)))
-        except ValueError:
-            pass
     # A page lists newest first: reversed, then by day, gives oldest first.
     order = sorted(reversed(fresh), key=lambda i: i.get("date") or "")
     out = []
@@ -977,7 +972,7 @@ def drip(fresh, now, last, days):
             d = datetime.datetime.fromisoformat(i["published"].replace("Z", "+00:00"))
             i["tags"] = " · ".join(x for x in (i.get("tags"), f"published {d.day} {d:%b}") if x)
         i["date"] = when
-        out.append(scatter(i))
+        out.append(dict(i, releaseAt=when) if k == 0 else scatter(i))
     return out
 
 
@@ -1029,7 +1024,7 @@ def ingest_inbox(inbox, data_dir, now=None, log=print):
         ids, urls = {i.get("id") for i in have}, {i.get("url") for i in have}
         fresh = [i for i in items if i["id"] not in ids and i.get("url") not in urls]
         if fresh and src.get("drip"):
-            fresh = drip(fresh, now, prev.get("inboxAt"), float(src["drip"]))
+            fresh = drip(fresh, now, float(src["drip"]))
         items = finish(fresh + [dict(i) for i in have], src,
                        now=datetime.datetime.fromisoformat(now.replace("Z", "+00:00")))
         body = {"id": sid, "name": src["name"], "kind": src["kind"], "home": src.get("home", ""),

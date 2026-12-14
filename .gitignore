@@ -27,5 +27,8 @@ desktop.ini
 # local preview only: web/data is a junction to ../data
 web/data/
 
+# Angus's saved Bandcamp pages (the laptop task's inbox; see tools/laptop-substack.ps1)
+/Bandcamp/
+
 # local preview launcher (machine-specific paths)
 .claude/

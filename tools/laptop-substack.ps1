@@ -11,10 +11,12 @@
 # logged to %LOCALAPPDATA%\BackAnnounce\laptop-substack.log.
 #
 # It also reads the inbox: Bandcamp turns automated readers away, so Angus saves
-# the Bandcamp Daily and Bandcamp Radio pages from his own browser into
-# Documents\Back Announce inbox, and this script publishes what the saved pages
-# hold (gather.py --inbox, which never touches the network). Pages waiting in
-# the inbox are published even when the day's run has already happened.
+# the Bandcamp Daily and Bandcamp Radio pages from his own browser into the
+# Bandcamp folder of his Cowork copy of the project (Documents\Claude Cowork\
+# back-announce\Bandcamp, since 14 Dec 2026; git ignores it), and this script
+# publishes what the saved pages hold (gather.py --inbox, which never touches the
+# network): the first of each page at once, the rest over the next week. Pages
+# waiting there are published even when the day's run has already happened.
 
 param([switch]$Force)
 $ErrorActionPreference = 'Continue'
@@ -33,7 +35,7 @@ function Log($m) { "$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') $m" | Add-Content 
 $today = (Get-Date).AddHours(-3).ToString('yyyy-MM-dd')
 $ranToday = (Test-Path $marker) -and ((Get-Content $marker -ErrorAction SilentlyContinue) -eq $today)
 # Saved pages waiting in the inbox (its shortcuts and notes don't count).
-$inbox = Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'Back Announce inbox'
+$inbox = Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'Claude Cowork\back-announce\Bandcamp'
 function Get-Waiting { @(Get-ChildItem $inbox -File -ErrorAction SilentlyContinue | Where-Object { $_.Extension -notin '.url', '.cmd', '.lnk', '.txt', '.ini', '.tmp', '.crdownload' }) }
 if (-not $Force -and $ranToday -and -not (Get-Waiting).Count) { exit 0 }
 # The day's gather is done: only the inbox needs publishing.
