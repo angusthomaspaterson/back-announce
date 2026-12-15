@@ -5,6 +5,16 @@
  "id": "balance-music",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2457166206-balance-series-tim-green-live-balance-croatia-2026.mp3",
+   "date": "2026-12-15T00:45:24Z",
+   "desc": "Recording of Tim Green's set from Barbarellas at Balance Croatia 2026. @timgreen ________________________________________________ BALANCE CROATIA 2027 Thu 5th Aug - Mon 9th Aug 2026 The Garden Resort, Tisno Early Bird and First Release tickets SOLD OUT _________________________________________________ Balance Croatia full four day festival tickets are SOLD OUT. Day Tickets coming soon. _________________________________________________ Balance x Bedrock @ Barbarellas Discotheque Thu 5th Aug w/ John DIgweed Simon Vuarambon Tickets available from Balance Croatia website",
+   "duration": "02:07:20",
+   "id": "tag:soundcloud-2010:tracks-2457166206",
+   "image": "https://i1.sndcdn.com/artworks-SzleVnHPetHO3e60-jFwL0g-t3000x3000.jpg",
+   "title": "Tim Green: Live from Balance Croatia 2026",
+   "url": "https://soundcloud.com/balance-series/tim-green-live-balance-croatia-2026"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2451313464-balance-series-danny-howells-live-balance-croatia-2026.mp3",
    "date": "2026-12-07T00:00:00Z",
    "desc": "Recording of Danny Howells's warm-up set from Barbarellas at Balance Croatia 2026. @user-175274758 ________________________________________________ BALANCE CROATIA 2027 Thu 5th Aug - Mon 9th Aug 2026 The Garden Resort, Tisno Early Bird and First Release tickets SOLD OUT _________________________________________________ Balance Croatia full four day festival tickets are SOLD OUT. Day Tickets coming soon. _________________________________________________ Balance x Bedrock @ Barbarellas Discotheque Thu 5th Aug w/ John DIgweed Simon Vuarambon Tickets available on Tue 8 December from Balance Croat…",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-Y7fXXfKq0XahztS4-aLov4Q-t3000x3000.jpg",
    "title": "Eli Nissan: Live from Balance Croatia 2026",
    "url": "https://soundcloud.com/balance-series/eli-nissan-live-balance-croatia"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2403835305-balance-series-dj-ruby-live-from-balance-croatia.mp3",
-   "date": "2026-09-20T00:00:00Z",
-   "desc": "Recording of Dj Ruby's set from Balance Croatia 2026. @djruby ________________________________________________ BALANCE CROATIA 2027 Thu 5th Aug - Mon 9th Aug 2026 The Garden Resort, Tisno Early Bird and First Release tickets SOLD OUT _________________________________________________ SIGN UP FOR FINAL RELEASE TIX: laylo.com/balancecroatia/L1zh7A _________________________________________________ Head to www.balancecroatia.com for more info. IG: www.instagram.com/balancecroatia",
-   "duration": "01:57:55",
-   "id": "tag:soundcloud-2010:tracks-2403835305",
-   "image": "https://i1.sndcdn.com/artworks-jKGDcw3OqnqsdZNL-XzFP5w-t3000x3000.jpg",
-   "title": "DJ Ruby: Live from Balance Croatia 2026",
-   "url": "https://soundcloud.com/balance-series/dj-ruby-live-from-balance-croatia"
   }
  ],
  "kind": "rss",
  "name": "Balance Music (Selections)",
- "updatedAt": "2026-12-07T21:30:30Z"
+ "updatedAt": "2026-12-15T14:41:48Z"
 }

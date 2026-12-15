@@ -5,6 +5,16 @@
  "id": "dekmantel-podcast",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2456453283-dkmntl-dekmantel-mix-522-kassian.mp3",
+   "date": "2026-12-14T08:52:08Z",
+   "desc": "London duo Kassian have always moved between the shadows and the sunlight of club music. Techno, house and leftfield sounds all inform their style, but they have never settled into one lane. Instead, Warren Cummings and Joe Danvers roam across spacious breaks and bass, introspective, downtempo textures and, on their most recent EPs, weighty low ends with a brighter emotional edge. Their hands-on creative process leans on plenty of hardware, and in 2027 they hit the road with a new live show. But first comes this new mix to show exactly where they are at right now: \"pushing beyond 140bpm, pair…",
+   "duration": "01:05:47",
+   "id": "tag:soundcloud-2010:tracks-2456453283",
+   "image": "https://i1.sndcdn.com/artworks-dJf04oKnFBCxftp9-rmif3A-t3000x3000.png",
+   "title": "Dekmantel Mix 522 - Kassian",
+   "url": "https://soundcloud.com/dkmntl/dekmantel-mix-522-kassian"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2443887399-dkmntl-dekmantel-mix-521-ma-sha.mp3",
    "date": "2026-11-24T13:04:09Z",
    "desc": "Ma Sha has long been making an impact beyond the club walls as a key architect of New York's bass revival. A product of true DIY culture, she operates somewhere between twisted techno, mutant bass and full-blown rhythmic mischief and heads up her own label and party, Kindergarten Records. That's where you will find her championing the weird, the wired and the hard-to-pin-down, while her own productions are a different kind of trouble: metallic percussion, warped rhythms and low-end that hit hard. It should come as no surprise that Ma Sha's mix for us doesn't fit in any neat genre boxes. Inste…",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-rzyf2OLVoaT9fzLu-B5kX4g-t3000x3000.png",
    "title": "Kamma & Masalo at Greenhouse - Dekmantel Festival 2025",
    "url": "https://soundcloud.com/dkmntl/kamma-masalo-at-greenhouse"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2227766222-dkmntl-shanti-celeste-at-selectors-dekmantel-festival-2025.mp3",
-   "date": "2025-12-23T13:00:33Z",
-   "desc": "Recording of Shanti Celeste's set at the Selectors stage during Dekmantel Festival 2025.",
-   "duration": "04:07:36",
-   "id": "tag:soundcloud-2010:tracks-2227766222",
-   "image": "https://i1.sndcdn.com/artworks-3e8ZoVzuZqPD4mIW-buIeXg-t3000x3000.png",
-   "title": "Shanti Celeste at Selectors - Dekmantel Festival 2025",
-   "url": "https://soundcloud.com/dkmntl/shanti-celeste-at-selectors-dekmantel-festival-2025"
   }
  ],
  "kind": "rss",
  "name": "Dekmantel Podcast",
- "updatedAt": "2026-11-25T01:53:13Z"
+ "updatedAt": "2026-12-15T14:41:48Z"
 }

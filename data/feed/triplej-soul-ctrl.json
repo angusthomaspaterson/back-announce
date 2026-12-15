@@ -5,6 +5,17 @@
  "id": "triplej-soul-ctrl",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rd/Z/6v.aac",
+   "date": "2026-12-14T10:00:00Z",
+   "desc": "Your weekly dose of neo-soul, RNB and smooth jams with Tanya Bunter. Available until 13 Jan. Tracklist: Otis Redding – (Sittin' On) The Dock Of The Bay; Doja Cat – Paint The Town Red; Lola Young – Conceited; The Kid LAROI – Bleed; Rema – Charm; 702 – Get It Together; Malcolm Todd – Zip Up My Fly; Steve Lacy – N Side; Drake – Summers Over Interlude; Sean Paul – I'm Still in Love with You [Ft. Sasha]; Earth, Wind & Fire – Boogie Wonderland; The Avalanches – Since I Left You; Childish Gambino – Sober; Dijon – The Dress; SZA – Hit Different [Ft. Ty Dolla $ign]; Mac Miller – Ladders; D4L – Laffy T…",
+   "duration": "7200",
+   "id": "107483238",
+   "image": "https://live-production.wcms.abc-cdn.net.au/1b77a6b6ec7d4449801cfec60b360ec5?impolicy=wcms_crop_resize&cropH=1125&cropW=1500&xPos=250&yPos=0&width=862&height=647&imformat=generic",
+   "title": "soul ctrl, 14 Dec",
+   "until": "2027-01-13T10:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/soul-ctrl/soul-ctrl/107483238"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/r6/Z/fh.aac",
    "date": "2026-12-07T10:00:00Z",
    "desc": "Your weekly dose of neo-soul, RNB and smooth jams with Tanya Bunter. Available until 6 Jan. Tracklist: Majid Jordan – Cold; Qendresa – Besitos; Miles Nautu & BINA. – apple; Sycco – Tell Me When You're Home; Junior Mesa – the cops are coming; Summer Walker – Heart Of A Woman; Larissa Lambert – Yearning; Becca Hatch – Black Flower; Tinashe – Needs; Victoria Monét – Alright; Ariana Grande – Get Well Soon; SOLANGE – Almeda; Kelela & A. K. Paul – outta time; Jai Paul – Genevieve (unfinished); Arlo Parks – 2SIDED; Blood Orange – Essex_Honey.mp3; Jim Legxacy – father; Erika de Casier – Drama; iKeda …",
@@ -36,20 +47,9 @@
    "title": "soul ctrl, 23 Nov",
    "until": "2026-12-23T10:00:00Z",
    "url": "https://www.abc.net.au/triplej/programs/soul-ctrl/soul-ctrl/107395168"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qg/Z/10.aac",
-   "date": "2026-11-16T10:00:00Z",
-   "desc": "🚨 weee wooo weee wooo! 🚨. Available until 16 Dec. Tracklist: Shaggy – It Wasn't Me [Ft. Rik Rok]; Sammy Virji – Letter Blue [Ft. Joy Anonymous, Wet]; Mint Royale – Singin' In The Rain; Jesirae – Self; Brent Faiyaz – GRAVITY [Ft. Tyler, The Creator]; SAINT KID – Best Side; Cherry Chola & Chico Sonido – Cherry Baby Loca; Lil Uzi Vert – XO TOUR Llif3; Alicia Keys – Try Sleeping With A Broken Heart; Yung Lean – Trip; Junior Mesa – the cops are coming; Mark Ronson – Stop Me [Ft. Daniel Merriweather]; H.E.R. – Best Part [Ft. Daniel Caesar]; Akon – Lonely; H3rizon – Certified Lover Girl; Liim – Is L…",
-   "duration": "7200",
-   "id": "107369606",
-   "image": "https://live-production.wcms.abc-cdn.net.au/bedbe4863ac8b8670af76e9ef8ab4c1d?impolicy=wcms_crop_resize&cropH=563&cropW=1000&xPos=0&yPos=284&width=862&height=485&imformat=generic",
-   "title": "soul ctrl: the cops are coming",
-   "until": "2026-12-16T10:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/soul-ctrl/soul-ctrl/107369606"
   }
  ],
  "kind": "abc",
  "name": "soul ctrl with Tanya Bunter",
- "updatedAt": "2026-12-08T06:27:31Z"
+ "updatedAt": "2026-12-15T14:41:48Z"
 }

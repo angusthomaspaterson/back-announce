@@ -5,6 +5,16 @@
  "id": "flow-state",
  "items": [
   {
+   "audio": "https://api.substack.com/feed/podcast/229399736/f1f6a866796e23b89a6fda2dae896442.mp3",
+   "date": "2026-12-15T08:02:25Z",
+   "desc": "Today’s mix opens with new(ish) ambient music from Ayami Suzuki, one of two tracks selected here from her album Remnants. We continue with Gollden, Talanina, marine eyes, Chihei Hatakeyama, and Líom.",
+   "duration": null,
+   "id": "https:--www.flowstate.fm-p-flow-state-episode-355",
+   "image": "https://substackcdn.com/image/fetch/$s_!AOrD!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71381723-ba9a-49d2-9939-47b26b709019_888x888.png",
+   "title": "Flow State Episode 355",
+   "url": "https://www.flowstate.fm/p/flow-state-episode-355"
+  },
+  {
    "audio": null,
    "date": "2026-12-14T08:02:19Z",
    "desc": "Today we’re listening to Isabel Pine, a Canadian violist and composer based in British Columbia.",
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!GhvD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F39ae152b-fa1e-4c52-a3a3-9eca194d8e41_1024x1024",
    "title": "Aphex Twin",
    "url": "https://www.flowstate.fm/p/aphex-twin-b3a"
-  },
-  {
-   "audio": null,
-   "date": "2026-11-13T08:03:19Z",
-   "desc": "Today we’re listening to Fling II, an American kosmische band formed in Ann Arbor, Michigan.",
-   "duration": null,
-   "id": "https:--www.flowstate.fm-p-fling-ii",
-   "image": "https://substackcdn.com/image/fetch/$s_!UcaA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ca0b03b-8e8a-4399-b0f1-c5423940a7f4_1200x1200.jpeg",
-   "title": "Fling II",
-   "url": "https://www.flowstate.fm/p/fling-ii"
   }
  ],
  "kind": "rss",
  "name": "Flow State",
- "updatedAt": "2026-12-14T08:37:14Z"
+ "updatedAt": "2026-12-15T14:41:48Z"
 }

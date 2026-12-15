@@ -5,6 +5,16 @@
  "id": "nts-sofie-birch",
  "items": [
   {
+   "date": "2026-12-14T18:00:00Z",
+   "desc": "Relaxing & spiritual sounds with Copenhagen-based composer & producer Sofie Birch.",
+   "id": "sofie-birch-14th-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/20bebc0a-3c03-4601-a7ab-d4ca0f2bf9a9_1797120000.jpeg",
+   "location": "Copenhagen",
+   "tags": "Experimental, Ambient",
+   "title": "Ambient Abracadabra w/ Sofie Birch",
+   "url": "https://www.nts.live/shows/sofie-birch/episodes/sofie-birch-14th-december-2026"
+  },
+  {
    "date": "2026-08-24T17:00:00Z",
    "desc": "Relaxing & spiritual sounds with Copenhagen-based composer & producer Sofie Birch.",
    "id": "sofie-birch-24th-august-2026",
@@ -113,19 +123,9 @@
    "tags": "Ambient",
    "title": "Ambient Abracadabra w/ Sofie Birch",
    "url": "https://www.nts.live/shows/sofie-birch/episodes/sofie-birch-28th-july-2025"
-  },
-  {
-   "date": "2025-06-30T14:00:00Z",
-   "desc": "Relaxing & spiritual sounds with Copenhagen-based composer & producer Sofie Birch.",
-   "id": "sofie-birch-30th-june-2025",
-   "image": "https://media.ntslive.co.uk/resize/400x400/d267da0a-88d1-43c1-8c5d-f42ae85d8859_1751241600.jpeg",
-   "location": "Copenhagen",
-   "tags": "Ambient",
-   "title": "Ambient Abracadabra w/ Sofie Birch",
-   "url": "https://www.nts.live/shows/sofie-birch/episodes/sofie-birch-30th-june-2025"
   }
  ],
  "kind": "nts",
  "name": "Ambient Abracadabra w/ Sofie Birch",
- "updatedAt": "2026-10-13T04:20:38Z"
+ "updatedAt": "2026-12-15T14:41:48Z"
 }

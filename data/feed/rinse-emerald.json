@@ -5,6 +5,16 @@
  "id": "rinse-emerald",
  "items": [
   {
+   "audio": "https://replay.rinse.fm/uk/Emerald121226.mp3",
+   "date": "2026-12-12T19:00:00Z",
+   "desc": "",
+   "duration": "7200",
+   "id": "emerald-12-12-2026-1900",
+   "image": "https://image.rinse.fm/_/Screenshot-2026-07-13-at-18.08.07-Louise-Turriff.png?w=1200&h=630",
+   "title": "Precious Stones Radio w/ Emerald, 12 Dec 2026",
+   "url": "https://www.rinse.fm/episodes/emerald-12-12-2026-1900"
+  },
+  {
    "audio": "https://replay.rinse.fm/uk/Emerald141126.mp3",
    "date": "2026-11-14T19:00:00Z",
    "desc": "",
@@ -125,5 +135,5 @@
  ],
  "kind": "rinse",
  "name": "Precious Stones Radio w/ Emerald",
- "updatedAt": "2026-11-18T09:27:00Z"
+ "updatedAt": "2026-12-15T14:41:48Z"
 }

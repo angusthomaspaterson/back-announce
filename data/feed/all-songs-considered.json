@@ -5,6 +5,16 @@
  "id": "all-songs-considered",
  "items": [
   {
+   "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-111189/npr.simplecastaudio.com/a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3/episodes/34502123-afb1-44b6-90ef-699795de0aca/audio/128/default.mp3?awCollectionId=a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3&awEpisodeId=34502123-afb1-44b6-90ef-699795de0aca&feed=uwsqics_&t=podcast&e=nx-s1-6078606&p=g-s1-111189&d=2356&size=75417457",
+   "date": "2026-12-15T10:00:00Z",
+   "desc": "We count down the top 10 albums NPR listeners selected in our year-end poll as the best of 2026. See the top 50 albums selected in the listener poll, along with NPR Music's picks for the best songs and albums of the year. Tell us what you think with a review on Apple or Spotify wherever you listen to podcasts. Questions, comments, suggestions or feedback of any kind always welcome: allsongs@npr.org Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org . See pcm.adswizz.…",
+   "duration": "2356",
+   "id": "cac8dac9-fa59-419a-8dad-ac6e42405fba",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7a%2F10%2Fe695ca364b00a817674de42ebeb7%2F114538fd-7c12-4ee1-9a62-08e87050409a.png",
+   "title": "Listener poll results: Your favorite albums of 2026",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6078606/listener-poll-results-your-favorite-albums-of-2026"
+  },
+  {
    "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-111189/npr.simplecastaudio.com/a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3/episodes/ade9cddb-5951-488b-8615-d050f46dca18/audio/128/default.mp3?awCollectionId=a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3&awEpisodeId=ade9cddb-5951-488b-8615-d050f46dca18&feed=uwsqics_&t=podcast&e=nx-s1-6068282&p=g-s1-111189&d=4093&size=130987639",
    "date": "2026-12-08T10:00:00Z",
    "desc": "We count down the top ten songs of the year, selected and ranked by the NPR Music team. View the complete list of 50 ranked songs from NPR Music, along with our list of the 26 best albums of the year . Tell us what you think with a review on Apple or Spotify wherever you listen to podcasts. Questions, comments, suggestions or feedback of any kind always welcome: allsongs@npr.org See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences. NPR Privacy Policy",
@@ -193,19 +203,9 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+656/resize/3000/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F8d%2Fe3%2Fb3dc34334b5cbbbde2b1e375ea23%2F2e721918-2d50-48fe-9e2e-30a34c0101e8.png",
    "title": "Remembering Glen Hansard, plus Slayyyter, King Princess covers Neil Young, more",
    "url": "https://www.npr.org/2026/08/04/nx-s1-5918661/remembering-glen-hansard-plus-slayyter-king-princess-covers-neil-young-more"
-  },
-  {
-   "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-111189/npr.simplecastaudio.com/a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3/episodes/423a3c53-f70d-4026-90b9-ed3c68cee8eb/audio/128/default.mp3?awCollectionId=a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3&awEpisodeId=423a3c53-f70d-4026-90b9-ed3c68cee8eb&feed=uwsqics_&t=podcast&e=nx-s1-5909606&p=g-s1-111189&d=2734&size=87517414",
-   "date": "2026-07-28T09:00:00Z",
-   "desc": "Once in a while you get shown the light in the strangest places, if you look at it right. And if you get confused, just listen to the music play. This week, resident Deadheads Isabella Gomez Sarmiento and Felix Contreras help host Robin Hilton hear what he’s been missing in the music of the Grateful Dead. Are you a Deadhead? Share your memories of the Grateful Dead and we may include them in a big series we're launching about the band on Aug. 1. Support the show with a review on Apple or Spotify wherever you listen to podcasts. Questions, comments, suggestions or feedback of any kind always w…",
-   "duration": "2734",
-   "id": "60bcf0eb-75f8-4346-9237-474efad4eee6",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Ff5%2F50%2F9326a42f4b7ca0c610645cbcdc10%2Fdead-square2.png",
-   "title": "How to love the Grateful Dead",
-   "url": "https://www.npr.org/2026/07/28/nx-s1-5909606/how-to-love-the-grateful-dead"
   }
  ],
  "kind": "rss",
  "name": "NPR: All Songs Considered",
- "updatedAt": "2026-12-08T21:30:33Z"
+ "updatedAt": "2026-12-15T14:41:48Z"
 }

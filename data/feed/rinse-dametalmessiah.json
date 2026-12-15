@@ -5,6 +5,16 @@
  "id": "rinse-dametalmessiah",
  "items": [
   {
+   "audio": "https://replay.rinse.fm/uk/DaMetalMessiah131226.mp3",
+   "date": "2026-12-13T21:00:00Z",
+   "desc": "",
+   "duration": "7200",
+   "id": "dametalmessiah-13-12-2026-2100",
+   "image": "https://image.rinse.fm/_/DaMetalMessiah-June-2025.png?w=1200&h=630",
+   "title": "Dametalmessiah, 13 Dec 2026",
+   "url": "https://www.rinse.fm/episodes/dametalmessiah-13-12-2026-2100"
+  },
+  {
    "audio": "https://replay.rinse.fm/uk/DaMetalMessiah111026.mp3",
    "date": "2026-10-11T20:00:00Z",
    "desc": "",
@@ -117,5 +127,5 @@
  ],
  "kind": "rinse",
  "name": "Dametalmessiah",
- "updatedAt": "2026-11-18T09:27:00Z"
+ "updatedAt": "2026-12-15T14:41:48Z"
 }

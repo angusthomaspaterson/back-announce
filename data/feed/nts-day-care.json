@@ -5,6 +5,16 @@
  "id": "nts-day-care",
  "items": [
   {
+   "date": "2026-12-14T22:00:00Z",
+   "desc": "CQQL Records founders DJ Randy Ellis and The Alaia bring you Day Care, a 2-hour monthly afternoon curriculum of Boogie Funk, Disco, R&B, G-Funk, House, Modern Soul wax, and way way more. Expect to be powdered and pampered by these audio obsessives. From the host: \"A mix of g-funk new & old, local & international, from LA to the Bay, from Dallas to Taiwan, many of them from the early internet days, shared through websites like DubCNN & West Coast Rydaz, and exist only as mp3's or YouTube uploads that have been circulated online through the years.\"",
+   "id": "day-care-14th-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/f0eae043-99d8-467e-85ec-5a734c77f7b7_1797120000.jpeg",
+   "location": "Los Angeles",
+   "tags": "Gangsta Rap, Classic Hip Hop, G-Funk",
+   "title": "Day Care: G-Funk Special w/ The Alaia & XL Middleton",
+   "url": "https://www.nts.live/shows/day-care/episodes/day-care-14th-december-2026"
+  },
+  {
    "date": "2026-11-16T22:00:00Z",
    "desc": "CQQL Records founders DJ Randy Ellis and The Alaia bring you Day Care, a 2-hour monthly afternoon curriculum of Boogie Funk, Disco, R&B, G-Funk, House, Modern Soul wax, and way way more. Expect to be powdered and pampered by these audio obsessives.",
    "id": "day-care-16th-november-2026",
@@ -113,19 +123,9 @@
    "tags": "Soul, Afro Disco, Boogie",
    "title": "Day Care w/ DJ Randy Ellis & The Alaia of CQQL Records",
    "url": "https://www.nts.live/shows/day-care/episodes/day-care-9th-february-2026"
-  },
-  {
-   "date": "2026-01-12T22:00:00Z",
-   "desc": "CQQL Records founders DJ Randy Ellis and The Alaia bring you Day Care, a 2-hour monthly afternoon curriculum of Boogie Funk, Disco, R&B, G-Funk, House, Modern Soul wax, and way way more. Expect to be powdered and pampered by these audio obsessives. From the host: \"2 hours of AOR and soft rock\"",
-   "id": "day-care-12th-january-2026",
-   "image": "https://media.ntslive.co.uk/resize/400x400/c8dd33bc-5166-455e-8c25-7dd6ee8ff301_1768176000.jpeg",
-   "location": "Los Angeles",
-   "tags": "Soul, Soft Rock, Classic Disco",
-   "title": "Day Care w/ DJ Randy Ellis & The Alaia of CQQL Records",
-   "url": "https://www.nts.live/shows/day-care/episodes/day-care-12th-january-2026"
   }
  ],
  "kind": "nts",
  "name": "Day Care w/ DJ Randy Ellis & The Alaia of CQQL Records",
- "updatedAt": "2026-11-20T00:33:18Z"
+ "updatedAt": "2026-12-15T14:41:48Z"
 }

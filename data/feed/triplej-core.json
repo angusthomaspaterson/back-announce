@@ -5,6 +5,17 @@
  "id": "triplej-core",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/re/Z/7t.aac",
+   "date": "2026-12-15T10:00:00Z",
+   "desc": "Join Jack as he recaps the year that was. Hear all the best heavy music, moments and memories of 2026! Available until 14 Jan. Tracklist: Knocked Loose – Hive Mind [Ft. Denzel Curry]; Vana – Bleeding Heart; Northlane – Evian; Poppy – Dying To Forget; Static Dress – ...hospice; Make Them Suffer – BLACK SHEEP; Ecca Vandal – VERTICAL WORLDS; thrown – rehearsed; Loathe – Fangs; Bring Me The Horizon – Dehumanized; nightlight – SHUT//UP; WAYSIDE – Invisible Strings; Boundaries – Malconscience; Polaris – Without You; Fiddlehead – Baby I'll Change; Cenobia – Swallowed By The World; Haywire 617 – INTE…",
+   "duration": "7200",
+   "id": "107483246",
+   "image": "https://live-production.wcms.abc-cdn.net.au/26f94817a83566ba175f35a449566dca?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+   "title": "CORE - BEST OF 2026",
+   "until": "2027-01-14T10:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/core/core/107483246"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/r7/Z/7f.mp3",
    "date": "2026-12-08T12:00:00Z",
    "desc": "Dan and Jamie of Polaris catch up with Jack to chat all about new music, a huge year of touring and what's next for the homegrown legends in the making. Available until 7 Jan.",
@@ -102,20 +113,9 @@
    "title": "Northlane Interview",
    "until": "2026-12-24T12:00:00Z",
    "url": "https://www.abc.net.au/triplej/programs/core/northlane-iv-2/107416714"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qo/Z/er.aac",
-   "date": "2026-11-24T10:00:00Z",
-   "desc": "Last day of Ausmusic Month so have to fit in some absolute all timers.. Available until 24 Dec. Tracklist: Ecca Vandal – CRUISING TO SELF SOOTHE; End It – Pay to Cum; Meter – Watch Me Bleed; Indigo Blaze – AYO; concealer. – Disguised in Pins; Reliqa – Serum; MUDRAT – EPITAPH; Body Prison – Jesus Wept [Ft. To The Grave]; Headwreck – Ruckus; Northlane – Deathwish; Northlane – Evian; Karnivool – Drone; Guilt Trip – Davidian; Amira Elfeky – I want it all; Narrow Head – Wheel; Desire – You Against You; Touché Amoré – (I Can't Get Out Of) My Own Way; FANGZ – VOID; Power Trip – Scavenger; House vs. …",
-   "duration": "7200",
-   "id": "107401566",
-   "image": "https://live-production.wcms.abc-cdn.net.au/26f94817a83566ba175f35a449566dca?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-   "title": "CORE, 24 Nov",
-   "until": "2026-12-24T10:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/core/core/107401566"
   }
  ],
  "kind": "abc",
  "name": "CORE with Jack Bergin",
- "updatedAt": "2026-12-14T08:37:14Z"
+ "updatedAt": "2026-12-15T14:41:48Z"
 }

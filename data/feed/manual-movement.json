@@ -5,6 +5,16 @@
  "id": "manual-movement",
  "items": [
   {
+   "audio": "https://mcdn.podbean.com/mf/web/36styjbymy9m2n7y/Manual_Movement_202612_PaulHazendonk.mp3",
+   "date": "2026-12-14T14:32:00Z",
+   "desc": "The traditional \"best of 2026\" track selection selected and mixed by Paul Hazendonk.",
+   "duration": "3598",
+   "id": "manualmovement.podbean.com-9934fcab-ae22-3bc4-86bc-1c771479c6a3",
+   "image": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7789622/202612-ManualMovement-PaulHazendonk.jpg",
+   "title": "Manual Movement December 2026: Paul Hazendonk",
+   "url": "https://manualmovement.podbean.com/e/manual-movement-december-2026-paul-hazendonk/"
+  },
+  {
    "audio": "https://mcdn.podbean.com/mf/web/mrdanswpu2j8m43v/Manual_Movement_202611_NickNewman.mp3",
    "date": "2026-11-14T12:08:00Z",
    "desc": "Celebrating the release of his new album 'Mastermind', we've asked Nick Newman to record an exclusive guest mix for Manual Movement.",
@@ -243,19 +253,9 @@
    "image": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7789622/202412-ManualMovement-PaulHazendonk.jpg",
    "title": "Manual Movement December 2024: Paul Hazendonk",
    "url": "https://manualmovement.podbean.com/e/manual-movement-december-2024-paul-hazendonk/"
-  },
-  {
-   "audio": "https://mcdn.podbean.com/mf/web/xn8iyp5m6uc4bjtj/Manual_Movement_202411_NoiyseProject.mp3",
-   "date": "2024-11-14T06:03:00Z",
-   "desc": "With his remix for Callecat & Paul Hazendonk coming out on November 22nd, asking one of progressive house's fastest rising stars to record a guest mix for Manual Movement this month was a no brainer. Enjoy!",
-   "duration": "3583",
-   "id": "manualmovement.podbean.com-8ed58690-8026-3fe0-9a4e-b649d746240f",
-   "image": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog7789622/202411-ManualMovement-NoiyseProject.jpg",
-   "title": "Manual Movement November 2024: Noiyse Project",
-   "url": "https://manualmovement.podbean.com/e/manual-movement-november-2024-noiyse-project/"
   }
  ],
  "kind": "rss",
  "name": "Manual Movement (Manual Music)",
- "updatedAt": "2026-11-16T13:10:43Z"
+ "updatedAt": "2026-12-15T14:41:48Z"
 }

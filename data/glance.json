@@ -1,169 +1,174 @@
 {
  "items": [
   {
-   "d": "2026-12-14T09:02:23Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "This Friday is Bandcamp Friday, Plus An Update On Bandcamp Fridays in 2027",
-   "u": "https://daily.bandcamp.com/features/bandcamp-fridays"
-  },
-  {
-   "d": "2026-12-14T09:02:23Z",
+   "d": "2026-12-15T12:41:51Z",
    "g": "Radio",
-   "s": "Bandcamp Radio",
-   "sid": "bandcamp-radio",
-   "t": "Best of 2026",
-   "u": "https://bandcamp.com/radio/1037"
+   "s": "Balearic Breakfast (Colleen 'Cosmo' Murphy)",
+   "sid": "balearic-breakfast",
+   "t": "Colleen 'Cosmo' Murphy's Balearic Breakfast 15.12.26",
+   "u": "https://www.mixcloud.com/colleencosmomurphy/colleen-cosmo-murphys-balearic-breakfast-20261215-095955/"
   },
   {
-   "d": "2026-12-14T08:02:19Z",
+   "d": "2026-12-15T12:14:43Z",
+   "g": "Writing",
+   "s": "Crack Magazine: Long Reads",
+   "sid": "crack-magazine-long-reads",
+   "t": "Ever get the feeling you’ve been cheated? Reflections on a paranoid year",
+   "u": "https://crackmagazine.net/article/long-reads/2026-paranoid-year-ai-psyop/?utm_source=rss&utm_medium=rss&utm_campaign=2026-paranoid-year-ai-psyop"
+  },
+  {
+   "d": "2026-12-15T11:00:23Z",
+   "g": "Writing",
+   "s": "RA Features",
+   "sid": "ra-features",
+   "t": "Top Ten Festivals 2027: January",
+   "u": "https://ra.co/features/4538"
+  },
+  {
+   "d": "2026-12-15T10:31:00Z",
+   "g": "Podcasts",
+   "s": "Dissect",
+   "sid": "dissect",
+   "sp": "Dissect Crowning Clipse's Best Song of All Time | LAST SONG STANDING (Part 2)",
+   "t": "Crowning Clipse's Best Song of All Time | LAST SONG STANDING (Part 2)",
+   "u": "https://traffic.megaphone.fm/GLT5342035187.mp3"
+  },
+  {
+   "d": "2026-12-15T10:30:00Z",
+   "g": "Podcasts",
+   "s": "Dissect",
+   "sid": "dissect",
+   "sp": "Dissect What’s the Best Clipse Song of All Time? | LAST SONG STANDING (Part 1)",
+   "t": "What’s the Best Clipse Song of All Time? | LAST SONG STANDING (Part 1)",
+   "u": "https://traffic.megaphone.fm/GLT8063837681.mp3"
+  },
+  {
+   "d": "2026-12-15T10:00:00Z",
+   "g": "Radio",
+   "s": "NPR: All Songs Considered",
+   "sid": "all-songs-considered",
+   "sp": "NPR: All Songs Considered Listener poll results: Your favorite albums of 2026",
+   "t": "Listener poll results: Your favorite albums of 2026",
+   "u": "https://www.npr.org/2026/12/15/nx-s1-6078606/listener-poll-results-your-favorite-albums-of-2026"
+  },
+  {
+   "d": "2026-12-15T10:00:00Z",
+   "g": "triple j",
+   "s": "CORE with Jack Bergin",
+   "sid": "triplej-core",
+   "t": "CORE - BEST OF 2026",
+   "u": "https://www.abc.net.au/triplej/programs/core/core/107483246"
+  },
+  {
+   "d": "2026-12-15T08:02:25Z",
    "g": "Writing",
    "s": "Flow State",
    "sid": "flow-state",
-   "t": "Isabel Pine",
-   "u": "https://www.flowstate.fm/p/isabel-pine"
+   "sp": "Flow State Flow State Episode 355",
+   "t": "Flow State Episode 355",
+   "u": "https://www.flowstate.fm/p/flow-state-episode-355"
   },
   {
-   "d": "2026-12-14T07:00:00Z",
-   "g": "Double J",
-   "s": "Classic Albums with Caz Tran",
-   "sid": "doublej-classic-albums",
-   "t": "Black Box - Dreamland",
-   "u": "https://www.abc.net.au/listen/programs/doublej-classic-albums/classic-albums-black-box-dreamland/107449564"
+   "d": "2026-12-15T08:01:00Z",
+   "g": "Podcasts",
+   "s": "Switched On Pop",
+   "sid": "switched-on-pop",
+   "sp": "Switched On Pop 2026’s horny, haunted, holiday music (ft. Ethel Cain and Robin Carolan)",
+   "t": "2026’s horny, haunted, holiday music (ft. Ethel Cain and Robin Carolan)",
+   "u": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9920119050.mp3"
   },
   {
-   "d": "2026-12-14T05:03:00Z",
-   "g": "Writing",
-   "s": "Pitchfork: Best New Albums",
-   "sid": "pitchfork-bna",
-   "t": "Able Baker: Able Baker",
-   "u": "https://pitchfork.com/reviews/albums/able-baker-able-baker/"
-  },
-  {
-   "d": "2026-12-13T23:00:00Z",
-   "g": "BBC",
-   "s": "BBC Introducing on Radio 1 Dance",
-   "sid": "bbc-introducing-on-radio-1-dance",
-   "t": "with Jaguar: Dark 'n Dubby",
-   "u": "https://www.bbc.co.uk/sounds/play/m0035fgk"
-  },
-  {
-   "d": "2026-12-13T23:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Chillest Show with Sian Eleri",
-   "sid": "bbc-radio-1s-chillest-show-with-sian-eleri",
-   "t": "Nectar Woode covers Donny Hathaway",
-   "u": "https://www.bbc.co.uk/sounds/play/m00354ms"
-  },
-  {
-   "d": "2026-12-13T22:00:55Z",
-   "g": "Mixes",
-   "s": "RA Podcast",
-   "sid": "ra-podcast",
-   "t": "RA.1069 Eddie Fowlkes & Norm Talley (A Tribute to Juan & Delano)",
-   "u": "https://soundcloud.com/resident-advisor/ra-1069-eddie-fowlkes-norm"
-  },
-  {
-   "d": "2026-12-13T22:00:00Z",
-   "g": "BBC",
-   "s": "Stuart Maconie's Freak Zone",
-   "sid": "bbc-stuart-maconies-freak-zone",
-   "t": "Electronic Special with Jean-Michel Jarre",
-   "u": "https://www.bbc.co.uk/sounds/play/m00354fb"
-  },
-  {
-   "d": "2026-12-13T20:00:00Z",
-   "g": "BBC",
-   "s": "Mary Anne Hobbs",
-   "sid": "bbc-mary-anne-hobbs",
-   "t": "Blackhaine exclusive mix",
-   "u": "https://www.bbc.co.uk/sounds/play/m00354f8"
-  },
-  {
-   "d": "2026-12-13T06:00:00Z",
+   "d": "2026-12-15T05:45:39Z",
    "g": "Progressive & Trance",
-   "s": "Resident by Hernan Cattaneo",
-   "sid": "resident",
-   "sp": "Resident by Hernan Cattaneo Resident / Episode 814 / December 12 2026",
-   "t": "Resident / Episode 814 / December 12 2026",
-   "u": "https://podcast.hernancattaneo.com/e/resident-episode-814-dec-12-2026/"
+   "s": "SkyTop Residency (Alexey Sonar)",
+   "sid": "skytop-residency",
+   "sp": "Alexey Sonar SkyTop Residency 456",
+   "t": "Alexey Sonar - SkyTop Residency 456 #456",
+   "u": "https://promodj.com/alexeysonar/radioshows/8009654/Alexey_Sonar_SkyTop_Residency_456_456"
   },
   {
-   "d": "2026-12-13T06:00:00Z",
-   "g": "triple j",
-   "s": "Blak Out with Nooky",
-   "sid": "triplej-blak-out",
-   "t": "Blak Out, 13 Dec",
-   "u": "https://www.abc.net.au/triplej/programs/blak-out/blak-out/107470846"
+   "d": "2026-12-15T00:45:24Z",
+   "g": "Progressive & Trance",
+   "s": "Balance Music (Selections)",
+   "sid": "balance-music",
+   "t": "Tim Green: Live from Balance Croatia 2026",
+   "u": "https://soundcloud.com/balance-series/tim-green-live-balance-croatia-2026"
   },
   {
-   "d": "2026-12-13T04:00:00Z",
-   "g": "BBC",
-   "s": "Pete Tong's Hot Mix",
-   "sid": "bbc-pete-tongs-hot-mix",
-   "t": "David Mackay",
-   "u": "https://www.bbc.co.uk/sounds/play/m00354h2"
-  },
-  {
-   "d": "2026-12-13T03:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Classic Essential Mix",
-   "sid": "bbc-radio-1s-classic-essential-mix",
-   "t": "Mall Grab 2017",
-   "u": "https://www.bbc.co.uk/sounds/play/m00354gy"
-  },
-  {
-   "d": "2026-12-13T01:00:00Z",
-   "g": "BBC",
-   "s": "SHERELLE",
-   "sid": "bbc-sherelle",
-   "t": "The Sweatbox - with Sully",
-   "u": "https://www.bbc.co.uk/sounds/play/m00354js"
-  },
-  {
-   "d": "2026-12-13T01:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1 Dance Drum & Bass Mix",
-   "sid": "bbc-radio-1-dance-drum-and-bass-mix",
-   "t": "Chilled D&B with BOP",
-   "u": "https://www.bbc.co.uk/sounds/play/m00354gw"
-  },
-  {
-   "d": "2026-12-13T00:30:00Z",
-   "g": "BBC",
-   "s": "SHERELLE",
-   "sid": "bbc-sherelle",
-   "t": "Up all night",
-   "u": "https://www.bbc.co.uk/sounds/play/m00354jp"
-  },
-  {
-   "d": "2026-12-13T00:30:00Z",
-   "g": "BBC",
-   "s": "Radio 1 Dance Drum & Bass Mix",
-   "sid": "bbc-radio-1-dance-drum-and-bass-mix",
-   "t": "Toby Ross",
-   "u": "https://www.bbc.co.uk/sounds/play/m00354gt"
-  },
-  {
-   "d": "2026-12-13T00:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Drum & Bass Show",
-   "sid": "bbc-radio-1s-drum-and-bass-show",
-   "t": "with Charlie Tee: Christmas party 2026!",
-   "u": "https://www.bbc.co.uk/sounds/play/m00354gr"
-  },
-  {
-   "d": "2026-12-12T22:08:44Z",
+   "d": "2026-12-14T22:00:00Z",
    "g": "Writing",
    "s": "Bandcamp Daily",
    "sid": "bandcamp-daily",
-   "t": "Tour Tips From Armand Hammer",
-   "u": "https://daily.bandcamp.com/features/tour-tips-from-armand-hammer"
+   "t": "The Best Albums of 2026",
+   "u": "https://daily.bandcamp.com/best-of-2026/the-best-albums-of-2026"
+  },
+  {
+   "d": "2026-12-14T22:00:00Z",
+   "g": "NTS",
+   "s": "Day Care w/ DJ Randy Ellis & The Alaia of CQQL Records",
+   "sid": "nts-day-care",
+   "t": "Day Care: G-Funk Special w/ The Alaia & XL Middleton",
+   "u": "https://www.nts.live/shows/day-care/episodes/day-care-14th-december-2026"
+  },
+  {
+   "d": "2026-12-14T22:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Classic Essential Mix",
+   "sid": "bbc-radio-1s-classic-essential-mix",
+   "t": "Faithless Soundsystem 2010",
+   "u": "https://www.bbc.co.uk/sounds/play/m002jjjq"
+  },
+  {
+   "d": "2026-12-14T21:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Future Artists with Sian Eleri",
+   "sid": "bbc-radio-1s-future-artists-with-sian-eleri",
+   "t": "The playlist refresh!",
+   "u": "https://www.bbc.co.uk/sounds/play/m00354q3"
+  },
+  {
+   "d": "2026-12-14T18:00:00Z",
+   "g": "NTS",
+   "s": "Ambient Abracadabra w/ Sofie Birch",
+   "sid": "nts-sofie-birch",
+   "t": "Ambient Abracadabra w/ Sofie Birch",
+   "u": "https://www.nts.live/shows/sofie-birch/episodes/sofie-birch-14th-december-2026"
+  },
+  {
+   "d": "2026-12-14T17:05:08Z",
+   "g": "Writing",
+   "s": "Crack Magazine: Long Reads",
+   "sid": "crack-magazine-long-reads",
+   "t": "In Photos: Kyary Pamyu Pamyu’s Café Vins takeover",
+   "u": "https://crackmagazine.net/article/long-reads/in-photos-kyary-pamyu-pamy-cafe-vins/?utm_source=rss&utm_medium=rss&utm_campaign=in-photos-kyary-pamyu-pamy-cafe-vins"
+  },
+  {
+   "d": "2026-12-14T15:16:14Z",
+   "g": "Writing",
+   "s": "Crack Magazine: Profiles",
+   "sid": "crack-magazine",
+   "t": "Shy One retraces her steps through early grime",
+   "u": "https://crackmagazine.net/article/profiles/shy-one-interview-mixtape-darblay-street/?utm_source=rss&utm_medium=rss&utm_campaign=shy-one-interview-mixtape-darblay-street"
+  },
+  {
+   "d": "2026-12-14T15:09:11Z",
+   "g": "Writing",
+   "s": "Pitchfork: Features",
+   "sid": "pitchfork-features",
+   "t": "The Best Music Merch Gifts of 2026",
+   "u": "https://pitchfork.com/story/the-best-music-merch-gifts-of-2026/"
+  },
+  {
+   "d": "2026-12-14T15:06:35Z",
+   "g": "Writing",
+   "s": "Crack Magazine: Long Reads",
+   "sid": "crack-magazine-long-reads",
+   "t": "In Photos: The Independent Movement for Electronic Scenes, 2024-2026",
+   "u": "https://crackmagazine.net/article/long-reads/in-photos-the-independent-movement-for-electronic-scenes/?utm_source=rss&utm_medium=rss&utm_campaign=in-photos-the-independent-movement-for-electronic-scenes"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 532,
+ "newCount": 558,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -229,5 +234,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-14T08:37:14Z"
+ "updated": "2026-12-15T14:41:48Z"
 }
