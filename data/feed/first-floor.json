@@ -5,6 +5,34 @@
  "id": "first-floor",
  "items": [
   {
+   "audio": null,
+   "date": "2026-12-15T11:01:52Z",
+   "desc": "An accounting of the songs I personally liked the most this year.",
+   "duration": null,
+   "id": "https:--firstfloor.substack.com-p-first-floors-favorite-tracks-of-2026",
+   "image": "https://substack-post-media.s3.amazonaws.com/public/images/5c794ee4-12e7-451a-b9c0-abae58b13c11_1456x1048.jpeg",
+   "title": "First Floor’s Favorite Tracks of 2026",
+   "url": "https://firstfloor.substack.com/p/first-floors-favorite-tracks-of-2026"
+  },
+  {
+   "date": "2026-12-14T13:00:10Z",
+   "desc": "Paurro – Baby Star (Fast at Work) Facta & K-LONE – Miniskrrrt (Aus)",
+   "id": "rollup-2026-12-14",
+   "image": "https://substackcdn.com/image/fetch/$s_!OATW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3cdf3d79-c145-422e-be27-bf4675cbe78c_1456x1048.jpeg",
+   "links": [
+    {
+     "t": "Paurro – Baby Star",
+     "u": "https://firstfloor.substack.com/p/paurro-baby-star"
+    },
+    {
+     "t": "Facta & K-LONE – Miniskrrrt",
+     "u": "https://firstfloor.substack.com/p/facta-and-k-lone-miniskrrrt"
+    }
+   ],
+   "title": "First Floor recommendations, 14 Dec: 2 records",
+   "url": "https://firstfloor.substack.com/p/facta-and-k-lone-miniskrrrt"
+  },
+  {
    "date": "2026-12-10T12:34:14Z",
    "desc": "First Floor #340 – The Shrinking Appeal of Year-End Lists",
    "id": "rollup-2026-12-10",
@@ -94,22 +122,10 @@
   },
   {
    "date": "2026-12-02T23:17:18Z",
-   "desc": "Observer – Drums & Chords (Self-released) Alejandro da Rocha – S/T (No Skyline) Regent – North Prism (Monnom Black) Kinn – Thumbsucker (Downwards) 18 Figures – Rez Bina (Southern Lights) Alloy Sea – Silt 1 (Syn Syn) Psalm Star Electric – Zero Sand (Kino Disk)",
+   "desc": "Kinn – Thumbsucker (Downwards) 18 Figures – Rez Bina (Southern Lights) Alloy Sea – Silt 1 (Syn Syn) Psalm Star Electric – Zero Sand (Kino Disk)",
    "id": "rollup-2026-12-02",
-   "image": "https://substackcdn.com/image/fetch/$s_!sq2S!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4510a148-e3d8-43a0-b197-be4ef2644eae_1456x1048.jpeg",
+   "image": "https://substackcdn.com/image/fetch/$s_!ULnV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f7fbba7-3fb4-49b8-96ce-28022868cedc_1456x1048.jpeg",
    "links": [
-    {
-     "t": "Observer – Drums & Chords",
-     "u": "https://firstfloor.substack.com/p/observer-drums-and-chords"
-    },
-    {
-     "t": "Alejandro da Rocha – S/T",
-     "u": "https://firstfloor.substack.com/p/alejandro-da-rocha-st"
-    },
-    {
-     "t": "Regent – North Prism",
-     "u": "https://firstfloor.substack.com/p/regent-north-prism"
-    },
     {
      "t": "Kinn – Thumbsucker",
      "u": "https://firstfloor.substack.com/p/kinn-thumbsucker"
@@ -127,11 +143,11 @@
      "u": "https://firstfloor.substack.com/p/psalm-star-electric-zero-sand"
     }
    ],
-   "title": "First Floor recommendations, 2 Dec: 7 records",
+   "title": "First Floor recommendations, 2 Dec: 4 records",
    "url": "https://firstfloor.substack.com/p/psalm-star-electric-zero-sand"
   }
  ],
  "kind": "rss",
  "name": "First Floor",
- "updatedAt": "2026-12-10T21:30:06Z"
+ "updatedAt": "2026-12-16T02:27:54Z"
 }

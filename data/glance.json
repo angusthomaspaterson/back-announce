@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "d": "2026-12-15T19:00:09Z",
+   "g": "Progressive & Trance",
+   "s": "Underground Live Forever (Paul Thomas & Das Pharaoh)",
+   "sid": "underground-live-forever",
+   "sp": "Underground Live Forever Episode 054",
+   "t": "Underground Live Forever - ULF054 with Alex O'Rion, GMJ & Matter",
+   "u": "https://www.youtube.com/watch?v=QpvLnCbd4KY"
+  },
+  {
    "d": "2026-12-15T12:41:51Z",
    "g": "Radio",
    "s": "Balearic Breakfast (Colleen 'Cosmo' Murphy)",
@@ -15,6 +24,22 @@
    "sid": "crack-magazine-long-reads",
    "t": "Ever get the feeling you’ve been cheated? Reflections on a paranoid year",
    "u": "https://crackmagazine.net/article/long-reads/2026-paranoid-year-ai-psyop/?utm_source=rss&utm_medium=rss&utm_campaign=2026-paranoid-year-ai-psyop"
+  },
+  {
+   "d": "2026-12-15T11:02:25Z",
+   "g": "Writing",
+   "s": "Futurism Restated (Philip Sherburne)",
+   "sid": "futurism-restated",
+   "t": "The Best Albums of 2026",
+   "u": "https://futurismrestated.substack.com/p/the-best-albums-of-2026"
+  },
+  {
+   "d": "2026-12-15T11:01:52Z",
+   "g": "Writing",
+   "s": "First Floor",
+   "sid": "first-floor",
+   "t": "First Floor’s Favorite Tracks of 2026",
+   "u": "https://firstfloor.substack.com/p/first-floors-favorite-tracks-of-2026"
   },
   {
    "d": "2026-12-15T11:00:23Z",
@@ -58,6 +83,14 @@
    "sid": "triplej-core",
    "t": "CORE - BEST OF 2026",
    "u": "https://www.abc.net.au/triplej/programs/core/core/107483246"
+  },
+  {
+   "d": "2026-12-15T08:14:37Z",
+   "g": "Writing",
+   "s": "zensounds (Stephan Kunze)",
+   "sid": "zensounds",
+   "t": "Vapor Talks #50: PREMIUM CHANNELS",
+   "u": "https://www.zensounds.de/p/vapor-talks-50-premium-channels"
   },
   {
    "d": "2026-12-15T08:02:25Z",
@@ -133,42 +166,10 @@
    "sid": "nts-sofie-birch",
    "t": "Ambient Abracadabra w/ Sofie Birch",
    "u": "https://www.nts.live/shows/sofie-birch/episodes/sofie-birch-14th-december-2026"
-  },
-  {
-   "d": "2026-12-14T17:05:08Z",
-   "g": "Writing",
-   "s": "Crack Magazine: Long Reads",
-   "sid": "crack-magazine-long-reads",
-   "t": "In Photos: Kyary Pamyu Pamyu’s Café Vins takeover",
-   "u": "https://crackmagazine.net/article/long-reads/in-photos-kyary-pamyu-pamy-cafe-vins/?utm_source=rss&utm_medium=rss&utm_campaign=in-photos-kyary-pamyu-pamy-cafe-vins"
-  },
-  {
-   "d": "2026-12-14T15:16:14Z",
-   "g": "Writing",
-   "s": "Crack Magazine: Profiles",
-   "sid": "crack-magazine",
-   "t": "Shy One retraces her steps through early grime",
-   "u": "https://crackmagazine.net/article/profiles/shy-one-interview-mixtape-darblay-street/?utm_source=rss&utm_medium=rss&utm_campaign=shy-one-interview-mixtape-darblay-street"
-  },
-  {
-   "d": "2026-12-14T15:09:11Z",
-   "g": "Writing",
-   "s": "Pitchfork: Features",
-   "sid": "pitchfork-features",
-   "t": "The Best Music Merch Gifts of 2026",
-   "u": "https://pitchfork.com/story/the-best-music-merch-gifts-of-2026/"
-  },
-  {
-   "d": "2026-12-14T15:06:35Z",
-   "g": "Writing",
-   "s": "Crack Magazine: Long Reads",
-   "sid": "crack-magazine-long-reads",
-   "t": "In Photos: The Independent Movement for Electronic Scenes, 2024-2026",
-   "u": "https://crackmagazine.net/article/long-reads/in-photos-the-independent-movement-for-electronic-scenes/?utm_source=rss&utm_medium=rss&utm_campaign=in-photos-the-independent-movement-for-electronic-scenes"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 558,
+ "newCount": 563,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -234,5 +235,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-15T14:41:48Z"
+ "updated": "2026-12-16T02:27:54Z"
 }

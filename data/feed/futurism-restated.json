@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-15T11:02:25Z",
+   "desc": "Who’s gonna listen to the jingle and the roar?",
+   "duration": null,
+   "id": "https:--futurismrestated.substack.com-p-the-best-albums-of-2026",
+   "image": "https://substackcdn.com/image/fetch/$s_!vA2Y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F08cf8a85-148a-4661-8d0a-64756a08187e_7728x5152.jpeg",
+   "title": "The Best Albums of 2026",
+   "url": "https://futurismrestated.substack.com/p/the-best-albums-of-2026"
+  },
+  {
+   "audio": null,
    "date": "2026-12-08T11:02:29Z",
    "desc": "14 essential EPs from the fringes: dub techno, deep house, and more",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!ENsx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa04de862-29bd-4c9f-ba92-00c748d96cd7_4032x3024.jpeg",
    "title": "FR 189: Frames, Mirages, Wells",
    "url": "https://futurismrestated.substack.com/p/fr-189-frames-mirages-wells"
-  },
-  {
-   "audio": null,
-   "date": "2026-09-15T15:00:09Z",
-   "desc": "Essential new music from Carmen Villain, Shudder to Think, Frances Chang, and more.",
-   "duration": null,
-   "id": "https:--futurismrestated.substack.com-p-fr-186-melting-days",
-   "image": "https://substackcdn.com/image/fetch/$s_!l07d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a67959b-7846-4e49-ae43-e13c88403e6e_5712x4284.jpeg",
-   "title": "FR 188: Melting Days",
-   "url": "https://futurismrestated.substack.com/p/fr-186-melting-days"
   }
  ],
  "kind": "rss",
  "name": "Futurism Restated (Philip Sherburne)",
- "updatedAt": "2026-12-08T21:30:08Z"
+ "updatedAt": "2026-12-16T02:27:54Z"
 }
