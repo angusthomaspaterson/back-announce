@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-15T16:40:07Z",
+   "desc": "The story of how New York’s premier rap crew became 2026’s most important label.",
+   "duration": null,
+   "id": "6b201d5a484a09329b23598f",
+   "image": "https://media.pitchfork.com/photos/6b2169948b80b1c3f5f9642e/master/pass/P4K26_YearEnd_Label%20of%20the%20Year_2x1%20SMALL.gif",
+   "title": "Label of the Year: Surf Gang Records",
+   "url": "https://pitchfork.com/story/label-of-the-year-surf-gang/"
+  },
+  {
+   "audio": null,
    "date": "2026-12-14T15:09:11Z",
    "desc": "An Armand Hammer board game, a Bright Eyes-branded urn, and more knickknacks for the devoted fan in your life",
    "duration": null,
@@ -243,19 +253,9 @@
    "image": "https://media.pitchfork.com/photos/6abab669c7133574666efe1a/master/pass/P4K_DINOJR_009C_watermarked.jpg",
    "title": "How Dinosaur Jr. Learned to Tolerate One Another, Kind Of",
    "url": "https://pitchfork.com/story/how-dinosaur-jr-learned-to-tolerate-one-another-kind-of/"
-  },
-  {
-   "audio": null,
-   "date": "2026-09-28T20:27:14Z",
-   "desc": "From Lido Pimienta’s looped vocals to the restrained intricacy of American Football",
-   "duration": null,
-   "id": "6aba91a3d14e11f17ee44686",
-   "image": "https://media.pitchfork.com/photos/6aba9e27d14e11f17ee446fb/master/pass/P4K26_CDMX_2x1.gif",
-   "title": "5 Highlights From Pitchfork Music Festival CDMX 2026",
-   "url": "https://pitchfork.com/story/5-highlights-from-pitchfork-music-festival-cdmx-2026/"
   }
  ],
  "kind": "rss",
  "name": "Pitchfork: Features",
- "updatedAt": "2026-12-15T14:41:48Z"
+ "updatedAt": "2026-12-16T02:28:58Z"
 }
