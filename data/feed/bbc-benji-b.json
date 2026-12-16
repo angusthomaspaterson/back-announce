@@ -1,6 +1,6 @@
 {
  "about": "Exploring future beats from around the world.",
- "aboutAt": "2026-11-16T13:10:43Z",
+ "aboutAt": "2026-12-16T21:41:50Z",
  "home": "https://www.bbc.co.uk/programmes/b00v4tv3",
  "id": "bbc-benji-b",
  "items": [
@@ -9,7 +9,7 @@
    "desc": "On BBC Sounds until 30 Jan. Not a chart, no wrapping in sight, just part two of the best tunes from the year that was 2026. Produced by TBI Media for BBC Radio 1.",
    "duration": "7221",
    "id": "m00354y4",
-   "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0lwnvm0.jpg",
+   "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0ptlhmb.jpg",
    "title": "The 2026 Mixtape: Part Two",
    "until": "2027-01-30T10:15:00Z",
    "url": "https://www.bbc.co.uk/sounds/play/m00354y4"
@@ -57,5 +57,5 @@
  ],
  "kind": "bbc",
  "name": "Benji B",
- "updatedAt": "2026-12-15T14:41:48Z"
+ "updatedAt": "2026-12-16T21:41:50Z"
 }

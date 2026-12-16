@@ -1,12 +1,46 @@
 {
  "items": [
   {
+   "d": "2026-12-16T15:00:00Z",
+   "g": "Podcasts",
+   "s": "Song Exploder",
+   "sid": "song-exploder",
+   "sp": "Song Exploder Hans Zimmer - Dune",
+   "t": "Hans Zimmer - Dune",
+   "u": "https://play.prx.org/listen?ge=prx_93_660ecfea-98da-461b-9a4f-4452ae9e6ca4&uf=http%3A%2F%2Ffeed.songexploder.net%2FSongExploder"
+  },
+  {
+   "d": "2026-12-16T14:29:14Z",
+   "g": "Mixes",
+   "s": "RA Podcast",
+   "sid": "ra-podcast",
+   "t": "EX.823 Dave Angel & Akua",
+   "u": "https://soundcloud.com/resident-advisor/ex-823-dave-angel-akua"
+  },
+  {
+   "d": "2026-12-16T14:27:28Z",
+   "g": "Podcasts",
+   "s": "RA Exchange",
+   "sid": "ra-exchange",
+   "sp": "RA Exchange EX.823 Dave Angel & Akua",
+   "t": "EX.823 Dave Angel & Akua",
+   "u": "https://shows.acast.com/raexchange/episodes/ex823-dave-angel-akua"
+  },
+  {
    "d": "2026-12-16T11:29:46Z",
    "g": "Writing",
    "s": "First Floor",
    "sid": "first-floor",
    "t": "First Floor’s Favorite Releases of 2026",
    "u": "https://firstfloor.substack.com/p/first-floors-favorite-releases-of-920"
+  },
+  {
+   "d": "2026-12-16T10:00:00Z",
+   "g": "triple j",
+   "s": "Prism with tiffi",
+   "sid": "triplej-prism",
+   "t": "Prism: TIFFI'S VERY LAST SHOW <3",
+   "u": "https://www.abc.net.au/triplej/programs/prism/prism-tiffi-last-show/107487012"
   },
   {
    "d": "2026-12-16T08:02:01Z",
@@ -100,6 +134,14 @@
    "u": "https://pitchfork.com/story/label-of-the-year-surf-gang/"
   },
   {
+   "d": "2026-12-15T16:00:00Z",
+   "g": "NTS",
+   "s": "Awe w/ Laurel Halo",
+   "sid": "nts-laurel-halo",
+   "t": "Awe w/ Laurel Halo",
+   "u": "https://www.nts.live/shows/laurel-halo/episodes/laurel-halo-15th-december-2026"
+  },
+  {
    "d": "2026-12-15T12:41:51Z",
    "g": "Radio",
    "s": "Balearic Breakfast (Colleen 'Cosmo' Murphy)",
@@ -116,59 +158,16 @@
    "u": "https://crackmagazine.net/article/long-reads/2026-paranoid-year-ai-psyop/?utm_source=rss&utm_medium=rss&utm_campaign=2026-paranoid-year-ai-psyop"
   },
   {
-   "d": "2026-12-15T11:02:25Z",
-   "g": "Writing",
-   "s": "Futurism Restated (Philip Sherburne)",
-   "sid": "futurism-restated",
-   "t": "The Best Albums of 2026",
-   "u": "https://futurismrestated.substack.com/p/the-best-albums-of-2026"
-  },
-  {
-   "d": "2026-12-15T11:01:52Z",
-   "g": "Writing",
-   "s": "First Floor",
-   "sid": "first-floor",
-   "t": "First Floor’s Favorite Tracks of 2026",
-   "u": "https://firstfloor.substack.com/p/first-floors-favorite-tracks-of-2026"
-  },
-  {
-   "d": "2026-12-15T11:00:43Z",
-   "g": "Writing",
-   "s": "RA Features",
-   "sid": "ra-features",
-   "t": "Top Ten Festivals 2027: January",
-   "u": "https://ra.co/features/4538"
-  },
-  {
-   "d": "2026-12-15T10:31:00Z",
-   "g": "Podcasts",
-   "s": "Dissect",
-   "sid": "dissect",
-   "sp": "Dissect Crowning Clipse's Best Song of All Time | LAST SONG STANDING (Part 2)",
-   "t": "Crowning Clipse's Best Song of All Time | LAST SONG STANDING (Part 2)",
-   "u": "https://traffic.megaphone.fm/GLT5342035187.mp3"
-  },
-  {
-   "d": "2026-12-15T10:30:00Z",
-   "g": "Podcasts",
-   "s": "Dissect",
-   "sid": "dissect",
-   "sp": "Dissect What’s the Best Clipse Song of All Time? | LAST SONG STANDING (Part 1)",
-   "t": "What’s the Best Clipse Song of All Time? | LAST SONG STANDING (Part 1)",
-   "u": "https://traffic.megaphone.fm/GLT8063837681.mp3"
-  },
-  {
-   "d": "2026-12-15T10:00:00Z",
-   "g": "Radio",
-   "s": "NPR: All Songs Considered",
-   "sid": "all-songs-considered",
-   "sp": "NPR: All Songs Considered Listener poll results: Your favorite albums of 2026",
-   "t": "Listener poll results: Your favorite albums of 2026",
-   "u": "https://www.npr.org/2026/12/15/nx-s1-6078606/listener-poll-results-your-favorite-albums-of-2026"
+   "d": "2026-12-15T12:00:00Z",
+   "g": "NTS",
+   "s": "Lukid",
+   "sid": "nts-lukid",
+   "t": "Lukid - 2026 special",
+   "u": "https://www.nts.live/shows/lukid/episodes/lukid-15th-december-2026"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 574,
+ "newCount": 578,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -234,5 +233,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-16T21:41:30Z"
+ "updated": "2026-12-16T21:41:50Z"
 }

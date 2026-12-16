@@ -1,9 +1,19 @@
 {
  "about": "The weekly RA Exchange is a series of conversations with artists, labels and promoters shaping the electronic music landscape. Hosted on Acast. See acast.com/privacy for more information.",
- "aboutAt": "2026-11-16T13:10:43Z",
+ "aboutAt": "2026-12-16T21:41:50Z",
  "home": "https://ra.co/exchange",
  "id": "ra-exchange",
  "items": [
+  {
+   "audio": "https://sphinx.acast.com/p/open/s/68adcb4f19edea8a0a083a60/e/6b229fd1ccaa85c547f0c889/media.mp3",
+   "date": "2026-12-16T14:27:28Z",
+   "desc": "The UK techno giant sits down with a new-generation New York star to talk Thatcher-era London, a year in prison and the Detroit sound that shaped them both. In the early '90s, plenty of British producers were looking to Detroit. Dave Angel was one of the few who sounded like he was from there. A Black kid from South London and the son of a jazz trumpeter, Angel played drums from the age of eight. A remix of \"Sweet Dreams\" that started as a bootleg took him into the UK charts in 1990, and his 1995 debut album, Tales Of The Unexpected, is one that some might call the greatest album never to com…",
+   "duration": "1:10:27",
+   "id": "6b229fd1ccaa85c547f0c889",
+   "image": "https://assets.pippa.io/shows/68adcb4f19edea8a0a083a60/1797431199798-3f7d527f-15ed-48c5-8af8-d300a05d044d.jpeg",
+   "title": "EX.823 Dave Angel & Akua",
+   "url": "https://shows.acast.com/raexchange/episodes/ex823-dave-angel-akua"
+  },
   {
    "audio": "https://sphinx.acast.com/p/open/s/68adcb4f19edea8a0a083a60/e/6b1929218d20e76836034232/media.mp3",
    "date": "2026-12-09T10:10:41Z",
@@ -243,19 +253,9 @@
    "image": "https://assets.pippa.io/shows/68adcb4f19edea8a0a083a60/1780496544664-83017be6-ef21-4fc1-8bb2-0030051dd4e6.jpeg",
    "title": "EX.799 Takuya Nakamura",
    "url": "https://shows.acast.com/raexchange/episodes/ex799-takuya-nakamura"
-  },
-  {
-   "audio": "https://sphinx.acast.com/p/open/s/68adcb4f19edea8a0a083a60/e/6a2038643ab59ca4e2ab81a5/media.mp3",
-   "date": "2026-05-19T22:00:00Z",
-   "desc": "The pioneering artist talks philosophy, Berghain and touring on the eve of her 80th birthday. Suzanne Ciani is a synth music legend. After establishing herself as one of the first virtuosos of Don Buchla's modular system in the 1960s, she went on to earn five Grammy nominations, score a Hollywood film and found her own sound design company—creating iconic commercial soundtracks for Coca-Cola, AT&T and Atari. In this RA Exchange recorded live at IMS Ibiza, Ciani traces her remarkable path to success. She breaks down the working philosophy that got her there: from walking away from opportunitie…",
-   "duration": "29:53",
-   "id": "6a2038643ab59ca4e2ab81a5",
-   "image": "https://assets.pippa.io/shows/68adcb4f19edea8a0a083a60/1780496407140-4469a472-9581-484d-9675-973cf452f9ba.jpeg",
-   "title": "EX.798 Suzanne Ciani",
-   "url": "https://shows.acast.com/raexchange/episodes/ex798-suzanne-ciani"
   }
  ],
  "kind": "rss",
  "name": "RA Exchange",
- "updatedAt": "2026-12-09T21:30:27Z"
+ "updatedAt": "2026-12-16T21:41:50Z"
 }

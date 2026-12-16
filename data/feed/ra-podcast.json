@@ -1,9 +1,19 @@
 {
  "about": "Front left since 2001.",
- "aboutAt": "2026-11-16T13:10:43Z",
+ "aboutAt": "2026-12-16T21:41:50Z",
  "home": "https://ra.co/podcast",
  "id": "ra-podcast",
  "items": [
+  {
+   "audio": "https://feeds.soundcloud.com/stream/2458029561-resident-advisor-ex-823-dave-angel-akua.mp3",
+   "date": "2026-12-16T14:29:14Z",
+   "desc": "The UK techno giant sits down with a new-generation New York star to talk Thatcher-era London, a year in prison and the Detroit sound that shaped them both. In the early '90s, plenty of British producers were looking to Detroit. Dave Angel was one of the few who sounded like he was from there. A Black kid from South London and the son of a jazz trumpeter, Angel played drums from the age of eight. A remix of \"Sweet Dreams\" that started as a bootleg took him into the UK charts in 1990, and his 1995 debut album, Tales Of The Unexpected, is one that some might call the greatest album never to com…",
+   "duration": "01:10:27",
+   "id": "tag:soundcloud-2010:tracks-2458029561",
+   "image": "https://i1.sndcdn.com/artworks-MBlyLMEKaJzS5PHS-oNF3Bg-t3000x3000.jpg",
+   "title": "EX.823 Dave Angel & Akua",
+   "url": "https://soundcloud.com/resident-advisor/ex-823-dave-angel-akua"
+  },
   {
    "audio": "https://feeds.soundcloud.com/stream/2454854031-resident-advisor-ra-1069-eddie-fowlkes-norm.mp3",
    "date": "2026-12-13T22:00:55Z",
@@ -13,16 +23,6 @@
    "image": "https://i1.sndcdn.com/artworks-v7kqNPyifYYFGrFi-z6NPVQ-t3000x3000.jpg",
    "title": "RA.1069 Eddie Fowlkes & Norm Talley (A Tribute to Juan & Delano)",
    "url": "https://soundcloud.com/resident-advisor/ra-1069-eddie-fowlkes-norm"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2453214726-resident-advisor-ex-822-richie-hawtin.mp3",
-   "date": "2026-12-09T10:12:25Z",
-   "desc": "The doyen of minimal techno talks equity and credit, the limits of technology and why the scene needs to slow down. In the late '80s, a nerdy kid from Windsor, Ontario, named Richie Hawtin kept crossing the river into Detroit. He hung around the studios on Gratiot Avenue where Juan Atkins, Derrick May and Kevin Saunderson were building techno, and learned from the people who invented it. More than 30 years later, he's still at the top of the scene he fell in love with as a teenager. Hawtin returns to the RA Exchange for an impassioned conversation about Detroit's early days, Juan Atkins' lega…",
-   "duration": "01:04:27",
-   "id": "tag:soundcloud-2010:tracks-2453214726",
-   "image": "https://i1.sndcdn.com/artworks-YvnAmXtdiozTWBpa-knAGWA-t3000x3000.jpg",
-   "title": "EX.822 Richie Hawtin",
-   "url": "https://soundcloud.com/resident-advisor/ex-822-richie-hawtin"
   },
   {
    "audio": "https://feeds.soundcloud.com/stream/2450086380-resident-advisor-ra-1068-baalti.mp3",
@@ -257,5 +257,5 @@
  ],
  "kind": "rss",
  "name": "RA Podcast",
- "updatedAt": "2026-12-14T08:37:14Z"
+ "updatedAt": "2026-12-16T21:41:50Z"
 }

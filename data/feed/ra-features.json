@@ -3,7 +3,7 @@
  "id": "ra-features",
  "items": [
   {
-   "date": "2026-12-15T11:00:43Z",
+   "date": "2026-12-15T11:00:12Z",
    "desc": "Each month, we highlight ten of the best festivals happening around the world.",
    "id": "ra-feature-4538",
    "image": "https://static.ra.co/images/features/2027/ttf_2027-headers_reg-list.jpg",
@@ -205,5 +205,5 @@
  ],
  "kind": "ra",
  "name": "RA Features",
- "updatedAt": "2026-12-16T02:28:58Z"
+ "updatedAt": "2026-12-16T21:41:50Z"
 }

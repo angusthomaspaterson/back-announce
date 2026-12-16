@@ -1,9 +1,20 @@
 {
  "about": "Bringing you the best border-transcending pop tracks from at home and around the globe.",
- "aboutAt": "2026-11-16T13:10:43Z",
+ "aboutAt": "2026-12-16T21:41:50Z",
  "home": "https://www.abc.net.au/triplej/programs/prism",
  "id": "triplej-prism",
  "items": [
+  {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rf/Z/br.aac",
+   "date": "2026-12-16T10:00:00Z",
+   "desc": "Bringing you the best border-transcending pop track from at home and around the globe. Available until 15 Jan. Tracklist: Slayyyter – nekromantik!",
+   "duration": "7200",
+   "id": "107487012",
+   "image": "https://live-production.wcms.abc-cdn.net.au/b2c4bea3c5432a52dfff0a364c4ac858?impolicy=wcms_crop_resize&cropH=1152&cropW=2048&xPos=0&yPos=448&width=862&height=485&imformat=generic",
+   "title": "Prism: TIFFI'S VERY LAST SHOW <3",
+   "until": "2027-01-15T10:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/prism/prism-tiffi-last-show/107487012"
+  },
   {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/r8/Z/t3.aac",
    "date": "2026-12-09T10:00:00Z",
@@ -51,5 +62,5 @@
  ],
  "kind": "abc",
  "name": "Prism with tiffi",
- "updatedAt": "2026-12-12T04:31:25Z"
+ "updatedAt": "2026-12-16T21:41:50Z"
 }
