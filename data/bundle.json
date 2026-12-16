@@ -3854,6 +3854,16 @@
    "items": [
     {
      "audio": null,
+     "date": "2026-12-16T11:29:46Z",
+     "desc": "Bringing list season to an end with a rundown of the albums and EPs that I liked the most this year.",
+     "duration": null,
+     "id": "https:--firstfloor.substack.com-p-first-floors-favorite-releases-of-920",
+     "image": "https://substack-post-media.s3.amazonaws.com/public/images/2df4bda7-bd85-4140-9664-b61aac28efa8_1456x1048.jpeg",
+     "title": "First Floor’s Favorite Releases of 2026",
+     "url": "https://firstfloor.substack.com/p/first-floors-favorite-releases-of-920"
+    },
+    {
+     "audio": null,
      "date": "2026-12-15T11:01:52Z",
      "desc": "An accounting of the songs I personally liked the most this year.",
      "duration": null,
@@ -3970,14 +3980,10 @@
     },
     {
      "date": "2026-12-02T23:17:18Z",
-     "desc": "Kinn – Thumbsucker (Downwards) 18 Figures – Rez Bina (Southern Lights) Alloy Sea – Silt 1 (Syn Syn) Psalm Star Electric – Zero Sand (Kino Disk)",
+     "desc": "18 Figures – Rez Bina (Southern Lights) Alloy Sea – Silt 1 (Syn Syn) Psalm Star Electric – Zero Sand (Kino Disk)",
      "id": "rollup-2026-12-02",
-     "image": "https://substackcdn.com/image/fetch/$s_!ULnV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f7fbba7-3fb4-49b8-96ce-28022868cedc_1456x1048.jpeg",
+     "image": "https://substackcdn.com/image/fetch/$s_!zCSD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a395e11-a5bc-43bb-b3b9-8498fbad7915_1456x1048.jpeg",
      "links": [
-      {
-       "t": "Kinn – Thumbsucker",
-       "u": "https://firstfloor.substack.com/p/kinn-thumbsucker"
-      },
       {
        "t": "18 Figures – Rez Bina",
        "u": "https://firstfloor.substack.com/p/18-figures-rez-bina"
@@ -3991,13 +3997,13 @@
        "u": "https://firstfloor.substack.com/p/psalm-star-electric-zero-sand"
       }
      ],
-     "title": "First Floor recommendations, 2 Dec: 4 records",
+     "title": "First Floor recommendations, 2 Dec: 3 records",
      "url": "https://firstfloor.substack.com/p/psalm-star-electric-zero-sand"
     }
    ],
    "kind": "rss",
    "name": "First Floor",
-   "updatedAt": "2026-12-16T02:27:54Z"
+   "updatedAt": "2026-12-16T21:41:30Z"
   },
   "flow-state": {
    "about": "Every weekday, one interesting artist and two instrumental albums, hand-picked, good to work to.",
@@ -4210,7 +4216,7 @@
    "updatedAt": "2026-12-16T08:56:12Z"
   },
   "futurism-restated": {
-   "about": "A newsletter about electronic and experimental music.",
+   "about": "The music you've been missing.",
    "home": "https://futurismrestated.substack.com/",
    "id": "futurism-restated",
    "items": [
@@ -4627,20 +4633,10 @@
      "image": "https://substackcdn.com/image/fetch/$s_!h6pb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12ddbd1c-2e8e-4581-9a2a-d6ff518ae303_7020x7020.jpeg",
      "title": "Herb Sundays / In Memoriam: Juan Atkins (1962-2026)",
      "url": "https://herbsundays.substack.com/p/herb-sundays-in-memoriam-juan-atkins"
-    },
-    {
-     "audio": null,
-     "date": "2026-11-01T13:53:01Z",
-     "desc": "The massively influential designer/illustrator is quite possibly homesick + fan mail from designers Justin Sloane, Mira Joyce, Wade Jeffree, Shawna X, Erik Carter, and more.",
-     "duration": null,
-     "id": "https:--herbsundays.substack.com-p-herb-sundays-202-braulio-amado",
-     "image": "https://substackcdn.com/image/fetch/$s_!zNiH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F90aa5696-0cde-4ee5-b879-222d9e188797_800x800.jpeg",
-     "title": "Herb Sundays 202: Bráulio Amado",
-     "url": "https://herbsundays.substack.com/p/herb-sundays-202-braulio-amado"
     }
    ],
    "kind": "rss",
-   "more": 15,
+   "more": 16,
    "name": "Herb Sundays",
    "updatedAt": "2026-12-06T21:30:06Z"
   },
@@ -14175,7 +14171,7 @@
   }
  ],
  "status": {
-  "lastRun": "2026-12-16T08:56:12Z",
+  "lastRun": "2026-12-16T21:41:30Z",
   "sources": {
    "21c-progressive": {
     "at": "2026-12-16T08:56:12Z",
@@ -14215,7 +14211,7 @@
     "ok": true
    },
    "bandcamp-notes": {
-    "at": "2026-12-16T02:27:54Z",
+    "at": "2026-12-16T21:41:30Z",
     "count": 20,
     "newest": "2026-12-04T18:02:00Z",
     "ok": true
@@ -14414,7 +14410,7 @@
     "ok": true
    },
    "erratic-aesthetic": {
-    "at": "2026-12-16T02:27:54Z",
+    "at": "2026-12-16T21:41:30Z",
     "count": 20,
     "newest": "2026-08-03T07:31:36Z",
     "ok": true
@@ -14426,9 +14422,9 @@
     "ok": true
    },
    "first-floor": {
-    "at": "2026-12-16T02:27:54Z",
-    "count": 7,
-    "newest": "2026-12-15T11:01:52Z",
+    "at": "2026-12-16T21:41:30Z",
+    "count": 8,
+    "newest": "2026-12-16T11:29:46Z",
     "ok": true
    },
    "flow-state": {
@@ -14438,7 +14434,7 @@
     "ok": true
    },
    "futurism-restated": {
-    "at": "2026-12-16T02:27:54Z",
+    "at": "2026-12-16T21:41:30Z",
     "count": 20,
     "newest": "2026-12-15T11:02:25Z",
     "ok": true
@@ -14468,7 +14464,7 @@
     "ok": true
    },
    "herb-sundays": {
-    "at": "2026-12-16T02:27:54Z",
+    "at": "2026-12-16T21:41:30Z",
     "count": 20,
     "newest": "2026-12-06T17:02:36Z",
     "ok": true
@@ -14522,7 +14518,7 @@
     "ok": true
    },
    "money-4-nothing": {
-    "at": "2026-12-16T02:27:54Z",
+    "at": "2026-12-16T21:41:30Z",
     "count": 20,
     "newest": "2026-12-10T11:02:32Z",
     "ok": true
@@ -14546,7 +14542,7 @@
     "ok": true
    },
    "no-tags": {
-    "at": "2026-12-16T02:27:54Z",
+    "at": "2026-12-16T21:41:30Z",
     "count": 25,
     "newest": "2026-12-09T16:58:54Z",
     "ok": true
@@ -15236,7 +15232,7 @@
     "ok": true
    },
    "tone-glow": {
-    "at": "2026-12-16T02:27:54Z",
+    "at": "2026-12-16T21:41:30Z",
     "count": 20,
     "newest": "2026-12-09T21:43:55Z",
     "ok": true
@@ -15308,13 +15304,13 @@
     "ok": true
    },
    "underground-live-forever": {
-    "at": "2026-12-16T02:27:54Z",
+    "at": "2026-12-16T21:41:30Z",
     "count": 12,
     "newest": "2026-12-15T19:00:09Z",
     "ok": true
    },
    "zensounds": {
-    "at": "2026-12-16T02:27:54Z",
+    "at": "2026-12-16T21:41:30Z",
     "count": 20,
     "newest": "2026-12-15T08:14:37Z",
     "ok": true

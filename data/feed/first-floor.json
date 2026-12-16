@@ -1,9 +1,19 @@
 {
  "about": "A newsletter about electronic music and the culture / industry that surrounds it.",
- "aboutAt": "2026-11-16T21:30:10Z",
+ "aboutAt": "2026-12-16T21:41:30Z",
  "home": "https://firstfloor.substack.com/",
  "id": "first-floor",
  "items": [
+  {
+   "audio": null,
+   "date": "2026-12-16T11:29:46Z",
+   "desc": "Bringing list season to an end with a rundown of the albums and EPs that I liked the most this year.",
+   "duration": null,
+   "id": "https:--firstfloor.substack.com-p-first-floors-favorite-releases-of-920",
+   "image": "https://substack-post-media.s3.amazonaws.com/public/images/2df4bda7-bd85-4140-9664-b61aac28efa8_1456x1048.jpeg",
+   "title": "First Floor’s Favorite Releases of 2026",
+   "url": "https://firstfloor.substack.com/p/first-floors-favorite-releases-of-920"
+  },
   {
    "audio": null,
    "date": "2026-12-15T11:01:52Z",
@@ -122,14 +132,10 @@
   },
   {
    "date": "2026-12-02T23:17:18Z",
-   "desc": "Kinn – Thumbsucker (Downwards) 18 Figures – Rez Bina (Southern Lights) Alloy Sea – Silt 1 (Syn Syn) Psalm Star Electric – Zero Sand (Kino Disk)",
+   "desc": "18 Figures – Rez Bina (Southern Lights) Alloy Sea – Silt 1 (Syn Syn) Psalm Star Electric – Zero Sand (Kino Disk)",
    "id": "rollup-2026-12-02",
-   "image": "https://substackcdn.com/image/fetch/$s_!ULnV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f7fbba7-3fb4-49b8-96ce-28022868cedc_1456x1048.jpeg",
+   "image": "https://substackcdn.com/image/fetch/$s_!zCSD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a395e11-a5bc-43bb-b3b9-8498fbad7915_1456x1048.jpeg",
    "links": [
-    {
-     "t": "Kinn – Thumbsucker",
-     "u": "https://firstfloor.substack.com/p/kinn-thumbsucker"
-    },
     {
      "t": "18 Figures – Rez Bina",
      "u": "https://firstfloor.substack.com/p/18-figures-rez-bina"
@@ -143,11 +149,11 @@
      "u": "https://firstfloor.substack.com/p/psalm-star-electric-zero-sand"
     }
    ],
-   "title": "First Floor recommendations, 2 Dec: 4 records",
+   "title": "First Floor recommendations, 2 Dec: 3 records",
    "url": "https://firstfloor.substack.com/p/psalm-star-electric-zero-sand"
   }
  ],
  "kind": "rss",
  "name": "First Floor",
- "updatedAt": "2026-12-16T02:27:54Z"
+ "updatedAt": "2026-12-16T21:41:30Z"
 }

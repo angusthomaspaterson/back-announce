@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "d": "2026-12-16T11:29:46Z",
+   "g": "Writing",
+   "s": "First Floor",
+   "sid": "first-floor",
+   "t": "First Floor’s Favorite Releases of 2026",
+   "u": "https://firstfloor.substack.com/p/first-floors-favorite-releases-of-920"
+  },
+  {
    "d": "2026-12-16T08:02:01Z",
    "g": "Writing",
    "s": "Flow State",
@@ -16,6 +24,14 @@
    "sp": "Sound Opinions Before Dry Cleaning and Wet Leg",
    "t": "Before Dry Cleaning and Wet Leg",
    "u": "https://sound-opinions-0YBNbAs3.simplecast.com/episodes/before-dry-cleaning-and-wet-leg-DkPkHMi1"
+  },
+  {
+   "d": "2026-12-16T05:40:23Z",
+   "g": "Radio",
+   "s": "Bandcamp Radio",
+   "sid": "bandcamp-radio",
+   "t": "The Indie Show: Mariana's Favorite Songs of 2026",
+   "u": "https://bandcamp.com/radio/the-indie-show/1033"
   },
   {
    "d": "2026-12-16T04:00:15Z",
@@ -66,6 +82,14 @@
    "sp": "Underground Live Forever Episode 054",
    "t": "Underground Live Forever - ULF054 with Alex O'Rion, GMJ & Matter",
    "u": "https://www.youtube.com/watch?v=QpvLnCbd4KY"
+  },
+  {
+   "d": "2026-12-15T18:02:23Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "Scotch Rolex, “崩れた記録 Kuzureta Kiroku”",
+   "u": "https://daily.bandcamp.com/album-of-the-day/scotch-rolex-kuzureta-kiroku-review"
   },
   {
    "d": "2026-12-15T16:40:07Z",
@@ -141,35 +165,10 @@
    "sp": "NPR: All Songs Considered Listener poll results: Your favorite albums of 2026",
    "t": "Listener poll results: Your favorite albums of 2026",
    "u": "https://www.npr.org/2026/12/15/nx-s1-6078606/listener-poll-results-your-favorite-albums-of-2026"
-  },
-  {
-   "d": "2026-12-15T10:00:00Z",
-   "g": "triple j",
-   "s": "CORE with Jack Bergin",
-   "sid": "triplej-core",
-   "t": "CORE - BEST OF 2026",
-   "u": "https://www.abc.net.au/triplej/programs/core/core/107483246"
-  },
-  {
-   "d": "2026-12-15T08:14:37Z",
-   "g": "Writing",
-   "s": "zensounds (Stephan Kunze)",
-   "sid": "zensounds",
-   "t": "Vapor Talks #50: PREMIUM CHANNELS",
-   "u": "https://www.zensounds.de/p/vapor-talks-50-premium-channels"
-  },
-  {
-   "d": "2026-12-15T08:02:25Z",
-   "g": "Writing",
-   "s": "Flow State",
-   "sid": "flow-state",
-   "sp": "Flow State Flow State Episode 355",
-   "t": "Flow State Episode 355",
-   "u": "https://www.flowstate.fm/p/flow-state-episode-355"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 571,
+ "newCount": 574,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -235,5 +234,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-16T08:56:12Z"
+ "updated": "2026-12-16T21:41:30Z"
 }
