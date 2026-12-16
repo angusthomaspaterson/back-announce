@@ -5,6 +5,16 @@
  "id": "rtr2",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2449867221-rtrfm-92-1-airline-food-coast-2-coast-ep.mp3",
+   "date": "2026-12-16T04:00:15Z",
+   "desc": "Thursday’s Out To Lunch host and Airline Food synth-player Conor Levy welcomes you to the second instalment of Airline Food’s Coast 2 Coast, a selection of his favourite finds from the past year and beyond. Full of balearic beats, downtempo deep house, '80s drums and synth funk, this mix is intended to get you moving and make you feel GOOD.",
+   "duration": "01:00:27",
+   "id": "tag:soundcloud-2010:tracks-2449867221",
+   "image": "https://i1.sndcdn.com/artworks-WoX5ku1KvipNyT89-fVQGSg-t3000x3000.jpg",
+   "title": "Airline Food Coast 2 Coast Ep. 2 w/ Conor Levy",
+   "url": "https://soundcloud.com/rtrfm-92-1/airline-food-coast-2-coast-ep"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2447246799-rtrfm-92-1-rapid-electrical-impulses-ep-2-recycler-kailyn-crabbe.mp3",
    "date": "2026-12-12T02:00:05Z",
    "desc": "Recycler is joined by club luminary Kailyn Crabbe for this edition of Rapid Electrical Impulses, running the gamut from oddball tech house to trippy dancefloor electronica taking its cues from the after hours party scene before switching gears to run up a ravey progressive house recording of Kailyn’s from her residency at Glamorama in Naarm/Melbourne. See you front left!",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-FRyKvs2xUEUEXlcu-wy9oyA-t3000x3000.jpg",
    "title": "Miris Gala Ep. 1 w/ Nathaara",
    "url": "https://soundcloud.com/rtrfm-92-1/miris-gala-ep-1-nathaara"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2369234717-rtrfm-92-1-functional-dance-music-ep-1.mp3",
-   "date": "2026-07-31T04:01:56Z",
-   "desc": "Andrew Walsh presents the Functional Dance Music series on RTR2! For the opening installment, Andrew welcomes his good friend Daniel Rechichi, aka Good Fortune, for a B2B set of wiggly wobbly basslines and transportive grooves that captures the spirit of Functional Dance Music. With the mood set by a fine charcuterie platter (thanks Sarah!), join Andrew and Daniel for a special meeting of musical minds that spans deeper house grooves and upbeat tech-driven moments from their enviable record collections!",
-   "duration": "02:02:23",
-   "id": "tag:soundcloud-2010:tracks-2369234717",
-   "image": "https://i1.sndcdn.com/artworks-owYlW9dG4guyCTiQ-KeIRow-t3000x3000.jpg",
-   "title": "Functional Dance Music Ep. 1 w/ Good Fortune",
-   "url": "https://soundcloud.com/rtrfm-92-1/functional-dance-music-ep-1"
   }
  ],
  "kind": "rss",
  "name": "RTRFM / RTR2 mixes",
- "updatedAt": "2026-12-12T04:31:25Z"
+ "updatedAt": "2026-12-16T08:56:12Z"
 }

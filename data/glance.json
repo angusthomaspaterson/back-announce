@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "d": "2026-12-16T08:02:01Z",
+   "g": "Writing",
+   "s": "Flow State",
+   "sid": "flow-state",
+   "t": "Ayami Suzuki",
+   "u": "https://www.flowstate.fm/p/ayami-suzuki"
+  },
+  {
+   "d": "2026-12-16T06:00:00Z",
+   "g": "Podcasts",
+   "s": "Sound Opinions",
+   "sid": "sound-opinions",
+   "sp": "Sound Opinions Before Dry Cleaning and Wet Leg",
+   "t": "Before Dry Cleaning and Wet Leg",
+   "u": "https://sound-opinions-0YBNbAs3.simplecast.com/episodes/before-dry-cleaning-and-wet-leg-DkPkHMi1"
+  },
+  {
+   "d": "2026-12-16T04:00:15Z",
+   "g": "Radio",
+   "s": "RTRFM / RTR2 mixes",
+   "sid": "rtr2",
+   "t": "Airline Food Coast 2 Coast Ep. 2 w/ Conor Levy",
+   "u": "https://soundcloud.com/rtrfm-92-1/airline-food-coast-2-coast-ep"
+  },
+  {
+   "d": "2026-12-16T03:53:00Z",
+   "g": "Writing",
+   "s": "Mixmag Australia/Asia",
+   "sid": "mixmag-anz",
+   "t": "Suzanne Ciani is still moving sound around the room at 80",
+   "u": "https://mixmag.net.au/feature/suzanne-ciani-is-still-moving-sound-around-the-room-at-80"
+  },
+  {
    "d": "2026-12-15T22:43:57Z",
    "g": "Radio",
    "s": "KEXP: In Our Headphones",
@@ -133,44 +166,10 @@
    "sp": "Flow State Flow State Episode 355",
    "t": "Flow State Episode 355",
    "u": "https://www.flowstate.fm/p/flow-state-episode-355"
-  },
-  {
-   "d": "2026-12-15T08:01:00Z",
-   "g": "Podcasts",
-   "s": "Switched On Pop",
-   "sid": "switched-on-pop",
-   "sp": "Switched On Pop The horny, haunted, holiday music of 2026 (ft. Ethel Cain and Robin Carolan)",
-   "t": "The horny, haunted, holiday music of 2026 (ft. Ethel Cain and Robin Carolan)",
-   "u": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9920119050.mp3"
-  },
-  {
-   "d": "2026-12-15T05:45:39Z",
-   "g": "Progressive & Trance",
-   "s": "SkyTop Residency (Alexey Sonar)",
-   "sid": "skytop-residency",
-   "sp": "Alexey Sonar SkyTop Residency 456",
-   "t": "Alexey Sonar - SkyTop Residency 456 #456",
-   "u": "https://promodj.com/alexeysonar/radioshows/8009654/Alexey_Sonar_SkyTop_Residency_456_456"
-  },
-  {
-   "d": "2026-12-15T00:45:24Z",
-   "g": "Progressive & Trance",
-   "s": "Balance Music (Selections)",
-   "sid": "balance-music",
-   "t": "Tim Green: Live from Balance Croatia 2026",
-   "u": "https://soundcloud.com/balance-series/tim-green-live-balance-croatia-2026"
-  },
-  {
-   "d": "2026-12-14T22:00:00Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "The Best Albums of 2026",
-   "u": "https://daily.bandcamp.com/best-of-2026/the-best-albums-of-2026"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 567,
+ "newCount": 571,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -236,5 +235,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-16T02:28:58Z"
+ "updated": "2026-12-16T08:56:12Z"
 }

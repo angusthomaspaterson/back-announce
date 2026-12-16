@@ -5,6 +5,16 @@
  "id": "flow-state",
  "items": [
   {
+   "audio": null,
+   "date": "2026-12-16T08:02:01Z",
+   "desc": "Today we’re listening to Ayami Suzuki, a Japanese electronic musician from Tokyo.",
+   "duration": null,
+   "id": "https:--www.flowstate.fm-p-ayami-suzuki",
+   "image": "https://substackcdn.com/image/fetch/$s_!TK8w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fee9ad178-4a3f-4200-bf63-9c4fdea12374_1432x1460.png",
+   "title": "Ayami Suzuki",
+   "url": "https://www.flowstate.fm/p/ayami-suzuki"
+  },
+  {
    "audio": "https://api.substack.com/feed/podcast/229399736/f1f6a866796e23b89a6fda2dae896442.mp3",
    "date": "2026-12-15T08:02:25Z",
    "desc": "Today’s mix opens with new(ish) ambient music from Ayami Suzuki, one of two tracks selected here from her album Remnants. We continue with Gollden, Talanina, marine eyes, Chihei Hatakeyama, and Líom.",
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!AOrD!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71381723-ba9a-49d2-9939-47b26b709019_888x888.png",
    "title": "Flow State Episode 352: Neo-Krautrock",
    "url": "https://www.flowstate.fm/p/flow-state-episode-352-neo-krautrock"
-  },
-  {
-   "audio": null,
-   "date": "2026-11-16T08:03:03Z",
-   "desc": "Today we’re listening to Aphex Twin, a British electronic musician from Cornwall.",
-   "duration": null,
-   "id": "https:--www.flowstate.fm-p-aphex-twin-b3a",
-   "image": "https://substackcdn.com/image/fetch/$s_!GhvD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F39ae152b-fa1e-4c52-a3a3-9eca194d8e41_1024x1024",
-   "title": "Aphex Twin",
-   "url": "https://www.flowstate.fm/p/aphex-twin-b3a"
   }
  ],
  "kind": "rss",
  "name": "Flow State",
- "updatedAt": "2026-12-15T14:41:48Z"
+ "updatedAt": "2026-12-16T08:56:12Z"
 }
