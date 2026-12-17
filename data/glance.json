@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "d": "2026-12-17T00:00:00Z",
+   "g": "Podcasts",
+   "s": "Tape Notes",
+   "sid": "tape-notes",
+   "sp": "Tape Notes TN:196 Royal Blood & Pete Hutchings",
+   "t": "TN:196 Royal Blood & Pete Hutchings",
+   "u": "https://pscrb.fm/rss/p/traffic.megaphone.fm/TNL6430737070.mp3"
+  },
+  {
    "d": "2026-12-16T15:00:00Z",
    "g": "Podcasts",
    "s": "Song Exploder",
@@ -156,18 +165,10 @@
    "sid": "crack-magazine-long-reads",
    "t": "Ever get the feeling you’ve been cheated? Reflections on a paranoid year",
    "u": "https://crackmagazine.net/article/long-reads/2026-paranoid-year-ai-psyop/?utm_source=rss&utm_medium=rss&utm_campaign=2026-paranoid-year-ai-psyop"
-  },
-  {
-   "d": "2026-12-15T12:00:00Z",
-   "g": "NTS",
-   "s": "Lukid",
-   "sid": "nts-lukid",
-   "t": "Lukid - 2026 special",
-   "u": "https://www.nts.live/shows/lukid/episodes/lukid-15th-december-2026"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 578,
+ "newCount": 579,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -233,5 +234,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-16T21:41:50Z"
+ "updated": "2026-12-17T00:57:27Z"
 }
