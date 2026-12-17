@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-17T08:02:02Z",
+   "desc": "Today we’re listening to Pete Jolly, an American pianist and composer from New Haven.",
+   "duration": null,
+   "id": "https:--www.flowstate.fm-p-pete-jolly",
+   "image": "https://substackcdn.com/image/fetch/$s_!B6gL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F392e206c-fa8b-44ae-85d5-63dbd8bb6f19_1982x1136.png",
+   "title": "Pete Jolly",
+   "url": "https://www.flowstate.fm/p/pete-jolly"
+  },
+  {
+   "audio": null,
    "date": "2026-12-16T08:02:01Z",
    "desc": "Today we’re listening to Ayami Suzuki, a Japanese electronic musician from Tokyo.",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!x8Sl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F07503ecc-85ec-4bea-b9d7-9a396cf116ab_1008x1266.png",
    "title": "Elvar Smári",
    "url": "https://www.flowstate.fm/p/elvar-smari"
-  },
-  {
-   "audio": "https://api.substack.com/feed/podcast/225307662/99955040130ae652d2326a3634f47dfe.mp3",
-   "date": "2026-11-17T08:02:42Z",
-   "desc": "Today’s mix is a collection of “neo-krautrock” music, off the back of Friday’s recommendation of Fling II. Krautrock formed in the ‘60s and ‘70s in Germany, defined by bands such as Neu!, Harmonia, Can, and (early) Kraftwerk.",
-   "duration": null,
-   "id": "https:--www.flowstate.fm-p-flow-state-episode-352-neo-krautrock",
-   "image": "https://substackcdn.com/image/fetch/$s_!AOrD!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71381723-ba9a-49d2-9939-47b26b709019_888x888.png",
-   "title": "Flow State Episode 352: Neo-Krautrock",
-   "url": "https://www.flowstate.fm/p/flow-state-episode-352-neo-krautrock"
   }
  ],
  "kind": "rss",
  "name": "Flow State",
- "updatedAt": "2026-12-16T08:56:12Z"
+ "updatedAt": "2026-12-17T22:50:28Z"
 }

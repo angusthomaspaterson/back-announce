@@ -5,6 +5,17 @@
  "id": "triplej-hip-hop-show",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rg/Z/ep.aac",
+   "date": "2026-12-17T10:00:00Z",
+   "desc": "Go underground and all over town to source the best local and international hip hop. Available until 16 Jan. Tracklist: All Black Alby – NOTHING ON YOU [feat. 677FINESSE]; Snoop Dogg – Drop It Like It's Hot; Mpsam – Long Live; Rops1 – TRAPSTA; Youngn Lipz – My Dawg; Nabio – Nike My Airs [feat. BAAKIO & Mattyk]; Celly, J Emz & Onefour – Intrusive Thoughts; SOLLYY – FAIR DINKUM [Ft. Breakfast Road, Church, Zion Garcia]; Tobiahs & VV-Ace – Where You Really Come From [Ft. Pozer]; Miss Kaninna – MOB TIES; Drake – Janice STFU; J. Cole – Two Six; Kendrick Lamar – LOYALTY. [Ft. RIHANNA.]; leecerti – …",
+   "duration": "7200",
+   "id": "107491728",
+   "image": "https://live-production.wcms.abc-cdn.net.au/0e63c4c13e63f11d98bff427e1e9f8de?impolicy=wcms_crop_resize&cropH=1125&cropW=1500&xPos=250&yPos=0&width=862&height=647&imformat=generic",
+   "title": "Hip Hop Show, 17 Dec",
+   "until": "2027-01-16T10:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/hip-hop-show/hip-hop-show/107491728"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/ra/Z/5k.aac",
    "date": "2026-12-10T10:00:00Z",
    "desc": "Go underground and all over town to source the best local and international hip hop. Available until 9 Jan. Tracklist: 61eepy – 1 Of A Kind; Baby Bash [Feat. Frankie J] – Suga Suga; 2 Chainz & Leon Thomas – Mirror; Church & AP – Church on a Sunday; The 046 – I.S.P.; MALI JO$E & REMI – WWALLACE; Hallcat Speedracer & Kobie Dee – Flow At?; the browns, Aywy & L-FRESH The LION – Fortitude Gully; TBISH – SILLY [feat. Sez on the beat]; J Emz – Crossed Out; Nogs – ROUND THA WORLD; JugJug & Marlow P – BUSY; Chief Keef – Hate Bein' Sober [feat. 50 Cent & Wiz Khalifa]; Don Toliver – VOGUE [Ft. Tame Impa…",
@@ -51,5 +62,5 @@
  ],
  "kind": "abc",
  "name": "Hip Hop Show with A.Girl",
- "updatedAt": "2026-12-11T09:46:01Z"
+ "updatedAt": "2026-12-17T22:50:28Z"
 }

@@ -5,6 +5,16 @@
  "id": "21c-progressive",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2448463212-21cprogressivehouse-bpm-and-mike-redfern-recoded.mp3",
+   "date": "2026-12-17T14:12:57Z",
+   "desc": "Logic Brisbane | BPM & Mike Redfern | Live at The Fitzgerald | 10 October 2026 Brisbane underground institution Logic returned from a lengthy hiatus with a sold-out party at The Fitzgerald, bringing together the original crew and a crowd with a formidable knowledge of underground music. BPM and Mike Redfern take care of the opening two hours, playing individual sets before combining for a final half hour B2B ahead of Jamie Stevens and Fergus Alexander. Recorded live at The Fitzgerald and presented by event partner 21C Progressive House.",
+   "duration": "02:08:26",
+   "id": "tag:soundcloud-2010:tracks-2448463212",
+   "image": "https://i1.sndcdn.com/artworks-jGOYxjDbN225h14Z-kmwpSA-t3000x3000.jpg",
+   "title": "BPM and Mike Redfern - Recorded live at Logic",
+   "url": "https://soundcloud.com/21cprogressivehouse/bpm-and-mike-redfern-recoded"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2426739804-21cprogressivehouse-obz-the-racket-club.mp3",
    "date": "2026-11-27T03:41:08Z",
    "desc": "Birmingham’s OBZ joins The Racket Club. The DJ behind Flow and MixPub Radio’s Particles brings a selection connecting deep house with organic and progressive sounds. Mosley Jr’s Orange Pedestrian opens the mix, with XTAL and Kevin Yost among the early selections, before GMJ, Behrouz and Volen Sentir’s remix of Khen’s Babylon bring progressive further into focus. Tonaco and Redspace feature in the mid-section, followed by a closing sequence from Ricky Ryan & Maze 28 and Julieta Kühnle, with Guy J’s remix of Budakid’s Lovin’ Sun providing the final track. 1. Mosley Jr - Orange Pedestrian [Moodf…",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-plp6yjJK3YwT93tL-psHLvA-t3000x3000.jpg",
    "title": "Summer Series | Fergus Alexander",
    "url": "https://soundcloud.com/21cprogressivehouse/summer-series-fergus-alexander"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2342330546-21cprogressivehouse-imprint-series-uv-records.mp3",
-   "date": "2026-06-19T05:37:42Z",
-   "desc": "Steven Flynn selects and mixes Imprint Series 18, focusing on UV, the progressive house label shaped by Paul Thomas and Das Pharaoh, with a catalogue built for melodic club journeys. 1. Paul Arcane & FromTheEarth - Orion (Extended Mix) [UV Records] 2. Roman (AR) - Easy to Love (Extended Mix) [UV Records] 3. Che Jose - Genai (Extended Mix) [UV Records] 4. Tinga - Bubble Goddess (Extended Mix) [UV Records] 5. Ruben Karapetyan - State of Progression (Mind of Us Remix) [UV Records] 6. Anunnakis - Moon 75 (Extended Mix) [UV Records] 7. Paul Thomas & Chris Bekker - Apex (Santiago Luna Extended Remi…",
-   "duration": "01:53:57",
-   "id": "tag:soundcloud-2010:tracks-2342330546",
-   "image": "https://i1.sndcdn.com/artworks-WxVBm9ED5yjsMkYo-yyUVFA-t3000x3000.jpg",
-   "title": "Imprint Series | UV Records",
-   "url": "https://soundcloud.com/21cprogressivehouse/imprint-series-uv-records"
   }
  ],
  "kind": "rss",
  "name": "21C Progressive House",
- "updatedAt": "2026-11-27T11:23:12Z"
+ "updatedAt": "2026-12-17T22:50:28Z"
 }

@@ -15,6 +15,16 @@
    "url": "https://www.rinse.fm/episodes/utopia-presents-09-12-2026-1500"
   },
   {
+   "audio": "https://replay.rinse.fm/uk/UtopiaPresents041226.mp3",
+   "date": "2026-12-04T10:00:00Z",
+   "desc": "",
+   "duration": "3600",
+   "id": "utopia-presents-04-12-2026-1000",
+   "image": "https://image.rinse.fm/_/Utopia-Presents-June-2025-3.jpg?w=1200&h=630",
+   "title": "Utopia Presents, 4 Dec 2026",
+   "url": "https://www.rinse.fm/episodes/utopia-presents-04-12-2026-1000"
+  },
+  {
    "audio": "https://replay.rinse.fm/uk/UtopiaPresents021226.mp3",
    "date": "2026-12-02T15:00:00Z",
    "desc": "",
@@ -235,16 +245,6 @@
    "url": "https://www.rinse.fm/episodes/utopia-presents-10-06-2026-1500"
   },
   {
-   "audio": "https://replay.rinse.fm/uk/UtopiaPresents030626.mp3",
-   "date": "2026-06-03T14:00:00Z",
-   "desc": "",
-   "duration": "7200",
-   "id": "utopia-presents-03-06-2026-1500",
-   "image": "https://image.rinse.fm/_/Utopia-Presents-June-2025-3.jpg?w=1200&h=630",
-   "title": "Utopia Presents, 3 Jun 2026",
-   "url": "https://www.rinse.fm/episodes/utopia-presents-03-06-2026-1500"
-  },
-  {
    "audio": "https://replay.rinse.fm/uk/UtopiaPresents170725.mp3",
    "date": "2025-07-17T18:00:00Z",
    "desc": "",
@@ -257,5 +257,5 @@
  ],
  "kind": "rinse",
  "name": "Utopia Presents",
- "updatedAt": "2026-12-09T21:30:27Z"
+ "updatedAt": "2026-12-17T22:50:28Z"
 }
