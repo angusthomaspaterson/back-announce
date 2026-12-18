@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "d": "2026-12-18T22:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Future Dance with Sarah Story",
+   "sid": "bbc-radio-1s-future-dance-with-sarah-story",
+   "t": "The year according to Future Dance",
+   "u": "https://www.bbc.co.uk/sounds/play/m003564m"
+  },
+  {
+   "d": "2026-12-18T21:10:41Z",
+   "g": "Progressive & Trance",
+   "s": "Above & Beyond: Group Therapy",
+   "sid": "group-therapy",
+   "t": "Group Therapy 708 with Above & Beyond and Dan Stone",
+   "u": "https://www.mixcloud.com/aboveandbeyond/group-therapy-708-with-above-beyond-and-dan-stone/"
+  },
+  {
    "d": "2026-12-18T16:00:46Z",
    "g": "Progressive & Trance",
    "s": "John Digweed: Transitions",
@@ -147,27 +163,10 @@
    "sid": "bandcamp-daily",
    "t": "PENPALS, “PENP4LS”",
    "u": "https://daily.bandcamp.com/album-of-the-day/penpals-penp4ls-review"
-  },
-  {
-   "d": "2026-12-17T17:00:00Z",
-   "g": "Bass & DnB",
-   "s": "Anz",
-   "sid": "nts-anz",
-   "t": "ANZ 10+: A DECADE+ OF DUBS (VOL. 1)",
-   "u": "https://www.nts.live/shows/anz/episodes/anz-17th-december-2026"
-  },
-  {
-   "d": "2026-12-17T16:05:00Z",
-   "g": "Progressive & Trance",
-   "s": "Joris Voorn: Spectrum Radio",
-   "sid": "spectrum-radio",
-   "sp": "Joris Voorn: Spectrum Radio Spectrum Radio 503",
-   "t": "Spectrum Radio 503",
-   "u": "https://jorisvoornspectrum.libsyn.com/spectrum-radio-503"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 611,
+ "newCount": 613,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -233,5 +232,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-18T16:10:10Z"
+ "updated": "2026-12-18T22:50:42Z"
 }
