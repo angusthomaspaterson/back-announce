@@ -5,6 +5,16 @@
  "id": "rtr2",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2453871267-rtrfm-92-1-8theclub-mixology-ep8-graham.mp3",
+   "date": "2026-12-18T04:00:28Z",
+   "desc": "In the 8th course of 8theclub’s mixology series Graham enters the kitchen to prepare a degustation of tunes. Graham is a local DJ who has a love for Bass, Techno, Electro while weaving bits of Dub and minimal Tech into his sets. He found his passion for mixing on the dancefloor as he wanted to create that same environment for others, which he thoroughly enjoys. Rooted in pop music he made a swift transition into an underground sound. You can often find him anywhere on the dance floor for hours on end… Artwork by @huggypot",
+   "duration": "01:01:02",
+   "id": "tag:soundcloud-2010:tracks-2453871267",
+   "image": "https://i1.sndcdn.com/artworks-uDBoXENsf8jrMze2-Y3jdTQ-t3000x3000.jpg",
+   "title": "8theclub Mixology Ep. 8 w/ Graham",
+   "url": "https://soundcloud.com/rtrfm-92-1/8theclub-mixology-ep8-graham"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2449867221-rtrfm-92-1-airline-food-coast-2-coast-ep.mp3",
    "date": "2026-12-16T04:00:15Z",
    "desc": "Thursday’s Out To Lunch host and Airline Food synth-player Conor Levy welcomes you to the second instalment of Airline Food’s Coast 2 Coast, a selection of his favourite finds from the past year and beyond. Full of balearic beats, downtempo deep house, '80s drums and synth funk, this mix is intended to get you moving and make you feel GOOD.",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-4sFrsvzqlH5Mtdtj-7jEsVg-t3000x3000.jpg",
    "title": "The Water's Never Dry Ep. 5 w/ wetpuddlss",
    "url": "https://soundcloud.com/rtrfm-92-1/the-waters-never-dry-ep-5-w"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2374671791-rtrfm-92-1-miris-gala-ep-1-nathaara.mp3",
-   "date": "2026-08-05T04:00:29Z",
-   "desc": "Born and raised between Auckland and Kuala Lumpur, and now lovingly tethered to Boorloo, Nathaara’s foray into sound selection sits squarely at the intersection of deep cultural appreciation and an impulse to boundary-push. In her new RTR2 Residency ‘Miris Gala’ (මිරිස් ගල), she lifts the lid on her playful and percussive tastes, ranging from dapke to jungle to Bollywood and beyond. Peek in for a mix filled to the brim with a proclivity for texture and most importantly... hip shaking.",
-   "duration": "01:07:47",
-   "id": "tag:soundcloud-2010:tracks-2374671791",
-   "image": "https://i1.sndcdn.com/artworks-FRyKvs2xUEUEXlcu-wy9oyA-t3000x3000.jpg",
-   "title": "Miris Gala Ep. 1 w/ Nathaara",
-   "url": "https://soundcloud.com/rtrfm-92-1/miris-gala-ep-1-nathaara"
   }
  ],
  "kind": "rss",
  "name": "RTRFM / RTR2 mixes",
- "updatedAt": "2026-12-16T08:56:12Z"
+ "updatedAt": "2026-12-18T16:10:10Z"
 }

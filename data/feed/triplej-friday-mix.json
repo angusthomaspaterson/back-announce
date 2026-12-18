@@ -5,6 +5,17 @@
  "id": "triplej-friday-mix",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rh/Z/6u.mp3",
+   "date": "2026-12-18T03:00:00Z",
+   "desc": "Rounding out a massive stint on triple j Lunch, Dave Woodhead jumps behind the decks for the Friday Mix! Available until 17 Jan.",
+   "duration": "1320",
+   "id": "107517338",
+   "image": "https://live-production.wcms.abc-cdn.net.au/855a552722679361216564c7ee50a5ee?impolicy=wcms_crop_resize&cropH=608&cropW=1080&xPos=0&yPos=236&width=862&height=485&imformat=generic",
+   "title": "Friday Mix: Dave Woodhead",
+   "until": "2027-01-17T03:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/friday-mix/davewoodhead-djset-2026/107517338"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/r9/Z/8p.mp3",
    "date": "2026-12-11T03:30:00Z",
    "desc": "We’re bringing the House Party vibes early today, with Shantan Wantan Ichiban on the tools for a filthy Friday Mix! Available until 10 Jan.",
@@ -51,5 +62,5 @@
  ],
  "kind": "abc",
  "name": "Friday Mix with Dave Woodhead and Kailyn Crabbe",
- "updatedAt": "2026-12-13T07:59:16Z"
+ "updatedAt": "2026-12-18T16:10:10Z"
 }

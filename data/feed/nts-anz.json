@@ -5,6 +5,16 @@
  "id": "nts-anz",
  "items": [
   {
+   "date": "2026-12-17T17:00:00Z",
+   "desc": "Anz runs the spectrum of bass music and club sounds every month from the Manchester studio - expect high energy bangers, big blends aplenty with lots of soul to boot.",
+   "id": "anz-17th-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/e45db1f5-59f3-4089-8d2d-1d505c7156ea_1797465600.jpeg",
+   "location": "Manchester",
+   "tags": "Breaks, House, Garage",
+   "title": "ANZ 10+: A DECADE+ OF DUBS (VOL. 1)",
+   "url": "https://www.nts.live/shows/anz/episodes/anz-17th-december-2026"
+  },
+  {
    "date": "2026-11-19T17:00:00Z",
    "desc": "Anz runs the spectrum of bass music and club sounds every month from the Manchester studio - expect high energy bangers, big blends aplenty with lots of soul to boot.",
    "id": "anz-19th-november-2026",
@@ -113,19 +123,9 @@
    "tags": "Deep House, Garage",
    "title": "Anz",
    "url": "https://www.nts.live/shows/anz/episodes/anz-29th-may-2025"
-  },
-  {
-   "date": "2025-05-01T16:00:00Z",
-   "desc": "Anz runs the spectrum of bass music and club sounds every month from the Manchester studio - expect high energy bangers, big blends aplenty with lots of soul to boot.",
-   "id": "anz-1st-may-2025",
-   "image": "https://media.ntslive.co.uk/resize/400x400/60e1fef8-5841-4489-8e99-b27c4f60c6ec_1488844800.jpeg",
-   "location": "Manchester",
-   "tags": "Soul, Boogie, Classic Disco",
-   "title": "Anz",
-   "url": "https://www.nts.live/shows/anz/episodes/anz-1st-may-2025"
   }
  ],
  "kind": "nts",
  "name": "Anz",
- "updatedAt": "2026-11-21T00:49:16Z"
+ "updatedAt": "2026-12-18T16:10:10Z"
 }

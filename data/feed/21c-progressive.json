@@ -5,6 +5,16 @@
  "id": "21c-progressive",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2446678974-21cprogressivehouse-jamie-stevens-fergus-alexander.mp3",
+   "date": "2026-12-18T07:15:27Z",
+   "desc": "More than 20 years of friendship and a conversation at the inaugural Balance Festival culminated in Jamie Stevens and Fergus Alexander’s first ever B2B and the sold-out return of Brisbane underground institution Logic. Following the opening two hours from BPM and Mike Redfern, Jamie and Fergus took over for three hours of progressive underground, extending their set by almost another hour to close out the night. Recorded live in full at The Fitzgerald and presented by event partner 21C Progressive House.",
+   "duration": "03:52:08",
+   "id": "tag:soundcloud-2010:tracks-2446678974",
+   "image": "https://i1.sndcdn.com/artworks-Ywn2OJdy5jsZ3kdO-C58GjA-t3000x3000.jpg",
+   "title": "Jamie Stevens & Fergus Alexander (B2B) - Recorded live at Logic",
+   "url": "https://soundcloud.com/21cprogressivehouse/jamie-stevens-fergus-alexander"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2448463212-21cprogressivehouse-bpm-and-mike-redfern-recoded.mp3",
    "date": "2026-12-17T14:12:57Z",
    "desc": "Logic Brisbane | BPM & Mike Redfern | Live at The Fitzgerald | 10 October 2026 Brisbane underground institution Logic returned from a lengthy hiatus with a sold-out party at The Fitzgerald, bringing together the original crew and a crowd with a formidable knowledge of underground music. BPM and Mike Redfern take care of the opening two hours, playing individual sets before combining for a final half hour B2B ahead of Jamie Stevens and Fergus Alexander. Recorded live at The Fitzgerald and presented by event partner 21C Progressive House.",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-4z0Oi6PFWRYl4HlL-PnZCyA-t3000x3000.jpg",
    "title": "Summer Series | Dave Walker",
    "url": "https://soundcloud.com/21cprogressivehouse/summer-series-dave-walker"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2343064493-21cprogressivehouse-summer-series-fergus-alexander.mp3",
-   "date": "2026-06-20T14:04:25Z",
-   "desc": "The Summer Series by 21CPH is a collection of mixes released over the summer, recorded specifically for those long and lazy afternoons in the sun, whether its poolside or beachside, we've got the perfect groove for your long, blissful summer days. SS001 is programmed and recorded by Aussie DJ, Fergus Alexander. 1. Framewerk – Schiller (Ruhe) (Chillout Mix) [Capital Heaven] 2. Framewerk - Schiller (Ruhe) (Breaks Mix) [Capital Heaven] 3. Because of Art - Pray (Extended Mix) [Stress Records] 4. Connor Mac - Sunbather (Ranj Kaler Remix) [Late Night Music] 5. Audioglider - One Foot In The Rave (Or…",
-   "duration": "01:09:26",
-   "id": "tag:soundcloud-2010:tracks-2343064493",
-   "image": "https://i1.sndcdn.com/artworks-plp6yjJK3YwT93tL-psHLvA-t3000x3000.jpg",
-   "title": "Summer Series | Fergus Alexander",
-   "url": "https://soundcloud.com/21cprogressivehouse/summer-series-fergus-alexander"
   }
  ],
  "kind": "rss",
  "name": "21C Progressive House",
- "updatedAt": "2026-12-17T22:50:28Z"
+ "updatedAt": "2026-12-18T16:10:10Z"
 }

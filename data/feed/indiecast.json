@@ -5,6 +5,16 @@
  "id": "indiecast",
  "items": [
   {
+   "audio": "https://rss.art19.com/episodes/d52f64da-aea5-4459-ac45-f76514e66255.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+   "date": "2026-12-18T09:00:00Z",
+   "desc": "Steven and Ian hand out their annual awards for the people and things they liked talking about most this year. See Privacy Policy at https://art19.com/privacy and California Privacy Notice at https://art19.com/privacy#do-not-sell-my-info .",
+   "duration": "01:10:38",
+   "id": "gid:--art19-episode-locator-V0-zokNQo4eSvTfkcAu-Y6htE_PwKz8FVf2wL8fCim_pfY",
+   "image": "https://content.production.cdn.art19.com/images/da/43/75/92/da437592-56cf-4ffe-a3f7-b4ea9c09763f/36e5f1f0a5699816a44ee7ea00782df6fe78647d2c584ccaa453da6870288d8d6b1148ee3f3226374e794c86bdd8c9fd5931dfa77dd40adbf9b5407425bd7271.jpeg",
+   "title": "The 2026 Indiecasties",
+   "url": "https://rss.art19.com/episodes/d52f64da-aea5-4459-ac45-f76514e66255.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
+  },
+  {
    "audio": "https://rss.art19.com/episodes/d379419f-aac6-4e2d-8f0c-d6658fb60903.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
    "date": "2026-12-11T09:00:00Z",
    "desc": "After a brief conversation about Phoebe Bridgers likening Cameron Winter to Jesus (1:20), the guys talk about their favorite albums of the year (12:17). See Privacy Policy at https://art19.com/privacy and California Privacy Notice at https://art19.com/privacy#do-not-sell-my-info .",
@@ -243,19 +253,9 @@
    "image": "https://content.production.cdn.art19.com/images/da/43/75/92/da437592-56cf-4ffe-a3f7-b4ea9c09763f/36e5f1f0a5699816a44ee7ea00782df6fe78647d2c584ccaa453da6870288d8d6b1148ee3f3226374e794c86bdd8c9fd5931dfa77dd40adbf9b5407425bd7271.jpeg",
    "title": "Assessing the Legacies of Beck and Jack White",
    "url": "https://rss.art19.com/episodes/42b4989a-7765-4b54-8e33-fd7461049f55.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
-  },
-  {
-   "audio": "https://rss.art19.com/episodes/d37d7387-7a85-4da2-b17f-66bab5f42d0a.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-   "date": "2026-07-10T08:00:00Z",
-   "desc": "The guys begin with Steven questioning Ian over whether his Belgian wife is to blame for the U.S. losing the World Cup match to Belgium, the most controversial Sportscast yet (1:06). Then they discuss the buzzed-about album \"My Skyscraper\" by Nirosta Steel, an unlikely critical hit by a 69-year-old former collaborator of the late, great Arthur Russell (11:36). After they talk about the week's new releases, including albums by Jack White and Panda Bear & Sonic Boom (32:55), followed by the latest Fantasy Albums Draft (41:34), featuring upcoming releases from Phoebe Bridgers, Gilla Band, L'Rain…",
-   "duration": "01:02:59",
-   "id": "gid:--art19-episode-locator-V0-9jIlp2y2xUldVNf4fmNjQ2Aatvg81tQeE0eGQIQXiHo",
-   "image": "https://content.production.cdn.art19.com/images/da/43/75/92/da437592-56cf-4ffe-a3f7-b4ea9c09763f/36e5f1f0a5699816a44ee7ea00782df6fe78647d2c584ccaa453da6870288d8d6b1148ee3f3226374e794c86bdd8c9fd5931dfa77dd40adbf9b5407425bd7271.jpeg",
-   "title": "Is Nirosta Steel The \"Underdog\" Indie Phenom Of 2026? Plus: The Fantasy Albums Draft for Q3",
-   "url": "https://rss.art19.com/episodes/d37d7387-7a85-4da2-b17f-66bab5f42d0a.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
   }
  ],
  "kind": "rss",
  "name": "Indiecast",
- "updatedAt": "2026-12-11T09:46:01Z"
+ "updatedAt": "2026-12-18T16:10:10Z"
 }

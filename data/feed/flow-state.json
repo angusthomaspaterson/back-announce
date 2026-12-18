@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-18T08:02:38Z",
+   "desc": "It’s Friday so we’re listening to something more upbeat.",
+   "duration": null,
+   "id": "https:--www.flowstate.fm-p-justice",
+   "image": "https://substackcdn.com/image/fetch/$s_!YgIY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F007628b8-efc5-4a79-9b08-f71280e00de4_1200x1200.jpeg",
+   "title": "Justice",
+   "url": "https://www.flowstate.fm/p/justice"
+  },
+  {
+   "audio": null,
    "date": "2026-12-17T08:02:02Z",
    "desc": "Today we’re listening to Pete Jolly, an American pianist and composer from New Haven.",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!TegV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F112e3a16-5658-4197-a9d5-fcd6205751f2_1200x1200.jpeg",
    "title": "Time Wharp",
    "url": "https://www.flowstate.fm/p/time-wharp-ffc"
-  },
-  {
-   "audio": null,
-   "date": "2026-11-18T08:02:52Z",
-   "desc": "Today we’re listening to Elvar Smári, an Icelandic composer based in Reykjavík.",
-   "duration": null,
-   "id": "https:--www.flowstate.fm-p-elvar-smari",
-   "image": "https://substackcdn.com/image/fetch/$s_!x8Sl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F07503ecc-85ec-4bea-b9d7-9a396cf116ab_1008x1266.png",
-   "title": "Elvar Smári",
-   "url": "https://www.flowstate.fm/p/elvar-smari"
   }
  ],
  "kind": "rss",
  "name": "Flow State",
- "updatedAt": "2026-12-17T22:50:28Z"
+ "updatedAt": "2026-12-18T16:10:10Z"
 }
