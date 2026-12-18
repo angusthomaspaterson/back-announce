@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-18T08:03:59Z",
+   "desc": "Some year-end reflections and the obligatory list",
+   "duration": null,
+   "id": "https:--www.zensounds.de-p-the-top-15-albums-2026",
+   "image": "https://substackcdn.com/image/fetch/$s_!MUkm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F170d37bf-eafd-44f0-bb82-1c44596c8f9f_6912x4608.jpeg",
+   "title": "The Top 15 Albums of 2026",
+   "url": "https://www.zensounds.de/p/the-top-15-albums-2026"
+  },
+  {
+   "audio": null,
    "date": "2026-12-15T08:14:37Z",
    "desc": "The signalwave newcomer on sampling porn soundtracks and the inherent queerness of her work",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!jyo8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4e5de907-0160-49ef-a382-973176153a27_3806x2548.jpeg",
    "title": "Vapor Talks #46: ⦓🍊⦔ タンジェリン (Kagoshima Tangerine)",
    "url": "https://www.zensounds.de/p/vapor-talks-46-kagoshima-tangerine"
-  },
-  {
-   "audio": null,
-   "date": "2026-10-12T08:08:16Z",
-   "desc": "10 albums that offer a healthy alternative to slop-filled streaming playlists",
-   "duration": null,
-   "id": "https:--www.zensounds.de-p-vaporbreaks-retro-ambient-jungle",
-   "image": "https://substackcdn.com/image/fetch/$s_!yCJa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F18e94373-7cd8-4f25-9878-62a3175c289e_6720x4259.jpeg",
-   "title": "Vaporbreaks: Retro Ambient Jungle for Non-Existing Video Games",
-   "url": "https://www.zensounds.de/p/vaporbreaks-retro-ambient-jungle"
   }
  ],
  "kind": "rss",
  "name": "zensounds (Stephan Kunze)",
- "updatedAt": "2026-12-16T02:27:54Z"
+ "updatedAt": "2026-12-18T16:09:44Z"
 }
