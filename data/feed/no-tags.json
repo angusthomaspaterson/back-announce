@@ -5,6 +5,16 @@
  "id": "no-tags",
  "items": [
   {
+   "audio": "https://api.substack.com/feed/podcast/229657580/9ae5e9bb63f6982f80eaba71134f0ce6.mp3",
+   "date": "2026-12-17T13:54:04Z",
+   "desc": "Seasoned Taganistas know the drill: as is December tradition, we’re joined by our in-house oracle Henry Bruce Jones to talk through the key albums and trends of the last 12 months. Was this the year meta-pop became cliché? What was in the water to spawn this many good dub-techno records? And why won’t these kids just rap on the beat ? We tackled these questions and more. For the full written list of everything covered as well as our personal lists, make sure you're signed up to our newsletter . We want to hear your highlights! Tell us your most loved and hated releases, films, trends and CDJ-…",
+   "duration": "7383",
+   "id": "substack:post:229657580",
+   "image": "https://substackcdn.com/feed/podcast/2037294/post/229657580/cf598a302c26eaf7828fcc56913a3bf1.jpg",
+   "title": "78: The best music of 2026",
+   "url": "https://notagspodcast.substack.com/p/78-the-best-2026-releases-you-still"
+  },
+  {
    "audio": "https://api.substack.com/feed/podcast/228315035/3fe7d586ff4e3922f1bb15a37c7a2544.mp3",
    "date": "2026-12-09T16:58:54Z",
    "desc": "For our final interview of 2026, we pinned down our Man of the Year. Kibo has been UK rap’s most reliable clip machine for some time now – maybe you first encountered him stopping Skepta in his tracks , or heard Dave calling him superhuman . Dedicated to the art of show-stealing, the North-West London MC is acutely aware that a well-timed catchphrase or pose can be just as powerful as his considerable technical ability. Can you tell he’s a wrestling fan? But conquering ciphers and radio sets is only half of the story with Kibo. On his ambitious debut album, Kwengletaria: Ragamyff, he cements …",
@@ -243,19 +253,9 @@
    "image": "https://substackcdn.com/feed/podcast/2037294/post/174620772/de65fe1b7377b7c66029a0bd2249bfd5.jpg",
    "title": "54: Flags, football shirts and indie nationalism",
    "url": "https://notagspodcast.substack.com/p/54-flags-football-shirts-and-indie"
-  },
-  {
-   "audio": "https://api.substack.com/feed/podcast/173298700/74d5d5715deaf98a96992d33ddf83eeb.mp3",
-   "date": "2025-09-11T11:47:10Z",
-   "desc": "We all know that hardcore will never die – but do we really know what hardcore is? As a music journalist for 15 years and raver for much longer, Holly Dicker is no stranger to documenting dance music’s heaviest, gnarliest and speediest niches – but in Dance or Die: A History of Hardcore , she attempts to finally answer that big question. From the pioneering hardware assault developed in Frankfurt and Berlin, to London’s grubbiest squat raves, Dutch intercity gabber rivalries and Scotland’s ‘tartan techno’ explosion, Dance or Die is a historical map of hardcore in its many forms. Holly dials i…",
-   "duration": "6409",
-   "id": "substack:post:173298700",
-   "image": "https://substackcdn.com/feed/podcast/2037294/post/173298700/56195a9279690b622b6cda1851b68f0e.jpg",
-   "title": "53: Holly Dicker will be the last hardcore raver standing",
-   "url": "https://notagspodcast.substack.com/p/53-holly-dicker-dance-or-die"
   }
  ],
  "kind": "rss",
  "name": "No Tags",
- "updatedAt": "2026-12-09T21:30:07Z"
+ "updatedAt": "2026-12-18T02:37:57Z"
 }
