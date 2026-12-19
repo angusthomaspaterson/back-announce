@@ -5,6 +5,16 @@
  "id": "bbc-gilles-peterson",
  "items": [
   {
+   "date": "2026-12-19T18:00:00Z",
+   "desc": "On BBC Sounds until 19 Jan. Gilles invites Brooklyn-based experimental music collective Standing on the Corner to the Session Room to record three tracks for the show. Led by musician and vocalist Gio Escobar, SOTC released their third studio album, Standing on the Corner II, in September, blending hip-hop, neo-soul, and avant-garde music. Elsewhere in the show, Jamz Supernova jumps in the studio to share some of her favourite tracks from 2026, and American guitarist and composer Mei Semones talks about her upcoming album, Howl, blending bossa nova with jazz-pop and indie-rock vibes. Produced…",
+   "duration": "10800",
+   "id": "m0035hcp",
+   "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0lxz1hx.jpg",
+   "title": "Standing On The Corner in session",
+   "until": "2027-01-18T18:00:00Z",
+   "url": "https://www.bbc.co.uk/sounds/play/m0035hcp"
+  },
+  {
    "date": "2026-12-12T18:00:00Z",
    "desc": "On BBC Sounds until 12 Jan. Gilles shares a selection of new finds from his recent travels Down Under and presents a special Cheapo Cheapo from Melbourne’s Northside Records: three banger albums under a fiver, as picked by the shop owner, Chris Gill. Plus, new music from Nboj Tespo, Juicy J, DJ Harrison, and a tribute to the late Maceo Parker. Produced by Reduced Listening for BBC Radio 6 Music.",
    "duration": "10800",
@@ -47,5 +57,5 @@
  ],
  "kind": "bbc",
  "name": "Gilles Peterson on 6 Music",
- "updatedAt": "2026-12-15T14:41:48Z"
+ "updatedAt": "2026-12-19T22:13:31Z"
 }

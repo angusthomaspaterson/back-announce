@@ -5,6 +5,16 @@
  "id": "nts-kevin-saunderson",
  "items": [
   {
+   "date": "2026-12-18T21:00:00Z",
+   "desc": "Journeys through the past, present, and future of dance culture with The co-founder of techno and elevator of house music, Kevin Saunderson. Expect deep blends of house, techno, electro, and disco alongside stories of the scenes and sounds that shaped them. From the host: \"An hour of Juan Atkins' music in tribute to my brother, the Originator: Cybotron, Model 500, Channel One, Infiniti, plus Big Fun and Good Life, two Inner City records Juan made happen. Thank you Juan, rest in power.\"",
+   "id": "kevin-saunderson-18th-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/4044903e-345b-4074-a697-4482256a4531_1797552000.jpeg",
+   "location": "Detroit",
+   "tags": "Electro, Detroit Techno",
+   "title": "Origins w/ Kevin Saunderson - Tribute to Juan Atkins",
+   "url": "https://www.nts.live/shows/kevin-saunderson/episodes/kevin-saunderson-18th-december-2026"
+  },
+  {
    "date": "2026-10-23T20:00:00Z",
    "desc": "Journeys through the past, present, and future of dance culture with The co-founder of techno and elevator of house music, Kevin Saunderson. Expect deep blends of house, techno, electro, and disco alongside stories of the scenes and sounds that shaped them. From the host: \"Recorded live at Woo Club in Naples, Italy, and sent your way from ADE in Amsterdam. New E-Dancer cuts incl. Dantiez's Go Deep remix of Detroit, Inner City's Future (Kenny Larkin) and Good Life (House Of Virus), plus Niko Marks, Deetron, Benjamin Damage and Ten City x Floorplan.\"",
    "id": "kevin-saunderson-23rd-october-2026",
@@ -87,5 +97,5 @@
  ],
  "kind": "nts",
  "name": "Origins w/ Kevin Saunderson",
- "updatedAt": "2026-10-24T21:38:39Z"
+ "updatedAt": "2026-12-19T22:13:31Z"
 }

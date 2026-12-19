@@ -5,6 +5,50 @@
  "id": "triplej-mix-up",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rh/Z/iv.mp3",
+   "date": "2026-12-19T14:00:00Z",
+   "desc": "Eora/Sydney’s Killian celebrates her debut EP ‘hex’ with a set full of leftfield club sounds and local heat. Available until 18 Jan.",
+   "duration": "3640",
+   "id": "107501412",
+   "image": "https://live-production.wcms.abc-cdn.net.au/65d712c6dc694fea410ed86c2ae7b467?impolicy=wcms_crop_resize&cropH=1346&cropW=2392&xPos=0&yPos=671&width=862&height=485&imformat=generic",
+   "title": "Mix Up: Killian",
+   "until": "2027-01-18T14:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/mix-up/killian-djset-2026/107501412"
+  },
+  {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rh/Z/it.mp3",
+   "date": "2026-12-19T13:00:00Z",
+   "desc": "Boorloo/Perth's KT throws down global club beats and bumping house sounds ahead of Wildlands Festival! Available until 18 Jan.",
+   "duration": "3766",
+   "id": "107495880",
+   "image": "https://live-production.wcms.abc-cdn.net.au/cbfd13c0904662c97543b66bb0651e09?impolicy=wcms_crop_resize&cropH=826&cropW=1469&xPos=0&yPos=532&width=862&height=485&imformat=generic",
+   "title": "Mix Up: KT",
+   "until": "2027-01-18T13:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/mix-up/kt-djset-2026/107495880"
+  },
+  {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rh/Z/is.mp3",
+   "date": "2026-12-19T12:00:00Z",
+   "desc": "NYC's Layton Giordani drops stomping house and techno bangers on Mix Up! Available until 18 Jan.",
+   "duration": "3720",
+   "id": "107495876",
+   "image": "https://live-production.wcms.abc-cdn.net.au/ea58c7099c3b508f4d311a58ffc28c8c?impolicy=wcms_crop_resize&cropH=921&cropW=1638&xPos=0&yPos=256&width=862&height=485&imformat=generic",
+   "title": "Mix Up: Layton Giordani",
+   "until": "2027-01-18T12:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/mix-up/laytongiordani-djset-2026/107495876"
+  },
+  {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rh/Z/io.mp3",
+   "date": "2026-12-19T11:00:00Z",
+   "desc": "UK-based producer and DJ Riordan brings party pumpers to the airwaves ahead of his Aussie tour dates. Available until 18 Jan.",
+   "duration": "3610",
+   "id": "107495874",
+   "image": "https://live-production.wcms.abc-cdn.net.au/5122ca141cae4997e88796148f25076d?impolicy=wcms_crop_resize&cropH=1875&cropW=3333&xPos=0&yPos=1053&width=862&height=485&imformat=generic",
+   "title": "Mix Up: Riordan",
+   "until": "2027-01-18T11:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/mix-up/riodan-djset-2026/107495874"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/r9/Z/pb.mp3",
    "date": "2026-12-12T14:00:00Z",
    "desc": "This set from London’s TSHA was so nice, we had to play it twice! Available until 11 Jan.",
@@ -69,53 +113,9 @@
    "title": "Mix Up: NOE",
    "until": "2027-01-04T13:00:00Z",
    "url": "https://www.abc.net.au/triplej/programs/mix-up/noe-djset-2026/107446128"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r3/Z/v7.mp3",
-   "date": "2026-12-05T12:00:00Z",
-   "desc": "London’s Saint Ludo throws down the finest UKG, bassline and breakbeat from her USB ahead of her summer festival szn takeover! Available until 4 Jan.",
-   "duration": "3612",
-   "id": "107446126",
-   "image": "https://live-production.wcms.abc-cdn.net.au/7a59c14e96dabe05cc0265cdbd8d3121?impolicy=wcms_crop_resize&cropH=1125&cropW=2000&xPos=0&yPos=239&width=862&height=485&imformat=generic",
-   "title": "Mix Up: Saint Ludo",
-   "until": "2027-01-04T12:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/mix-up/saintludo-djset-2026/107446126"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r3/Z/uu.mp3",
-   "date": "2026-12-05T11:00:00Z",
-   "desc": "California-based DJ and producer Jackie Hollander brings driving melodies and club bangers to the booth ahead of her Aus shows! Available until 4 Jan.",
-   "duration": "3465",
-   "id": "107446122",
-   "image": "https://live-production.wcms.abc-cdn.net.au/16d6e9828484d69ce8bdee0a5b3cd88c?impolicy=wcms_crop_resize&cropH=2184&cropW=3883&xPos=62&yPos=446&width=862&height=485&imformat=generic",
-   "title": "Mix Up: Jackie Hollander",
-   "until": "2027-01-04T11:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/mix-up/jackiehollander-djset-2026/107446122"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qr/Z/rg.mp3",
-   "date": "2026-11-28T14:00:00Z",
-   "desc": "Naarm/Melbourne’s Lex joins Mix Up for a deep dive into dub, tech house and percussion. Available until 28 Dec.",
-   "duration": "3914",
-   "id": "107421168",
-   "image": "https://live-production.wcms.abc-cdn.net.au/32b1ef7218f1d27b213f5e03e0e5b98e?impolicy=wcms_crop_resize&cropH=540&cropW=960&xPos=0&yPos=287&width=862&height=485&imformat=generic",
-   "title": "Mix Up: Lex",
-   "until": "2026-12-28T14:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/mix-up/lex-djset-2026/107421168"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qr/Z/qc.mp3",
-   "date": "2026-11-28T13:00:00Z",
-   "desc": "London’s Silkie takes over Mix Up with dubstep, jazz, and a sprinkle of grime. Available until 28 Dec.",
-   "duration": "3625",
-   "id": "107421160",
-   "image": "https://live-production.wcms.abc-cdn.net.au/93eae0e28512f7b61ec2814c88c96bb7?impolicy=wcms_crop_resize&cropH=2250&cropW=4000&xPos=0&yPos=703&width=862&height=485&imformat=generic",
-   "title": "Mix Up: Silkie",
-   "until": "2026-12-28T13:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/mix-up/silkie-djset-2026/107421160"
   }
  ],
  "kind": "abc",
  "name": "Mix Up with Kailyn Crabbe",
- "updatedAt": "2026-12-12T21:30:30Z"
+ "updatedAt": "2026-12-19T22:13:31Z"
 }

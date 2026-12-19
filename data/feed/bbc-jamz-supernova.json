@@ -5,6 +5,16 @@
  "id": "bbc-jamz-supernova",
  "items": [
   {
+   "date": "2026-12-19T15:00:00Z",
+   "desc": "On BBC Sounds until 18 Jan. Carolina Riaño joins Jamz Supernova to talk about Canto Diáspora, the Berlin women's choir with around 40 voices, most of them from Latin America. Carolina is a Colombian singer who moved to Germany at 20 to study classical singing. Canto Diáspora, which she founded and directs, works very differently. There's no sheet music. The group rehearses in a circle and picks up songs by ear, listening and singing back. Carolina wanted to show that you don't need vocal training to make powerful music together. Their self-titled debut album is out now on Man Recordings, prod…",
+   "duration": "7200",
+   "id": "m0035hck",
+   "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0lxz3zf.jpg",
+   "title": "with Canto Diaspora",
+   "until": "2027-01-18T15:00:00Z",
+   "url": "https://www.bbc.co.uk/sounds/play/m0035hck"
+  },
+  {
    "date": "2026-12-12T15:00:00Z",
    "desc": "On BBC Sounds until 11 Jan. Jamz is joined on the show by CCCC, the new duo of Italian singer-songwriter Chiara Civello and producer Clap! Clap!, to talk about their self-titled debut album. It moves through slow-motion house, broken beat, R&B and jazz, with one song sung in Sicilian and another that began as a letter to Brazilian writer Clarice Lispector. It's also the first release on Chiara's new label, Quarter Moon Records. Produced by BBC Audio for BBC Radio 6 Music",
    "duration": "7200",
@@ -47,5 +57,5 @@
  ],
  "kind": "bbc",
  "name": "Jamz Supernova",
- "updatedAt": "2026-12-15T14:41:48Z"
+ "updatedAt": "2026-12-19T22:13:31Z"
 }

@@ -1,6 +1,102 @@
 {
  "items": [
   {
+   "d": "2026-12-19T18:00:00Z",
+   "g": "BBC",
+   "s": "Gilles Peterson on 6 Music",
+   "sid": "bbc-gilles-peterson",
+   "t": "Standing On The Corner in session",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035hcp"
+  },
+  {
+   "d": "2026-12-19T15:00:00Z",
+   "g": "BBC",
+   "s": "Jamz Supernova",
+   "sid": "bbc-jamz-supernova",
+   "t": "with Canto Diaspora",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035hck"
+  },
+  {
+   "d": "2026-12-19T14:00:00Z",
+   "g": "triple j",
+   "s": "Mix Up with Kailyn Crabbe",
+   "sid": "triplej-mix-up",
+   "t": "Mix Up: Killian",
+   "u": "https://www.abc.net.au/triplej/programs/mix-up/killian-djset-2026/107501412"
+  },
+  {
+   "d": "2026-12-19T13:00:00Z",
+   "g": "triple j",
+   "s": "Mix Up with Kailyn Crabbe",
+   "sid": "triplej-mix-up",
+   "t": "Mix Up: KT",
+   "u": "https://www.abc.net.au/triplej/programs/mix-up/kt-djset-2026/107495880"
+  },
+  {
+   "d": "2026-12-19T12:00:00Z",
+   "g": "triple j",
+   "s": "Mix Up with Kailyn Crabbe",
+   "sid": "triplej-mix-up",
+   "t": "Mix Up: Layton Giordani",
+   "u": "https://www.abc.net.au/triplej/programs/mix-up/laytongiordani-djset-2026/107495876"
+  },
+  {
+   "d": "2026-12-19T11:00:00Z",
+   "g": "triple j",
+   "s": "Mix Up with Kailyn Crabbe",
+   "sid": "triplej-mix-up",
+   "t": "Mix Up: Riordan",
+   "u": "https://www.abc.net.au/triplej/programs/mix-up/riodan-djset-2026/107495874"
+  },
+  {
+   "d": "2026-12-19T07:00:00Z",
+   "g": "triple j",
+   "s": "House Party with Shantan Wantan Ichiban and Latifa Tee",
+   "sid": "triplej-house-party",
+   "t": "House Party, 19 Dec",
+   "u": "https://www.abc.net.au/triplej/programs/house-party/house-party/107494750"
+  },
+  {
+   "d": "2026-12-19T02:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Essential Mix",
+   "sid": "bbc-radio-1s-essential-mix",
+   "t": "Jacques Greene",
+   "u": "https://www.bbc.co.uk/sounds/play/m003564r"
+  },
+  {
+   "d": "2026-12-19T01:00:00Z",
+   "g": "BBC",
+   "s": "6 Music's Rave Forever",
+   "sid": "bbc-6-musics-rave-forever",
+   "t": "20 years of Warehouse Project",
+   "u": "https://www.bbc.co.uk/sounds/play/m00356gn"
+  },
+  {
+   "d": "2026-12-19T00:00:00Z",
+   "g": "Progressive & Trance",
+   "s": "Balance Music (Selections)",
+   "sid": "balance-music",
+   "t": "Balance Selections 396: ZAC",
+   "u": "https://soundcloud.com/balance-series/balance-selections-396-zac"
+  },
+  {
+   "d": "2026-12-19T00:00:00Z",
+   "g": "BBC",
+   "s": "The 6 Mix with Mary Anne Hobbs",
+   "sid": "bbc-the-6-mix-with-mary-anne-hobbs",
+   "t": "Queermas takeover with HAAi",
+   "u": "https://www.bbc.co.uk/sounds/play/m00356gl"
+  },
+  {
+   "d": "2026-12-18T22:00:00Z",
+   "g": "Bass & DnB",
+   "s": "DEEP MEDi",
+   "sid": "nts-deep-medi",
+   "t": "DEEP MEDi - 2026 Wrap",
+   "u": "https://www.nts.live/shows/deep-medi/episodes/deep-medi-18th-december-2026"
+  },
+  {
    "d": "2026-12-18T22:00:00Z",
    "g": "BBC",
    "s": "Radio 1's Future Dance with Sarah Story",
@@ -15,6 +111,30 @@
    "sid": "group-therapy",
    "t": "Group Therapy 708 with Above & Beyond and Dan Stone",
    "u": "https://www.mixcloud.com/aboveandbeyond/group-therapy-708-with-above-beyond-and-dan-stone/"
+  },
+  {
+   "d": "2026-12-18T21:00:00Z",
+   "g": "NTS",
+   "s": "Origins w/ Kevin Saunderson",
+   "sid": "nts-kevin-saunderson",
+   "t": "Origins w/ Kevin Saunderson - Tribute to Juan Atkins",
+   "u": "https://www.nts.live/shows/kevin-saunderson/episodes/kevin-saunderson-18th-december-2026"
+  },
+  {
+   "d": "2026-12-18T17:09:23Z",
+   "g": "Radio",
+   "s": "Bandcamp Radio",
+   "sid": "bandcamp-radio",
+   "t": "Best Of 2026",
+   "u": "https://bandcamp.com/radio/1034"
+  },
+  {
+   "d": "2026-12-18T16:17:23Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "Shane Butler, “Heavy Debt”",
+   "u": "https://daily.bandcamp.com/album-of-the-day/shane-butler-heavy-debt-review"
   },
   {
    "d": "2026-12-18T16:00:46Z",
@@ -34,139 +154,16 @@
    "u": "http://www.bbc.co.uk/programmes/p0psk770"
   },
   {
-   "d": "2026-12-18T09:00:00Z",
-   "g": "Podcasts",
-   "s": "Indiecast",
-   "sid": "indiecast",
-   "sp": "Indiecast The 2026 Indiecasties",
-   "t": "The 2026 Indiecasties",
-   "u": "https://rss.art19.com/episodes/d52f64da-aea5-4459-ac45-f76514e66255.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
-  },
-  {
-   "d": "2026-12-18T08:03:59Z",
-   "g": "Writing",
-   "s": "zensounds (Stephan Kunze)",
-   "sid": "zensounds",
-   "t": "The Top 15 Albums of 2026",
-   "u": "https://www.zensounds.de/p/the-top-15-albums-2026"
-  },
-  {
-   "d": "2026-12-18T08:02:38Z",
-   "g": "Writing",
-   "s": "Flow State",
-   "sid": "flow-state",
-   "t": "Justice",
-   "u": "https://www.flowstate.fm/p/justice"
-  },
-  {
-   "d": "2026-12-18T08:00:58Z",
-   "g": "Radio",
-   "s": "Soulection Radio",
-   "sid": "soulection",
-   "t": "Show #757 (Lelynd Darkes Takeover) | (Future Beats, Global Sounds, & R&B)",
-   "u": "https://soundcloud.com/soulection/show-757"
-  },
-  {
-   "d": "2026-12-18T08:00:00Z",
-   "g": "Double J",
-   "s": "The Block Party with Hau Latukefu",
-   "sid": "doublej-the-block-party",
-   "t": "The Block Party, 18 Dec",
-   "u": "https://www.abc.net.au/listen/programs/the-block-party/the-block-party/107466338"
-  },
-  {
-   "d": "2026-12-18T07:15:27Z",
-   "g": "Progressive & Trance",
-   "s": "21C Progressive House",
-   "sid": "21c-progressive",
-   "t": "Jamie Stevens & Fergus Alexander (B2B) - Recorded live at Logic",
-   "u": "https://soundcloud.com/21cprogressivehouse/jamie-stevens-fergus-alexander"
-  },
-  {
-   "d": "2026-12-18T07:00:00Z",
-   "g": "triple j",
-   "s": "House Party with Shantan Wantan Ichiban and Latifa Tee",
-   "sid": "triplej-house-party",
-   "t": "House Party, 18 Dec",
-   "u": "https://www.abc.net.au/triplej/programs/house-party/house-party/107493302"
-  },
-  {
-   "d": "2026-12-18T06:00:00Z",
-   "g": "Podcasts",
-   "s": "Sound Opinions",
-   "sid": "sound-opinions",
-   "sp": "Sound Opinions The Best Albums of 2026",
-   "t": "The Best Albums of 2026",
-   "u": "https://sound-opinions-0YBNbAs3.simplecast.com/episodes/the-best-albums-of-2026-V7L4PF2Y"
-  },
-  {
-   "d": "2026-12-18T05:59:56Z",
-   "g": "Progressive & Trance",
-   "s": "Gai Barone: Patterns",
-   "sid": "gai-barone-patterns",
-   "t": "Patterns 731",
-   "u": "https://soundcloud.com/gai-barone/patterns-731"
-  },
-  {
-   "d": "2026-12-18T04:00:28Z",
-   "g": "Radio",
-   "s": "RTRFM / RTR2 mixes",
-   "sid": "rtr2",
-   "t": "8theclub Mixology Ep. 8 w/ Graham",
-   "u": "https://soundcloud.com/rtrfm-92-1/8theclub-mixology-ep8-graham"
-  },
-  {
-   "d": "2026-12-18T03:00:00Z",
-   "g": "triple j",
-   "s": "Friday Mix with Dave Woodhead and Kailyn Crabbe",
-   "sid": "triplej-friday-mix",
-   "t": "Friday Mix: Dave Woodhead",
-   "u": "https://www.abc.net.au/triplej/programs/friday-mix/davewoodhead-djset-2026/107517338"
-  },
-  {
-   "d": "2026-12-18T01:00:00Z",
-   "g": "BBC",
-   "s": "The Residency on Radio 1 Dance",
-   "sid": "bbc-the-residency-on-radio-1-dance",
-   "t": "Kepler - Influences",
-   "u": "https://www.bbc.co.uk/sounds/play/m00357y5"
-  },
-  {
-   "d": "2026-12-17T23:00:00Z",
-   "g": "BBC",
-   "s": "BBC Introducing on Radio 1 Dance",
-   "sid": "bbc-introducing-on-radio-1-dance",
-   "t": "with Jaguar: The Introducing Dance 2026 wrap-up",
-   "u": "https://www.bbc.co.uk/sounds/play/m00357y3"
-  },
-  {
-   "d": "2026-12-17T21:00:00Z",
-   "g": "Bass & DnB",
-   "s": "Drum Poetry w/ Equinox & Dev/Null",
-   "sid": "nts-dj-persuasion",
-   "t": "Drum Poetry w/ Dev/Null [Best of 2026 Special]",
-   "u": "https://www.nts.live/shows/dj-persuasion/episodes/dj-persuasion-17th-december-2026"
-  },
-  {
-   "d": "2026-12-17T20:35:11Z",
-   "g": "Radio",
-   "s": "KEXP: In Our Headphones",
-   "sid": "in-our-headphones",
-   "sp": "KEXP: In Our Headphones The Black Tones on the Brilliance of Kelley Stoltz",
-   "t": "The Black Tones on the Brilliance of Kelley Stoltz",
-   "u": "https://omny.fm/shows/kexp-song-of-the-day/the-black-tones-on-the-brilliance-of-kelley-stoltz"
-  },
-  {
-   "d": "2026-12-17T17:18:23Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "PENPALS, “PENP4LS”",
-   "u": "https://daily.bandcamp.com/album-of-the-day/penpals-penp4ls-review"
+   "d": "2026-12-18T11:00:00Z",
+   "g": "NTS",
+   "s": "NTS In Focus",
+   "sid": "nts-in-focus",
+   "t": "In Focus: Neil Young",
+   "u": "https://www.nts.live/shows/in-focus/episodes/in-focus-neil-young-18th-december-2026"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 613,
+ "newCount": 623,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -232,5 +229,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-18T22:50:42Z"
+ "updated": "2026-12-19T22:13:31Z"
 }

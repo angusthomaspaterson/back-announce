@@ -5,6 +5,16 @@
  "id": "nts-in-focus",
  "items": [
   {
+   "date": "2026-12-18T11:00:00Z",
+   "desc": "A difficult artist to distill to a brief summary, Canadian songwriter Neil Young has lived many musical lives over the course of his six decades and counting career. He adopts styles and sounds on his own whims, drops them, and returns to them again, from intimate folk solo performer, to hard rock guitarist, to electronic experimenter and back. Growing up in a sleepy Winnipeg town, Young dropped out of school at an early age to pursue music, and has been workmanlike in his approach ever since, doggedly staying true to his beliefs - both creative and political. It's an attitude which has often…",
+   "id": "in-focus-neil-young-18th-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/f571d3cd-a5b8-4191-b3fa-50fc985d52bd_1797292800.jpeg",
+   "location": "",
+   "tags": "Folk, Classic Rock",
+   "title": "In Focus: Neil Young",
+   "url": "https://www.nts.live/shows/in-focus/episodes/in-focus-neil-young-18th-december-2026"
+  },
+  {
    "date": "2026-12-11T11:00:00Z",
    "desc": "One of the principal architects of the minimalist aesthetic, La Monte Young was among the true innovators of 20th century music, his rejection of traditional melody and structure in favor of hypnotic drone epics influencing not only the avant-garde music created in his wake, but also proving seminal in the development of punk, Krautrock and ambient. - Jason Arkenny (Allmusic)",
    "id": "in-focus-la-monte-young-11th-december-2026",
@@ -113,19 +123,9 @@
    "tags": "Experimental, Modern Classical, Minimalism",
    "title": "In Focus: Steve Reich",
    "url": "https://www.nts.live/shows/in-focus/episodes/in-focus-steve-reich-2nd-october-2026"
-  },
-  {
-   "date": "2026-09-25T10:00:00Z",
-   "desc": "In the mid 1970s, guitarist Kourosh Yaghmaei was the king of Iranian rock music - his records sold in the millions and he was internationally famous among the Iranian diaspora. But in 1979, following the Iranian revolution, his music was heavily censored and banned on the radio by the fundamentalist Iranian regime for it's psychedelic style, a sound considered too \"western\". Kourosh Yaghmaei's music could have been lost forever to wider audiences, but a relaxing in rules in the 1990s allowed Yaghmaei's music to be released once again. Selected by Lara Sarkissian.",
-   "id": "in-focus-kourosh-yaghmaei-25th-september-2026",
-   "image": "https://media.ntslive.co.uk/resize/400x400/3f894f88-12be-47a5-9e71-119ccfef3c78_1790294400.png",
-   "location": "Los Angeles",
-   "tags": "Psychedelic Rock",
-   "title": "In Focus: Kourosh Yaghmaei",
-   "url": "https://www.nts.live/shows/in-focus/episodes/in-focus-kourosh-yaghmaei-25th-september-2026"
   }
  ],
  "kind": "nts",
  "name": "NTS In Focus",
- "updatedAt": "2026-12-12T04:31:25Z"
+ "updatedAt": "2026-12-19T22:13:31Z"
 }
