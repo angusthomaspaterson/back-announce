@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "d": "2026-12-20T20:00:00Z",
+   "g": "BBC",
+   "s": "Mary Anne Hobbs",
+   "sid": "bbc-mary-anne-hobbs",
+   "t": "CHUFF x Rainy Miller",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035hlf"
+  },
+  {
    "d": "2026-12-20T15:43:20Z",
    "g": "Writing",
    "s": "Herb Sundays",
@@ -17,12 +25,85 @@
    "u": "https://toneglow.substack.com/p/film-show-078-nathan-donovan"
   },
   {
+   "d": "2026-12-20T06:00:00Z",
+   "g": "Progressive & Trance",
+   "s": "Resident by Hernan Cattaneo",
+   "sid": "resident",
+   "sp": "Resident by Hernan Cattaneo Resident / Episode 815 / December 19 2026",
+   "t": "Resident / Episode 815 / December 19 2026",
+   "u": "https://podcast.hernancattaneo.com/e/resident-episode-815-december-19-2026/"
+  },
+  {
+   "d": "2026-12-20T06:00:00Z",
+   "g": "triple j",
+   "s": "Blak Out with Nooky",
+   "sid": "triplej-blak-out",
+   "t": "Blak Out, 20 Dec",
+   "u": "https://www.abc.net.au/triplej/programs/blak-out/blak-out/107499438"
+  },
+  {
    "d": "2026-12-20T05:23:23Z",
    "g": "Writing",
    "s": "Bandcamp Daily",
    "sid": "bandcamp-daily",
    "t": "Justice, “Grand Theft Auto VI: Original Score”",
    "u": "https://daily.bandcamp.com/album-of-the-day/justice-grand-theft-auto-vi-original-score-review"
+  },
+  {
+   "d": "2026-12-20T04:00:00Z",
+   "g": "BBC",
+   "s": "Pete Tong's Hot Mix",
+   "sid": "bbc-pete-tongs-hot-mix",
+   "t": "Goom Gum",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035fpj"
+  },
+  {
+   "d": "2026-12-20T03:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Classic Essential Mix",
+   "sid": "bbc-radio-1s-classic-essential-mix",
+   "t": "Dom Dolla 2023",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035fpd"
+  },
+  {
+   "d": "2026-12-20T01:00:00Z",
+   "g": "BBC",
+   "s": "SHERELLE",
+   "sid": "bbc-sherelle",
+   "t": "The Sweatbox - with Nina Las Vegas",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035hd2"
+  },
+  {
+   "d": "2026-12-20T01:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1 Dance Drum & Bass Mix",
+   "sid": "bbc-radio-1-dance-drum-and-bass-mix",
+   "t": "Chilled D&B with Luke Gomm",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035fpb"
+  },
+  {
+   "d": "2026-12-20T00:30:00Z",
+   "g": "BBC",
+   "s": "SHERELLE",
+   "sid": "bbc-sherelle",
+   "t": "SHERELLE's 2026 Mixtape",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035hd0"
+  },
+  {
+   "d": "2026-12-20T00:30:00Z",
+   "g": "BBC",
+   "s": "Radio 1 Dance Drum & Bass Mix",
+   "sid": "bbc-radio-1-dance-drum-and-bass-mix",
+   "t": "Charlie Tee's Best of 2026 D&B Mix",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035fp8"
+  },
+  {
+   "d": "2026-12-19T21:00:00Z",
+   "g": "Bass & DnB",
+   "s": "Kara",
+   "sid": "rinse-kara",
+   "t": "Kara, 19 Dec 2026",
+   "u": "https://www.rinse.fm/episodes/kara-19-12-2026-2100"
   },
   {
    "d": "2026-12-19T18:00:00Z",
@@ -79,90 +160,10 @@
    "sid": "triplej-house-party",
    "t": "House Party, 19 Dec",
    "u": "https://www.abc.net.au/triplej/programs/house-party/house-party/107494750"
-  },
-  {
-   "d": "2026-12-19T02:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Essential Mix",
-   "sid": "bbc-radio-1s-essential-mix",
-   "t": "Jacques Greene",
-   "u": "https://www.bbc.co.uk/sounds/play/m003564r"
-  },
-  {
-   "d": "2026-12-19T01:00:00Z",
-   "g": "BBC",
-   "s": "6 Music's Rave Forever",
-   "sid": "bbc-6-musics-rave-forever",
-   "t": "20 years of Warehouse Project",
-   "u": "https://www.bbc.co.uk/sounds/play/m00356gn"
-  },
-  {
-   "d": "2026-12-19T00:00:00Z",
-   "g": "Progressive & Trance",
-   "s": "Balance Music (Selections)",
-   "sid": "balance-music",
-   "t": "Balance Selections 396: ZAC",
-   "u": "https://soundcloud.com/balance-series/balance-selections-396-zac"
-  },
-  {
-   "d": "2026-12-19T00:00:00Z",
-   "g": "BBC",
-   "s": "The 6 Mix with Mary Anne Hobbs",
-   "sid": "bbc-the-6-mix-with-mary-anne-hobbs",
-   "t": "Queermas takeover with HAAi",
-   "u": "https://www.bbc.co.uk/sounds/play/m00356gl"
-  },
-  {
-   "d": "2026-12-18T22:00:00Z",
-   "g": "Bass & DnB",
-   "s": "DEEP MEDi",
-   "sid": "nts-deep-medi",
-   "t": "DEEP MEDi - 2026 Wrap",
-   "u": "https://www.nts.live/shows/deep-medi/episodes/deep-medi-18th-december-2026"
-  },
-  {
-   "d": "2026-12-18T22:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Future Dance with Sarah Story",
-   "sid": "bbc-radio-1s-future-dance-with-sarah-story",
-   "t": "The year according to Future Dance",
-   "u": "https://www.bbc.co.uk/sounds/play/m003564m"
-  },
-  {
-   "d": "2026-12-18T21:10:41Z",
-   "g": "Progressive & Trance",
-   "s": "Above & Beyond: Group Therapy",
-   "sid": "group-therapy",
-   "t": "Group Therapy 708 with Above & Beyond and Dan Stone",
-   "u": "https://www.mixcloud.com/aboveandbeyond/group-therapy-708-with-above-beyond-and-dan-stone/"
-  },
-  {
-   "d": "2026-12-18T21:00:00Z",
-   "g": "NTS",
-   "s": "Origins w/ Kevin Saunderson",
-   "sid": "nts-kevin-saunderson",
-   "t": "Origins w/ Kevin Saunderson - Tribute to Juan Atkins",
-   "u": "https://www.nts.live/shows/kevin-saunderson/episodes/kevin-saunderson-18th-december-2026"
-  },
-  {
-   "d": "2026-12-18T17:09:23Z",
-   "g": "Radio",
-   "s": "Bandcamp Radio",
-   "sid": "bandcamp-radio",
-   "t": "Best Of 2026",
-   "u": "https://bandcamp.com/radio/1034"
-  },
-  {
-   "d": "2026-12-18T16:17:23Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "Shane Butler, “Heavy Debt”",
-   "u": "https://daily.bandcamp.com/album-of-the-day/shane-butler-heavy-debt-review"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 626,
+ "newCount": 633,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -228,5 +229,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-20T21:30:06Z"
+ "updated": "2026-12-20T21:30:28Z"
 }

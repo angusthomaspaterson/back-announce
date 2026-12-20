@@ -5,6 +5,16 @@
  "id": "bbc-mary-anne-hobbs",
  "items": [
   {
+   "date": "2026-12-20T20:00:00Z",
+   "desc": "On BBC Sounds until 20 Jan. Mary Anne's show is home to a borderless spectrum of music, new experiments in storytelling and sound. The show features the Director's Cut, an invitation to artists to create a re-imagined version of an album track exclusively for the show. Mary Anne is also building a music library for future generations, End Of Days, each track will be selected by an artist we love. Produced by BBC Audio for BBC Radio 6 Music.",
+   "duration": "7200",
+   "id": "m0035hlf",
+   "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0lxyycc.jpg",
+   "title": "CHUFF x Rainy Miller",
+   "until": "2027-01-19T20:00:00Z",
+   "url": "https://www.bbc.co.uk/sounds/play/m0035hlf"
+  },
+  {
    "date": "2026-12-13T20:00:00Z",
    "desc": "On BBC Sounds until 13 Jan. Featuring a 30-Minute Mix from artist and musician Blackhaine, from Lancashire. His debut LP 'SAINTS IN THE WETHOUSE' is Mary Anne's Album of the Year in 2026. The Mix features world exclusive music, demos and unreleased material from the SAINTS recording period. Produced by BBC Audio.",
    "duration": "7200",
@@ -57,5 +67,5 @@
  ],
  "kind": "bbc",
  "name": "Mary Anne Hobbs",
- "updatedAt": "2026-12-16T02:28:58Z"
+ "updatedAt": "2026-12-20T21:30:28Z"
 }

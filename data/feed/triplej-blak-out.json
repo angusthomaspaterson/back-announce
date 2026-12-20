@@ -5,6 +5,17 @@
  "id": "triplej-blak-out",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/ri/Z/g0.aac",
+   "date": "2026-12-20T06:00:00Z",
+   "desc": "Playing nothing but slappers from Indigenous artists, Nooky is doing laps and spinning tracks. Available until 19 Jan. Tracklist: Jem Cassar-Daley – Growing; Becca Hatch – T-Shirt; Birdz & Fred Leone – Wanya Nyin Yamanj; The Kid LAROI – A COLD PLAY; Budjerah – Gentleman; Velvet Trip – The Wheel; Zennith – Kuranda Reggae; ROX LAVI – DIGITAL WALTZ; Beacho – Here to Play; Kyla Belle – Let Me Burn [triple j live recording, The NIMAs, Darwin, 2026]; YNG Martyr – 50k; Miiesha – Neon Moon [Ft. The Woorabinda Singers]",
+   "duration": "3599",
+   "id": "107499438",
+   "image": "https://live-production.wcms.abc-cdn.net.au/ff64764ab8cec9411ddce5daba680b08?impolicy=wcms_crop_resize&cropH=1125&cropW=1500&xPos=250&yPos=0&width=862&height=647&imformat=generic",
+   "title": "Blak Out, 20 Dec",
+   "until": "2027-01-19T06:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/blak-out/blak-out/107499438"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/rc/Z/59.aac",
    "date": "2026-12-13T06:00:00Z",
    "desc": "Playing nothing but slappers from Indigenous artists, Nooky is doing laps and spinning tracks. Available until 12 Jan. Tracklist: trials – whistle while I walk; Selve – Weekends; Ricky Neil Jr. – HEARTBREAKER; Sycco – Wait Up; Jem Cassar-Daley – Growing; The Kid LAROI – A PLACE TO GO; Rops1 & The 046 – No Deals; YNG Martyr – REAL GEEK; iamshani – Yalanji Girl; Baker Boy – Funk Wit Us; T Breezy – Saltwater Pool; DOBBY – People [Ft. DYAGULA]; Barkaa – Boujee & Brown [Ft. Say True God?]; Budjerah – Gentleman; Emma Donovan – BIRDS OF A FEATHER [Ft. Drifting Clouds] [triple j Like A Version 2026];…",
@@ -51,5 +62,5 @@
  ],
  "kind": "abc",
  "name": "Blak Out with Nooky",
- "updatedAt": "2026-12-14T08:37:14Z"
+ "updatedAt": "2026-12-20T21:30:28Z"
 }
