@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-20T15:43:20Z",
+   "desc": "A deep dive into \"Cut-Ups, Glitch & Indietronics, past and present\" by the Pitchfork founder and author of Weird Era: How Pitchfork Changed Music Forever",
+   "duration": null,
+   "id": "https:--herbsundays.substack.com-p-herb-sundays-206-indietronica-by",
+   "image": "https://substackcdn.com/image/fetch/$s_!FXnc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e369084-7fa6-40e2-b3e5-5e8f977383ad_3000x3000.jpeg",
+   "title": "Herb Sundays 206: Indietronica by Ryan Schreiber",
+   "url": "https://herbsundays.substack.com/p/herb-sundays-206-indietronica-by"
+  },
+  {
+   "audio": null,
    "date": "2026-12-06T17:02:36Z",
    "desc": "DAWN PATROL: music to spend the sunrise hours to from the 40 year overnight sensation, Steven Hall aka Ulyssa’s Nirosta Steel",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!jLIk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F30999166-6b42-4d08-85e8-eb98fd90a4ae_3000x3000.jpeg",
    "title": "Herb Sundays 193: Carla dal Forno",
    "url": "https://herbsundays.substack.com/p/herb-sundays-193-carla-dal-forno"
-  },
-  {
-   "audio": null,
-   "date": "2026-06-28T15:32:13Z",
-   "desc": "The Los Angeles-based Canadian producer and DJ at the storage unit of retro colours that inform his work.",
-   "duration": null,
-   "id": "https:--herbsundays.substack.com-p-herb-sundays-192-cfcf",
-   "image": "https://substackcdn.com/image/fetch/$s_!AU5x!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F034c5a5e-d9a5-410a-98b2-5a6015c9a04e_3000x3000.png",
-   "title": "Herb Sundays 192: CFCF",
-   "url": "https://herbsundays.substack.com/p/herb-sundays-192-cfcf"
   }
  ],
  "kind": "rss",
  "name": "Herb Sundays",
- "updatedAt": "2026-12-06T21:30:06Z"
+ "updatedAt": "2026-12-20T21:30:06Z"
 }

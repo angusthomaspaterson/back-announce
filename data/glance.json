@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "d": "2026-12-20T15:43:20Z",
+   "g": "Writing",
+   "s": "Herb Sundays",
+   "sid": "herb-sundays",
+   "t": "Herb Sundays 206: Indietronica by Ryan Schreiber",
+   "u": "https://herbsundays.substack.com/p/herb-sundays-206-indietronica-by"
+  },
+  {
+   "d": "2026-12-20T15:15:02Z",
+   "g": "Writing",
+   "s": "Tone Glow",
+   "sid": "tone-glow",
+   "t": "Film Show 078: Nathan Donovan",
+   "u": "https://toneglow.substack.com/p/film-show-078-nathan-donovan"
+  },
+  {
+   "d": "2026-12-20T05:23:23Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "Justice, “Grand Theft Auto VI: Original Score”",
+   "u": "https://daily.bandcamp.com/album-of-the-day/justice-grand-theft-auto-vi-original-score-review"
+  },
+  {
    "d": "2026-12-19T18:00:00Z",
    "g": "BBC",
    "s": "Gilles Peterson on 6 Music",
@@ -135,35 +159,10 @@
    "sid": "bandcamp-daily",
    "t": "Shane Butler, “Heavy Debt”",
    "u": "https://daily.bandcamp.com/album-of-the-day/shane-butler-heavy-debt-review"
-  },
-  {
-   "d": "2026-12-18T16:00:46Z",
-   "g": "Progressive & Trance",
-   "s": "John Digweed: Transitions",
-   "sid": "transitions",
-   "t": "Transitions with John Digweed and Rodriguez Jr",
-   "u": "https://www.mixcloud.com/johndigweed/transitions-john-digweed-rodriguez-jr/"
-  },
-  {
-   "d": "2026-12-18T12:00:00Z",
-   "g": "Radio",
-   "s": "BBC Music Introducing Mixtape (6 Music)",
-   "sid": "bbc-introducing-mixtape",
-   "sp": "BBC Music Introducing Mixtape (6 Music) Best of 2026, Part One",
-   "t": "Best of 2026, Part One",
-   "u": "http://www.bbc.co.uk/programmes/p0psk770"
-  },
-  {
-   "d": "2026-12-18T11:00:00Z",
-   "g": "NTS",
-   "s": "NTS In Focus",
-   "sid": "nts-in-focus",
-   "t": "In Focus: Neil Young",
-   "u": "https://www.nts.live/shows/in-focus/episodes/in-focus-neil-young-18th-december-2026"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 623,
+ "newCount": 626,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -229,5 +228,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-20T05:26:09Z"
+ "updated": "2026-12-20T21:30:06Z"
 }

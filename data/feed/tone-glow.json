@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-20T15:15:02Z",
+   "desc": "An interview with the Canadian filmmaker about growing up in an emergency foster care placement center, the lessons he learned from Pedro Costa, and his feature film debut ‘Clubfoot’",
+   "duration": null,
+   "id": "https:--toneglow.substack.com-p-film-show-078-nathan-donovan",
+   "image": "https://substackcdn.com/image/fetch/$s_!QW76!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fce181e7c-e59f-4be4-b565-a17233ff12cd_1569x2084.jpeg",
+   "title": "Film Show 078: Nathan Donovan",
+   "url": "https://toneglow.substack.com/p/film-show-078-nathan-donovan"
+  },
+  {
+   "audio": null,
    "date": "2026-12-09T21:43:55Z",
    "desc": "An interview with the Hong Kong-born, Netherlands-based electronic music producer about finding community on the internet, embracing imperfections, and their new album ‘Great Jobs’",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!6Owo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f05d8fa-37f7-4464-8ead-201886139093_1357x852.jpeg",
    "title": "Film Show 071: John Torres",
    "url": "https://toneglow.substack.com/p/film-show-071-john-torres"
-  },
-  {
-   "audio": null,
-   "date": "2026-09-02T18:20:39Z",
-   "desc": "The concerts were originally slated for September 18th and 19th at The Hideout in Chicago",
-   "duration": null,
-   "id": "https:--toneglow.substack.com-p-tone-glow-is-cancelling-its-upcoming",
-   "image": "https://substackcdn.com/image/fetch/$s_!dPmc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba1ea0d9-ab40-4b25-8603-ad03467d2915_1200x600.jpeg",
-   "title": "Tone Glow is Cancelling its Upcoming Nirosta Steel Shows",
-   "url": "https://toneglow.substack.com/p/tone-glow-is-cancelling-its-upcoming"
   }
  ],
  "kind": "rss",
  "name": "Tone Glow",
- "updatedAt": "2026-12-10T21:30:06Z"
+ "updatedAt": "2026-12-20T21:30:06Z"
 }
