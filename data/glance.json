@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "d": "2026-12-20T22:00:00Z",
+   "g": "BBC",
+   "s": "Stuart Maconie's Freak Zone",
+   "sid": "bbc-stuart-maconies-freak-zone",
+   "t": "A Ghost Story For Christmas Vol 4",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035hlh"
+  },
+  {
    "d": "2026-12-20T20:00:00Z",
    "g": "BBC",
    "s": "Mary Anne Hobbs",
@@ -152,18 +160,10 @@
    "sid": "triplej-mix-up",
    "t": "Mix Up: Riordan",
    "u": "https://www.abc.net.au/triplej/programs/mix-up/riodan-djset-2026/107495874"
-  },
-  {
-   "d": "2026-12-19T07:00:00Z",
-   "g": "triple j",
-   "s": "House Party with Shantan Wantan Ichiban and Latifa Tee",
-   "sid": "triplej-house-party",
-   "t": "House Party, 19 Dec",
-   "u": "https://www.abc.net.au/triplej/programs/house-party/house-party/107494750"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 633,
+ "newCount": 634,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -229,5 +229,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-20T21:30:28Z"
+ "updated": "2026-12-20T22:28:15Z"
 }

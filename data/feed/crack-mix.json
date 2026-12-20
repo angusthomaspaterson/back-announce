@@ -5,6 +5,16 @@
  "id": "crack-mix",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2456542743-crackmagazine-pooja-b-sunday-mix.mp3",
+   "date": "2026-12-14T14:00:25Z",
+   "desc": "Pooja B takes us on a meditative journey through cosmic textures and ambient excursions, drawing on her own productions and tracks by friends. If you’re a fan, become a Supporter: crackm.ag/subscriptions",
+   "duration": "01:01:57",
+   "id": "tag:soundcloud-2010:tracks-2456542743",
+   "image": "https://i1.sndcdn.com/artworks-TczpHLqXuIlJPw4T-i0HA4w-t3000x3000.jpg",
+   "title": "Crack Sunday mix Pooja B",
+   "url": "https://soundcloud.com/crackmagazine/pooja-b-sunday-mix"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2449378953-crackmagazine-radio-alhara-crack-mix.mp3",
    "date": "2026-12-03T15:56:36Z",
    "desc": "Palestinian radio station Radio alHara delivers a mix spotlighting artists and labels participating in Istanbul’s inaugural Ground Zero festival.",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-Uv4n3g7qpQAvZPTd-1DFXwA-t3000x3000.png",
    "title": "Crack Mix 613: Ledbyher",
    "url": "https://soundcloud.com/crackmagazine/crack-mix-613-ledbyher"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2268352214-crackmagazine-manchester-new-underground-silverwingkiller-mix.mp3",
-   "date": "2026-02-19T16:00:05Z",
-   "desc": "In Manchester’s underground, a disparate group of artists – Another Country $$$$, BUFFEE, Crimewave, Mogan and SILVERWINGKILLER – are blurring the lines between bands, DJs and performance art. Bound by a shared ethos and fed up with the predictable, they’re building a DIY communal culture driven by friendship, shared purpose and a desire to upend convention. Read our profile on the rising scene at crackmagazine.net, and fire up SILVERWINGKILLER's mix for the final hours of the night – \"a truly unapologetic set where we get to play whatever the fuck we like with no remorse.\" If you’re a fan, b…",
-   "duration": "00:48:05",
-   "id": "tag:soundcloud-2010:tracks-2268352214",
-   "image": "https://i1.sndcdn.com/artworks-tTJd9cRPDFrzp9TN-0VpNNA-t3000x3000.png",
-   "title": "Manchester's New Underground: SILVERWINGKILLER Mix",
-   "url": "https://soundcloud.com/crackmagazine/manchester-new-underground-silverwingkiller-mix"
   }
  ],
  "kind": "rss",
  "name": "Crack Mix",
- "updatedAt": "2026-12-16T02:28:58Z"
+ "updatedAt": "2026-12-20T22:28:15Z"
 }
