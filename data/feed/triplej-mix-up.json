@@ -5,6 +5,17 @@
  "id": "triplej-mix-up",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rh/Z/il.mp3",
+   "date": "2026-12-21T07:30:00Z",
+   "desc": "British producer nimino kicks off triple j's Summer Mix series with melodic and soulful house selections! Available until 20 Jan.",
+   "duration": "3643",
+   "id": "107497280",
+   "image": "https://live-production.wcms.abc-cdn.net.au/f3e0ed7d7ffcbb550a3e87110d56be5c?impolicy=wcms_crop_resize&cropH=1875&cropW=3334&xPos=0&yPos=313&width=862&height=485&imformat=generic",
+   "title": "Summer Mix: nimino",
+   "until": "2027-01-20T07:30:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/mix-up/nimino-djset-2026/107497280"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/rh/Z/iv.mp3",
    "date": "2026-12-19T14:00:00Z",
    "desc": "Eora/Sydney’s Killian celebrates her debut EP ‘hex’ with a set full of leftfield club sounds and local heat. Available until 18 Jan.",
@@ -102,20 +113,9 @@
    "title": "Mix Up: COZi",
    "until": "2027-01-04T14:00:00Z",
    "url": "https://www.abc.net.au/triplej/programs/mix-up/cozi-djset-2026/107446132"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r3/Z/vg.mp3",
-   "date": "2026-12-05T13:00:00Z",
-   "desc": "Meanjin/Brisbane’s NOE drops minimal, tech house, and garage rollers in his Mix Up debut. Available until 4 Jan.",
-   "duration": "3625",
-   "id": "107446128",
-   "image": "https://live-production.wcms.abc-cdn.net.au/698eea7f9ce08255ad0a994d693bf4b2?impolicy=wcms_crop_resize&cropH=608&cropW=1080&xPos=0&yPos=481&width=862&height=485&imformat=generic",
-   "title": "Mix Up: NOE",
-   "until": "2027-01-04T13:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/mix-up/noe-djset-2026/107446128"
   }
  ],
  "kind": "abc",
  "name": "Mix Up with Kailyn Crabbe",
- "updatedAt": "2026-12-19T22:13:31Z"
+ "updatedAt": "2026-12-21T21:30:31Z"
 }

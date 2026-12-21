@@ -5,6 +5,16 @@
  "id": "nts-alexander-nut",
  "items": [
   {
+   "date": "2026-12-19T12:00:00Z",
+   "desc": "Eglo Records' main man Alex Nut joins us for some slick late night futurism. Broken beat, soul, and whatever else happens to take his fancy.",
+   "id": "alexander-nut-19th-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/a257f9a6-d8e9-48c1-b3d1-1b26e0731f54_1572912000.jpeg",
+   "location": "London",
+   "tags": "House, Broken Beat, Drum & Bass",
+   "title": "Alex Nut",
+   "url": "https://www.nts.live/shows/alexander-nut/episodes/alexander-nut-19th-december-2026"
+  },
+  {
    "date": "2026-11-21T12:00:00Z",
    "desc": "Eglo Records' main man Alex Nut joins us for some slick late night futurism. Broken beat, soul, and whatever else happens to take his fancy.",
    "id": "alexander-nut-21st-november-2026",
@@ -113,19 +123,9 @@
    "tags": "House, Classic Disco, Broken Beat, Afrobeat",
    "title": "Alexander Nut b2b Mr Scruff",
    "url": "https://www.nts.live/shows/alexander-nut/episodes/alexander-nut-14th-february-2026"
-  },
-  {
-   "date": "2026-01-17T12:00:00Z",
-   "desc": "Eglo Records' main man Alex Nut joins us for some slick late night futurism. Broken beat, soul, and whatever else happens to take his fancy.",
-   "id": "alexander-nut-17th-january-2026",
-   "image": "https://media.ntslive.co.uk/resize/400x400/f55cbeef-4b57-4749-8297-acb8b62ae911_1768780800.jpeg",
-   "location": "London",
-   "tags": "House, Jazz Fusion, Broken Beat",
-   "title": "Saige Sounds",
-   "url": "https://www.nts.live/shows/alexander-nut/episodes/alexander-nut-17th-january-2026"
   }
  ],
  "kind": "nts",
  "name": "Alexander Nut",
- "updatedAt": "2026-11-23T21:30:28Z"
+ "updatedAt": "2026-12-21T21:30:31Z"
 }

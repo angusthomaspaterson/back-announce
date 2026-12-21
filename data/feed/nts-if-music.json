@@ -5,6 +5,16 @@
  "id": "nts-if-music",
  "items": [
   {
+   "date": "2026-12-20T13:00:00Z",
+   "desc": "Jean-Claude searches through his extensive mountain of records to bring out some of that new new, and some new old as well. It always bangs.",
+   "id": "ifmusic-20th-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/5eb54e49-fbf9-4166-b0c2-181a1b6201d0_1797552000.jpeg",
+   "location": "London",
+   "tags": "Deep House, Funk, Soul Jazz, Drum & Bass",
+   "title": "If Music Presents You Need This w/ Jean-Claude",
+   "url": "https://www.nts.live/shows/ifmusic/episodes/ifmusic-20th-december-2026"
+  },
+  {
    "date": "2026-11-22T13:00:00Z",
    "desc": "From the host: 'To celebrate the release of \"If Music Presents Left Turn\" EP in conjunction with the monthly club session, we go in deeep for 2 hrs. of DnB and Jungle old and very, very new…..'",
    "id": "ifmusic-22nd-november-2026",
@@ -113,19 +123,9 @@
    "tags": "Soul, House, Soul Jazz",
    "title": "If Music Presents You Need This w/ Jean-Claude",
    "url": "https://www.nts.live/shows/ifmusic/episodes/ifmusic-15th-february-2026"
-  },
-  {
-   "date": "2026-01-18T13:00:00Z",
-   "desc": "Jean-Claude searches through his extensive mountain of records to bring out some of that new new, and some new old as well. It always bangs. From the host: \"Our 1st show of 2026 - it's all about albums celebrating 50 years!\"",
-   "id": "ifmusic-18th-january-2026",
-   "image": "https://media.ntslive.co.uk/resize/400x400/05b121bb-2e5c-4fcb-8dec-5d177e001d9e_1768521600.jpeg",
-   "location": "London",
-   "tags": "Soul, Boogie, Soul Jazz",
-   "title": "If Music Presents You Need This w/ Jean-Claude",
-   "url": "https://www.nts.live/shows/ifmusic/episodes/ifmusic-18th-january-2026"
   }
  ],
  "kind": "nts",
  "name": "If Music Presents You Need This",
- "updatedAt": "2026-11-23T21:30:28Z"
+ "updatedAt": "2026-12-21T21:30:31Z"
 }

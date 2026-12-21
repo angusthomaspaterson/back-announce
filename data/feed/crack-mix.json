@@ -5,6 +5,16 @@
  "id": "crack-mix",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2459629599-crackmagazine-crack-mix-618-dawuna.mp3",
+   "date": "2026-12-21T12:21:32Z",
+   "desc": "After making two of our favourite albums this year – 'African Family Laptop Musick' and 'Love’s Arp' – Dawuna delivers our final mix of 2026. If you’re a fan, become a Supporter: crackm.ag/subscriptions",
+   "duration": "00:47:55",
+   "id": "tag:soundcloud-2010:tracks-2459629599",
+   "image": "https://i1.sndcdn.com/artworks-AWCM6XB4apflayJi-2oFivw-t3000x3000.jpg",
+   "title": "Crack Mix 618: Dawuna",
+   "url": "https://soundcloud.com/crackmagazine/crack-mix-618-dawuna"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2456542743-crackmagazine-pooja-b-sunday-mix.mp3",
    "date": "2026-12-14T14:00:25Z",
    "desc": "Pooja B takes us on a meditative journey through cosmic textures and ambient excursions, drawing on her own productions and tracks by friends. If you’re a fan, become a Supporter: crackm.ag/subscriptions",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-DUQBhBE8vOLHGZnn-mgZwog-t3000x3000.png",
    "title": "Extracts from the Palestinian Sound Archive: Mixed by Mo’min Swaitat",
    "url": "https://soundcloud.com/crackmagazine/palestinian-sound-archive-mix"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2278791989-crackmagazine-crack-mix-613-ledbyher.mp3",
-   "date": "2026-03-09T16:31:37Z",
-   "desc": "Breakout UK ug rapper Ledbyher curates a Crack Mix for daydreaming on the train. If you’re a fan, become a Supporter: crackm.ag/subscriptions",
-   "duration": "01:43:41",
-   "id": "tag:soundcloud-2010:tracks-2278791989",
-   "image": "https://i1.sndcdn.com/artworks-Uv4n3g7qpQAvZPTd-1DFXwA-t3000x3000.png",
-   "title": "Crack Mix 613: Ledbyher",
-   "url": "https://soundcloud.com/crackmagazine/crack-mix-613-ledbyher"
   }
  ],
  "kind": "rss",
  "name": "Crack Mix",
- "updatedAt": "2026-12-20T22:28:15Z"
+ "updatedAt": "2026-12-21T21:30:31Z"
 }

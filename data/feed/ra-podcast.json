@@ -5,6 +5,16 @@
  "id": "ra-podcast",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2461081803-resident-advisor-ra1070-carmen-villain.mp3",
+   "date": "2026-12-21T12:43:57Z",
+   "desc": "Spectral dub for the longest nights, from the artist behind one of 2026's best albums. Decay, decomposition, degradation: Carmen Villain's music has long found beauty in things coming apart. Her latest album, Memoria, released in September on Smalltown Supersound, treated memory as something unstable, reshaping fragments from her own sound archive into spectral dub. It featured in RA's Best Records list and was named Pitchfork's best electronic album of 2026. In Villain's native Norway, the nights now stretch far longer than the days. As we hit the winter solstice, it's traditionally a time t…",
+   "duration": "01:37:34",
+   "id": "tag:soundcloud-2010:tracks-2461081803",
+   "image": "https://i1.sndcdn.com/artworks-Ogk7JqVDKqXjzEoP-AmNy9A-t3000x3000.jpg",
+   "title": "RA.1070 Carmen Villain",
+   "url": "https://soundcloud.com/resident-advisor/ra1070-carmen-villain"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2458029561-resident-advisor-ex-823-dave-angel-akua.mp3",
    "date": "2026-12-16T14:29:14Z",
    "desc": "The UK techno giant sits down with a new-generation New York star to talk Thatcher-era London, a year in prison and the Detroit sound that shaped them both. In the early '90s, plenty of British producers were looking to Detroit. Dave Angel was one of the few who sounded like he was from there. A Black kid from South London and the son of a jazz trumpeter, Angel played drums from the age of eight. A remix of \"Sweet Dreams\" that started as a bootleg took him into the UK charts in 1990, and his 1995 debut album, Tales Of The Unexpected, is one that some might call the greatest album never to com…",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-W3CV00UGiEMihsVJ-yuktzg-t3000x3000.jpg",
    "title": "RA.1047 deep creep",
    "url": "https://soundcloud.com/resident-advisor/ra-1047-deep-creep"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2349368372-resident-advisor-ra-1046-jennifer-loveless.mp3",
-   "date": "2026-07-05T22:00:56Z",
-   "desc": "90 minutes of scintillating house and techno, primed for the heart of summer. There's something delightfully paradoxical about Jennifer Loveless. Her productions skew hedonistic yet minimal; her DJing feels both spacey and oceanic. Hell, even her artist bio underlines her taste for opposites: \"Jennifer Loveless is contrary to her name, all heart.\" This yin and yang runs through RA.1046. Built around swung percussion, the 97-minute mix wanders across genre and time with an aquatic sensibility. She mixes her own tunes with early '00s tech house to craft a seaside mise en scène where new-school …",
-   "duration": "01:37:21",
-   "id": "tag:soundcloud-2010:tracks-2349368372",
-   "image": "https://i1.sndcdn.com/artworks-GmcEsTSmCAW9juIO-yOSEbg-t3000x3000.jpg",
-   "title": "RA.1046 Jennifer Loveless",
-   "url": "https://soundcloud.com/resident-advisor/ra-1046-jennifer-loveless"
   }
  ],
  "kind": "rss",
  "name": "RA Podcast",
- "updatedAt": "2026-12-16T21:41:50Z"
+ "updatedAt": "2026-12-21T21:30:31Z"
 }
