@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-21T11:02:14Z",
+   "desc": "Deep-diving ambient dub, a perfectly paced techno all-nighter, and more",
+   "duration": null,
+   "id": "https:--futurismrestated.substack.com-p-mixes-digest-28-five-stellar-dj-sets",
+   "image": "https://substackcdn.com/image/fetch/$s_!95Su!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd47ce6d4-c71b-4f17-9c90-2f42de9afc9b_4896x3264.jpeg",
+   "title": "Mixes Digest 28: Five Stellar DJ Sets to Close Out the Year",
+   "url": "https://futurismrestated.substack.com/p/mixes-digest-28-five-stellar-dj-sets"
+  },
+  {
+   "audio": null,
    "date": "2026-12-15T11:02:25Z",
    "desc": "Who’s gonna listen to the jingle and the roar?",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!bJKc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3cf55d3a-d4fa-452d-9f3c-9f570bd4ddda_4032x3024.jpeg",
    "title": "FR 190: Nearly Gold",
    "url": "https://futurismrestated.substack.com/p/fr-190-nearly-gold"
-  },
-  {
-   "audio": null,
-   "date": "2026-09-22T10:52:09Z",
-   "desc": "New music from Actress, Miyaxx, Le Motel, and more",
-   "duration": null,
-   "id": "https:--futurismrestated.substack.com-p-fr-189-frames-mirages-wells",
-   "image": "https://substackcdn.com/image/fetch/$s_!ENsx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa04de862-29bd-4c9f-ba92-00c748d96cd7_4032x3024.jpeg",
-   "title": "FR 189: Frames, Mirages, Wells",
-   "url": "https://futurismrestated.substack.com/p/fr-189-frames-mirages-wells"
   }
  ],
  "kind": "rss",
  "name": "Futurism Restated (Philip Sherburne)",
- "updatedAt": "2026-12-16T02:27:54Z"
+ "updatedAt": "2026-12-21T21:30:06Z"
 }

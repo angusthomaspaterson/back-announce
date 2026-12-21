@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "d": "2026-12-21T21:23:54Z",
+   "g": "Writing",
+   "s": "Tone Glow",
+   "sid": "tone-glow",
+   "t": "Tone Glow 252: Nanaco Sato",
+   "u": "https://toneglow.substack.com/p/tone-glow-252-nanaco-sato"
+  },
+  {
+   "d": "2026-12-21T11:02:14Z",
+   "g": "Writing",
+   "s": "Futurism Restated (Philip Sherburne)",
+   "sid": "futurism-restated",
+   "t": "Mixes Digest 28: Five Stellar DJ Sets to Close Out the Year",
+   "u": "https://futurismrestated.substack.com/p/mixes-digest-28-five-stellar-dj-sets"
+  },
+  {
    "d": "2026-12-20T22:00:00Z",
    "g": "BBC",
    "s": "Stuart Maconie's Freak Zone",
@@ -144,26 +160,10 @@
    "sid": "triplej-mix-up",
    "t": "Mix Up: KT",
    "u": "https://www.abc.net.au/triplej/programs/mix-up/kt-djset-2026/107495880"
-  },
-  {
-   "d": "2026-12-19T12:00:00Z",
-   "g": "triple j",
-   "s": "Mix Up with Kailyn Crabbe",
-   "sid": "triplej-mix-up",
-   "t": "Mix Up: Layton Giordani",
-   "u": "https://www.abc.net.au/triplej/programs/mix-up/laytongiordani-djset-2026/107495876"
-  },
-  {
-   "d": "2026-12-19T11:00:00Z",
-   "g": "triple j",
-   "s": "Mix Up with Kailyn Crabbe",
-   "sid": "triplej-mix-up",
-   "t": "Mix Up: Riordan",
-   "u": "https://www.abc.net.au/triplej/programs/mix-up/riodan-djset-2026/107495874"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 634,
+ "newCount": 636,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -229,5 +229,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-20T22:28:15Z"
+ "updated": "2026-12-21T21:30:06Z"
 }

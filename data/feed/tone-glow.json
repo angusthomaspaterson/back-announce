@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-21T21:23:54Z",
+   "desc": "An interview with the Japanese pop singer about training for the Olympics, working with Simon Raymonde and Ryuichi Sakamoto, and the vocal coach who taught her “mind-control vocalization”",
+   "duration": null,
+   "id": "https:--toneglow.substack.com-p-tone-glow-252-nanaco-sato",
+   "image": "https://substackcdn.com/image/fetch/$s_!X9Dc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffee82a52-2959-4f20-9d0c-c9b53148d202_4636x5432.jpeg",
+   "title": "Tone Glow 252: Nanaco Sato",
+   "url": "https://toneglow.substack.com/p/tone-glow-252-nanaco-sato"
+  },
+  {
+   "audio": null,
    "date": "2026-12-20T15:15:02Z",
    "desc": "An interview with the Canadian filmmaker about growing up in an emergency foster care placement center, the lessons he learned from Pedro Costa, and his feature film debut ‘Clubfoot’",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!yoS_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6ce6674e-2d0c-4c18-a50d-0a09b1d3524e_5616x3744.jpeg",
    "title": "Film Show 072: Yuula Benivolski",
    "url": "https://toneglow.substack.com/p/film-show-072-yuula-benivolski"
-  },
-  {
-   "audio": null,
-   "date": "2026-09-13T22:02:13Z",
-   "desc": "An interview with the Filipino filmmaker about growing up in Manila, how grief leads to people being controlled, and the making of his new feature film, ‘The Remotes’ (2026)",
-   "duration": null,
-   "id": "https:--toneglow.substack.com-p-film-show-071-john-torres",
-   "image": "https://substackcdn.com/image/fetch/$s_!6Owo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f05d8fa-37f7-4464-8ead-201886139093_1357x852.jpeg",
-   "title": "Film Show 071: John Torres",
-   "url": "https://toneglow.substack.com/p/film-show-071-john-torres"
   }
  ],
  "kind": "rss",
  "name": "Tone Glow",
- "updatedAt": "2026-12-20T21:30:06Z"
+ "updatedAt": "2026-12-21T21:30:06Z"
 }
