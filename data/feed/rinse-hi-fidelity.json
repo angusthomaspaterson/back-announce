@@ -5,6 +5,16 @@
  "id": "rinse-hi-fidelity",
  "items": [
   {
+   "audio": "https://replay.rinse.fm/uk/Bambi17122026.mp3",
+   "date": "2026-12-17T12:00:00Z",
+   "desc": "",
+   "duration": "3600",
+   "id": "hi-fidelity-17-12-2026-1200",
+   "image": "https://image.rinse.fm/_/1_2025-06-06-164623_tfye.png?w=1200&h=630",
+   "title": "Hi-Fidelity, 17 Dec 2026",
+   "url": "https://www.rinse.fm/episodes/hi-fidelity-17-12-2026-1200"
+  },
+  {
    "audio": "https://replay.rinse.fm/uk/MadCats101226.mp3",
    "date": "2026-12-10T12:00:00Z",
    "desc": "",
@@ -243,19 +253,9 @@
    "image": "https://image.rinse.fm/_/1_2025-06-06-164623_tfye.png?w=1200&h=630",
    "title": "Hi-Fidelity, 18 Apr 2026",
    "url": "https://www.rinse.fm/episodes/hi-fidelity-18-04-2026-1100"
-  },
-  {
-   "audio": "https://replay.rinse.fm/uk/Hi-Fidelity110426.mp3",
-   "date": "2026-04-11T10:00:00Z",
-   "desc": "",
-   "duration": "7200",
-   "id": "hi-fidelity-11-04-2026-1100",
-   "image": "https://image.rinse.fm/_/1_2025-06-06-164623_tfye.png?w=1200&h=630",
-   "title": "Hi-Fidelity, 11 Apr 2026",
-   "url": "https://www.rinse.fm/episodes/hi-fidelity-11-04-2026-1100"
   }
  ],
  "kind": "rinse",
  "name": "Hi-Fidelity",
- "updatedAt": "2026-12-10T21:30:27Z"
+ "updatedAt": "2026-12-22T21:30:29Z"
 }

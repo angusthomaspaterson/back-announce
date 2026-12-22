@@ -5,6 +5,16 @@
  "id": "nts-early-bird-pam",
  "items": [
   {
+   "date": "2026-12-22T07:00:00Z",
+   "desc": "PAM, previously host of beloved NTS show Okonkole Y Trompa, joins you for a dawn chorus every Thursday. Traversing obscure rarities, globetrotting vintage pop and beyond.",
+   "id": "early-bird-show-w-pam-22nd-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/66db9ace-e3be-4cbc-b7aa-f2f6ab10cb4e_1797897600.jpeg",
+   "location": "Paris",
+   "tags": "Indie Rock, Christmas, Dream Pop, Classical",
+   "title": "THE EARLY BIRD SHOW W/ pam & Jazz Lambaux - a Christmas special?",
+   "url": "https://www.nts.live/shows/early-bird-show-w-pam/episodes/early-bird-show-w-pam-22nd-december-2026"
+  },
+  {
    "date": "2026-12-17T07:00:00Z",
    "desc": "PAM, previously host of beloved NTS show Okonkole Y Trompa, joins you for a dawn chorus every Thursday. Traversing obscure rarities, globetrotting vintage pop and beyond.",
    "id": "early-bird-show-w-pam-17th-december-2026",
@@ -113,19 +123,9 @@
    "tags": "Electronica, Glitch, Indie Rock, Leftfield Pop",
    "title": "The Early Bird Show w/ PAM",
    "url": "https://www.nts.live/shows/early-bird-show-w-pam/episodes/early-bird-show-w-pam-8th-october-2026"
-  },
-  {
-   "date": "2026-10-01T06:00:00Z",
-   "desc": "PAM, previously host of beloved NTS show Okonkole Y Trompa, joins you for a dawn chorus every Thursday. Traversing obscure rarities, globetrotting vintage pop and beyond.",
-   "id": "early-bird-show-w-pam-1st-october-2026",
-   "image": "https://media.ntslive.co.uk/resize/400x400/9e7b012c-f521-409a-bf0d-5b949bad8ae8_1790812800.jpeg",
-   "location": "Paris",
-   "tags": "Club, Ambient, Emo, Rap",
-   "title": "The Early Bird Show w/ PAM & DJ Assou",
-   "url": "https://www.nts.live/shows/early-bird-show-w-pam/episodes/early-bird-show-w-pam-1st-october-2026"
   }
  ],
  "kind": "nts",
  "name": "The Early Bird Show w/ PAM",
- "updatedAt": "2026-12-17T22:50:28Z"
+ "updatedAt": "2026-12-22T21:30:29Z"
 }

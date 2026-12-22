@@ -3,6 +3,14 @@
  "id": "ra-features",
  "items": [
   {
+   "date": "2026-12-22T11:00:59Z",
+   "desc": "In a crowded scene, CHRIS STASSY stands as one of tech house's most principled headliners. Gabriel Szatan visited the Dutch star to chat four decks, '90s classics and that name change.",
+   "id": "ra-feature-4537",
+   "image": "https://static.ra.co/images/features/2027/cs_aodj-headers_header-desktop-list.jpg",
+   "title": "The Art of DJing: CHRIS STASSY",
+   "url": "https://ra.co/features/4537"
+  },
+  {
    "date": "2026-12-15T11:00:28Z",
    "desc": "Each month, we highlight ten of the best festivals happening around the world.",
    "id": "ra-feature-4538",
@@ -193,17 +201,9 @@
    "image": "https://static.ra.co/images/features/2026/ricardov-ipsheadersheaderxl-list.jpg",
    "title": "Ricardo Villalobos: Slipping Through Time",
    "url": "https://ra.co/features/4513"
-  },
-  {
-   "date": "2026-07-16T09:00:43Z",
-   "desc": "The union of Sun Ra and Ricardo Villalobos was box office enough. But the story behind 2026's cosmic compilation runs far deeper. Here, key figures including Chez Damier, Calibre, Barış K and Villalobos discuss the project's voyage from Istanbul to Saturn and back.",
-   "id": "ra-feature-4514",
-   "image": "https://static.ra.co/images/features/2026/sunra-headerxl-list.jpg",
-   "title": "Inside the Universe of When There Is No Sun",
-   "url": "https://ra.co/features/4514"
   }
  ],
  "kind": "ra",
  "name": "RA Features",
- "updatedAt": "2026-12-17T22:50:28Z"
+ "updatedAt": "2026-12-22T21:30:29Z"
 }

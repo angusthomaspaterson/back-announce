@@ -77,6 +77,16 @@
    "id": "all-songs-considered",
    "items": [
     {
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-111189/npr.simplecastaudio.com/a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3/episodes/9215cf88-e6f9-4397-a90f-5b11651ca509/audio/128/default.mp3?awCollectionId=a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3&awEpisodeId=9215cf88-e6f9-4397-a90f-5b11651ca509&feed=uwsqics_&t=podcast&e=nx-s1-6081495&p=g-s1-111189&d=3968&size=126981081",
+     "date": "2026-12-22T10:00:00Z",
+     "desc": "For our annual radio play, we celebrate a very tolerable Christmas in our favorite cabin in the woods, where NPR Music’s Stephen Thompson throws a party for the ages, with Olivia Rodrigo, Robert Glasper, Carly Rae Jepsen and more. Note: A version of this episode originally ran in 2023. See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences. NPR Privacy Policy",
+     "duration": "3968",
+     "id": "cc32dbf9-1ca3-4565-b097-3a1689b0c98e",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F74%2Fe9%2Fdc08388d40fd892e8142b8cdf352%2F4115460f-9449-4cf9-83d3-8fc57642ba45.png",
+     "title": "A very tolerable Christmas",
+     "url": "https://www.npr.org/2026/12/22/nx-s1-6081495/a-very-tolerable-christmas"
+    },
+    {
      "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-111189/npr.simplecastaudio.com/a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3/episodes/34502123-afb1-44b6-90ef-699795de0aca/audio/128/default.mp3?awCollectionId=a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3&awEpisodeId=34502123-afb1-44b6-90ef-699795de0aca&feed=uwsqics_&t=podcast&e=nx-s1-6078606&p=g-s1-111189&d=2356&size=75417457",
      "date": "2026-12-15T10:00:00Z",
      "desc": "We count down the top 10 albums NPR listeners selected in our year-end poll as the best of 2026. See the top 50 albums selected in the listener poll, along with NPR Music's picks for the best songs and albums of the year. Tell us what you think with a review on Apple or Spotify wherever you listen to podcasts. Questions, comments, suggestions or feedback of any kind always welcome: allsongs@npr.org Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org . See pcm.adswizz.…",
@@ -138,9 +148,9 @@
     }
    ],
    "kind": "rss",
-   "more": 14,
+   "more": 13,
    "name": "NPR: All Songs Considered",
-   "updatedAt": "2026-12-15T14:41:48Z"
+   "updatedAt": "2026-12-22T21:30:29Z"
   },
   "anjunadeep-edition": {
    "about": "Anjunadeep is the deeper sister label of Anjunabeats - offering the best in deep house, progressive and melodic techno.",
@@ -208,6 +218,16 @@
    "home": "https://soundcloud.com/balancemusic",
    "id": "balance-music",
    "items": [
+    {
+     "audio": "https://feeds.soundcloud.com/stream/2461837929-balance-series-martin-fredes-live-balance-croatia-2026.mp3",
+     "date": "2026-12-22T00:00:00Z",
+     "desc": "Recording of Martin Fredes's set from The Soundgarden Boat Party at Balance Croatia 2026. @martin_fredes ________________________________________________ BALANCE CROATIA 2027 Thu 5th Aug - Mon 9th Aug 2026 The Garden Resort, Tisno Early Bird and First Release tickets SOLD OUT _________________________________________________ Balance Croatia full four day festival tickets are SOLD OUT. Day Tickets coming soon. _________________________________________________ Balance x Bedrock @ Barbarellas Discotheque Thu 5th Aug w/ John Digweed Simon Vuarambon Tickets available from Balance Croatia website. …",
+     "duration": "01:59:10",
+     "id": "tag:soundcloud-2010:tracks-2461837929",
+     "image": "https://i1.sndcdn.com/artworks-9nqFXaH3852GlRqu-JRTrEA-t3000x3000.jpg",
+     "title": "Martin Fredes: Live from Balance Croatia 2026",
+     "url": "https://soundcloud.com/balance-series/martin-fredes-live-balance-croatia-2026"
+    },
     {
      "audio": "https://feeds.soundcloud.com/stream/2459954499-balance-series-balance-selections-396-zac.mp3",
      "date": "2026-12-19T00:00:00Z",
@@ -330,15 +350,25 @@
     }
    ],
    "kind": "rss",
-   "more": 13,
+   "more": 12,
    "name": "Balance Music (Selections)",
-   "updatedAt": "2026-12-19T22:13:31Z"
+   "updatedAt": "2026-12-22T21:30:29Z"
   },
   "balearic-breakfast": {
    "about": "Colleen ‘Cosmo' Murphy hosts Balearic Breakfast on her Mixcloud Live Tuesdays from 10am to 12 noon GMT. Follow on Instagram @colleencosmomurphy for playlists. She hosts The London Loft parties  and was mentored by David Mancuso at his seminal Loft parties in New York City.",
    "home": "https://www.mixcloud.com/colleencosmomurphy/",
    "id": "balearic-breakfast",
    "items": [
+    {
+     "date": "2026-12-22T12:36:09Z",
+     "desc": "",
+     "duration": "7180",
+     "id": "-colleencosmomurphy-colleen-cosmo-murphys-balearic-breakfast-20261222-095955-",
+     "image": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/d/5/4/8/2d95-7e8c-4d51-acc1-cc15aebd6598",
+     "tags": "Balearic, Deep house, Christmas, Chillout",
+     "title": "Colleen 'Cosmo' Murphy's Balearic Breakfast 22.12.26",
+     "url": "https://www.mixcloud.com/colleencosmomurphy/colleen-cosmo-murphys-balearic-breakfast-20261222-095955/"
+    },
     {
      "date": "2026-12-15T12:41:51Z",
      "desc": "",
@@ -401,9 +431,9 @@
     }
    ],
    "kind": "mixcloud",
-   "more": 19,
+   "more": 18,
    "name": "Balearic Breakfast (Colleen 'Cosmo' Murphy)",
-   "updatedAt": "2026-12-16T02:28:58Z"
+   "updatedAt": "2026-12-22T21:30:29Z"
   },
   "bandcamp-daily": {
    "home": "https://daily.bandcamp.com/",
@@ -1391,9 +1421,9 @@
     }
    ],
    "kind": "bbc",
-   "more": 3,
+   "more": 2,
    "name": "6 Music's Rave Forever",
-   "updatedAt": "2026-12-19T22:13:31Z"
+   "updatedAt": "2026-12-22T21:30:29Z"
   },
   "bbc-benji-b": {
    "about": "Exploring future beats from around the world.",
@@ -1750,22 +1780,12 @@
      "title": "Valentina Magaletti & Scotch Rolex",
      "until": "2026-12-29T20:00:00Z",
      "url": "https://www.bbc.co.uk/sounds/play/m0034p0v"
-    },
-    {
-     "date": "2026-11-22T20:00:00Z",
-     "desc": "On BBC Sounds until 23 Dec. The French Cuban Twins Ibeyi choose a foundational piece of music for the End of Days library. And, hear two unreleased tracks from the Aphex Twin 25th Anniversary edition of his groundbreaking album 'Drukqs'. Produced by BBC Audio for BBC Radio 6 Music.",
-     "duration": "7200",
-     "id": "m0034c9w",
-     "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0lxyycc.jpg",
-     "title": "Ibeyi",
-     "until": "2026-12-22T20:00:00Z",
-     "url": "https://www.bbc.co.uk/sounds/play/m0034c9w"
     }
    ],
    "kind": "bbc",
    "more": 1,
    "name": "Mary Anne Hobbs",
-   "updatedAt": "2026-12-20T21:30:28Z"
+   "updatedAt": "2026-12-22T21:30:29Z"
   },
   "bbc-pete-tong": {
    "about": "Welcome to global dance HQ.",
@@ -1882,21 +1902,11 @@
      "title": "Nandu, Mita Gami, Tripolism and more",
      "until": "2026-12-29T04:00:00Z",
      "url": "https://www.bbc.co.uk/sounds/play/m0034khw"
-    },
-    {
-     "date": "2026-11-22T04:00:00Z",
-     "desc": "On BBC Sounds until 22 Dec. Mella Dee brings his ice cold sounds to the Hot Mix. Produced by We Are Grape for BBC Radio 1 Dance.",
-     "duration": "1800",
-     "id": "m0034879",
-     "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0m2fcjt.jpg",
-     "title": "Mella Dee",
-     "until": "2026-12-22T04:00:00Z",
-     "url": "https://www.bbc.co.uk/sounds/play/m0034879"
     }
    ],
    "kind": "bbc",
    "name": "Pete Tong's Hot Mix",
-   "updatedAt": "2026-12-20T21:30:28Z"
+   "updatedAt": "2026-12-22T21:30:29Z"
   },
   "bbc-radio-1-dance-drum-and-bass-mix": {
    "about": "The best drum & bass in the mix from Radio 1 Dance.",
@@ -2215,16 +2225,6 @@
      "url": "https://www.bbc.co.uk/sounds/play/m000hvyb"
     },
     {
-     "date": "2026-11-22T03:00:00Z",
-     "desc": "On BBC Sounds until 22 Dec. Relive a special double header from Coldcut and US producer Seven Davis Jr, who combined in 2015 to celebrate 25 years of Ninja Tune.",
-     "duration": "7200",
-     "id": "m0034875",
-     "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0m2dn9d.jpg",
-     "title": "Coldcut X Seven Davis Jr. 2015",
-     "until": "2026-12-22T03:00:00Z",
-     "url": "https://www.bbc.co.uk/sounds/play/m0034875"
-    },
-    {
      "date": "2026-11-17T22:00:00Z",
      "desc": "On BBC Sounds until 10 Jan. We head back to January 2021 for Cristoph's Essential Mix debut. Featuring tracks from Adana Twins, Cirez D and Monika Kruse, alongside exclusive private edits of his own music.",
      "duration": "7200",
@@ -2258,7 +2258,7 @@
    "kind": "bbc",
    "more": 1,
    "name": "Radio 1's Classic Essential Mix",
-   "updatedAt": "2026-12-22T01:30:02Z"
+   "updatedAt": "2026-12-22T21:30:29Z"
   },
   "bbc-radio-1s-drum-and-bass-show": {
    "about": "The hottest D&B, exclusives and big guests.",
@@ -3009,6 +3009,36 @@
    "items": [
     {
      "audio": null,
+     "date": "2026-12-22T15:03:58Z",
+     "desc": "We teamed up with Apple Music to give two emerging photographers the opportunity to document The Warehouse Project’s 20th anniversary season. The post In Photos: On the dancefloor at <u>The Warehouse Project</u> appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-237668",
+     "image": null,
+     "title": "In Photos: On the dancefloor at The Warehouse Project",
+     "url": "https://crackmagazine.net/article/long-reads/in-photos-dancefloor-warehouse-project-manchester/?utm_source=rss&utm_medium=rss&utm_campaign=in-photos-dancefloor-warehouse-project-manchester"
+    },
+    {
+     "audio": null,
+     "date": "2026-12-22T11:30:32Z",
+     "desc": "Edinburgh-based Bikini Body take us through the city’s independent venues, DIY arts spaces and underground music scene. The post <u>Bikini Body</u>’s guide to Edinburgh appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-237646",
+     "image": null,
+     "title": "Bikini Body’s guide to Edinburgh",
+     "url": "https://crackmagazine.net/article/long-reads/bikini-body-city-guide-edinburgh/?utm_source=rss&utm_medium=rss&utm_campaign=bikini-body-city-guide-edinburgh"
+    },
+    {
+     "audio": null,
+     "date": "2026-12-22T10:12:45Z",
+     "desc": "From 'Backrooms' to fakemink, liminality was one of 2026’s defining cultural obsessions. Is this what happens when the in-between becomes a permanent condition? The post Why couldn’t we escape liminality in 2026? appeared first on Crack Magazine .",
+     "duration": null,
+     "id": "https:--crackmagazine.net--post_type-article-p-237532",
+     "image": null,
+     "title": "Why couldn’t we escape liminality in 2026?",
+     "url": "https://crackmagazine.net/article/long-reads/liminality-2026-fakemink-underscores-backrooms/?utm_source=rss&utm_medium=rss&utm_campaign=liminality-2026-fakemink-underscores-backrooms"
+    },
+    {
+     "audio": null,
      "date": "2026-12-21T16:47:19Z",
      "desc": "Wingstop UK returned to Village Underground in Shoreditch on Friday for the third edition of its annual Flavours event. The post In Photos: <u>Wingstop</u>’s Flavours Vol. 3 appeared first on Crack Magazine .",
      "duration": null,
@@ -3226,32 +3256,11 @@
      "image": null,
      "title": "Mucho Flow 2026 through five key performances",
      "url": "https://crackmagazine.net/article/long-reads/mucho-flow-2026-review/?utm_source=rss&utm_medium=rss&utm_campaign=mucho-flow-2026-review"
-    },
-    {
-     "audio": null,
-     "date": "2026-11-11T16:51:23Z",
-     "desc": "Music distributor Amuse celebrated 100 UK-based independent artists by pressing their music onto vinyl, following an open-call competition. The post In Photos: <u>Amuse</u>’s DIY artist listening party in London appeared first on Crack Magazine .",
-     "duration": null,
-     "id": "https:--crackmagazine.net--post_type-article-p-236496",
-     "image": null,
-     "title": "In Photos: Amuse’s DIY artist listening party in London",
-     "url": "https://crackmagazine.net/article/long-reads/in-photos-amuse-event-london/?utm_source=rss&utm_medium=rss&utm_campaign=in-photos-amuse-event-london"
-    },
-    {
-     "audio": null,
-     "date": "2026-11-10T14:14:49Z",
-     "desc": "Simple Things returned to Bristol for its 12th edition last weekend, with over 24 hours of live music, club nights and guest-curated programmes taking over venues across the city. Here are some of our favourite moments. The post In Photos: <u>Simple Things</u> 2026 appeared first on Crack Magazine .",
-     "duration": null,
-     "id": "https:--crackmagazine.net--post_type-article-p-236454",
-     "image": null,
-     "title": "In Photos: Simple Things 2026",
-     "url": "https://crackmagazine.net/article/long-reads/in-photos-simple-things-2026/?utm_source=rss&utm_medium=rss&utm_campaign=in-photos-simple-things-2026"
     }
    ],
    "kind": "rss",
-   "more": 1,
    "name": "Crack Magazine: Long Reads",
-   "updatedAt": "2026-12-21T21:30:31Z"
+   "updatedAt": "2026-12-22T21:30:29Z"
   },
   "crack-mix": {
    "about": "Listening closely. An independent platform for contemporary culture.",
@@ -3972,6 +3981,16 @@
    "id": "flow-state",
    "items": [
     {
+     "audio": "https://api.substack.com/feed/podcast/230395328/72195c4080a06b2e0a8af3922a9a0f0f.mp3",
+     "date": "2026-12-22T08:02:15Z",
+     "desc": "Today’s mix plays music by artists on the new Flow State x Sound Mass T-shirt. Flow State just turned eight years old, and we wanted to celebrate the musicians whose work is the foundation of our endeavor.",
+     "duration": null,
+     "id": "https:--www.flowstate.fm-p-flow-state-ep-356-sound-mass-collab",
+     "image": "https://substackcdn.com/image/fetch/$s_!qZgV!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8f4754d0-4c22-46df-9f5b-9e0be06f260a_4500x5100.png",
+     "title": "Flow State Ep. 356: Sound Mass Collab",
+     "url": "https://www.flowstate.fm/p/flow-state-ep-356-sound-mass-collab"
+    },
+    {
      "audio": null,
      "date": "2026-12-21T08:02:01Z",
      "desc": "Today we’re listening to John Thayer, an American drummer and producer based in New York.",
@@ -4160,21 +4179,11 @@
      "image": "https://substackcdn.com/image/fetch/$s_!AOrD!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71381723-ba9a-49d2-9939-47b26b709019_888x888.png",
      "title": "Off 11/23-11/27",
      "url": "https://www.flowstate.fm/p/off-1123-1127"
-    },
-    {
-     "audio": null,
-     "date": "2026-11-20T08:02:46Z",
-     "desc": "Today we’re listening to Maryos Syawish, an Iraqi electronic musician based in Naarm/Melbourne.",
-     "duration": null,
-     "id": "https:--www.flowstate.fm-p-maryos-syawish",
-     "image": "https://substackcdn.com/image/fetch/$s_!ruE8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f2694d8-8610-46aa-b064-71bfb6ba24c5_2028x1368.png",
-     "title": "Maryos Syawish",
-     "url": "https://www.flowstate.fm/p/maryos-syawish"
     }
    ],
    "kind": "rss",
    "name": "Flow State",
-   "updatedAt": "2026-12-21T21:30:31Z"
+   "updatedAt": "2026-12-22T21:30:29Z"
   },
   "futurism-restated": {
    "about": "The music you've been missing.",
@@ -4648,6 +4657,16 @@
    "id": "in-our-headphones",
    "items": [
     {
+     "audio": "https://traffic.omny.fm/d/clips/bad5d079-8dcb-4630-8770-aa090049131d/32b2ac38-5a48-4300-9fa6-aa40002038b5/5eb100c4-a49e-4922-95f4-b527016c43e3/audio.mp3?utm_source=Podcast&in_playlist=4ac1c451-4315-4096-ab9b-aa40002038c4",
+     "date": "2026-12-22T08:00:00Z",
+     "desc": "We’ve reached the end of 2026, and In Our Headphones is celebrating by looking back at all of the great music that came out this year. This time on the show, host Evie Stokes invites KEXP DJs Alex Ruder and Larry Mizell Jr., as well as Associate Director of Editorial Dusty Henry, to talk about the music that moved them this year and what records they’re looking forward to in 2027. Produced by Dusty Henry Mastered by Jackson Long Production support: Serafima Healy Listen to the full songs on KEXP’s “In Our Headphones” playlist on Spotify or the “What’s In Our Headphones” playlist on YouTube. S…",
+     "duration": "2192",
+     "id": "5eb100c4-a49e-4922-95f4-b527016c43e3",
+     "image": "https://www.omnycontent.com/d/programs/bad5d079-8dcb-4630-8770-aa090049131d/32b2ac38-5a48-4300-9fa6-aa40002038b5/image.jpg?t=1769004578&size=Large",
+     "title": "In Our Headphones’ Best Albums of 2026 Roundtable",
+     "url": "https://omny.fm/shows/kexp-song-of-the-day/in-our-headphones-best-albums-of-2026-roundtable"
+    },
+    {
      "audio": "https://traffic.omny.fm/d/clips/bad5d079-8dcb-4630-8770-aa090049131d/32b2ac38-5a48-4300-9fa6-aa40002038b5/c6e80b03-d6f0-4395-9dbc-b52201536eb6/audio.mp3?utm_source=Podcast&in_playlist=4ac1c451-4315-4096-ab9b-aa40002038c4",
      "date": "2026-12-17T20:35:11Z",
      "desc": "Host Evie Stokes sits down again with two members of the Seattle band The Black Tones, Eva and Cedric Walker. KEXP fans might know Eva as the host of Early , weekdays from 5 to 7 a.m. PT. This time around, the trio dig even deeper into the music they loved in 2026, while Eva and Evie bond over how they approach going through all the new music they receive as DJs. Eva puts a special spotlight on Bay Area artist Kelley Stoltz, who also happens to host KEXP’s Bay Area local music show, Vinelands . Produced by Dusty Henry Mastered by Jackson Long Production support: Serafima Healy Photo via Bandc…",
@@ -4769,9 +4788,9 @@
     }
    ],
    "kind": "rss",
-   "more": 13,
+   "more": 12,
    "name": "KEXP: In Our Headphones",
-   "updatedAt": "2026-12-18T16:10:10Z"
+   "updatedAt": "2026-12-22T21:30:29Z"
   },
   "indiecast": {
    "about": "Indiecast is a weekly show from Amazon Music hosted by music critics Steven Hyden and Ian Cohen. Every week, Hyden and Cohen discuss the biggest news and names in modern indie, as well as look back to moments that established the indie rock canon.",
@@ -6005,6 +6024,16 @@
    "id": "nts-david-holmes",
    "items": [
     {
+     "date": "2026-12-21T13:00:00Z",
+     "desc": "God's Waiting Room: a round-about selection of the cinematic, library music, rock 'n' roll, psych, experimental, unclassifiable and independent. From the mind of DJ, producer and creator of original soundtracks, David Holmes.",
+     "id": "david-holmes-21st-december-2026",
+     "image": "https://media.ntslive.co.uk/resize/400x400/072500ca-53d3-4290-a250-4c7497bdef35_1688947200.jpeg",
+     "location": "Belfast",
+     "tags": "Electronica, Spoken Word, Experimental, Psychedelic Folk",
+     "title": "God's Waiting Room w/ David Holmes - Humanity as an act of Resistance - Christmas 2026",
+     "url": "https://www.nts.live/shows/david-holmes/episodes/david-holmes-21st-december-2026"
+    },
+    {
      "date": "2026-11-23T13:00:00Z",
      "desc": "God's Waiting Room: a round-about selection of the cinematic, library music, rock 'n' roll, psych, experimental, unclassifiable and independent. From the mind of DJ, producer and creator of original soundtracks, David Holmes.",
      "id": "david-holmes-23rd-november-2026",
@@ -6023,22 +6052,12 @@
      "tags": "Spoken Word, Psychedelic Rock, Leftfield Disco",
      "title": "Humanity as an act of Resistance 'the Turd Reich EP 2': Mid Terms / Halloween",
      "url": "https://www.nts.live/shows/david-holmes/episodes/david-holmes-26th-october-2026"
-    },
-    {
-     "date": "2026-09-28T12:00:00Z",
-     "desc": "God's Waiting Room: a round-about selection of the cinematic, library music, rock 'n' roll, psych, experimental, unclassifiable and independent. From the mind of DJ, producer and creator of original soundtracks, David Holmes.",
-     "id": "david-holmes-28th-september-2026",
-     "image": "https://media.ntslive.co.uk/resize/400x400/072500ca-53d3-4290-a250-4c7497bdef35_1688947200.jpeg",
-     "location": "Belfast",
-     "tags": "Electronica, Spoken Word, Synth Pop",
-     "title": "God's Waiting Room w/ David Holmes",
-     "url": "https://www.nts.live/shows/david-holmes/episodes/david-holmes-28th-september-2026"
     }
    ],
    "kind": "nts",
    "more": 9,
    "name": "God's Waiting Room w/ David Holmes",
-   "updatedAt": "2026-11-25T01:53:13Z"
+   "updatedAt": "2026-12-22T21:30:29Z"
   },
   "nts-day-care": {
    "about": "CQQL Records founders DJ Randy Ellis and The Alaia bring you Day Care, a 2-hour monthly afternoon curriculum of Boogie Funk, Disco, R&B, G-Funk, House, Modern Soul wax, and way way more. Expect to be powdered and pampered by these audio obsessives.",
@@ -6169,6 +6188,16 @@
    "id": "nts-donna-leake",
    "items": [
     {
+     "date": "2026-12-21T15:00:00Z",
+     "desc": "Dive into Donna Leake's ever developing taste, drawing sounds from all over the globe and all over the clock including jazz, reggae and psych.",
+     "id": "donna-leake-21st-december-2026",
+     "image": "https://media.ntslive.co.uk/resize/400x400/89e6af22-9a03-4e07-8af3-2d6b7a577e6f_1797724800.jpeg",
+     "location": "London",
+     "tags": "Library, Reggae, Free Jazz, Dubstep",
+     "title": "Donna Leake",
+     "url": "https://www.nts.live/shows/donna-leake/episodes/donna-leake-21st-december-2026"
+    },
+    {
      "date": "2026-11-23T15:00:00Z",
      "desc": "Dive into Donna Leake's ever developing taste, drawing sounds from all over the globe and all over the clock including jazz, reggae and psych.",
      "id": "donna-leake-23rd-november-2026",
@@ -6187,28 +6216,28 @@
      "tags": "Library, Reggae, Dubstep",
      "title": "Donna Leake",
      "url": "https://www.nts.live/shows/donna-leake/episodes/donna-leake-26th-october-2026"
-    },
-    {
-     "date": "2026-09-28T14:00:00Z",
-     "desc": "Dive into Donna Leake's ever developing taste, drawing sounds from all over the globe and all over the clock including jazz, reggae and psych.",
-     "id": "donna-leake-28th-september-2026",
-     "image": "https://media.ntslive.co.uk/resize/400x400/f88939ca-0bab-43ed-8dda-7a228a0eada3_1788134400.jpeg",
-     "location": "London",
-     "tags": "Dancehall, Reggae, Free Jazz, Dubstep",
-     "title": "Donna Leake",
-     "url": "https://www.nts.live/shows/donna-leake/episodes/donna-leake-28th-september-2026"
     }
    ],
    "kind": "nts",
    "more": 9,
    "name": "Donna Leake",
-   "updatedAt": "2026-11-25T01:53:13Z"
+   "updatedAt": "2026-12-22T21:30:29Z"
   },
   "nts-early-bird-pam": {
    "about": "PAM, previously host of beloved NTS show Okonkole Y Trompa, joins you for a dawn chorus every Thursday. Traversing obscure rarities, globetrotting vintage pop and beyond.",
    "home": "https://www.nts.live/shows/early-bird-show-w-pam",
    "id": "nts-early-bird-pam",
    "items": [
+    {
+     "date": "2026-12-22T07:00:00Z",
+     "desc": "PAM, previously host of beloved NTS show Okonkole Y Trompa, joins you for a dawn chorus every Thursday. Traversing obscure rarities, globetrotting vintage pop and beyond.",
+     "id": "early-bird-show-w-pam-22nd-december-2026",
+     "image": "https://media.ntslive.co.uk/resize/400x400/66db9ace-e3be-4cbc-b7aa-f2f6ab10cb4e_1797897600.jpeg",
+     "location": "Paris",
+     "tags": "Indie Rock, Christmas, Dream Pop, Classical",
+     "title": "THE EARLY BIRD SHOW W/ pam & Jazz Lambaux - a Christmas special?",
+     "url": "https://www.nts.live/shows/early-bird-show-w-pam/episodes/early-bird-show-w-pam-22nd-december-2026"
+    },
     {
      "date": "2026-12-17T07:00:00Z",
      "desc": "PAM, previously host of beloved NTS show Okonkole Y Trompa, joins you for a dawn chorus every Thursday. Traversing obscure rarities, globetrotting vintage pop and beyond.",
@@ -6271,9 +6300,9 @@
     }
    ],
    "kind": "nts",
-   "more": 6,
+   "more": 5,
    "name": "The Early Bird Show w/ PAM",
-   "updatedAt": "2026-12-17T22:50:28Z"
+   "updatedAt": "2026-12-22T21:30:29Z"
   },
   "nts-edna-martinez": {
    "about": "DJ, producer and curator Edna Martínez, from Cartagena de Indias, works across the sonic worlds of the Caribbean and its diasporas.",
@@ -6527,6 +6556,16 @@
    "id": "nts-hd",
    "items": [
     {
+     "date": "2026-12-21T19:00:00Z",
+     "desc": "HD features a vast variety of guests spanning across hip hop, RnB and electronic music to talk about music, culture and life aswell as share their favorite selections of any genre. From the host: \"Pure mix from host HD for the last episode of the year: r&b flips, club flavors, afrobeats, and, as always, hip hop.\"",
+     "id": "hd-21st-december-2026",
+     "image": "https://media.ntslive.co.uk/resize/400x400/8f558e7a-3eb0-4d84-89be-80e438f0716a_1797724800.jpeg",
+     "location": "New York",
+     "tags": "Afrobeats, Club, RNB",
+     "title": "1080P w/ HD",
+     "url": "https://www.nts.live/shows/hd/episodes/hd-21st-december-2026"
+    },
+    {
      "date": "2026-11-23T19:00:00Z",
      "desc": "HD features a vast variety of guests spanning across hip hop, RnB and electronic music to talk about music, culture and life aswell as share their favorite selections of any genre. From the host: \"For this episode of 1080P, we dive into the mix with host HD with a blend of dreamy rap, experimental R&B, and genre busting edits.\"",
      "id": "hd-23rd-november-2026",
@@ -6545,22 +6584,12 @@
      "tags": "Interview, Hip Hop ",
      "title": "1080P W/ HD & KY ANI",
      "url": "https://www.nts.live/shows/hd/episodes/hd-26th-october-2026"
-    },
-    {
-     "date": "2026-08-31T18:00:00Z",
-     "desc": "From The Host: 'The episode of 1080P W HD features an interview with the legendary KESH. Join us for a deep dive into KESH's practice, behind the making of the music, and a listen through her incredible and dynamic discography.'",
-     "id": "hd-31st-august-2026",
-     "image": "https://media.ntslive.co.uk/resize/400x400/b57a54c9-98be-4a3b-b3ac-b82a8be48855_1788134400.jpeg",
-     "location": "New York",
-     "tags": "Interview",
-     "title": "1080P W/ HD & KESH",
-     "url": "https://www.nts.live/shows/hd/episodes/hd-31st-august-2026"
     }
    ],
    "kind": "nts",
    "more": 9,
    "name": "1080P w/ HD",
-   "updatedAt": "2026-11-25T01:53:13Z"
+   "updatedAt": "2026-12-22T21:30:29Z"
   },
   "nts-hooversound": {
    "about": "Hi octane monthly missives from Naina & Sherelle, the minds behind the hybrid Jungle, Techno & Footwork label Hooversound.",
@@ -6967,6 +6996,16 @@
    "id": "nts-mala-junta",
    "items": [
     {
+     "date": "2026-12-21T15:00:00Z",
+     "desc": "Monthly mixes and \"Bad behaviour\" from the crew behind Berlin's acclaimed Mala Junta parties. Expect throwback trance, souped up '90s basslines and party music of a high tempo flavour.",
+     "id": "mala-junta-21st-december-2026",
+     "image": "https://media.ntslive.co.uk/resize/400x400/edaf6ec6-5017-4041-bba5-8fd80704ecad_1797811200.jpeg",
+     "location": "Berlin",
+     "tags": "Techno",
+     "title": "Mala Junta w/ Lea Occhi",
+     "url": "https://www.nts.live/shows/mala-junta/episodes/mala-junta-21st-december-2026"
+    },
+    {
      "date": "2026-11-23T15:00:00Z",
      "desc": "Monthly mixes and \"Bad behaviour\" from the crew behind Berlin's acclaimed Mala Junta parties. Expect throwback trance, souped up '90s basslines and party music of a high tempo flavour.",
      "id": "mala-junta-23rd-november-2026",
@@ -6985,22 +7024,12 @@
      "tags": "Techno, Trance",
      "title": "Mala Junta w/ Xiaolin",
      "url": "https://www.nts.live/shows/mala-junta/episodes/mala-junta-26th-october-2026"
-    },
-    {
-     "date": "2026-09-28T14:00:00Z",
-     "desc": "Monthly mixes and \"Bad behaviour\" from the crew behind Berlin's acclaimed Mala Junta parties. Expect throwback trance, souped up '90s basslines and party music of a high tempo flavour.",
-     "id": "mala-junta-28th-september-2026",
-     "image": "https://media.ntslive.co.uk/resize/400x400/4136f3fb-1d5e-479e-9508-0f6c46774307_1790380800.png",
-     "location": "Berlin",
-     "tags": "Techno, House",
-     "title": "Mala Junta w/ TT - When Midnight Turns Day",
-     "url": "https://www.nts.live/shows/mala-junta/episodes/mala-junta-28th-september-2026"
     }
    ],
    "kind": "nts",
    "more": 9,
    "name": "Mala Junta",
-   "updatedAt": "2026-11-25T01:53:13Z"
+   "updatedAt": "2026-12-22T21:30:29Z"
   },
   "nts-moin": {
    "about": "A bi-montly collage of acoustic and electronic sound in our current orbit. Probs seasonal. Sometimes fickle.",
@@ -8651,6 +8680,14 @@
    "id": "ra-features",
    "items": [
     {
+     "date": "2026-12-22T11:00:59Z",
+     "desc": "In a crowded scene, CHRIS STASSY stands as one of tech house's most principled headliners. Gabriel Szatan visited the Dutch star to chat four decks, '90s classics and that name change.",
+     "id": "ra-feature-4537",
+     "image": "https://static.ra.co/images/features/2027/cs_aodj-headers_header-desktop-list.jpg",
+     "title": "The Art of DJing: CHRIS STASSY",
+     "url": "https://ra.co/features/4537"
+    },
+    {
      "date": "2026-12-15T11:00:28Z",
      "desc": "Each month, we highlight ten of the best festivals happening around the world.",
      "id": "ra-feature-4538",
@@ -8708,9 +8745,9 @@
     }
    ],
    "kind": "ra",
-   "more": 18,
+   "more": 17,
    "name": "RA Features",
-   "updatedAt": "2026-12-17T22:50:28Z"
+   "updatedAt": "2026-12-22T21:30:29Z"
   },
   "ra-podcast": {
    "about": "Front left since 2001.",
@@ -9310,6 +9347,16 @@
    "id": "rinse-hi-fidelity",
    "items": [
     {
+     "audio": "https://replay.rinse.fm/uk/Bambi17122026.mp3",
+     "date": "2026-12-17T12:00:00Z",
+     "desc": "",
+     "duration": "3600",
+     "id": "hi-fidelity-17-12-2026-1200",
+     "image": "https://image.rinse.fm/_/1_2025-06-06-164623_tfye.png?w=1200&h=630",
+     "title": "Hi-Fidelity, 17 Dec 2026",
+     "url": "https://www.rinse.fm/episodes/hi-fidelity-17-12-2026-1200"
+    },
+    {
      "audio": "https://replay.rinse.fm/uk/MadCats101226.mp3",
      "date": "2026-12-10T12:00:00Z",
      "desc": "",
@@ -9351,9 +9398,9 @@
     }
    ],
    "kind": "rinse",
-   "more": 21,
+   "more": 20,
    "name": "Hi-Fidelity",
-   "updatedAt": "2026-12-10T21:30:27Z"
+   "updatedAt": "2026-12-22T21:30:29Z"
   },
   "rinse-hodge": {
    "about": "Hodge plays music.",
@@ -10715,6 +10762,16 @@
    "id": "switched-on-pop",
    "items": [
     {
+     "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5490051614.mp3",
+     "date": "2026-12-22T08:09:00Z",
+     "desc": "2026 was a year of musical chaos, from AI’s sonic takeover to the chart resurgence of country. On this episode of Switched On Pop, Charlie, Nate, and Reanna put their heads together and try to make sense of it all by revisiting their start-of-year predictions, checking the charts, and bringing some of their favorite tracks to close out the show. CREDITS  Reanna Cruz: Producer  Iris Gottlieb: Illustrator  Charlie Harding: Host, Executive Producer  Dion Lee: Art Director  Brandon McFarland: Audio Engineer  Nick Ripps: Video Editor  Nate Sloan: Host  Lissa Soep: Editor  Zach Tenorio & Jocie Adam…",
+     "duration": "3039",
+     "id": "a350a288-fdae-11f1-bd5b-cb985cff2ce2",
+     "image": "https://megaphone-images.spotifycdn.com/podcasts/a350a288-fdae-11f1-bd5b-cb985cff2ce2/image/063f2617e731a684f52d948254192ee6.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+     "title": "The year of skeptical listening",
+     "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5490051614.mp3"
+    },
+    {
      "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9920119050.mp3",
      "date": "2026-12-15T08:01:00Z",
      "desc": "The most wonderful time of the year is when new holiday songs try to dethrone Mariah Carey as the queen of Christmas. This year's cohort runs the gamut from AI slop to horned-up crooners seducing Santa. The most surprising is \"Wynter Waxeth,\" a haunted track sung in Middle English by Ethel Cain with composer Robin Carolan. Find out which song gets the most sleigh bells for 2026 on this episode of Switched On Pop, featuring an in-person interview with Cain and Carolan. CREDITS  Reanna Cruz: Producer  Iris Gottlieb: Illustrator  Charlie Harding: Host, Executive Producer  Dion Lee: Art Director …",
@@ -10776,9 +10833,9 @@
     }
    ],
    "kind": "rss",
-   "more": 19,
+   "more": 18,
    "name": "Switched On Pop",
-   "updatedAt": "2026-12-16T02:28:58Z"
+   "updatedAt": "2026-12-22T21:30:29Z"
   },
   "tape-notes": {
    "about": "Tape Notes is a podcast about the art and craft of music production. Hosted by John Kennedy, each episode reunites an artist and producer to talk about the highlights of their collaboration in the studio.",
@@ -11614,6 +11671,17 @@
    "id": "triplej-mix-up",
    "items": [
     {
+     "audio": "https://mediacore-live-production.akamaized.net/audio/02/rh/Z/in.mp3",
+     "date": "2026-12-22T07:30:00Z",
+     "desc": "Get ready to rave with Naarm/Melbourne-based fave Shake Daddy! She’s bringing acid, trance, and techno belters to the booth that'll have you sweating. Available until 21 Jan.",
+     "duration": "3659",
+     "id": "107497320",
+     "image": "https://live-production.wcms.abc-cdn.net.au/38d97e5fd23b7c0e895be2f4b77fef09?impolicy=wcms_crop_resize&cropH=1859&cropW=3304&xPos=0&yPos=1069&width=862&height=485&imformat=generic",
+     "title": "Summer Mix: Shake Daddy",
+     "until": "2027-01-21T07:30:00Z",
+     "url": "https://www.abc.net.au/triplej/programs/mix-up/shakedaddy-djset-2026/107497320"
+    },
+    {
      "audio": "https://mediacore-live-production.akamaized.net/audio/02/rh/Z/il.mp3",
      "date": "2026-12-21T07:30:00Z",
      "desc": "British producer nimino kicks off triple j's Summer Mix series with melodic and soulful house selections! Available until 20 Jan.",
@@ -11711,22 +11779,11 @@
      "title": "Mix Up: Helena Lauwaert",
      "until": "2027-01-11T11:00:00Z",
      "url": "https://www.abc.net.au/triplej/programs/mix-up/helenalauwaert-djset-2026/107469330"
-    },
-    {
-     "audio": "https://mediacore-live-production.akamaized.net/audio/02/r3/Z/vq.mp3",
-     "date": "2026-12-05T14:00:00Z",
-     "desc": "Lock in with Sydney-raised, Austria-based selector COZi for a set of unreleased IDs and old school house heat! Available until 4 Jan.",
-     "duration": "3404",
-     "id": "107446132",
-     "image": "https://live-production.wcms.abc-cdn.net.au/173eef6a6272d523bf16eb59a44610a5?impolicy=wcms_crop_resize&cropH=1565&cropW=2782&xPos=0&yPos=1210&width=862&height=485&imformat=generic",
-     "title": "Mix Up: COZi",
-     "until": "2027-01-04T14:00:00Z",
-     "url": "https://www.abc.net.au/triplej/programs/mix-up/cozi-djset-2026/107446132"
     }
    ],
    "kind": "abc",
    "name": "Mix Up with Kailyn Crabbe",
-   "updatedAt": "2026-12-21T21:30:31Z"
+   "updatedAt": "2026-12-22T21:30:29Z"
   },
   "triplej-prism": {
    "about": "Bringing you the best border-transcending pop tracks from at home and around the globe.",
@@ -14026,36 +14083,36 @@
   }
  ],
  "status": {
-  "lastRun": "2026-12-22T21:30:07Z",
+  "lastRun": "2026-12-22T21:30:29Z",
   "sources": {
    "21c-progressive": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-18T07:15:27Z",
     "ok": true
    },
    "all-songs-considered": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 20,
-    "newest": "2026-12-15T10:00:00Z",
+    "newest": "2026-12-22T10:00:00Z",
     "ok": true
    },
    "anjunadeep-edition": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 22,
     "newest": "2026-12-10T16:05:52Z",
     "ok": true
    },
    "balance-music": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
-    "newest": "2026-12-19T00:00:00Z",
+    "newest": "2026-12-22T00:00:00Z",
     "ok": true
    },
    "balearic-breakfast": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
-    "newest": "2026-12-15T12:41:51Z",
+    "newest": "2026-12-22T12:36:09Z",
     "ok": true
    },
    "bandcamp-daily": {
@@ -14079,187 +14136,187 @@
     "ok": true
    },
    "bbc-6-musics-rave-forever": {
-    "at": "2026-12-22T01:30:02Z",
-    "count": 9,
+    "at": "2026-12-22T21:30:29Z",
+    "count": 8,
     "newest": "2026-12-19T01:00:00Z",
     "ok": true
    },
    "bbc-benji-b": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 4,
     "newest": "2026-12-03T10:15:00Z",
     "ok": true
    },
    "bbc-gilles-peterson": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 4,
     "newest": "2026-12-19T18:00:00Z",
     "ok": true
    },
    "bbc-introducing-mixtape": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 10,
     "newest": "2026-12-18T12:00:00Z",
     "ok": true
    },
    "bbc-introducing-on-radio-1-dance": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 10,
     "newest": "2026-12-20T23:00:00Z",
     "ok": true
    },
    "bbc-jamz-supernova": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 4,
     "newest": "2026-12-19T15:00:00Z",
     "ok": true
    },
    "bbc-mary-anne-hobbs": {
-    "at": "2026-12-22T01:30:02Z",
-    "count": 6,
+    "at": "2026-12-22T21:30:29Z",
+    "count": 5,
     "newest": "2026-12-20T20:00:00Z",
     "ok": true
    },
    "bbc-pete-tong": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 8,
     "newest": "2026-12-12T00:00:00Z",
     "ok": true
    },
    "bbc-pete-tongs-hot-mix": {
-    "at": "2026-12-22T01:30:02Z",
-    "count": 5,
+    "at": "2026-12-22T21:30:29Z",
+    "count": 4,
     "newest": "2026-12-20T04:00:00Z",
     "ok": true
    },
    "bbc-radio-1-dance-drum-and-bass-mix": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-20T01:00:00Z",
     "ok": true
    },
    "bbc-radio-1s-chillest-show-with-sian-eleri": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 5,
     "newest": "2026-12-20T23:00:00Z",
     "ok": true
    },
    "bbc-radio-1s-classic-essential-mix": {
-    "at": "2026-12-22T01:30:02Z",
-    "count": 18,
+    "at": "2026-12-22T21:30:29Z",
+    "count": 17,
     "newest": "2026-12-21T22:00:00Z",
     "ok": true
    },
    "bbc-radio-1s-drum-and-bass-show": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 4,
     "newest": "2026-12-13T00:00:00Z",
     "ok": true
    },
    "bbc-radio-1s-essential-mix": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 13,
     "newest": "2026-12-19T02:00:00Z",
     "ok": true
    },
    "bbc-radio-1s-future-artists-with-sian-eleri": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 9,
     "newest": "2026-12-15T22:00:00Z",
     "ok": true
    },
    "bbc-radio-1s-future-dance-with-sarah-story": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 4,
     "newest": "2026-12-18T22:00:00Z",
     "ok": true
    },
    "bbc-sherelle": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 8,
     "newest": "2026-12-20T01:00:00Z",
     "ok": true
    },
    "bbc-stuart-maconies-freak-zone": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 5,
     "newest": "2026-12-20T22:00:00Z",
     "ok": true
    },
    "bbc-the-6-mix-with-mary-anne-hobbs": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 5,
     "newest": "2026-12-19T00:00:00Z",
     "ok": true
    },
    "bbc-the-residency-on-radio-1-dance": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 8,
     "newest": "2026-12-18T01:00:00Z",
     "ok": true
    },
    "citr-techno-progressivo": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-07T03:00:00Z",
     "ok": true
    },
    "crack-magazine": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-14T15:16:14Z",
     "ok": true
    },
    "crack-magazine-long-reads": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
-    "newest": "2026-12-21T16:47:19Z",
+    "newest": "2026-12-22T15:03:58Z",
     "ok": true
    },
    "crack-mix": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-21T12:21:32Z",
     "ok": true
    },
    "days-like-nights": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-21T12:00:10Z",
     "ok": true
    },
    "dekmantel-podcast": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-14T08:52:08Z",
     "ok": true
    },
    "dissect": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-15T10:31:00Z",
     "ok": true
    },
    "doublej-classic-albums": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 10,
     "newest": "2026-12-14T07:00:00Z",
     "ok": true
    },
    "doublej-take-5": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 3,
     "newest": "2026-12-17T01:00:00Z",
     "ok": true
    },
    "doublej-the-block-party": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 4,
     "newest": "2026-12-18T08:00:00Z",
     "ok": true
    },
    "dr-packer": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-22T00:51:37Z",
     "ok": true
@@ -14271,7 +14328,7 @@
     "ok": true
    },
    "fbi-midday-mix": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-11-27T08:03:22Z",
     "ok": true
@@ -14283,9 +14340,9 @@
     "ok": true
    },
    "flow-state": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 20,
-    "newest": "2026-12-21T08:02:01Z",
+    "newest": "2026-12-22T08:02:15Z",
     "ok": true
    },
    "futurism-restated": {
@@ -14295,25 +14352,25 @@
     "ok": true
    },
    "gai-barone-patterns": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-18T05:59:56Z",
     "ok": true
    },
    "gilles-peterson": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-07T17:54:41Z",
     "ok": true
    },
    "gorilla-vs-bear": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-04T03:01:10Z",
     "ok": true
    },
    "group-therapy": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-18T21:10:41Z",
     "ok": true
@@ -14325,49 +14382,49 @@
     "ok": true
    },
    "ilian-tape": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-11-11T09:23:19Z",
     "ok": true
    },
    "in-our-headphones": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
-    "newest": "2026-12-17T20:35:11Z",
+    "newest": "2026-12-22T08:00:00Z",
     "ok": true
    },
    "indiecast": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-18T09:00:00Z",
     "ok": true
    },
    "inverted-audio-mix": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-08-20T09:14:23Z",
     "ok": true
    },
    "joof-radio": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-08T20:59:00Z",
     "ok": true
    },
    "love-is-the-message": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-07T10:17:47Z",
     "ok": true
    },
    "manual-movement": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-14T14:32:00Z",
     "ok": true
    },
    "mixmag-anz": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-17T04:03:33Z",
     "ok": true
@@ -14379,19 +14436,19 @@
     "ok": true
    },
    "music-not-diving": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-11-04T04:00:00Z",
     "ok": true
    },
    "nialler9": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-11-19T12:43:06Z",
     "ok": true
    },
    "no-skips": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 6,
     "newest": "2026-11-10T02:12:29Z",
     "ok": true
@@ -14403,686 +14460,686 @@
     "ok": true
    },
    "nts-a-colourful-storm": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-06T21:00:00Z",
     "ok": true
    },
    "nts-ad93": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-20T20:00:00Z",
     "ok": true
    },
    "nts-alexander-nut": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-19T12:00:00Z",
     "ok": true
    },
    "nts-anz": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-17T17:00:00Z",
     "ok": true
    },
    "nts-batu": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-11-04T23:00:00Z",
     "ok": true
    },
    "nts-ben-sims": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-11-29T00:00:00Z",
     "ok": true
    },
    "nts-bill-brewster": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-08T13:00:00Z",
     "ok": true
    },
    "nts-calm-roots": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-09-14T19:00:00Z",
     "ok": true
    },
    "nts-canyoufeelthesun-w-call-super-parris": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-17T01:00:00Z",
     "ok": true
    },
    "nts-carmen-villain": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 11,
     "newest": "2026-12-09T14:00:00Z",
     "ok": true
    },
    "nts-circuits": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-01T22:00:00Z",
     "ok": true
    },
    "nts-courtesy": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-04T15:00:00Z",
     "ok": true
    },
    "nts-daniel-avery": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-02T20:00:00Z",
     "ok": true
    },
    "nts-danielle": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-08T21:00:00Z",
     "ok": true
    },
    "nts-dark-entries-record": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-10T20:00:00Z",
     "ok": true
    },
    "nts-david-holmes": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
-    "newest": "2026-11-23T13:00:00Z",
+    "newest": "2026-12-21T13:00:00Z",
     "ok": true
    },
    "nts-day-care": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-14T22:00:00Z",
     "ok": true
    },
    "nts-deep-medi": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-18T22:00:00Z",
     "ok": true
    },
    "nts-dj-persuasion": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-17T21:00:00Z",
     "ok": true
    },
    "nts-donna-leake": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
-    "newest": "2026-11-23T15:00:00Z",
+    "newest": "2026-12-21T15:00:00Z",
     "ok": true
    },
    "nts-early-bird-pam": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
-    "newest": "2026-12-17T07:00:00Z",
+    "newest": "2026-12-22T07:00:00Z",
     "ok": true
    },
    "nts-edna-martinez": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-01T19:00:00Z",
     "ok": true
    },
    "nts-field-work": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-05T20:00:00Z",
     "ok": true
    },
    "nts-floating-points": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-09-21T12:00:00Z",
     "ok": true
    },
    "nts-funkineven": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-11-25T19:00:00Z",
     "ok": true
    },
    "nts-gigi-fm": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-02T22:00:00Z",
     "ok": true
    },
    "nts-great-southern-lands": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-08T12:00:00Z",
     "ok": true
    },
    "nts-hd": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
-    "newest": "2026-11-23T19:00:00Z",
+    "newest": "2026-12-21T19:00:00Z",
     "ok": true
    },
    "nts-hooversound": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-11-18T21:00:00Z",
     "ok": true
    },
    "nts-if-music": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-20T13:00:00Z",
     "ok": true
    },
    "nts-in-focus": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-18T11:00:00Z",
     "ok": true
    },
    "nts-introspekt": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-04T23:00:00Z",
     "ok": true
    },
    "nts-kevin-saunderson": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 9,
     "newest": "2026-12-18T21:00:00Z",
     "ok": true
    },
    "nts-kit-grill": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-11-29T16:00:00Z",
     "ok": true
    },
    "nts-laurel-halo": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-15T16:00:00Z",
     "ok": true
    },
    "nts-loraine-james": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-11-24T14:00:00Z",
     "ok": true
    },
    "nts-lukid": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-15T12:00:00Z",
     "ok": true
    },
    "nts-mala-junta": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
-    "newest": "2026-11-23T15:00:00Z",
+    "newest": "2026-12-21T15:00:00Z",
     "ok": true
    },
    "nts-moin": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-11-03T12:00:00Z",
     "ok": true
    },
    "nts-motor-system": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-11-05T00:00:00Z",
     "ok": true
    },
    "nts-moxie": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-09T15:00:00Z",
     "ok": true
    },
    "nts-mutualism": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-11-28T19:00:00Z",
     "ok": true
    },
    "nts-nabihah-iqbal": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-19T14:00:00Z",
     "ok": true
    },
    "nts-nia-archives": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-04T17:00:00Z",
     "ok": true
    },
    "nts-ok-williams": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-11-26T17:00:00Z",
     "ok": true
    },
    "nts-optimo": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2025-09-02T16:00:00Z",
     "ok": true
    },
    "nts-organic-music": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-02T06:00:00Z",
     "ok": true
    },
    "nts-pender-street-steppers": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-08T18:00:00Z",
     "ok": true
    },
    "nts-rhythm-section": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-09T14:00:00Z",
     "ok": true
    },
    "nts-ross-allen": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-12T12:00:00Z",
     "ok": true
    },
    "nts-rupture": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-08T20:00:00Z",
     "ok": true
    },
    "nts-secret-sundaze": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-11-12T15:00:00Z",
     "ok": true
    },
    "nts-shanti-celeste": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-03T13:00:00Z",
     "ok": true
    },
    "nts-skee-mask": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-11-06T16:00:00Z",
     "ok": true
    },
    "nts-sofie-birch": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-14T18:00:00Z",
     "ok": true
    },
    "nts-soundsofthedawn": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-11-28T08:00:00Z",
     "ok": true
    },
    "nts-space-afrika": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-11-24T22:00:00Z",
     "ok": true
    },
    "nts-the-trilogy-tapes": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-07T17:00:00Z",
     "ok": true
    },
    "nts-tim-reaper": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-16T18:00:00Z",
     "ok": true
    },
    "nts-touching-bass": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-11-21T16:00:00Z",
     "ok": true
    },
    "nts-travs-presents": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-04T21:00:00Z",
     "ok": true
    },
    "nts-upsammy": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-10-29T13:00:00Z",
     "ok": true
    },
    "nts-yu-su": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-08T17:00:00Z",
     "ok": true
    },
    "nts-zaltan": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-11-27T14:00:00Z",
     "ok": true
    },
    "phonica-mix": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-02T13:12:09Z",
     "ok": true
    },
    "pitchfork-best-reissues": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-12T05:00:00Z",
     "ok": true
    },
    "pitchfork-best-tracks": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-11-23T20:53:31Z",
     "ok": true
    },
    "pitchfork-bna": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-14T05:03:00Z",
     "ok": true
    },
    "pitchfork-features": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-15T16:40:07Z",
     "ok": true
    },
    "pjenne": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 23,
     "newest": "2026-11-11T22:45:50Z",
     "ok": true
    },
    "popcast": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 2,
     "newest": "2026-12-04T10:00:00Z",
     "ok": true
    },
    "quietus-radio": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-11-10T21:46:25Z",
     "ok": true
    },
    "ra-exchange": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-16T14:27:28Z",
     "ok": true
    },
    "ra-features": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
-    "newest": "2026-12-15T11:00:28Z",
+    "newest": "2026-12-22T11:00:59Z",
     "ok": true
    },
    "ra-podcast": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
-    "error": "TimeoutError: The read operation timed out",
     "newest": "2026-12-21T12:43:57Z",
-    "ok": false
+    "ok": true
    },
    "resident": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-20T06:00:00Z",
     "ok": true
    },
    "rinse-bryan-gee": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-11-25T19:00:00Z",
     "ok": true
    },
    "rinse-crucast": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-05T21:00:00Z",
     "ok": true
    },
    "rinse-dametalmessiah": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 12,
     "newest": "2026-12-13T21:00:00Z",
     "ok": true
    },
    "rinse-dj-flight": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-09T19:00:00Z",
     "ok": true
    },
    "rinse-dj-hype": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-11-26T19:00:00Z",
     "ok": true
    },
    "rinse-eclecticist": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-09T13:00:00Z",
     "ok": true
    },
    "rinse-ed-gillett": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 16,
     "newest": "2026-10-19T12:00:00Z",
     "ok": true
    },
    "rinse-emerald": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 13,
     "newest": "2026-12-12T19:00:00Z",
     "ok": true
    },
    "rinse-fabio-grooverider": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-09-16T18:00:00Z",
     "ok": true
    },
    "rinse-fracture": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-11-24T22:00:00Z",
     "ok": true
    },
    "rinse-hi-fidelity": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
-    "newest": "2026-12-10T12:00:00Z",
+    "newest": "2026-12-17T12:00:00Z",
     "ok": true
    },
    "rinse-hodge": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-01T21:00:00Z",
     "ok": true
    },
    "rinse-i-jordan": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-11-27T22:00:00Z",
     "ok": true
    },
    "rinse-kara": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 8,
     "newest": "2026-12-19T21:00:00Z",
     "ok": true
    },
    "rinse-klute": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-11-23T23:00:00Z",
     "ok": true
    },
    "rinse-pariah": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-03T22:00:00Z",
     "ok": true
    },
    "rinse-planet-wax": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-04T19:00:00Z",
     "ok": true
    },
    "rinse-plastician": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 16,
     "newest": "2026-11-22T18:00:00Z",
     "ok": true
    },
    "rinse-settle-down": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 8,
     "newest": "2026-11-25T23:00:00Z",
     "ok": true
    },
    "rinse-stones-taro": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-11-09T23:00:00Z",
     "ok": true
    },
    "rinse-tim-garcia": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-21T10:00:00Z",
     "ok": true
    },
    "rinse-tom-ravenscroft": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-10T15:00:00Z",
     "ok": true
    },
    "rinse-transparent-audio": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 7,
     "newest": "2026-12-05T23:00:00Z",
     "ok": true
    },
    "rinse-utopia": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-09T15:00:00Z",
     "ok": true
    },
    "rinse-yazmin-lacey": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-10T10:00:00Z",
     "ok": true
    },
    "rtr2": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-18T04:00:28Z",
     "ok": true
    },
    "selador-sessions": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-17T00:00:00Z",
     "ok": true
    },
    "skytop-residency": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
+    "error": "HTTPError: HTTP Error 505: HTTP Version Not Supported",
     "newest": "2026-12-21T05:42:36Z",
-    "ok": true
+    "ok": false
    },
    "song-exploder": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-16T15:00:00Z",
     "ok": true
    },
    "soulection": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-18T08:00:58Z",
     "ok": true
    },
    "sound-opinions": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-18T06:00:00Z",
     "ok": true
    },
    "spectrum-radio": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-17T16:05:00Z",
     "ok": true
    },
    "stereogum-aotw": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-08T18:14:27Z",
     "ok": true
    },
    "sudbeat-mixologic": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 16,
     "newest": "2026-09-17T15:01:39Z",
     "ok": true
    },
    "super-progressive": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-07T07:00:00Z",
     "ok": true
    },
    "switched-on-pop": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
-    "newest": "2026-12-15T08:01:00Z",
+    "newest": "2026-12-22T08:09:00Z",
     "ok": true
    },
    "tape-notes": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-17T00:00:00Z",
     "ok": true
    },
    "time-to-track": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-11-25T10:00:55Z",
     "ok": true
@@ -15094,67 +15151,67 @@
     "ok": true
    },
    "transitions": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-18T16:00:46Z",
     "ok": true
    },
    "transmissions": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 25,
     "newest": "2026-12-02T07:00:00Z",
     "ok": true
    },
    "triplej-blak-out": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 4,
     "newest": "2026-12-20T06:00:00Z",
     "ok": true
    },
    "triplej-core": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 10,
     "newest": "2026-12-15T10:00:00Z",
     "ok": true
    },
    "triplej-doof": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 3,
     "newest": "2026-12-11T11:00:00Z",
     "ok": true
    },
    "triplej-friday-mix": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 4,
     "newest": "2026-12-18T03:00:00Z",
     "ok": true
    },
    "triplej-hip-hop-show": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 4,
     "newest": "2026-12-17T10:00:00Z",
     "ok": true
    },
    "triplej-house-party": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 8,
     "newest": "2026-12-19T07:00:00Z",
     "ok": true
    },
    "triplej-mix-up": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 10,
-    "newest": "2026-12-21T07:30:00Z",
+    "newest": "2026-12-22T07:30:00Z",
     "ok": true
    },
    "triplej-prism": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 4,
     "newest": "2026-12-16T10:00:00Z",
     "ok": true
    },
    "triplej-soul-ctrl": {
-    "at": "2026-12-22T01:30:02Z",
+    "at": "2026-12-22T21:30:29Z",
     "count": 3,
     "newest": "2026-12-14T10:00:00Z",
     "ok": true

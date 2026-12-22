@@ -5,6 +5,17 @@
  "id": "triplej-mix-up",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rh/Z/in.mp3",
+   "date": "2026-12-22T07:30:00Z",
+   "desc": "Get ready to rave with Naarm/Melbourne-based fave Shake Daddy! She’s bringing acid, trance, and techno belters to the booth that'll have you sweating. Available until 21 Jan.",
+   "duration": "3659",
+   "id": "107497320",
+   "image": "https://live-production.wcms.abc-cdn.net.au/38d97e5fd23b7c0e895be2f4b77fef09?impolicy=wcms_crop_resize&cropH=1859&cropW=3304&xPos=0&yPos=1069&width=862&height=485&imformat=generic",
+   "title": "Summer Mix: Shake Daddy",
+   "until": "2027-01-21T07:30:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/mix-up/shakedaddy-djset-2026/107497320"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/rh/Z/il.mp3",
    "date": "2026-12-21T07:30:00Z",
    "desc": "British producer nimino kicks off triple j's Summer Mix series with melodic and soulful house selections! Available until 20 Jan.",
@@ -102,20 +113,9 @@
    "title": "Mix Up: Helena Lauwaert",
    "until": "2027-01-11T11:00:00Z",
    "url": "https://www.abc.net.au/triplej/programs/mix-up/helenalauwaert-djset-2026/107469330"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r3/Z/vq.mp3",
-   "date": "2026-12-05T14:00:00Z",
-   "desc": "Lock in with Sydney-raised, Austria-based selector COZi for a set of unreleased IDs and old school house heat! Available until 4 Jan.",
-   "duration": "3404",
-   "id": "107446132",
-   "image": "https://live-production.wcms.abc-cdn.net.au/173eef6a6272d523bf16eb59a44610a5?impolicy=wcms_crop_resize&cropH=1565&cropW=2782&xPos=0&yPos=1210&width=862&height=485&imformat=generic",
-   "title": "Mix Up: COZi",
-   "until": "2027-01-04T14:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/mix-up/cozi-djset-2026/107446132"
   }
  ],
  "kind": "abc",
  "name": "Mix Up with Kailyn Crabbe",
- "updatedAt": "2026-12-21T21:30:31Z"
+ "updatedAt": "2026-12-22T21:30:29Z"
 }

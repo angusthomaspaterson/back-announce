@@ -5,6 +5,16 @@
  "id": "nts-mala-junta",
  "items": [
   {
+   "date": "2026-12-21T15:00:00Z",
+   "desc": "Monthly mixes and \"Bad behaviour\" from the crew behind Berlin's acclaimed Mala Junta parties. Expect throwback trance, souped up '90s basslines and party music of a high tempo flavour.",
+   "id": "mala-junta-21st-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/edaf6ec6-5017-4041-bba5-8fd80704ecad_1797811200.jpeg",
+   "location": "Berlin",
+   "tags": "Techno",
+   "title": "Mala Junta w/ Lea Occhi",
+   "url": "https://www.nts.live/shows/mala-junta/episodes/mala-junta-21st-december-2026"
+  },
+  {
    "date": "2026-11-23T15:00:00Z",
    "desc": "Monthly mixes and \"Bad behaviour\" from the crew behind Berlin's acclaimed Mala Junta parties. Expect throwback trance, souped up '90s basslines and party music of a high tempo flavour.",
    "id": "mala-junta-23rd-november-2026",
@@ -113,19 +123,9 @@
    "tags": "House, Tech House",
    "title": "Mala Junta w/ DHC",
    "url": "https://www.nts.live/shows/mala-junta/episodes/mala-junta-16th-february-2026"
-  },
-  {
-   "date": "2026-01-19T15:00:00Z",
-   "desc": "Monthly mixes and \"Bad behaviour\" from the crew behind Berlin's acclaimed Mala Junta parties. Expect throwback trance, souped up '90s basslines and party music of a high tempo flavour. From the host: \"LSDXOXO, draws us into his singular universe for an irresistible ride, full of bold suprises, boundless beats and delicious brilliance!\"",
-   "id": "mala-junta-19th-january-2026",
-   "image": "https://media.ntslive.co.uk/resize/400x400/6d0f4c8b-1d9a-4f6a-ac60-6db351cc9af9_1768867200.jpeg",
-   "location": "Berlin",
-   "tags": "Techno, House",
-   "title": "Mala Junta w/ LSDXOXO",
-   "url": "https://www.nts.live/shows/mala-junta/episodes/mala-junta-19th-january-2026"
   }
  ],
  "kind": "nts",
  "name": "Mala Junta",
- "updatedAt": "2026-11-25T01:53:13Z"
+ "updatedAt": "2026-12-22T21:30:29Z"
 }

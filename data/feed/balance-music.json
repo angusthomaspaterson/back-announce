@@ -5,6 +5,16 @@
  "id": "balance-music",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2461837929-balance-series-martin-fredes-live-balance-croatia-2026.mp3",
+   "date": "2026-12-22T00:00:00Z",
+   "desc": "Recording of Martin Fredes's set from The Soundgarden Boat Party at Balance Croatia 2026. @martin_fredes ________________________________________________ BALANCE CROATIA 2027 Thu 5th Aug - Mon 9th Aug 2026 The Garden Resort, Tisno Early Bird and First Release tickets SOLD OUT _________________________________________________ Balance Croatia full four day festival tickets are SOLD OUT. Day Tickets coming soon. _________________________________________________ Balance x Bedrock @ Barbarellas Discotheque Thu 5th Aug w/ John Digweed Simon Vuarambon Tickets available from Balance Croatia website. …",
+   "duration": "01:59:10",
+   "id": "tag:soundcloud-2010:tracks-2461837929",
+   "image": "https://i1.sndcdn.com/artworks-9nqFXaH3852GlRqu-JRTrEA-t3000x3000.jpg",
+   "title": "Martin Fredes: Live from Balance Croatia 2026",
+   "url": "https://soundcloud.com/balance-series/martin-fredes-live-balance-croatia-2026"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2459954499-balance-series-balance-selections-396-zac.mp3",
    "date": "2026-12-19T00:00:00Z",
    "desc": "Over the course of nearly two decades, ZAC has become a central figure in Brazil’s electronic music scene. A longstanding residency at the now defunct Warung, one of the country’s most celebrated clubs, has helped shape a sound that moves between the melodicism of classic progressive house and the more tougher strains of melodic techno. A prolific producer with over 150 releases to his name, his influence on the Brazilian underground extends to his work as a label head and music production teacher, helping nurture a new generation of local talent. On this Balance Selections, the Brazilian put…",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-nhW3GIcgO5wjgz9g-EkGU0A-t3000x3000.jpg",
    "title": "John 00 Fleming: Live from Balance Croatia 2026",
    "url": "https://soundcloud.com/balance-series/john-00-fleming-live-from-balance-croatia"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2407393335-balance-series-balance-selections-385-alej-ch.mp3",
-   "date": "2026-09-25T00:00:00Z",
-   "desc": "Alej Ch is a producer and DJ working across organic, deep and progressive house. His releases have appeared on labels including Warpp, Songuara and Melody of the Soul. A self-taught musician, he came to production through piano and guitar before developing a sound built around intricate melodies and dramatic flourishes. His recent work sits comfortably between the more organic end of house and deeper, club-focused territory. On this Balance Selections mix, the Greek producer delivers a polished 60-minute session that marks him as one to watch. Featuring tracks from Ezequiel Arias, Redspace, M…",
-   "duration": "00:59:22",
-   "id": "tag:soundcloud-2010:tracks-2407393335",
-   "image": "https://i1.sndcdn.com/artworks-0mnF8kHohu3zuy6z-ygETrw-t3000x3000.jpg",
-   "title": "Balance Selections 385: Alej Ch",
-   "url": "https://soundcloud.com/balance-series/balance-selections-385-alej-ch"
   }
  ],
  "kind": "rss",
  "name": "Balance Music (Selections)",
- "updatedAt": "2026-12-19T22:13:31Z"
+ "updatedAt": "2026-12-22T21:30:29Z"
 }

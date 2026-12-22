@@ -5,6 +5,16 @@
  "id": "flow-state",
  "items": [
   {
+   "audio": "https://api.substack.com/feed/podcast/230395328/72195c4080a06b2e0a8af3922a9a0f0f.mp3",
+   "date": "2026-12-22T08:02:15Z",
+   "desc": "Today’s mix plays music by artists on the new Flow State x Sound Mass T-shirt. Flow State just turned eight years old, and we wanted to celebrate the musicians whose work is the foundation of our endeavor.",
+   "duration": null,
+   "id": "https:--www.flowstate.fm-p-flow-state-ep-356-sound-mass-collab",
+   "image": "https://substackcdn.com/image/fetch/$s_!qZgV!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8f4754d0-4c22-46df-9f5b-9e0be06f260a_4500x5100.png",
+   "title": "Flow State Ep. 356: Sound Mass Collab",
+   "url": "https://www.flowstate.fm/p/flow-state-ep-356-sound-mass-collab"
+  },
+  {
    "audio": null,
    "date": "2026-12-21T08:02:01Z",
    "desc": "Today we’re listening to John Thayer, an American drummer and producer based in New York.",
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!AOrD!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71381723-ba9a-49d2-9939-47b26b709019_888x888.png",
    "title": "Off 11/23-11/27",
    "url": "https://www.flowstate.fm/p/off-1123-1127"
-  },
-  {
-   "audio": null,
-   "date": "2026-11-20T08:02:46Z",
-   "desc": "Today we’re listening to Maryos Syawish, an Iraqi electronic musician based in Naarm/Melbourne.",
-   "duration": null,
-   "id": "https:--www.flowstate.fm-p-maryos-syawish",
-   "image": "https://substackcdn.com/image/fetch/$s_!ruE8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f2694d8-8610-46aa-b064-71bfb6ba24c5_2028x1368.png",
-   "title": "Maryos Syawish",
-   "url": "https://www.flowstate.fm/p/maryos-syawish"
   }
  ],
  "kind": "rss",
  "name": "Flow State",
- "updatedAt": "2026-12-21T21:30:31Z"
+ "updatedAt": "2026-12-22T21:30:29Z"
 }

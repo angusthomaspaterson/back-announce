@@ -5,6 +5,16 @@
  "id": "all-songs-considered",
  "items": [
   {
+   "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-111189/npr.simplecastaudio.com/a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3/episodes/9215cf88-e6f9-4397-a90f-5b11651ca509/audio/128/default.mp3?awCollectionId=a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3&awEpisodeId=9215cf88-e6f9-4397-a90f-5b11651ca509&feed=uwsqics_&t=podcast&e=nx-s1-6081495&p=g-s1-111189&d=3968&size=126981081",
+   "date": "2026-12-22T10:00:00Z",
+   "desc": "For our annual radio play, we celebrate a very tolerable Christmas in our favorite cabin in the woods, where NPR Music’s Stephen Thompson throws a party for the ages, with Olivia Rodrigo, Robert Glasper, Carly Rae Jepsen and more. Note: A version of this episode originally ran in 2023. See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences. NPR Privacy Policy",
+   "duration": "3968",
+   "id": "cc32dbf9-1ca3-4565-b097-3a1689b0c98e",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F74%2Fe9%2Fdc08388d40fd892e8142b8cdf352%2F4115460f-9449-4cf9-83d3-8fc57642ba45.png",
+   "title": "A very tolerable Christmas",
+   "url": "https://www.npr.org/2026/12/22/nx-s1-6081495/a-very-tolerable-christmas"
+  },
+  {
    "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-111189/npr.simplecastaudio.com/a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3/episodes/34502123-afb1-44b6-90ef-699795de0aca/audio/128/default.mp3?awCollectionId=a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3&awEpisodeId=34502123-afb1-44b6-90ef-699795de0aca&feed=uwsqics_&t=podcast&e=nx-s1-6078606&p=g-s1-111189&d=2356&size=75417457",
    "date": "2026-12-15T10:00:00Z",
    "desc": "We count down the top 10 albums NPR listeners selected in our year-end poll as the best of 2026. See the top 50 albums selected in the listener poll, along with NPR Music's picks for the best songs and albums of the year. Tell us what you think with a review on Apple or Spotify wherever you listen to podcasts. Questions, comments, suggestions or feedback of any kind always welcome: allsongs@npr.org Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org . See pcm.adswizz.…",
@@ -193,19 +203,9 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F14%2F9f%2Fcf09cb684b39b8be0ef767a9a183%2Fc26cc713-61b1-4245-83ae-a411f7df1435.png",
    "title": "Cover songs that are better than the originals",
    "url": "https://www.npr.org/2026/08/11/nx-s1-5927441/cover-songs-that-are-better-than-the-originals"
-  },
-  {
-   "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-111189/npr.simplecastaudio.com/a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3/episodes/73cce9e8-4e99-4868-b60b-0dc9c10d56b3/audio/128/default.mp3?awCollectionId=a67e6d18-7d2b-4aa9-ad3d-0fde29c306f3&awEpisodeId=73cce9e8-4e99-4868-b60b-0dc9c10d56b3&feed=uwsqics_&t=podcast&e=nx-s1-5918661&p=g-s1-111189&d=2476&size=79254362",
-   "date": "2026-08-04T09:00:00Z",
-   "desc": "We open this week’s show by reflecting on the loss of Glen Hansard, an artist who was critical to shaping the sound and spirit of All Songs Considered in its earliest days. We then share some of our favorite new tracks of the week, including a King Princess cover of Neil Young’s “Helpless,” cheeky pop from Coco & Clair Clair, a stunning ambient track from Adam Wiltzie and the late composer Jóhann Jóhannsson and more. NPR Music’s Dora Levite joins host Robin Hilton. Support the show with a review on Apple or Spotify wherever you listen to podcasts. Questions, comments, suggestions or feedback …",
-   "duration": "2476",
-   "id": "86f402ba-5e30-45d7-8208-d1604730df66",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+656/resize/3000/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F8d%2Fe3%2Fb3dc34334b5cbbbde2b1e375ea23%2F2e721918-2d50-48fe-9e2e-30a34c0101e8.png",
-   "title": "Remembering Glen Hansard, plus Slayyyter, King Princess covers Neil Young, more",
-   "url": "https://www.npr.org/2026/08/04/nx-s1-5918661/remembering-glen-hansard-plus-slayyter-king-princess-covers-neil-young-more"
   }
  ],
  "kind": "rss",
  "name": "NPR: All Songs Considered",
- "updatedAt": "2026-12-15T14:41:48Z"
+ "updatedAt": "2026-12-22T21:30:29Z"
 }
