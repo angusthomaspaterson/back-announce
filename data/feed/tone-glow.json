@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-22T17:13:46Z",
+   "desc": "An interview with the French DJ about growing up in the South of France, associating music with imaginary landscapes, and his recent compilations ‘Mirrors’ and ‘Nothing Ever Was’",
+   "duration": null,
+   "id": "https:--toneglow.substack.com-p-tone-glow-253-dj-sundae",
+   "image": "https://substackcdn.com/image/fetch/$s_!J6Cb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4705b722-5624-42de-8d06-d4397b2a1f20_2048x3089.jpeg",
+   "title": "Tone Glow 253: DJ Sundae",
+   "url": "https://toneglow.substack.com/p/tone-glow-253-dj-sundae"
+  },
+  {
+   "audio": null,
    "date": "2026-12-21T21:23:54Z",
    "desc": "An interview with the Japanese pop singer about training for the Olympics, working with Simon Raymonde and Ryuichi Sakamoto, and the vocal coach who taught her “mind-control vocalization”",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!7lq5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0a1faf37-e43c-47d6-8558-5a4a09583f4f_4547x3047.jpeg",
    "title": "Film Show 073: Kyle Mangione-Smith",
    "url": "https://toneglow.substack.com/p/film-show-073-kyle-mangione-smith"
-  },
-  {
-   "audio": null,
-   "date": "2026-09-14T23:56:24Z",
-   "desc": "An interview with the Toronto artist and filmmaker about renouncing her Israeli citizenship, her path to filmmaking, and the stories behind her debut feature film, ‘The Black Box is Orange’ (2026)",
-   "duration": null,
-   "id": "https:--toneglow.substack.com-p-film-show-072-yuula-benivolski",
-   "image": "https://substackcdn.com/image/fetch/$s_!yoS_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6ce6674e-2d0c-4c18-a50d-0a09b1d3524e_5616x3744.jpeg",
-   "title": "Film Show 072: Yuula Benivolski",
-   "url": "https://toneglow.substack.com/p/film-show-072-yuula-benivolski"
   }
  ],
  "kind": "rss",
  "name": "Tone Glow",
- "updatedAt": "2026-12-21T21:30:06Z"
+ "updatedAt": "2026-12-22T21:30:07Z"
 }
