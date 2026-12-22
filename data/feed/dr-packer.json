@@ -5,6 +5,16 @@
  "id": "dr-packer",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2461776456-dr-packer-street-sounds-radio-show-67-dr.mp3",
+   "date": "2026-12-22T00:51:37Z",
+   "desc": "Street Sounds Radio Show #67 - Dr Packer Xmas Show B2B Michael Gray [21-12-2026]",
+   "duration": "02:00:00",
+   "id": "tag:soundcloud-2010:tracks-2461776456",
+   "image": "https://i1.sndcdn.com/artworks-R3uvlF4yfaboQB0g-Uhd1GA-t3000x3000.jpg",
+   "title": "Street Sounds Radio Show #67 - Dr Packer Xmas Show B2B Michael Gray [21-12-2026]",
+   "url": "https://soundcloud.com/dr-packer/street-sounds-radio-show-67-dr"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2455370823-dr-packer-d3ep-radio-dr-packer-v-greg.mp3",
    "date": "2026-12-12T06:33:14Z",
    "desc": "D3EP Radio - Dr Packer v Greg Packer 11-12-2026 - Ozzy Breakfast Show",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-1oVczJ0wiswe62mh-PEEG9Q-t3000x3000.png",
    "title": "Street Sounds Radio Show #54 - Dr Packer Show [24-11-2025]",
    "url": "https://soundcloud.com/dr-packer/street-sounds-radio-show-54-dr"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2171377998-dr-packer-dr-packer-live-in-ibiza-august-2025-hard-rock-hotel.mp3",
-   "date": "2025-09-16T10:00:39Z",
-   "desc": "Live from Ibiza Hard Rock Hotel - August 2025",
-   "duration": "01:08:20",
-   "id": "tag:soundcloud-2010:tracks-2171377998",
-   "image": "https://i1.sndcdn.com/artworks-yy061YBQIliECbpS-y5ZXQQ-t3000x3000.png",
-   "title": "Dr Packer Live In Ibiza August 2025 - Hard Rock Hotel",
-   "url": "https://soundcloud.com/dr-packer/dr-packer-live-in-ibiza-august-2025-hard-rock-hotel"
   }
  ],
  "kind": "rss",
  "name": "Dr Packer: Street Sounds Radio",
- "updatedAt": "2026-12-12T10:08:27Z"
+ "updatedAt": "2026-12-22T01:30:02Z"
 }

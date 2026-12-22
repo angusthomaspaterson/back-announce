@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "d": "2026-12-22T00:51:37Z",
+   "g": "Radio",
+   "s": "Dr Packer: Street Sounds Radio",
+   "sid": "dr-packer",
+   "t": "Street Sounds Radio Show #67 - Dr Packer Xmas Show B2B Michael Gray [21-12-2026]",
+   "u": "https://soundcloud.com/dr-packer/street-sounds-radio-show-67-dr"
+  },
+  {
+   "d": "2026-12-21T22:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Classic Essential Mix",
+   "sid": "bbc-radio-1s-classic-essential-mix",
+   "t": "Âme 2006",
+   "u": "https://www.bbc.co.uk/sounds/play/m002l94n"
+  },
+  {
    "d": "2026-12-21T21:23:54Z",
    "g": "Writing",
    "s": "Tone Glow",
@@ -144,27 +160,10 @@
    "sid": "tone-glow",
    "t": "Film Show 078: Nathan Donovan",
    "u": "https://toneglow.substack.com/p/film-show-078-nathan-donovan"
-  },
-  {
-   "d": "2026-12-20T13:00:00Z",
-   "g": "NTS",
-   "s": "If Music Presents You Need This",
-   "sid": "nts-if-music",
-   "t": "If Music Presents You Need This w/ Jean-Claude",
-   "u": "https://www.nts.live/shows/ifmusic/episodes/ifmusic-20th-december-2026"
-  },
-  {
-   "d": "2026-12-20T06:00:00Z",
-   "g": "Progressive & Trance",
-   "s": "Resident by Hernan Cattaneo",
-   "sid": "resident",
-   "sp": "Resident by Hernan Cattaneo Resident / Episode 815 / December 19 2026",
-   "t": "Resident / Episode 815 / December 19 2026",
-   "u": "https://podcast.hernancattaneo.com/e/resident-episode-815-december-19-2026/"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 645,
+ "newCount": 643,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -230,5 +229,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-21T21:30:31Z"
+ "updated": "2026-12-22T01:30:02Z"
 }
