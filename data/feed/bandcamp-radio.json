@@ -1,8 +1,30 @@
 {
  "home": "https://bandcamp.com/radio",
  "id": "bandcamp-radio",
- "inboxAt": "2026-12-14T09:02:23Z",
+ "inboxAt": "2026-12-22T02:53:01Z",
  "items": [
+  {
+   "date": "2026-12-25T05:37:01Z",
+   "desc": "Our jam-packed Best of 2026 edition of The Metal Show features an interview with Assumption's Giorgio Trombino, plus selections from Brad's favorite albums of the year. Hosted by Brad Sanders . Featuring Assumption .",
+   "id": "radio-the-metal-show-1028",
+   "image": "https://f4.bcbits.com/img/0048961522_170.jpg",
+   "published": "2026-12-18T00:00:00Z",
+   "releaseAt": "2026-12-25T14:53:01Z",
+   "tags": "The Metal Show · published 18 Dec",
+   "title": "The Metal Show: Assumption",
+   "url": "https://bandcamp.com/radio/the-metal-show/1028"
+  },
+  {
+   "date": "2026-12-22T02:53:01Z",
+   "desc": "Emily Dust picks some of her favourite releases from an incredible year of music.",
+   "id": "radio-bandcamp-electronic-1031",
+   "image": "https://f4.bcbits.com/img/0049245760_170.jpg",
+   "published": "2026-12-16T00:00:00Z",
+   "releaseAt": "2026-12-22T02:53:01Z",
+   "tags": "Bandcamp Electronic · published 16 Dec",
+   "title": "Bandcamp Electronic: Best of the year",
+   "url": "https://bandcamp.com/radio/bandcamp-electronic/1031"
+  },
   {
    "date": "2026-12-18T17:09:23Z",
    "desc": "For the last episode of the year, Stoney recaps 2026 on The Hip Hop Show, spinning some of the year's best albums, songs, and highlight features. Hosted by Stoney Creation .",
@@ -239,27 +261,9 @@
    "tags": "Bandcamp Electronic",
    "title": "Bandcamp Electronic: Marla Kether",
    "url": "https://bandcamp.com/radio/bandcamp-electronic/1012"
-  },
-  {
-   "date": "2026-10-19T00:00:00Z",
-   "desc": "Polish band Omasta return with their streetwise, contemporary take on jazz. Hosted by Tina Edwards . Featuring Omasta .",
-   "id": "radio-bandcamp-selects-1008",
-   "image": "https://f4.bcbits.com/img/0047798096_170.jpg",
-   "tags": "Bandcamp Selects",
-   "title": "Bandcamp Selects: Omasta",
-   "url": "https://bandcamp.com/radio/bandcamp-selects/1008"
-  },
-  {
-   "date": "2026-10-16T00:00:00Z",
-   "desc": "This week, on The Hip Hop Show, we listen. Nelson Bandela, 1Alkebulan, and lee hooper share \"COMPKILLER VOL.1.\" A poetic listening experience where three sonic worlds combine. Hosted by Stoney Creation . Featuring Nelson Bandela, 1Alkebulan, lee hooper .",
-   "id": "radio-the-hip-hop-show-1010",
-   "image": "https://f4.bcbits.com/img/0047792404_170.jpg",
-   "tags": "The Hip Hop Show",
-   "title": "The Hip Hop Show: COMPKILLER VOL.1",
-   "url": "https://bandcamp.com/radio/the-hip-hop-show/1010"
   }
  ],
  "kind": "manual",
  "name": "Bandcamp Radio",
- "updatedAt": "2026-12-14T09:02:23Z"
+ "updatedAt": "2026-12-22T02:53:01Z"
 }
