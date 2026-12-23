@@ -5,6 +5,16 @@
  "id": "flow-state",
  "items": [
   {
+   "audio": "https://api.substack.com/feed/podcast/230528685/81037e44d4ac216fbb29ee6c2d75c836.mp3",
+   "date": "2026-12-23T08:01:41Z",
+   "desc": "On today’s episode of Across the Horizon – the season six finale – host Bob Holmes (of SUSS) is joined by ambient/new age artist East Forest.",
+   "duration": null,
+   "id": "https:--www.flowstate.fm-p-across-the-horizon-ep-77-east-forest",
+   "image": "https://substackcdn.com/image/fetch/$s_!Srks!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4c89416c-105a-4816-b166-c1ce81b3bbfe_2000x1159.png",
+   "title": "Across the Horizon Ep. 77: East Forest",
+   "url": "https://www.flowstate.fm/p/across-the-horizon-ep-77-east-forest"
+  },
+  {
    "audio": "https://api.substack.com/feed/podcast/230395328/72195c4080a06b2e0a8af3922a9a0f0f.mp3",
    "date": "2026-12-22T08:02:15Z",
    "desc": "Today’s mix plays music by artists on the new Flow State x Sound Mass T-shirt. Flow State just turned eight years old, and we wanted to celebrate the musicians whose work is the foundation of our endeavor.",
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!rS0Y!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F512328f4-598d-4144-91ef-0e2dd360becc_2728x1350.png",
    "title": "Across the Horizon Ep. 75: Andrew Tuttle & Darren Cross",
    "url": "https://www.flowstate.fm/p/across-the-horizon-ep-75-andrew-tuttle"
-  },
-  {
-   "audio": null,
-   "date": "2026-11-23T08:01:00Z",
-   "desc": "Flow State will return Monday, 11/30.",
-   "duration": null,
-   "id": "https:--www.flowstate.fm-p-off-1123-1127",
-   "image": "https://substackcdn.com/image/fetch/$s_!AOrD!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71381723-ba9a-49d2-9939-47b26b709019_888x888.png",
-   "title": "Off 11/23-11/27",
-   "url": "https://www.flowstate.fm/p/off-1123-1127"
   }
  ],
  "kind": "rss",
  "name": "Flow State",
- "updatedAt": "2026-12-22T21:30:29Z"
+ "updatedAt": "2026-12-23T21:48:14Z"
 }

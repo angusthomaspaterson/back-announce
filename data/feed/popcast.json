@@ -5,6 +5,16 @@
  "id": "popcast",
  "items": [
   {
+   "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/9257fd86-22fe-4866-89a9-12c73a57a552/episodes/9fdedbb4-b0ae-4d23-9cd7-9f38d4a89218/audio/128/default.mp3?aid=rss_feed&awCollectionId=9257fd86-22fe-4866-89a9-12c73a57a552&awEpisodeId=9fdedbb4-b0ae-4d23-9cd7-9f38d4a89218&feed=TzbxCT1l",
+   "date": "2026-12-23T10:00:00Z",
+   "desc": "Jon and Joe run down their favorite overlooked and unavoidable pop culture tidbits that defined the year. Sure, 2026 saw countless excellent albums and songs , but Popcast views the world of pop culture more broadly. And so for a year-end episode, the hosts Jon Caramanica and Joe Coscarelli took on the music, memes and movements that best encapsulated the expanding Popcast worldview — social media micro-trends, fashion swerves, reality television, emotionally jarring song drops in movies, hilarious celebrity interactions and more.   Subscribe today at nytimes.com/podcasts or on Apple Podcasts…",
+   "duration": "01:00:07",
+   "id": "22b4282b-3e14-4ae9-81c7-1f1747dfaebd",
+   "image": "https://image.simplecastcdn.com/images/b570f4e2-2ec9-4f50-90e8-55519f0f2550/39feb56f-b088-4108-af12-f7ff6b413e62/3000x3000/cropped_1791476779087.jpg?aid=rss_feed",
+   "title": "The Most ‘Popcast’-y Memes, Music & Moments of 2026",
+   "url": "https://www.nytimes.com/column/popcast-pop-music-podcast"
+  },
+  {
    "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/9257fd86-22fe-4866-89a9-12c73a57a552/episodes/c2d32918-571b-4b25-8733-4bcf018f550b/audio/128/default.mp3?aid=rss_feed&awCollectionId=9257fd86-22fe-4866-89a9-12c73a57a552&awEpisodeId=c2d32918-571b-4b25-8733-4bcf018f550b&feed=TzbxCT1l",
    "date": "2026-12-04T10:00:00Z",
    "desc": "The writer, director and host of “Chicken Shop Date” Amelia Dimoldenberg sat down with Joe and Jon to discuss the end of the show’s 12-year run, which reshaped the celebrity chat ecosystem and garnered over a billion views on YouTube. She spoke about the show’s origins as a love letter to the early 2010s U.K. rap scene; interviewing A-listers like Billie Eilish, Andrew Garfield and Paul McCartney;  looking for love on camera; and the ways in which she’d conflated professional and personal success. Subscribe today at nytimes.com/podcasts or on Apple Podcasts, Spotify and Amazon Music. You can …",
@@ -13,19 +23,9 @@
    "image": "https://image.simplecastcdn.com/images/b570f4e2-2ec9-4f50-90e8-55519f0f2550/39feb56f-b088-4108-af12-f7ff6b413e62/3000x3000/cropped_1791476779087.jpg?aid=rss_feed",
    "title": "Why \"Chicken Shop Date\" Made Amelia Dimoldenberg's Love Life More Complicated",
    "url": "https://www.nytimes.com/column/popcast-pop-music-podcast"
-  },
-  {
-   "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/9257fd86-22fe-4866-89a9-12c73a57a552/episodes/354023b2-5df3-4605-b64d-a2eb70cd3b21/audio/128/default.mp3?aid=rss_feed&awCollectionId=9257fd86-22fe-4866-89a9-12c73a57a552&awEpisodeId=354023b2-5df3-4605-b64d-a2eb70cd3b21&feed=TzbxCT1l",
-   "date": "2026-11-20T14:48:44Z",
-   "desc": "The musician and actor Jennifer Lopez, whose two-hour concert special “The J. Lo Show” airs Thanksgiving night on CBS and Parmount+, sat down with Joe and Jon to reflect on her 30+ years in entertainment, from music and dance to film and theater. She also spoke about being a rigorous performer well into her 50s, her long-running tussles with media coverage of her life and why certain stripes of public vulnerability are no longer for her. Subscribe today at nytimes.com/podcasts or on Apple Podcasts, Spotify and Amazon Music. You can also subscribe via your favorite podcast app here https://www…",
-   "duration": "01:20:38",
-   "id": "37eb9db9-0e26-461d-9087-fc326e82b3c7",
-   "image": "https://image.simplecastcdn.com/images/b570f4e2-2ec9-4f50-90e8-55519f0f2550/39feb56f-b088-4108-af12-f7ff6b413e62/3000x3000/cropped_1791476779087.jpg?aid=rss_feed",
-   "title": "Jennifer Lopez Is In Her ‘Coming of Age’ Era",
-   "url": "https://www.nytimes.com/column/popcast-pop-music-podcast"
   }
  ],
  "kind": "rss",
  "name": "Popcast (New York Times)",
- "updatedAt": "2026-12-05T01:51:42Z"
+ "updatedAt": "2026-12-23T21:48:14Z"
 }

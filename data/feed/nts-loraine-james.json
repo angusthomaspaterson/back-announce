@@ -5,6 +5,16 @@
  "id": "nts-loraine-james",
  "items": [
   {
+   "date": "2026-12-22T14:00:00Z",
+   "desc": "North London native and Hyperdub signee Loraine James is an electronic producer who effortlessly blends Electronica and IDM with whispers of jazz and ambience all wrapped up in the artists key avant-garde aesthetic and sensibility.",
+   "id": "loraine-james-22nd-december-2026",
+   "image": "https://media.ntslive.co.uk/resize/400x400/5504b549-eb2d-433d-8d43-a05a6c98b720_1797897600.jpeg",
+   "location": "London",
+   "tags": "Post Hardcore, Math Rock",
+   "title": "Loraine James - A Very Emo Christmas",
+   "url": "https://www.nts.live/shows/loraine-james/episodes/loraine-james-22nd-december-2026"
+  },
+  {
    "date": "2026-11-24T14:00:00Z",
    "desc": "North London native and Hyperdub signee Loraine James is an electronic producer who effortlessly blends Electronica and IDM with whispers of jazz and ambience all wrapped up in the artists key avant-garde aesthetic and sensibility.",
    "id": "loraine-james-24th-november-2026",
@@ -113,19 +123,9 @@
    "tags": "Electronica, Bass, Leftfield Techno",
    "title": "Loraine James",
    "url": "https://www.nts.live/shows/loraine-james/episodes/loraine-james-17th-february-2026"
-  },
-  {
-   "date": "2026-01-20T15:00:00Z",
-   "desc": "North London native and Hyperdub signee Loraine James is an electronic producer who effortlessly blends Electronica and IDM with whispers of jazz and ambience all wrapped up in the artists key avant-garde aesthetic and sensibility.",
-   "id": "loraine-james-20th-january-2026",
-   "image": "https://media.ntslive.co.uk/resize/400x400/94fd86e3-a6e4-45be-8b24-4e900b15f6dc_1593475200.jpeg",
-   "location": "London",
-   "tags": "Electronica, Bass, Baile Funk, Art Rock",
-   "title": "Loraine James",
-   "url": "https://www.nts.live/shows/loraine-james/episodes/loraine-james-20th-january-2026"
   }
  ],
  "kind": "nts",
  "name": "Loraine James",
- "updatedAt": "2026-11-25T21:30:28Z"
+ "updatedAt": "2026-12-23T21:48:14Z"
 }

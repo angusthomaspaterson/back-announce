@@ -5,6 +5,17 @@
  "id": "triplej-mix-up",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rj/Z/al.mp3",
+   "date": "2026-12-23T07:30:00Z",
+   "desc": "Manchester’s salute provides groovy house, breaks, and club cuts ahead of their Aussie festival run! Available until 22 Jan.",
+   "duration": "3600",
+   "id": "107497294",
+   "image": "https://live-production.wcms.abc-cdn.net.au/3df311de4ecf0dd59efe5dc6528d7627?impolicy=wcms_crop_resize&cropH=1871&cropW=3326&xPos=0&yPos=872&width=862&height=485&imformat=generic",
+   "title": "Summer Mix: salute",
+   "until": "2027-01-22T07:30:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/mix-up/salute-djset-2026/107497294"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/rh/Z/in.mp3",
    "date": "2026-12-22T07:30:00Z",
    "desc": "Get ready to rave with Naarm/Melbourne-based fave Shake Daddy! She’s bringing acid, trance, and techno belters to the booth that'll have you sweating. Available until 21 Jan.",
@@ -102,20 +113,9 @@
    "title": "Mix Up: Soul Mass Transit System",
    "until": "2027-01-11T12:00:00Z",
    "url": "https://www.abc.net.au/triplej/programs/mix-up/soulmasstransitsystem-djset-2026/107469332"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r9/Z/oq.mp3",
-   "date": "2026-12-12T11:00:00Z",
-   "desc": "Belgian DJ and producer Helena Lauwaert delivers an hour peak time house and garage on Mix Up! Available until 11 Jan.",
-   "duration": "3664",
-   "id": "107469330",
-   "image": "https://live-production.wcms.abc-cdn.net.au/aa4d646395d9313a318ec618a0d470c5?impolicy=wcms_crop_resize&cropH=960&cropW=1707&xPos=0&yPos=608&width=862&height=485&imformat=generic",
-   "title": "Mix Up: Helena Lauwaert",
-   "until": "2027-01-11T11:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/mix-up/helenalauwaert-djset-2026/107469330"
   }
  ],
  "kind": "abc",
  "name": "Mix Up with Kailyn Crabbe",
- "updatedAt": "2026-12-22T21:30:29Z"
+ "updatedAt": "2026-12-23T21:48:14Z"
 }
