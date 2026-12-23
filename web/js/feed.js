@@ -289,6 +289,7 @@ export function render() { invalidate(); show(); }
 /** Show the current view, redrawing a container only if it is out of date. */
 export function show() {
   const v = S.view, items = allItems(), saved = savedList();
+  renderFeature();
   renderWelcome();
   const listView = v === 'feed' || v === 'saved' || v === 'picks' || v === 'best';
   $('filters').hidden = !listView; $('stream').hidden = !listView;
@@ -339,6 +340,22 @@ function renderSearch() {
   $('searchOut').innerHTML = showHtml + (eps.length
     ? `<h3 class="sh3">${eps.length} episode${eps.length === 1 ? '' : 's'}${eps.length > 60 ? ', newest 60' : ''}</h3>${dayList(eps, 'search', 60)}`
     : `<p class="hint">No recent episodes mention "${esc(S.query)}". The search covers about the last six weeks.</p>`);
+}
+
+/**
+ * Through December and January the site opens with a feature tile leading to the Best of page,
+ * above everything else on the feed, the welcome panel included (Angus, 24 Dec 2026). Only a
+ * setup link's question comes before it.
+ */
+function renderFeature() {
+  const box = $('feature'), best = S.view === 'feed' && !S.incoming && bestSeason() ? bestList() : [];
+  box.hidden = !best.length;
+  if (!best.length) return;
+  const shows = new Set(best.map(i => i.sid)).size, word = S.owner ? 'sources' : 'shows';
+  const html = `<button class="bestfeat${BEST.image ? ' lettered' : ''}" id="openBest" aria-label="The best of ${BEST.year}: ${best.length} year-end lists, shows and mixes. Explore">${bestArt(best)}
+      <span class="bf-txt"><span class="bf-k">Feature</span><span class="bf-h">The best of ${BEST.year}<span class="dot">.</span></span>
+      <span class="bf-t">${best.length} year-end lists, shows and mixes<span class="bf-more"> from ${shows} ${word}, in one place</span></span><span class="bf-cta">Explore ›</span></span></button>`;
+  if (box.dataset.now !== html) { box.dataset.now = html; box.innerHTML = html; }   // redrawn only when it changes, so the picture doesn't flash
 }
 
 /** The first-visit panel: keep Angus's whole feed, or start from one or more packs. */
@@ -467,14 +484,6 @@ function notices(inSaved, saved) {
     out += S.owner
       ? `<div class="notice warn"><b>The feed hasn't refreshed since ${esc(when)}.</b> The daily gather on GitHub may have stopped. Help, under "If something looks wrong", has the fix. <a href="#help">Open Help</a></div>`
       : `<div class="notice warn"><b>These episodes are from ${esc(when)}.</b> The morning refresh is running late, so the newest shows may be missing for now.</div>`;
-  }
-  // Through December and January, the feed opens with a feature tile leading to the Best of page.
-  const best = S.view === 'feed' && bestSeason() ? bestList() : [];
-  if (best.length) {
-    const shows = new Set(best.map(i => i.sid)).size, word = S.owner ? 'sources' : 'shows';
-    out += `<button class="bestfeat${BEST.image ? ' lettered' : ''}" id="openBest" aria-label="The best of ${BEST.year}: ${best.length} year-end lists, shows and mixes. Explore">${bestArt(best)}
-      <span class="bf-txt"><span class="bf-k">Feature</span><span class="bf-h">The best of ${BEST.year}<span class="dot">.</span></span>
-      <span class="bf-t">${best.length} year-end lists, shows and mixes<span class="bf-more"> from ${shows} ${word}, in one place</span></span><span class="bf-cta">Explore ›</span></span></button>`;
   }
   let nudged = false; try { nudged = localStorage.getItem('ba.backupNudged') === '1'; } catch (e) {}
   if (inSaved && !S.owner && saved.length >= 3 && !nudged) {
@@ -665,7 +674,7 @@ export function wire() {
     if (e.target.closest('.bf-art')) { e.target.style.visibility = 'hidden'; return; }
     const p = e.target.closest('.pic'); if (p) p.classList.add('gone');
   };
-  for (const id of ['stream', 'srcPage', 'searchOut']) { $(id).addEventListener('click', cards); $(id).addEventListener('error', broken, true); }
+  for (const id of ['feature', 'stream', 'srcPage', 'searchOut']) { $(id).addEventListener('click', cards); $(id).addEventListener('error', broken, true); }
 
   let typing = null;
   $('searchIn').addEventListener('input', e => {
