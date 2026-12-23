@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "d": "2026-12-23T23:00:00Z",
+   "g": "Bass & DnB",
+   "s": "Settle Down",
+   "sid": "rinse-settle-down",
+   "t": "Settle Down, 23 Dec 2026",
+   "u": "https://www.rinse.fm/episodes/settle-down-23-12-2026-2300"
+  },
+  {
    "d": "2026-12-23T19:00:00Z",
    "g": "Bass & DnB",
    "s": "Bryan Gee",
@@ -157,14 +165,6 @@
    "sid": "tone-glow",
    "t": "Tone Glow 253: DJ Sundae",
    "u": "https://toneglow.substack.com/p/tone-glow-253-dj-sundae"
-  },
-  {
-   "d": "2026-12-22T15:03:58Z",
-   "g": "Writing",
-   "s": "Crack Magazine: Long Reads",
-   "sid": "crack-magazine-long-reads",
-   "t": "In Photos: On the dancefloor at The Warehouse Project",
-   "u": "https://crackmagazine.net/article/long-reads/in-photos-dancefloor-warehouse-project-manchester/?utm_source=rss&utm_medium=rss&utm_campaign=in-photos-dancefloor-warehouse-project-manchester"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
@@ -234,5 +234,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-23T21:48:14Z"
+ "updated": "2026-12-23T23:44:28Z"
 }
