@@ -16,6 +16,17 @@
    "url": "https://www.abc.net.au/triplej/programs/core/core/107483246"
   },
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r7/Z/7l.mp3",
+   "date": "2026-12-08T12:00:00Z",
+   "desc": "Ben and Pat of Slowly Slowly jump backstage with Jack to talk all about their big year at their third appearance at Good Things Festival 2026. Available until 7 Jan.",
+   "duration": "540",
+   "id": "107471304",
+   "image": "https://live-production.wcms.abc-cdn.net.au/822bc5f058151e8101ea37bc4a9bad2e?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=261&width=862&height=485&imformat=generic",
+   "title": "Slowly Slowly Interview - Good Things Festival 2026",
+   "until": "2027-01-07T12:00:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/core/slowly-slowly-iv/107471304"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/r7/Z/7f.mp3",
    "date": "2026-12-08T12:00:00Z",
    "desc": "Dan and Jamie of Polaris catch up with Jack to chat all about new music, a huge year of touring and what's next for the homegrown legends in the making. Available until 7 Jan.",
@@ -58,17 +69,6 @@
    "title": "Speed Interview - Good Things Festival 2026",
    "until": "2027-01-07T12:00:00Z",
    "url": "https://www.abc.net.au/triplej/programs/core/gtf-speed-iv/107471312"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r7/Z/7l.mp3",
-   "date": "2026-12-08T12:00:00Z",
-   "desc": "Ben and Pat of Slowly Slowly jump backstage with Jack to talk all about their big year at their third appearance at Good Things Festival 2026. Available until 7 Jan.",
-   "duration": "540",
-   "id": "107471304",
-   "image": "https://live-production.wcms.abc-cdn.net.au/822bc5f058151e8101ea37bc4a9bad2e?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=261&width=862&height=485&imformat=generic",
-   "title": "Slowly Slowly Interview - Good Things Festival 2026",
-   "until": "2027-01-07T12:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/core/slowly-slowly-iv/107471304"
   },
   {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/r7/Z/l6.aac",
@@ -117,5 +117,5 @@
  ],
  "kind": "abc",
  "name": "CORE with Jack Bergin",
- "updatedAt": "2026-12-15T14:41:48Z"
+ "updatedAt": "2026-12-23T07:21:52Z"
 }

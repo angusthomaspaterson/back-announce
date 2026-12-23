@@ -5,6 +5,26 @@
  "id": "time-to-track",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2462828157-andrew-wowk-time-to-track-on-2ser-17-12.mp3",
+   "date": "2026-12-23T05:08:39Z",
+   "desc": "Here is the archive of Time To Track on 2SER from 17/12/2026. This week's episode featured a guest mix from Red Tara.",
+   "duration": "01:58:45",
+   "id": "tag:soundcloud-2010:tracks-2462828157",
+   "image": "https://i1.sndcdn.com/artworks-e7rCdfcPldSXCV9B-QlKFAg-t3000x3000.png",
+   "title": "Time To Track on 2SER (17/12/2026 - Special Guest Red Tara)",
+   "url": "https://soundcloud.com/andrew-wowk/time-to-track-on-2ser-17-12"
+  },
+  {
+   "audio": "https://feeds.soundcloud.com/stream/2462813580-andrew-wowk-time-to-track-on-2ser-26-11.mp3",
+   "date": "2026-12-23T04:17:09Z",
+   "desc": "Here is the archive of Time To Track from 26/11/2026. This week's episode featured guest mixes from Juicy G and Anthony Lawrence. TRACKLIST *JUICY G GUEST MIX* Delano Smith - A Message For The DJ Running Hot - Amor Running Hot - Trip Mella Dee Feat. Clementine - No Trouble Eddie Richards - Someday Isaac Carter - Bad Girl Reflex Blue - Lost At Sea (Dub Mix) Hayley Zalassi - Try and Get It Right Matchbox & Mixolydian - Infected Big Miz - Dreamer Matchbox & Mixolydian - Just Like Roza Terenzi - Manic Panic Andre Zimmer - The Quest (Power Piano Mix) *ANTHONY LAWRENCE GUEST MIX* This mix was compr…",
+   "duration": "02:13:53",
+   "id": "tag:soundcloud-2010:tracks-2462813580",
+   "image": "https://i1.sndcdn.com/artworks-82hgzs537JxruGdp-AG2GFQ-t3000x3000.png",
+   "title": "Time To Track on 2SER (26/11/2026 - Special Guests Juicy G & Anthony Lawrence)",
+   "url": "https://soundcloud.com/andrew-wowk/time-to-track-on-2ser-26-11"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2444435601-andrew-wowk-time-to-track-on-2ser-19-11.mp3",
    "date": "2026-11-25T10:00:55Z",
    "desc": "Here is the archive of the 19/11/2026 episode of Time To Track. This week's episode featured a guest mix from frakktalz.",
@@ -233,29 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-EbscpiLsgHB0CIJL-X0gmOQ-t3000x3000.png",
    "title": "Time To Track on 2SER (19/02/2026 - Jack ID Guest Mix and Interview)",
    "url": "https://soundcloud.com/andrew-wowk/time-to-track-on-2ser-19-02"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2270604071-andrew-wowk-time-to-track-on-2ser-05-02.mp3",
-   "date": "2026-02-21T04:44:33Z",
-   "desc": "Here is the archive of Time To Track on 2SER from 05/02/2026. This week's episode featured a guest mix from Casual P. **CASUAL P - GUEST MIX** Orbeus - A Message James Dexter & Jack Swift - Death Star obskür - bayside (scruz edit) Isgwan - Highest Bidder bullet tooth - Flava (Extended) Flowdan - Welcome To London (Bakey Edit) Tinika - Genesis DJ Haus & Shadow Child - Night Lights Clifford & WA-FU - Equator Kepler - Recall Odjek - Official Main Phase - Treat Me Right Scott Diaz - Nasty Ishhh Interplanetary Criminal - Why EsDeeKid - 4 Raws (EVD Remix) Casual P - On & On Luis Ripa - Can't (Heart…",
-   "duration": "01:59:54",
-   "id": "tag:soundcloud-2010:tracks-2270604071",
-   "image": "https://i1.sndcdn.com/artworks-L3b7PfqKymDO53mY-5JK99A-t3000x3000.png",
-   "title": "Time To Track On 2SER (05/02/2026 - Special Guest Casual P)",
-   "url": "https://soundcloud.com/andrew-wowk/time-to-track-on-2ser-05-02"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2259322178-andrew-wowk-time-to-track-on-2ser-29012026-safari-park-guest-mix-and-interview.mp3",
-   "date": "2026-02-03T11:34:17Z",
-   "desc": "Here is the recording of Safari Park's guest mix and interview on Time To Track on 2SER, which aired on 29/01/2026.",
-   "duration": "01:18:21",
-   "id": "tag:soundcloud-2010:tracks-2259322178",
-   "image": "https://i1.sndcdn.com/artworks-B5DCPslxfxDSqiNY-KhCzUA-t3000x3000.png",
-   "title": "Time To Track on 2SER (29/01/2026 - Safari Park Guest Mix and Interview)",
-   "url": "https://soundcloud.com/andrew-wowk/time-to-track-on-2ser-29012026-safari-park-guest-mix-and-interview"
   }
  ],
  "kind": "rss",
  "name": "Time To Track (Andrew Wowk, 2SER)",
- "updatedAt": "2026-11-25T21:30:28Z"
+ "updatedAt": "2026-12-23T07:21:52Z"
 }

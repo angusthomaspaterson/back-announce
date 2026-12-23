@@ -5,6 +5,16 @@
  "id": "balance-music",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2462829900-balance-series-ep-2026-retrospective-mix.mp3",
+   "date": "2026-12-23T00:00:00Z",
+   "desc": "Across the past 12 months, we’ve explored the many shades of progressive house: from the deeply introspective to the unabashedly euphoric, with a few unexpected detours along the way. A huge thank you to all the artists who entrusted us with their music and to everyone who listened, shared and played these tracks on dancefloors around the world. ❤️ We’ve put together a special 15-track retrospective mix, featuring label moments from the past 12 months. See you in 2027! ------------------------------------- Tracklisting 01. Jody Barr – Mera (Beatless) 02. D-SHIFT – Hikari 03. Mazayr – Echoform…",
+   "duration": "01:12:44",
+   "id": "tag:soundcloud-2010:tracks-2462829900",
+   "image": "https://i1.sndcdn.com/artworks-5i0e5Y5ydkn3sFqt-NEAMTg-t3000x3000.jpg",
+   "title": "Balance Music: 2026 Retrospective Mix",
+   "url": "https://soundcloud.com/balance-series/ep-2026-retrospective-mix"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2461837929-balance-series-martin-fredes-live-balance-croatia-2026.mp3",
    "date": "2026-12-22T00:00:00Z",
    "desc": "Recording of Martin Fredes's set from The Soundgarden Boat Party at Balance Croatia 2026. @martin_fredes ________________________________________________ BALANCE CROATIA 2027 Thu 5th Aug - Mon 9th Aug 2026 The Garden Resort, Tisno Early Bird and First Release tickets SOLD OUT _________________________________________________ Balance Croatia full four day festival tickets are SOLD OUT. Day Tickets coming soon. _________________________________________________ Balance x Bedrock @ Barbarellas Discotheque Thu 5th Aug w/ John Digweed Simon Vuarambon Tickets available from Balance Croatia website. …",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-2BTITqkfHGDKZzxZ-EFRzGw-t3000x3000.jpg",
    "title": "Balance Selections 386: Fernando Olaya",
    "url": "https://soundcloud.com/balance-series/balance-selections-fernando-olaya"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2410270359-balance-series-john-00-fleming-live-from-balance-croatia.mp3",
-   "date": "2026-09-30T00:00:00Z",
-   "desc": "Recording of John 00 Fleming's set from Balance Croatia 2026. @john00fleming ________________________________________________ BALANCE CROATIA 2027 Thu 5th Aug - Mon 9th Aug 2026 The Garden Resort, Tisno Early Bird and First Release tickets SOLD OUT _________________________________________________ SIGN UP FOR FINAL RELEASE TIX: laylo.com/balancecroatia/L1zh7A _________________________________________________ Head to www.balancecroatia.com for more info. IG: www.instagram.com/balancecroatia",
-   "duration": "01:59:37",
-   "id": "tag:soundcloud-2010:tracks-2410270359",
-   "image": "https://i1.sndcdn.com/artworks-nhW3GIcgO5wjgz9g-EkGU0A-t3000x3000.jpg",
-   "title": "John 00 Fleming: Live from Balance Croatia 2026",
-   "url": "https://soundcloud.com/balance-series/john-00-fleming-live-from-balance-croatia"
   }
  ],
  "kind": "rss",
  "name": "Balance Music (Selections)",
- "updatedAt": "2026-12-22T21:30:29Z"
+ "updatedAt": "2026-12-23T07:21:52Z"
 }

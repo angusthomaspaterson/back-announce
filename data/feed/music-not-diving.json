@@ -5,6 +5,16 @@
  "id": "music-not-diving",
  "items": [
   {
+   "audio": "https://sphinx.acast.com/p/open/s/656ee493f95cc60012925da6/e/6b2a9d599c2c4283e7b8c85b/media.mp3",
+   "date": "2026-12-23T04:00:00Z",
+   "desc": "Some end of year takeaways, good and bad... and some of my favourite music of 2026. None of the bad music! Jasmin , SMIFF , Monty , Lola Young , Bella Kaye , UPSAHL Listen to the music via the Music Not Diving Podcast Spotify playlist See you in 2027! -- Listen to the Not A Diving Club radio show: https://soundcloud.com/scubaofficial/sets/not-a-diving-club You can now discuss the show on Reddit: https://www.reddit.com/r/MusicNotDiving/ If you're into what we're doing here on the pod then you can support the show on Patreon! There are two tiers - \"Solidarity\" for $4 a month, which features the…",
+   "duration": "34:18",
+   "id": "6b2a9d599c2c4283e7b8c85b",
+   "image": "https://assets.pippa.io/shows/656ee493f95cc60012925da6/1797954589708-e08606c5-7b47-41b9-b502-386c2eaead67.jpeg",
+   "title": "#60 End Of Year Special 2026",
+   "url": "https://shows.acast.com/not-a-diving-podcast-with-scuba/episodes/60-end-of-year-special-2026"
+  },
+  {
    "audio": "https://sphinx.acast.com/p/open/s/656ee493f95cc60012925da6/e/6aea0119dc2860cef4b041e4/media.mp3",
    "date": "2026-11-04T04:00:00Z",
    "desc": "I'm playing all night long at Venue MOT in London on 14 Nov. Grab a ticket here: https://ra.co/events/2527068 Sign up for free to join our community. -- Up the front, a few words of appreciation for Juan Atkins who very sadly passed away last weekend. KiNK is one of the most beloved and respected live performers in electronic music. Over the last 15 years or so he's broken new ground in improvisation and energy in bringing house and techno to the live space. He's also a great producer and a man who brings a wealth of experience to any discussion. So a great guest on the podcast! We discuss hi…",
@@ -243,19 +253,9 @@
    "image": "https://assets.pippa.io/shows/656ee493f95cc60012925da6/1768926023260-c67ed46c-5c4f-47b1-b4c4-53df19cc0a8b.jpeg",
    "title": "#037 Sister Bliss: Faithless after Maxi, raving in the 90s, and the power of a global hit",
    "url": "https://shows.acast.com/not-a-diving-podcast-with-scuba/episodes/037-sister-bliss-faithless-after-maxi-releasing-in-the-90s-a"
-  },
-  {
-   "audio": "https://sphinx.acast.com/p/open/s/656ee493f95cc60012925da6/e/69664e81d6e0ec6b2817c024/media.mp3",
-   "date": "2026-01-14T04:00:00Z",
-   "desc": "Music Not Diving is supported by Acid Nation (formerly AC55ID)... head over to www.acidnation.com to check out the fastest growing electronic music marketplace, a central hub for music discovery, streaming and purchasing! -- Watch the video episodes of Music Not Diving over at youtube.com/@WeNotDiving Bugged Out  is one of the UK's best-loved and most enduring club brands. From humble beginnings in Manchester, through  Sankeys ,  Cream  in Liverpool,  fabric  and  The End  in London, right the way through to their enormous 30th birthday at the 15k capacity  Drumsheds  in London, this is a pro…",
-   "duration": "1:18:51",
-   "id": "69664e81d6e0ec6b2817c024",
-   "image": "https://assets.pippa.io/shows/656ee493f95cc60012925da6/1768331418181-5c9c1a73-3945-41a1-a874-9738ed660263.jpeg",
-   "title": "#036 Johnno Burgess: Bugged Out founder on how to run a rave brand for 30 years",
-   "url": "https://shows.acast.com/not-a-diving-podcast-with-scuba/episodes/036-john-burgess-bugged-out-founder-on-how-to-run-a-rave-bra"
   }
  ],
  "kind": "rss",
  "name": "Music Not Diving with Scuba",
- "updatedAt": "2026-11-05T00:24:22Z"
+ "updatedAt": "2026-12-23T07:21:52Z"
 }
