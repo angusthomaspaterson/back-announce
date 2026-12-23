@@ -81,6 +81,7 @@ Angus decided on 16 Nov 2026 to open the app to a few visitors without running a
 - Visitors see times in their own time zone and call sources "shows"; a device with a token sees Perth time and owner wording (`HOME` in `web/js/util.js`).
 - Anonymous visit counts (decided 16 Nov 2026): GoatCounter, account `backannounce` (`COUNTER` in `web/js/data.js`). Only screen names and bare action words (play, save, search) are sent, never a show or episode. No cookies. Not counted on token devices, localhost or with Do Not Track. Help, under Your privacy, says so; never write "no tracking".
 - Listening places, Up next and playback speed are kept per device (`ba.progress`, `ba.queue`, `ba.rate`) and never synced.
+- "Best of 2026" (Angus, 22 Dec 2026): a feature tile at the top of the feed (1 Dec to 31 Jan) and a page at `#best` gathering the year-end lists, shows and mixes. The gatherer decides what belongs by title (`is_best_of`) and keeps every piece in `data/best-2026.json` after it leaves its show's latest 25; add an item's id to `leaveOut` there to take it off the page. The artwork carries the title and is in `web/img` (full-size originals in `Feature images/`, ignored by git). Next year: `BEST` in `web/js/bestof.js` and `BEST_YEAR` in `gatherer/gather.py`.
 - The bundle carries each show's last 45 days (at least 3 items) plus `more`; a show's page fetches `data/feed/<id>.json` for the rest. The gatherer fetches each show's own description (`about`) monthly; an `about` in `sources.json` overrides it.
 
 ## 3. Web app (GitHub Pages)

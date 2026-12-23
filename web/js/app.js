@@ -1,5 +1,5 @@
 // Bootstrap: load the data, route by hash, switch tabs, and connect the buttons to the store.
-// Routes: #feed, #saved, #picks, #search, #sources, #source/<id>, #add, #suggest, #onair, #help.
+// Routes: #feed, #saved, #picks, #best, #search, #sources, #source/<id>, #add, #suggest, #onair, #help.
 import {$, wireToast, toast, nowIso, appIntent, isAndroid} from './util.js';
 import {wireAdd, showAdd} from './add.js';
 import {loadAll, COUNTER} from './data.js';
@@ -24,7 +24,7 @@ let current = '';
 function parseHash() {
   const h = (location.hash || '#feed').replace(/^#/, '');
   if (h === 'onair' || h === 'help') return {tab: h};
-  if (h === 'saved' || h === 'picks' || h === 'sources' || h === 'add' || h === 'suggest' || h === 'search') return {tab: 'feed', view: h};
+  if (h === 'saved' || h === 'picks' || h === 'best' || h === 'sources' || h === 'add' || h === 'suggest' || h === 'search') return {tab: 'feed', view: h};
   const m = h.match(/^source\/(.+)$/);
   if (m) return {tab: 'feed', view: 'source', srcId: decodeURIComponent(m[1])};
   return {tab: 'feed', view: 'feed'};
@@ -44,7 +44,7 @@ function route() {
   else if (r.tab === 'onair') { $('title').textContent = 'On Air'; onair.start(); onair.render(); }
   else {
     if (r.view === 'source') { if (current !== 'source') S.prevView = current === 'add' ? 'sources' : current || 'feed'; S.srcId = r.srcId; }
-    const lists = v => v === 'feed' || v === 'saved' || v === 'picks';
+    const lists = v => v === 'feed' || v === 'saved' || v === 'picks' || v === 'best';
     if (lists(r.view) && lists(S.view) && r.view !== S.view) S.limit = 60;
     S.view = r.view;
     showFeed();
@@ -88,7 +88,7 @@ S.onNavigate = hash => { const cur = location.hash || '#feed'; if (hash === cur)
 S.onBack = () => {
   if (stack.length) history.back();
   else if (S.view === 'add' || S.view === 'suggest') location.hash = '#sources';
-  else location.hash = '#' + (S.view === 'source' && ['saved', 'sources', 'picks', 'search'].includes(S.prevView) ? S.prevView : 'feed');
+  else location.hash = '#' + (S.view === 'source' && ['saved', 'sources', 'picks', 'best', 'search'].includes(S.prevView) ? S.prevView : 'feed');
 };
 
 // ---- add source ----
@@ -250,7 +250,7 @@ S.onIncoming = yes => {
 // ---- loading ----
 async function loadData() {
   const {bundle, state, picks} = await loadAll();
-  S.sources = bundle.sources || []; S.feed = bundle.feed || {}; S.status = bundle.status || null;
+  S.sources = bundle.sources || []; S.feed = bundle.feed || {}; S.best = bundle.best || []; S.status = bundle.status || null;
   // Picks changed on this device are newer than the published copy for a minute or two.
   if (!picksEditedAt || Date.now() - picksEditedAt > 5 * 60 * 1000) S.picks = picks;
   // Keep sources added on this device until the published copy includes them.

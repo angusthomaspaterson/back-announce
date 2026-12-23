@@ -84,7 +84,7 @@ for ($attempt = 1; $attempt -le 3 -and -not $done; $attempt++) {
         $out | Where-Object { "$_" -match '^(FAIL|done)' } | ForEach-Object { Log "  $_" }
     }
     $what = if ($inboxOnly) { 'Bandcamp pages from the inbox' } elseif ($read.Count) { 'Substack, YouTube and the Bandcamp inbox' } else { 'Substack and YouTube' }
-    & $git add data/feed data/status.json data/bundle.json data/glance.json
+    & $git add data/feed 'data/best-*.json' data/status.json data/bundle.json data/glance.json
     # Commit only when an item or a source's result changed, not just the run times.
     & $git diff --cached --quiet -- data/feed
     $feedChanged = ($LASTEXITCODE -ne 0)

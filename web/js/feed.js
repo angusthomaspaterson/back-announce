@@ -5,6 +5,7 @@ import {$, esc, gcol, catsOf, byCategoryOrder, categoryPlace,initials, addedLabe
 import {PACKS, followedBy, isNewInCatalogue, addedDate} from './packs.js';
 import {CURATOR} from './data.js';
 import {play, getProgress, enqueue, inQueue} from './player.js';
+import {BEST, bestSeason, SECTIONS, sectionOf} from './bestof.js';
 
 export const S = {
   sources: [],          // the source list from data/sources.json
@@ -34,6 +35,7 @@ export const S = {
   keepWhen: {},         // the pause time a row had when it was switched here, so it keeps its place
   query: '',            // the Search screen
   playOnly: false,      // the feed shows only what plays in the app
+  best: [],            // the Best of page's pieces, as the bundle lists them
   full: {},             // id -> every stored item, fetched when a show's page needs more than the bundle has
   syncNote: '', syncError: '',
   // set by app.js
@@ -143,6 +145,20 @@ export function pickedShows() {
   return out.sort((x, y) => (y.pickedAt || '').localeCompare(x.pickedAt || ''));
 }
 const picksList = pickedShows;
+/**
+ * Best of the year: every year-end piece out so far, from every show in the catalogue
+ * (paused ones too: it is a feature page, not the feed), newest first.
+ */
+export function bestList() {
+  const out = [], now = nowIso();
+  for (const b of S.best) {
+    // {sid, id} points at an item the bundle carries under its show; the rest come whole.
+    const it = b.title ? b : ((S.feed[b.sid] || {}).items || []).find(i => i.id === b.id);
+    if (it && isOut(it, now)) out.push(withSource(it, b.sid));
+  }
+  out.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+  return dedupeAcross(out);
+}
 function savedList() {
   return Object.entries(S.saved).map(([k, v]) => ({...v, _key: k})).sort((x, y) => (y.savedAt || '').localeCompare(x.savedAt || ''));
 }
@@ -187,7 +203,7 @@ export function refreshProgress(url) {
   }
 }
 function card(it, mode) {
-  const inSaved = mode === 'saved', inSrc = mode === 'source', inPicks = mode === 'picks';
+  const inSaved = mode === 'saved', inSrc = mode === 'source', inPicks = mode === 'picks', inBest = mode === 'best';
   const key = it._key || savedKey(it);
   cardMap.set(key, it);
   const saved = inSaved || findSavedKey(it) !== null;
@@ -208,14 +224,14 @@ function card(it, mode) {
   const sp = spotifyLink(it);
   const spotify = sp ? `<a class="btn spot" href="${esc(sp)}" target="_blank" rel="noopener" title="Search Spotify for this">Spotify ↗</a>` : '';
   const share = it.url && !it.linkOnly ? `<button class="btn q" data-share="${esc(key)}" title="Send this to someone">Share</button>` : '';
-  const pause = S.canWrite && !inSaved && !inSrc && !inPicks ? `<button class="btn q" data-pause="${esc(it.sid)}" title="Hide this ${S.owner ? 'source' : 'show'} until you switch it back on">${S.owner ? 'Pause source' : 'Pause show'}</button>` : '';
+  const pause = S.canWrite && !inSaved && !inSrc && !inPicks && !inBest ?`<button class="btn q" data-pause="${esc(it.sid)}" title="Hide this ${S.owner ? 'source' : 'show'} until you switch it back on">${S.owner ? 'Pause source' : 'Pause show'}</button>` : '';
   const where = openWhere(it.url);
   // Older BBC cards said "(UK only)"; the BBC Sounds app plays them anywhere.
   const desc = (it.desc || '').replace(' (UK only).', '.');
   const bar = prog && !prog.done && prog.d ? `<div class="prog" aria-hidden="true"><i style="width:${Math.min(100, prog.t / prog.d * 100).toFixed(1)}%"></i></div>` : '';
   return `<article class="card${it.linkOnly ? ' linkonly' : ''}${pick ? ' picked' : ''}" style="--sc:${gcol(it.group)}">
     <div class="who"><button class="srcbtn" data-src="${esc(it.sid)}" ${inSrc ? 'disabled' : ''} aria-label="See recent posts from ${esc(it.sname)}"><span class="av" aria-hidden="true">${esc(initials(it.sname))}</span>
-      <span class="who-t"><span class="nm">${esc(it.sname)}${inSrc ? '' : ' <span class="go" aria-hidden="true">›</span>'}</span><span class="sub">${esc(catsOfItem(it).join(' · '))}${(inSaved || inPicks) && dateOk(it.date) ? ' · ' + esc(sfmt.format(new Date(it.date))) : ''}</span></span></button>
+      <span class="who-t"><span class="nm">${esc(it.sname)}${inSrc ? '' : ' <span class="go" aria-hidden="true">›</span>'}</span><span class="sub">${esc(catsOfItem(it).join(' · '))}${(inSaved || inPicks || inBest) && dateOk(it.date) ?' · ' + esc(sfmt.format(new Date(it.date))) : ''}</span></span></button>
       <div class="t">${isNew ? '<span class="new">New</span>' : ''}${dateOk(when) ? esc(tfmt.format(new Date(when))) + '<br>' + esc(rel(when)) : ''}</div></div>
     ${note}
     <div class="ttl"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></div>
@@ -274,7 +290,7 @@ export function render() { invalidate(); show(); }
 export function show() {
   const v = S.view, items = allItems(), saved = savedList();
   renderWelcome();
-  const listView = v === 'feed' || v === 'saved' || v === 'picks';
+  const listView = v === 'feed' || v === 'saved' || v === 'picks' || v === 'best';
   $('filters').hidden = !listView; $('stream').hidden = !listView;
   $('srcHead').hidden = v !== 'source'; $('srcPage').hidden = v !== 'source';
   $('sourcesView').hidden = v !== 'sources';
@@ -285,7 +301,7 @@ export function show() {
   if (v === 'suggest') { S.onShowSuggest(); renderMeta(items); return; }
   if (v === 'search') { $('title').textContent = 'Search'; renderSearch(); renderMeta(items); return; }
   if (listView) {
-    $('title').textContent = v === 'saved' ? 'Saved' : v === 'picks' ? "Angus's picks" : 'Back Announce';
+    $('title').textContent = v === 'saved' ? 'Saved' : v === 'picks' ? "Angus's picks" : v === 'best' ? `Best of ${BEST.year}` : 'Back Announce';
     renderFilters(items, saved);
     if (rendered.stream !== v) { renderStream(items, saved); rendered.stream = v; }
   } else if (v === 'source') {
@@ -356,8 +372,16 @@ function renderWelcome() {
     <p class="fine">No account. Change it any time under Shows. Your choices stay on this device; visits are counted anonymously.</p>`;
 }
 
+/** On the Best of page the chip row jumps between its sections. */
+function renderBestFilters() {
+  const list = bestList(), n = k => list.filter(i => sectionOf(i.group) === k).length;
+  $('filters').innerHTML = `<button class="chip back" id="bestBack">‹ Feed</button>`
+    + SECTIONS.filter(([k]) => n(k)).map(([k, l]) => `<button class="chip" data-jump="best-${k}">${esc(l)} <span class="cnt">${n(k)}</span></button>`).join('');
+}
 function renderFilters(items, saved) {
+  if (S.view === 'best') { renderBestFilters(); return; }
   const inPicks = S.view === 'picks', picks = picksList();
+  const best = S.view === 'feed' && bestSeason() ? bestList().length : 0;
   const inSaved = S.view === 'saved' || inPicks, W = S.canWrite;   // neither list has Mark all seen
   const pool = inPicks ? picks : S.view === 'saved' ? saved : items;
   // A card counts under every category its show is in (NTS and Techno, say).
@@ -370,6 +394,7 @@ function renderFilters(items, saved) {
   queueMicrotask(() => { $('filters').scrollLeft = keepX; });
   $('filters').innerHTML =`<button class="chip heartchip" id="savedView" aria-pressed="${S.view === 'saved'}"><span class="hrt" aria-hidden="true">${S.view === 'saved' ? '♥' : '♡'}</span>Saved <span class="cnt">${saved.length}</span></button>`
     + (picks.length || S.owner ? `<button class="chip pickchip" id="picksView" aria-pressed="${inPicks}"><span class="hrt" aria-hidden="true">★</span>Angus's picks <span class="cnt">${picks.length}</span></button>` : '')
+    + (best ? `<button class="chip bestchip" id="bestView"><span class="hrt" aria-hidden="true">✦</span>Best of ${BEST.year} <span class="cnt">${best}</span></button>` : '')
     + (inSaved ? '' : `<button class="chip playchip" id="playOnly" aria-pressed="${S.playOnly}" title="Only what plays here, in the app">▶ Plays here</button>`)
     // Showing only some categories: a way back to all of them, always in sight.
     + (groups.some(g => S.groups[g] === false) ? `<button class="chip allchip" id="allGroups" title="Show every category again">All</button>` : '')
@@ -383,7 +408,41 @@ function renderFilters(items, saved) {
 }
 function countNew(items) { return items.filter(i => !i.linkOnly && dateOk(i.date) && (!S.lastSeen || (i.releaseAt || i.date) > S.lastSeen)).length; }
 
+/**
+ * The feature artwork: a mosaic of five covers from the Best of list, one per show, taken in
+ * turn from each section (lists, then radio, then podcasts), newest first, so it shows the
+ * mix. A picture that fails to load leaves its tile dark rather than breaking the mosaic.
+ */
+function bestArt(list) {
+  // A feature image, when there is one, replaces the mosaic. It carries the title, so the
+  // app's own title is then hidden from view (.lettered) but still read by screen readers.
+  if (BEST.image) return `<picture class="bf-pic" aria-hidden="true"><source media="(min-width:700px)" srcset="${esc(BEST.image.wide)}"><img src="${esc(BEST.image.phone)}" alt="" fetchpriority="high"></picture>`;
+  const seen = new Set(), pics = [];
+  const queues = SECTIONS.map(([k]) => list.filter(i => i.image && sectionOf(i.group) === k));
+  while (pics.length < 5 && queues.some(q => q.length)) {
+    for (const q of queues) {
+      while (q.length && seen.has(q[0].sid)) q.shift();
+      const i = q.shift();
+      if (i && pics.length < 5) { seen.add(i.sid); pics.push(i.image); }
+    }
+  }
+  return `<span class="bf-art n${pics.length}" aria-hidden="true">${pics.map(u => `<img src="${esc(u)}" alt="" decoding="async" referrerpolicy="no-referrer">`).join('')}</span>`;
+}
+/** The Best of page: the feature artwork and a short introduction, then each section's pieces, newest first. */
+function renderBest() {
+  const list = bestList(), shows = new Set(list.map(i => i.sid)).size;
+  let html = `<section class="welcome bestintro${BEST.image ? ' lettered' : ''}"><div class="bf-band">${bestArt(list)}</div><h2>The best of ${BEST.year}<span class="dot">.</span></h2>
+    <p class="lead">The year-end lists, mixes and shows from across Back Announce, in one place: critics' albums and songs of the year, and presenters and DJs looking back on what they played.</p>
+    <p class="fine">${list.length} so far, from ${shows} ${S.owner ? 'sources' : 'shows'}. New ones join as they're published, through January.</p></section>`;
+  if (!list.length) html += empty(`Nothing yet. Year-end lists and shows appear here as they're published.`);
+  for (const [k, label] of SECTIONS) {
+    const sec = list.filter(i => sectionOf(i.group) === k);
+    if (sec.length) html += `<h3 class="sh3 bsec" id="best-${k}">${esc(label)} <span class="cnt">${sec.length}</span></h3>` + sec.map(i => card(i, 'best')).join('');
+  }
+  $('stream').innerHTML = html;
+}
 function renderStream(items, saved) {
+  if (S.view === 'best') { renderBest(); return; }
   const inSaved = S.view === 'saved', inPicks = S.view === 'picks';
   const pool = inPicks ? picksList() : inSaved ? saved : items;
   const vis = pool.filter(i => catsOfItem(i).some(g => S.groups[g] !== false) &&(inSaved || inPicks || !S.playOnly || i.audio));
@@ -409,6 +468,14 @@ function notices(inSaved, saved) {
       ? `<div class="notice warn"><b>The feed hasn't refreshed since ${esc(when)}.</b> The daily gather on GitHub may have stopped. Help, under "If something looks wrong", has the fix. <a href="#help">Open Help</a></div>`
       : `<div class="notice warn"><b>These episodes are from ${esc(when)}.</b> The morning refresh is running late, so the newest shows may be missing for now.</div>`;
   }
+  // Through December and January, the feed opens with a feature tile leading to the Best of page.
+  const best = S.view === 'feed' && bestSeason() ? bestList() : [];
+  if (best.length) {
+    const shows = new Set(best.map(i => i.sid)).size, word = S.owner ? 'sources' : 'shows';
+    out += `<button class="bestfeat${BEST.image ? ' lettered' : ''}" id="openBest" aria-label="The best of ${BEST.year}: ${best.length} year-end lists, shows and mixes. Explore">${bestArt(best)}
+      <span class="bf-txt"><span class="bf-k">Feature</span><span class="bf-h">The best of ${BEST.year}<span class="dot">.</span></span>
+      <span class="bf-t">${best.length} year-end lists, shows and mixes<span class="bf-more"> from ${shows} ${word}, in one place</span></span><span class="bf-cta">Explore ›</span></span></button>`;
+  }
   let nudged = false; try { nudged = localStorage.getItem('ba.backupNudged') === '1'; } catch (e) {}
   if (inSaved && !S.owner && saved.length >= 3 && !nudged) {
     out += `<div class="notice"><b>Your saved cards live in this browser.</b> Clearing it, or a phone tidying up unused sites, would lose them. Keep a copy on another device, or as a link.
@@ -423,7 +490,7 @@ function renderSrcHead() {
   const off = S.paused.has(id), ss = (S.status && S.status.sources && S.status.sources[id]) || {};
   const host = home ? home.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '') : '';
   const real = srcItems(id).filter(i => !i.linkOnly);
-  const back = S.prevView === 'saved' ? 'Saved' : S.prevView === 'sources' ? showWord() : S.prevView === 'search' ? 'Search' : S.prevView === 'picks' ? "Angus's picks" : 'the feed';
+  const back = S.prevView === 'saved' ? 'Saved' : S.prevView === 'sources' ? showWord() : S.prevView === 'search' ? 'Search' : S.prevView === 'picks' ? "Angus's picks" : S.prevView === 'best' ? `Best of ${BEST.year}` : 'the feed';
   $('title').textContent = name;
   const h = $('srcHead'); h.style.setProperty('--sc', gcol(group));
   const about = aboutOf(id), O = S.owner, word = O ? 'source' : 'show';
@@ -586,12 +653,18 @@ export function wire() {
     else if (t.dataset.pickshow) S.onPick(t.dataset.pickshow);
     else if (t.dataset.share != null) { const it = cardMap.get(t.dataset.share); if (it) { S.onShareCard(it); S.track('share'); } }
     else if (t.dataset.src && !t.disabled) S.onNavigate('#source/' + encodeURIComponent(t.dataset.src));
+    else if (t.id === 'openBest') { S.onNavigate('#best'); S.track('best'); }
     else if (t.id === 'more') { S.limit += 60; rendered.stream = null; show(); }
     else if (t.id === 'srcMore') loadOlder(S.srcId);
     else if (t.id === 'nudgeCarry') { try { localStorage.setItem('ba.backupNudged', '1'); } catch (e) {} S.onShareSetup('setup'); }
     else if (t.id === 'nudgeNo') { try { localStorage.setItem('ba.backupNudged', '1'); } catch (e) {} t.closest('.notice').remove(); }
   };
-  const broken = e => { if (e.target.tagName === 'IMG') { const p = e.target.closest('.pic'); if (p) p.classList.add('gone'); } };
+  const broken = e => {
+    if (e.target.tagName !== 'IMG') return;
+    if (e.target.closest('.bf-pic')) { e.target.closest('.lettered')?.classList.remove('lettered'); e.target.remove(); return; }   // back to the app's own title
+    if (e.target.closest('.bf-art')) { e.target.style.visibility = 'hidden'; return; }
+    const p = e.target.closest('.pic'); if (p) p.classList.add('gone');
+  };
   for (const id of ['stream', 'srcPage', 'searchOut']) { $(id).addEventListener('click', cards); $(id).addEventListener('error', broken, true); }
 
   let typing = null;
@@ -623,6 +696,9 @@ export function wire() {
     else if (b.id === 'playOnly') { S.playOnly = !S.playOnly; rendered.stream = null; show(); }
     else if (b.id === 'savedView') S.onNavigate(S.view === 'saved' ? '#feed' : '#saved');
     else if (b.id === 'picksView') S.onNavigate(S.view === 'picks' ? '#feed' : '#picks');
+    else if (b.id === 'bestView') S.onNavigate('#best');
+    else if (b.id === 'bestBack') S.onBack();
+    else if (b.dataset.jump) { const h = $(b.dataset.jump); if (h) h.scrollIntoView({behavior: 'smooth', block: 'start'}); }
     else if (b.id === 'markSeen') S.onMarkSeen();
     else if (b.id === 'openSrc' || b.id === 'openPaused') {
       S.srcView = b.id === 'openPaused' ? 'off' : 'all'; S.offSort = 'paused'; S.srcKeep.clear(); S.keepWhen = {};

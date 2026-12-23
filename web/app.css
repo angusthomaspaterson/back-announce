@@ -151,6 +151,45 @@ header.top h1.brand::after{content:".";color:var(--accent)}
 .fd .chip.pickchip .hrt{font-size:12px;line-height:1;color:var(--accent)}
 .fd .chip.pickchip[aria-pressed="false"]{opacity:1;background:var(--soft)}
 .fd .chip.pickchip[aria-pressed="true"]{background:var(--chip-on);color:var(--chip-on-fg)}
+/* Best of the year: the feed's chip and banner, and the page's sections (see bestof.js). */
+.fd .chip.bestchip{background:var(--soft)}
+.fd .chip.bestchip .hrt{font-size:11px;line-height:1;color:var(--accent)}
+/* The feature tile: a mosaic of covers under a dark fade, like a streaming service's hero.
+   It stays dark in both themes, so its colours are fixed rather than taken from the theme. */
+/* About a quarter of a phone's screen (16:9), so the first card still shows below it; a wide
+   3:1 band on a laptop. */
+.fd .bestfeat{position:relative;display:block;width:100%;aspect-ratio:16/9;min-height:180px;margin:14px 0 8px;padding:0;border:0;border-radius:16px;overflow:hidden;background:#15171c;color:#fff;text-align:left;box-shadow:0 2px 12px rgba(0,0,0,.18);cursor:pointer}
+@media (min-width:700px){.fd .bestfeat{aspect-ratio:3/1}}
+@media (max-width:519px){.fd .bf-t .bf-more{display:none}}
+.fd .bestfeat::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(12,13,16,.9) 0%,rgba(12,13,16,.55) 42%,rgba(12,13,16,0) 75%)}
+.fd .bf-art{position:absolute;inset:0;display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:2px;background:#15171c}
+.fd .bf-art.n1{grid-template-columns:1fr;grid-template-rows:1fr}
+.fd .bf-art img{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:cover;transition:transform .5s ease}
+.fd .bf-art img:first-child{grid-row:span 2}
+.fd .bestfeat:hover .bf-art img,.fd .bestfeat:focus-visible .bf-art img{transform:scale(1.04)}
+.fd .bf-txt{position:absolute;left:0;right:0;bottom:0;z-index:1;display:flex;flex-direction:column;gap:3px;padding:14px 16px 16px;text-shadow:0 1px 12px rgba(0,0,0,.55)}
+@media (min-width:700px){.fd .bf-txt{padding:18px 22px 20px}}
+.fd .bf-cta{text-shadow:none}
+.fd .bf-k{font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#ff8a63}
+.fd .bf-h{font-family:var(--display);font-size:clamp(24px,5vw,36px);font-weight:700;letter-spacing:-.02em;line-height:1.02}
+.fd .bf-h .dot{color:#ff6a3d}
+.fd .bf-t{font-size:13.5px;line-height:1.35;opacity:.88;max-width:46ch}
+.fd .bf-cta{align-self:flex-start;margin-top:6px;background:#ff6a3d;color:#15171c;font-size:13.5px;font-weight:600;border-radius:999px;padding:7px 16px}
+.fd .bestfeat:hover .bf-cta{background:#fff}
+/* The page opens with the same artwork, as a band across the top of its introduction. */
+.fd .bestintro{margin-bottom:4px;padding-top:0;overflow:hidden}
+.fd .bestintro .bf-band{position:relative;aspect-ratio:16/7;margin:0 -16px 16px;background:#15171c}
+@media (min-width:700px){.fd .bestintro .bf-band{aspect-ratio:7/2}}
+/* The feature image (BEST.image) fills the frame instead of the mosaic. The title is lettered on
+   it, top left, so it is always cropped from the bottom right, and the text lines up with it. */
+.fd .bf-pic{position:absolute;inset:0;display:block}
+.fd .bf-pic img{display:block;width:100%;height:100%;object-fit:cover;object-position:left top}
+.fd .lettered .bf-k{display:none}
+.fd .lettered .bf-h,.fd .bestintro.lettered h2{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.fd .bestfeat.lettered::after{background:linear-gradient(to top,rgba(12,13,16,.8) 0%,rgba(12,13,16,.45) 28%,rgba(12,13,16,0) 55%)}
+.fd .lettered .bf-txt{padding-left:5.4%;padding-right:5.4%}
+.fd .bsec{scroll-margin-top:calc(var(--head, 120px) + 12px);display:flex;align-items:center;gap:8px;border-top:1px solid var(--line);padding-top:16px;margin-top:22px}
+.fd .bsec .cnt{font-family:var(--mono);font-size:11px;letter-spacing:0;opacity:.75}
 /* Angus's note on a pick: his words, set apart from the station's own description. */
 .fd .card .note{margin:8px 0 2px;padding:8px 12px;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 8px 8px 0;font-size:14px;line-height:1.45;white-space:pre-line}
 .fd .card .note .by{display:block;font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}

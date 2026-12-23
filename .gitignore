@@ -32,3 +32,6 @@ web/data/
 
 # local preview launcher (machine-specific paths)
 .claude/
+
+# Full-size feature artwork; the app uses the smaller copies in web/img
+/Feature images/

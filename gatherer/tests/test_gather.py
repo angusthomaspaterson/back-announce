@@ -700,6 +700,39 @@ class Run(unittest.TestCase):
         self.assertTrue(self.read("time-to-track")["about"].startswith("Andrew Wowk"), "the description is kept in the feed file")
         self.assertNotIn("aboutAt", bundle["feed"]["time-to-track"], "but its date stays out of the bundle")
 
+    def test_best_of_goes_by_title_and_date(self):
+        def best(title, date="2026-12-10T00:00:00Z"):
+            return gather.is_best_of({"title": title, "date": date})
+        for t in ["The 50 Best Albums of 2026", "DEEP MEDi - 2026 Wrap", "Bandcamp Electronic: Best of the year",
+                  "gorilla vs. bear\u2019s songs of 2026", "Our Song of the Year", "What All The Year End Lists This Year Are Missing"]:
+            self.assertTrue(best(t), t)
+        for t in ["The Best Music Merch Gifts of 2026", "The Best Albums of 2025", "RA.1072 bambinodj", "Best New Music", ""]:
+            self.assertFalse(best(t), t)
+        self.assertFalse(best("The Best Albums of 2026", "2026-10-31T00:00:00Z"), "too early")
+        self.assertFalse(best("Song of the Year", "2027-11-20T00:00:00Z"), "next year's")
+
+    def test_best_of_outlives_the_shows_own_list(self):
+        data = self.tmp.name
+        path = os.path.join(data, f"best-{gather.BEST_YEAR}.json")
+
+        def save(items, ids=("a", "b")):
+            os.makedirs(self.feed, exist_ok=True)
+            gather.dump_json(os.path.join(data, "sources.json"), {"items": [{"id": i} for i in ids]})
+            gather.dump_json(os.path.join(self.feed, "a.json"), {"items": items})
+            return gather.write_bundle(data, now=datetime.datetime(2026, 12, 20, tzinfo=gather.UTC))
+        old = gather.item("old", "Best of 2026", "https://x/old", "2026-12-05T00:00:00Z")
+        new = gather.item("new", "Best tracks of 2026", "https://x/new", "2026-12-12T00:00:00Z")
+        plain = gather.item("plain", "Episode 9", "https://x/9", "2026-12-13T00:00:00Z")
+        self.assertEqual(save([old])["best"], [{"sid": "a", "id": "old"}], "carried under its show, so only pointed at")
+        self.assertEqual(save([plain, new])["best"], [{"sid": "a", "id": "new"}, {"sid": "a", **old}], "gone from its show, so kept whole")
+        self.assertEqual(save([plain, {**new, "title": "Best songs of 2026"}])["best"][0], {"sid": "a", "id": "new"})
+        self.assertEqual(gather.load_json(path, {})["items"][0]["title"], "Best songs of 2026", "refreshed from the show")
+        doc = gather.load_json(path, {})
+        gather.dump_json(path, {**doc, "leaveOut": ["new"]})
+        self.assertEqual([i["id"] for i in save([plain, new])["best"]], ["old"], "left out by hand, and stays out")
+        self.assertEqual([i["id"] for i in save([plain, new])["best"]], ["old"])
+        self.assertEqual(save([plain], ids=("b",))["best"], [], "a removed show's pieces go with it")
+
     def test_bundle_carries_recent_items_and_counts_the_rest(self):
         data = self.tmp.name
         with open(os.path.join(data, "sources.json"), "w", encoding="utf-8") as f:

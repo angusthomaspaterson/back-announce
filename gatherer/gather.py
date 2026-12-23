@@ -1046,6 +1046,53 @@ BUNDLE_DAYS = 45      # the timeline's reach; a show's page loads its full file 
 BUNDLE_MIN = 3        # but every show keeps at least its newest few
 
 
+# The "Best of" feature page (Angus, 22 Dec 2026): year-end lists, shows and mixes from across
+# the catalogue. This is the only place that decides what belongs; the app shows what the
+# bundle lists. Next year: change the three dates here and BEST in web/js/bestof.js.
+BEST_YEAR = 2026
+BEST_FROM = "2026-11-01T00:00:00Z"    # nothing dated earlier counts
+BEST_UNTIL = "2027-02-01T00:00:00Z"   # nor anything from here on; the page itself stays
+_Y = str(BEST_YEAR)
+BEST_RX = re.compile("|".join([
+    rf"\b(best|top|favou?rites?|essential|greatest)\b.{{0,40}}\b(of|in)\s+(the\s+year|{_Y})\b",
+    rf"\b{_Y}\b.{{0,30}}\b(review|wrap(-?up)?|rewind|round-?up|best|favou?rites)\b",
+    rf"\b(albums?|tracks?|songs?|mixes|records|releases|reissues|eps|compilations)\s+of\s+(the\s+year|{_Y})\b",
+    r"\bsong of the year\b",
+    r"\bend[- ]of[- ]year\b|\byear[- ]end\b|\byear in (music|review|mixes)\b",
+]), re.I)
+BEST_SKIP = re.compile(r"\b(gifts?|merch)\b", re.I)   # year-end in name only
+
+
+def is_best_of(it):
+    """A year-end piece for BEST_YEAR, going by its title and date."""
+    title = it.get("title") or ""
+    return BEST_FROM <= (it.get("date") or "") < BEST_UNTIL and bool(BEST_RX.search(title)) and not BEST_SKIP.search(title)
+
+
+def write_best(data_dir):
+    """Keep data/best-<year>.json: every year-end piece seen so far, newest first.
+
+    A show's own file holds only its newest 25, so a busy show would lose its year-end
+    pieces within weeks; this list keeps them. A piece still in its show's file is refreshed
+    from there, and one whose show has been removed goes too. "leaveOut" is a list of item
+    ids to keep off the page, edited by hand.
+    """
+    path = os.path.join(data_dir, f"best-{BEST_YEAR}.json")
+    old = load_json(path, None) or {}
+    leave_out = old.get("leaveOut") or []
+    kept = {(i["sid"], i["id"]): i for i in old.get("items") or []}
+    ids = [s["id"] for s in load_json(os.path.join(data_dir, "sources.json"), {"items": []}).get("items", [])]
+    for sid in ids:
+        for it in (load_json(os.path.join(data_dir, "feed", f"{sid}.json"), None) or {}).get("items") or []:
+            if is_best_of(it):
+                kept[(sid, it["id"])] = {"sid": sid, **it}
+    items = [i for i in kept.values() if i["sid"] in set(ids) and i["id"] not in leave_out]
+    items.sort(key=lambda i: (i.get("date") or "", i["sid"], i["id"]), reverse=True)
+    if items or old:
+        dump_json(path, {"year": BEST_YEAR, "leaveOut": leave_out, "items": items})
+    return items
+
+
 def write_bundle(data_dir, now=None):
     """Write data/bundle.json: the source list, status and every feed file in one document.
 
@@ -1053,6 +1100,9 @@ def write_bundle(data_dir, now=None):
     each show carries only its last BUNDLE_DAYS of items (at least BUNDLE_MIN), and says
     how many it left out ("more"). Rebuilt from whatever is on disk, so a partial run
     still produces a complete bundle.
+
+    "best" lists the Best of page's pieces: just {sid, id} for one the bundle already
+    carries under its show, the whole item for one it doesn't.
     """
     feed_dir = os.path.join(data_dir, "feed")
     cutoff = iso((now or datetime.datetime.now(UTC)) - datetime.timedelta(days=BUNDLE_DAYS))
@@ -1069,8 +1119,11 @@ def write_bundle(data_dir, now=None):
                     body["more"] = len(items) - len(keep)
                 feed[name[:-5]] = body
     cfg = load_json(os.path.join(data_dir, "sources.json"), {"items": []})
+    carried = {(sid, i.get("id")) for sid, body in feed.items() for i in body["items"]}
+    best = [{"sid": i["sid"], "id": i["id"]} if (i["sid"], i["id"]) in carried else i for i in write_best(data_dir)]
     bundle = {"sources": cfg.get("items", []),
               "status": load_json(os.path.join(data_dir, "status.json"), {}),
+              "best": best,
               "feed": feed}
     dump_json(os.path.join(data_dir, "bundle.json"), bundle)
     return bundle
