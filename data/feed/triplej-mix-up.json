@@ -5,6 +5,17 @@
  "id": "triplej-mix-up",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rk/Z/6u.mp3",
+   "date": "2026-12-24T07:30:00Z",
+   "desc": "Aussie artist Brent Honey's Summer Mix is the ultimate Christmas Eve gift! Available until 23 Jan.",
+   "duration": "3663",
+   "id": "107497296",
+   "image": "https://live-production.wcms.abc-cdn.net.au/01e7672c19d6ed2242e5ff40a16081ee?impolicy=wcms_crop_resize&cropH=2249&cropW=3999&xPos=0&yPos=625&width=862&height=485&imformat=generic",
+   "title": "Summer Mix: Brent Honey",
+   "until": "2027-01-23T07:30:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/mix-up/brenthoney-djset-2026/107497296"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/rj/Z/al.mp3",
    "date": "2026-12-23T07:30:00Z",
    "desc": "Manchester’s salute provides groovy house, breaks, and club cuts ahead of their Aussie festival run! Available until 22 Jan.",
@@ -102,20 +113,9 @@
    "title": "Mix Up: Love, Jess",
    "until": "2027-01-11T13:00:00Z",
    "url": "https://www.abc.net.au/triplej/programs/mix-up/lovejess-djset-2026/107469338"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r9/Z/os.mp3",
-   "date": "2026-12-12T12:00:00Z",
-   "desc": "Ahead of his Aussie festival run, Leeds-based legend Soul Mass Transit System drops a mix full of bass belters. Available until 11 Jan.",
-   "duration": "3727",
-   "id": "107469332",
-   "image": "https://live-production.wcms.abc-cdn.net.au/f1e028883a688c0cf4c9dbaa3f1fbffa?impolicy=wcms_crop_resize&cropH=608&cropW=1080&xPos=0&yPos=1014&width=862&height=485&imformat=generic",
-   "title": "Mix Up: Soul Mass Transit System",
-   "until": "2027-01-11T12:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/mix-up/soulmasstransitsystem-djset-2026/107469332"
   }
  ],
  "kind": "abc",
  "name": "Mix Up with Kailyn Crabbe",
- "updatedAt": "2026-12-23T21:48:14Z"
+ "updatedAt": "2026-12-24T23:30:04Z"
 }

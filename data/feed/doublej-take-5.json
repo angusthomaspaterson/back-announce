@@ -5,6 +5,17 @@
  "id": "doublej-take-5",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rd/Z/6b.mp3",
+   "date": "2026-12-24T01:00:00Z",
+   "desc": "Powderfinger just announced their comeback, 16 years after they called it a day. A massive sold-out tour proves the love for this Aussie band is stronger than ever. This mini episode is from Bernard Fanning's Take 5 which was recorded back in 2024. Usually Zan picks a theme for her guests, but Bernard was set on sharing his 'songs of vulnerability and bravado'. Bernard says it took around 15 years, until Powderfinger's fifth record, Vulture Street, before he felt he could really front a band. Part of that confidence came from his oldest brother John, who told him during his illness to \"keep d…",
+   "duration": "1227",
+   "id": "107497614",
+   "image": "https://live-production.wcms.abc-cdn.net.au/78a74815d023e600bebbe6f84b9b5aa3?impolicy=wcms_watermark_abc&cropH=961&cropW=1709&xPos=499&yPos=77&width=862&height=485&imformat=generic",
+   "title": "Best of Take 5: Bernard Fanning",
+   "until": "2027-01-21T01:00:00Z",
+   "url": "https://www.abc.net.au/listen/programs/take-5/best-of-take-5-bernard-fanning-david-bowie-sound-and-vision/107497614"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/rd/Z/62.mp3",
    "date": "2026-12-17T01:00:00Z",
    "desc": "Paul Kelly has lived a big life. He's one of the few guests to Take 5 three times, and with a new theme each time he never runs out of things to say. This mini episode comes from his most recent Take 5 in 2025, which was all about 'songs of place'. Growing up as one of eight kids in Adelaide, Paul Kelly's older brothers and sisters filled the house with Bob Dylan, The Rolling Stones, The Beatles, The Moody Blues and Jethro Tull. Music ran in the family. His grandparents toured Australia as opera singers, his mum played piano, and his dad put on the Brandenburg Concertos every Sunday. There we…",
@@ -25,20 +36,9 @@
    "title": "Best of 2026: Peter Garrett, Poh Ling Yeow, Tim Rogers + more",
    "until": "2026-12-31T01:00:00Z",
    "url": "https://www.abc.net.au/listen/programs/take-5/best-of-2026-take-5-peter-garrett-poh-ling-yeow-tim-rogers/107454358"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qp/Z/ng.mp3",
-   "date": "2026-11-26T01:00:00Z",
-   "desc": "30 years ago, John Butler was busking at Fremantle Markets selling cassettes of his songs. They sold in the thousands, and would begin a career that has seen multiple Number 1 records, worldwide tours, and an endless passion for music and activism. For his first-ever Take 5, John joined Zan Rowe at SoundMerch in Collingwood, on Wurundjeri Country, for the final conversation in a month-long series of live recordings celebrating 20 years of the show. He arrived fresh from sharing a stage with Jack Johnson and Ben Harper at Sydney's Domain, surrounded by fans, family, and a few people who knew h…",
-   "duration": "2910",
-   "id": "107416144",
-   "image": "https://live-production.wcms.abc-cdn.net.au/bdd451002dd1892a2b76627ae65c8c18?impolicy=wcms_watermark_abc&cropH=1969&cropW=3500&xPos=0&yPos=183&width=862&height=485&imformat=generic",
-   "title": "Take 5 with John Butler",
-   "until": "2026-12-24T01:00:00Z",
-   "url": "https://www.abc.net.au/listen/programs/take-5/take-5-john-butler-songs-that-light-the-fire-inside/107416144"
   }
  ],
  "kind": "abc",
  "name": "Take 5 with Zan Rowe",
- "updatedAt": "2026-12-17T22:50:28Z"
+ "updatedAt": "2026-12-24T23:30:04Z"
 }
