@@ -5,6 +5,17 @@
  "id": "triplej-mix-up",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rk/Z/81.mp3",
+   "date": "2026-12-25T07:30:00Z",
+   "desc": "Naarm/Melbourne's VANNA is dropping garage and techno heaters to level up your Christmas party! Available until 24 Jan.",
+   "duration": "3604",
+   "id": "107497300",
+   "image": "https://live-production.wcms.abc-cdn.net.au/08a386335e8b882c924d23a9a819caed?impolicy=wcms_crop_resize&cropH=528&cropW=939&xPos=0&yPos=627&width=862&height=485&imformat=generic",
+   "title": "Summer Mix: VANNA",
+   "until": "2027-01-24T07:30:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/mix-up/vanna-djset-2026/107497300"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/rk/Z/6u.mp3",
    "date": "2026-12-24T07:30:00Z",
    "desc": "Aussie artist Brent Honey's Summer Mix is the ultimate Christmas Eve gift! Available until 23 Jan.",
@@ -102,20 +113,9 @@
    "title": "Mix Up Rewind: TSHA",
    "until": "2027-01-11T14:00:00Z",
    "url": "https://www.abc.net.au/triplej/programs/mix-up/tshareplay-djset-2026/107480426"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r9/Z/ot.mp3",
-   "date": "2026-12-12T13:00:00Z",
-   "desc": "Naarm/Melbourne’s Love, Jess lays down techno, grooves & breaks. Available until 11 Jan.",
-   "duration": "3781",
-   "id": "107469338",
-   "image": "https://live-production.wcms.abc-cdn.net.au/8c831f990be87e520942e0d762ced62e?impolicy=wcms_crop_resize&cropH=1865&cropW=3315&xPos=0&yPos=776&width=862&height=485&imformat=generic",
-   "title": "Mix Up: Love, Jess",
-   "until": "2027-01-11T13:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/mix-up/lovejess-djset-2026/107469338"
   }
  ],
  "kind": "abc",
  "name": "Mix Up with Kailyn Crabbe",
- "updatedAt": "2026-12-24T23:30:04Z"
+ "updatedAt": "2026-12-25T23:27:09Z"
 }

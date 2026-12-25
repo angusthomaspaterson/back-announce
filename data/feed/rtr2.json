@@ -5,6 +5,16 @@
  "id": "rtr2",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2453897352-rtrfm-92-1-full-freq-throwback-micah-and-mittens.mp3",
+   "date": "2026-12-25T04:00:03Z",
+   "desc": "Full Freq Throwback Ep 1. w/ Micah and Mittens by RTRFM 92.1",
+   "duration": "01:55:38",
+   "id": "tag:soundcloud-2010:tracks-2453897352",
+   "image": "https://i1.sndcdn.com/artworks-yc7LR2MuYJsfa9ac-QLAHQQ-t3000x3000.jpg",
+   "title": "Full Freq Throwback Ep 1. w/ Micah and Mittens",
+   "url": "https://soundcloud.com/rtrfm-92-1/full-freq-throwback-micah-and-mittens"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2453871267-rtrfm-92-1-8theclub-mixology-ep8-graham.mp3",
    "date": "2026-12-18T04:00:28Z",
    "desc": "In the 8th course of 8theclub’s mixology series Graham enters the kitchen to prepare a degustation of tunes. Graham is a local DJ who has a love for Bass, Techno, Electro while weaving bits of Dub and minimal Tech into his sets. He found his passion for mixing on the dancefloor as he wanted to create that same environment for others, which he thoroughly enjoys. Rooted in pop music he made a swift transition into an underground sound. You can often find him anywhere on the dance floor for hours on end… Artwork by @huggypot",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-zz1HdtSpLdeX4ymM-MYgXJA-t3000x3000.jpg",
    "title": "Functional Dance Music Ep. 2 w/ Andrew & Sarah",
    "url": "https://soundcloud.com/rtrfm-92-1/functional-dance-music-ep-2-w"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2378682950-rtrfm-92-1-the-waters-never-dry-ep-5-w.mp3",
-   "date": "2026-08-12T04:00:59Z",
-   "desc": "The Water's Never Dry returns to RTR2 after a little hiatus, this time with the delightful wetpuddlss exploring tracks seemingly out of context and finding threads between them. Expect the unexpected in this adventure-hopping two hour journey of house, techno, and maybe a little of your parents record collection!",
-   "duration": "02:03:29",
-   "id": "tag:soundcloud-2010:tracks-2378682950",
-   "image": "https://i1.sndcdn.com/artworks-4sFrsvzqlH5Mtdtj-7jEsVg-t3000x3000.jpg",
-   "title": "The Water's Never Dry Ep. 5 w/ wetpuddlss",
-   "url": "https://soundcloud.com/rtrfm-92-1/the-waters-never-dry-ep-5-w"
   }
  ],
  "kind": "rss",
  "name": "RTRFM / RTR2 mixes",
- "updatedAt": "2026-12-18T16:10:10Z"
+ "updatedAt": "2026-12-25T23:27:09Z"
 }

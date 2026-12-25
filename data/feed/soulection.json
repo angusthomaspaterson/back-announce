@@ -5,6 +5,16 @@
  "id": "soulection",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2464242837-soulection-show-758.mp3",
+   "date": "2026-12-25T22:07:08Z",
+   "desc": "Joe revisits the records that defined his sound in 2026. → Stay connected with us: https://soulection.com →Tracklist: https://radio.soulection.com → Discover: @joekay ** Soulection Radio Shows on Apple Music 1 are archived here on SoundCloud 5 days after they air live on Sunday ** → If you are interested in hearing all of our recent shows go here: soundcloud.com/soulection/sets/soulection-radio-sessions → Stay tuned to our site for more info on tour dates, releases, and much more via https://soulection.com",
+   "duration": "02:02:28",
+   "id": "tag:soundcloud-2010:tracks-2464242837",
+   "image": "https://i1.sndcdn.com/artworks-1kC1VUwOs2CqQ93b-nhHzzA-t3000x3000.jpg",
+   "title": "Show #758 | Best of 2026",
+   "url": "https://soundcloud.com/soulection/show-758"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2459382840-soulection-show-757.mp3",
    "date": "2026-12-18T08:00:58Z",
    "desc": "Lelynd Darkes runs the show. → Stay connected with us: https://soulection.com → Watch Visual Set: https://soulection.lnk.to/757LelyndDarkes →Tracklist: https://radio.soulection.com → Discover: @lelynddarkes @joekay ** Soulection Radio Shows on Apple Music 1 are archived here on SoundCloud 5 days after they air live on Sunday ** → If you are interested in hearing all of our recent shows go here: soundcloud.com/soulection/sets/soulection-radio-sessions → Stay tuned to our site for more info on tour dates, releases, and much more via https://soulection.com",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-L7hUlOZKR7XzPxu6-BhKhQw-t3000x3000.png",
    "title": "Show #734 | R&B, Alté, & Dancehall",
    "url": "https://soundcloud.com/soulection/show-734-r-b-alte-dancehall"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2338231976-soulection-show-733.mp3",
-   "date": "2026-06-12T18:07:20Z",
-   "desc": "Andres Javier Uribe blends songs voted by our fans. → Stay connected with us: https://soulection.com →Tracklist: https://radio.soulection.com → Discover: @andres_uribe @joekay ** Soulection Radio Shows on Apple Music 1 are archived here on SoundCloud 5 days after they air live on Sunday ** → If you are interested in hearing all of our recent shows go here: soundcloud.com/soulection/sets/soulection-radio-sessions → Stay tuned to our site for more info on tour dates, releases, and much more via https://soulection.com",
-   "duration": "02:05:32",
-   "id": "tag:soundcloud-2010:tracks-2338231976",
-   "image": "https://i1.sndcdn.com/artworks-XIIlPKjJA98HUqho-ipZh3A-t3000x3000.png",
-   "title": "Show #733 | The People's Choice",
-   "url": "https://soundcloud.com/soulection/show-733"
   }
  ],
  "kind": "rss",
  "name": "Soulection Radio",
- "updatedAt": "2026-12-20T21:30:28Z"
+ "updatedAt": "2026-12-25T23:27:09Z"
 }

@@ -1,6 +1,136 @@
 {
  "items": [
   {
+   "d": "2026-12-25T23:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Essential Mix",
+   "sid": "bbc-radio-1s-essential-mix",
+   "t": "East End Dubs at Hï Ibiza",
+   "u": "https://www.bbc.co.uk/sounds/play/m002xs36"
+  },
+  {
+   "d": "2026-12-25T22:07:08Z",
+   "g": "Radio",
+   "s": "Soulection Radio",
+   "sid": "soulection",
+   "t": "Show #758 | Best of 2026",
+   "u": "https://soundcloud.com/soulection/show-758"
+  },
+  {
+   "d": "2026-12-25T21:10:55Z",
+   "g": "Progressive & Trance",
+   "s": "Above & Beyond: Group Therapy",
+   "sid": "group-therapy",
+   "t": "Group Therapy Best Of 2026 pt.1 with Above & Beyond",
+   "u": "https://www.mixcloud.com/aboveandbeyond/group-therapy-best-of-2026-pt1-with-above-beyond/"
+  },
+  {
+   "d": "2026-12-25T21:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Essential Mix",
+   "sid": "bbc-radio-1s-essential-mix",
+   "t": "Four Tet @ Boomtown 2026",
+   "u": "https://www.bbc.co.uk/sounds/play/m0030xyh"
+  },
+  {
+   "d": "2026-12-25T19:30:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Essential Mix",
+   "sid": "bbc-radio-1s-essential-mix",
+   "t": "Josh Baker at Amnesia Ibiza - Sunset Set",
+   "u": "https://www.bbc.co.uk/sounds/play/m0033h44"
+  },
+  {
+   "d": "2026-12-25T19:00:00Z",
+   "g": "Bass & DnB",
+   "s": "DJ Flight",
+   "sid": "rinse-dj-flight",
+   "t": "DJ Flight, 25 Dec 2026",
+   "u": "https://www.rinse.fm/episodes/dj-flight-25-12-2026-1900"
+  },
+  {
+   "d": "2026-12-25T16:53:48Z",
+   "g": "Progressive & Trance",
+   "s": "Gai Barone: Patterns",
+   "sid": "gai-barone-patterns",
+   "t": "Patterns 732 (My Best of 2026)",
+   "u": "https://soundcloud.com/gai-barone/patterns-732-my-best-of-2026"
+  },
+  {
+   "d": "2026-12-25T16:00:01Z",
+   "g": "Progressive & Trance",
+   "s": "John Digweed: Transitions",
+   "sid": "transitions",
+   "t": "Transitions with John Digweed - Best of Bedrock 2026",
+   "u": "https://www.mixcloud.com/johndigweed/transitions-bedrock-2026/"
+  },
+  {
+   "d": "2026-12-25T12:00:00Z",
+   "g": "Radio",
+   "s": "BBC Music Introducing Mixtape (6 Music)",
+   "sid": "bbc-introducing-mixtape",
+   "sp": "BBC Music Introducing Mixtape (6 Music) Best of 2026, Part Two",
+   "t": "Best of 2026, Part Two",
+   "u": "http://www.bbc.co.uk/programmes/p0ptrdmx"
+  },
+  {
+   "d": "2026-12-25T07:30:00Z",
+   "g": "triple j",
+   "s": "Mix Up with Kailyn Crabbe",
+   "sid": "triplej-mix-up",
+   "t": "Summer Mix: VANNA",
+   "u": "https://www.abc.net.au/triplej/programs/mix-up/vanna-djset-2026/107497300"
+  },
+  {
+   "d": "2026-12-25T06:00:00Z",
+   "g": "Podcasts",
+   "s": "Sound Opinions",
+   "sid": "sound-opinions",
+   "sp": "Sound Opinions Mavis Staples",
+   "t": "Mavis Staples",
+   "u": "https://sound-opinions-0YBNbAs3.simplecast.com/episodes/mavis-staples-etK5jI3U"
+  },
+  {
+   "d": "2026-12-25T05:37:01Z",
+   "g": "Radio",
+   "s": "Bandcamp Radio",
+   "sid": "bandcamp-radio",
+   "t": "The Metal Show: Assumption",
+   "u": "https://bandcamp.com/radio/the-metal-show/1028"
+  },
+  {
+   "d": "2026-12-25T04:00:03Z",
+   "g": "Radio",
+   "s": "RTRFM / RTR2 mixes",
+   "sid": "rtr2",
+   "t": "Full Freq Throwback Ep 1. w/ Micah and Mittens",
+   "u": "https://soundcloud.com/rtrfm-92-1/full-freq-throwback-micah-and-mittens"
+  },
+  {
+   "d": "2026-12-25T02:00:00Z",
+   "g": "BBC",
+   "s": "The Residency on Radio 1 Dance",
+   "sid": "bbc-the-residency-on-radio-1-dance",
+   "t": "Kepler - The sound of Leeds",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035k7p"
+  },
+  {
+   "d": "2026-12-25T00:00:00Z",
+   "g": "BBC",
+   "s": "Pete Tong",
+   "sid": "bbc-pete-tong",
+   "t": "Christmas Eve party edits",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035k7m"
+  },
+  {
+   "d": "2026-12-24T23:36:01Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "The Best Contemporary Classical Music of 2026",
+   "u": "https://daily.bandcamp.com/best-of-2026/the-best-contemporary-classical-music-of-2026"
+  },
+  {
    "d": "2026-12-24T22:00:00Z",
    "g": "BBC",
    "s": "Radio 1's Future Dance with Sarah Story",
@@ -33,143 +163,10 @@
    "sp": "Joris Voorn: Spectrum Radio Spectrum Radio 504",
    "t": "Spectrum Radio 504",
    "u": "https://jorisvoornspectrum.libsyn.com/spectrum-radio-504"
-  },
-  {
-   "d": "2026-12-24T15:14:29Z",
-   "g": "Writing",
-   "s": "Erratic Aesthetic (Joe Muggs)",
-   "sid": "erratic-aesthetic",
-   "t": "DJ Shadow and the BBC Symphony Orchestra: Fuuuuuuuuuuuckinell",
-   "u": "https://joemuggs.substack.com/p/dj-shadow-and-the-bbc-symphony-orchestra"
-  },
-  {
-   "d": "2026-12-24T08:33:01Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "Underground Medicine #10 – Best of 2026",
-   "u": "https://daily.bandcamp.com/underground-medicine/underground-medicine-10-best-of-2026"
-  },
-  {
-   "d": "2026-12-24T07:30:00Z",
-   "g": "triple j",
-   "s": "Mix Up with Kailyn Crabbe",
-   "sid": "triplej-mix-up",
-   "t": "Summer Mix: Brent Honey",
-   "u": "https://www.abc.net.au/triplej/programs/mix-up/brenthoney-djset-2026/107497296"
-  },
-  {
-   "d": "2026-12-24T01:00:00Z",
-   "g": "Double J",
-   "s": "Take 5 with Zan Rowe",
-   "sid": "doublej-take-5",
-   "t": "Best of Take 5: Bernard Fanning",
-   "u": "https://www.abc.net.au/listen/programs/take-5/best-of-take-5-bernard-fanning-david-bowie-sound-and-vision/107497614"
-  },
-  {
-   "d": "2026-12-24T00:00:00Z",
-   "g": "Progressive & Trance",
-   "s": "Selador Sessions (Dave Seaman & Steve Parry)",
-   "sid": "selador-sessions",
-   "sp": "Selador Sessions (Dave Seaman & Steve Parry) Selador Sessions 398 - Patrick Kunkel",
-   "t": "Selador Sessions 398 - Patrick Kunkel",
-   "u": "https://app.syndicast.co.uk/site/show/selador-sessions#selador-sessions-398-patrick-kunkel"
-  },
-  {
-   "d": "2026-12-23T23:00:00Z",
-   "g": "Bass & DnB",
-   "s": "Settle Down",
-   "sid": "rinse-settle-down",
-   "t": "Settle Down, 23 Dec 2026",
-   "u": "https://www.rinse.fm/episodes/settle-down-23-12-2026-2300"
-  },
-  {
-   "d": "2026-12-23T19:00:00Z",
-   "g": "Bass & DnB",
-   "s": "Bryan Gee",
-   "sid": "rinse-bryan-gee",
-   "t": "Bryan Gee, 23 Dec 2026",
-   "u": "https://www.rinse.fm/episodes/bryan-gee-23-12-2026-1900"
-  },
-  {
-   "d": "2026-12-23T18:45:01Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "The Best Ambient Music of 2026",
-   "u": "https://daily.bandcamp.com/best-of-2026/the-best-ambient-music-of-2026"
-  },
-  {
-   "d": "2026-12-23T14:42:49Z",
-   "g": "Progressive & Trance",
-   "s": "21C Progressive House",
-   "sid": "21c-progressive",
-   "t": "Mark Dempster | Rituals 21",
-   "u": "https://soundcloud.com/21cprogressivehouse/mark-dempster-rituals-21"
-  },
-  {
-   "d": "2026-12-23T14:00:00Z",
-   "g": "Podcasts",
-   "s": "Song Exploder",
-   "sid": "song-exploder",
-   "sp": "Song Exploder Post Malone - I Fall Apart",
-   "t": "Post Malone - I Fall Apart",
-   "u": "https://play.prx.org/listen?ge=prx_93_b0f836c7-d288-41b0-8135-795fd53238fa&uf=http%3A%2F%2Ffeed.songexploder.net%2FSongExploder"
-  },
-  {
-   "d": "2026-12-23T13:00:00Z",
-   "g": "Rinse FM",
-   "s": "Eclecticist",
-   "sid": "rinse-eclecticist",
-   "t": "Eclecticist, 23 Dec 2026",
-   "u": "https://www.rinse.fm/episodes/eclecticist-23-12-2026-1300"
-  },
-  {
-   "d": "2026-12-23T10:00:00Z",
-   "g": "Podcasts",
-   "s": "Popcast (New York Times)",
-   "sid": "popcast",
-   "sp": "Popcast (New York Times) The Most ‘Popcast’-y Memes, Music & Moments of 2026",
-   "t": "The Most ‘Popcast’-y Memes, Music & Moments of 2026",
-   "u": "https://www.nytimes.com/column/popcast-pop-music-podcast"
-  },
-  {
-   "d": "2026-12-23T09:34:34Z",
-   "g": "Writing",
-   "s": "Crack Magazine: Long Reads",
-   "sid": "crack-magazine-long-reads",
-   "t": "A day-by-day guide to Beyond The Valley 2026",
-   "u": "https://crackmagazine.net/article/long-reads/beyond-the-valley-2026-guide-set-times/?utm_source=rss&utm_medium=rss&utm_campaign=beyond-the-valley-2026-guide-set-times"
-  },
-  {
-   "d": "2026-12-23T08:01:41Z",
-   "g": "Writing",
-   "s": "Flow State",
-   "sid": "flow-state",
-   "sp": "Flow State Across the Horizon Ep. 77: East Forest",
-   "t": "Across the Horizon Ep. 77: East Forest",
-   "u": "https://www.flowstate.fm/p/across-the-horizon-ep-77-east-forest"
-  },
-  {
-   "d": "2026-12-23T07:30:00Z",
-   "g": "triple j",
-   "s": "Mix Up with Kailyn Crabbe",
-   "sid": "triplej-mix-up",
-   "t": "Summer Mix: salute",
-   "u": "https://www.abc.net.au/triplej/programs/mix-up/salute-djset-2026/107497294"
-  },
-  {
-   "d": "2026-12-23T06:00:00Z",
-   "g": "Podcasts",
-   "s": "Sound Opinions",
-   "sid": "sound-opinions",
-   "sp": "Sound Opinions The Sound Opinions Scholars' Best Albums of 2026",
-   "t": "The Sound Opinions Scholars' Best Albums of 2026",
-   "u": "https://sound-opinions-0YBNbAs3.simplecast.com/episodes/the-sound-opinions-scholars-best-albums-of-2026-kyKy9vIF"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 674,
+ "newCount": 685,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -235,5 +232,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-25T08:57:02Z"
+ "updated": "2026-12-25T23:27:09Z"
 }

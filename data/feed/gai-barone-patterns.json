@@ -5,6 +5,16 @@
  "id": "gai-barone-patterns",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2464124481-gai-barone-patterns-732-my-best-of-2026.mp3",
+   "date": "2026-12-25T16:53:48Z",
+   "desc": "Support Patterns: https://buymeacoffee.com/gaibarone",
+   "duration": "02:31:18",
+   "id": "tag:soundcloud-2010:tracks-2464124481",
+   "image": "https://i1.sndcdn.com/artworks-2jsvGNnz2yNyyoI8-gDw6Rw-t3000x3000.jpg",
+   "title": "Patterns 732 (My Best of 2026)",
+   "url": "https://soundcloud.com/gai-barone/patterns-732-my-best-of-2026"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2459414616-gai-barone-patterns-731.mp3",
    "date": "2026-12-18T05:59:56Z",
    "desc": "Please Support Patterns: https://buymeacoffee.com/gaibarone Tracklist : Hicky & Kalo - Unexpected Ricky Ryan & Maze 28 - Lost Souls Neuralis - Memento Mori Kebin van Reeken - Nocturna Mike Griego - Chroma Mike Koglin, MoodFreak, Sudhaus - Impact (EMPHI Remix) Jamie Stevens, Kasey Taylor - Arizona (Gai Barone Remix) Agustin Ficarra - If you were the moon Redspace, lorule - Special Case Matias Gauna - Glowing Cloud Apaull - Payload",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-elA2Np3yWuz9ey3X-EwLJSA-t3000x3000.png",
    "title": "Patterns 708",
    "url": "https://soundcloud.com/gai-barone/patterns-708"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2352363536-gai-barone-patterns-707.mp3",
-   "date": "2026-07-03T06:52:13Z",
-   "desc": "Support Patterns: https://buymeacoffee.com/gaibarone",
-   "duration": "01:01:51",
-   "id": "tag:soundcloud-2010:tracks-2352363536",
-   "image": "https://i1.sndcdn.com/artworks-4ZxKmRfdViDtzhOI-nD9sxQ-t3000x3000.jpg",
-   "title": "Patterns 707",
-   "url": "https://soundcloud.com/gai-barone/patterns-707"
   }
  ],
  "kind": "rss",
  "name": "Gai Barone: Patterns",
- "updatedAt": "2026-12-18T16:10:10Z"
+ "updatedAt": "2026-12-25T23:27:09Z"
 }
