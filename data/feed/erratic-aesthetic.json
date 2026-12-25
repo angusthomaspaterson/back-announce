@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-24T15:14:29Z",
+   "desc": "I spoiled my review on social media on the night by just posting “Fuuuuuuuuuuuckinell” - but really that’s it. That’s the review.",
+   "duration": null,
+   "id": "https:--joemuggs.substack.com-p-dj-shadow-and-the-bbc-symphony-orchestra",
+   "image": "https://substackcdn.com/image/fetch/$s_!7GIW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd257899a-595b-43e6-9aee-36fda361fe11_1280x853.jpeg",
+   "title": "DJ Shadow and the BBC Symphony Orchestra: Fuuuuuuuuuuuckinell",
+   "url": "https://joemuggs.substack.com/p/dj-shadow-and-the-bbc-symphony-orchestra"
+  },
+  {
+   "audio": null,
    "date": "2026-08-03T07:31:36Z",
    "desc": "the same for you and I.",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!hT6r!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd296dcc2-1c8b-477a-92e9-28e8869372d2_3024x4032.heic",
    "title": "And I sailed through the clouds on ten crested cardinals",
    "url": "https://joemuggs.substack.com/p/and-i-sailed-through-the-clouds-on"
-  },
-  {
-   "audio": null,
-   "date": "2025-10-07T07:57:50Z",
-   "desc": "Trying to make it real, but compared to what?",
-   "duration": null,
-   "id": "https:--joemuggs.substack.com-p-i-said-were-chicken-feathers-all",
-   "image": "https://substackcdn.com/image/fetch/$s_!BzCO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fff20483c-4e39-499a-bffa-05c1bbce7b91_3264x2448.jpeg",
-   "title": "I said we're chicken feathers, all without one gut",
-   "url": "https://joemuggs.substack.com/p/i-said-were-chicken-feathers-all"
   }
  ],
  "kind": "rss",
  "name": "Erratic Aesthetic (Joe Muggs)",
- "updatedAt": "2026-10-13T04:20:38Z"
+ "updatedAt": "2026-12-25T08:57:02Z"
 }

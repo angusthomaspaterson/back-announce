@@ -9,6 +9,14 @@
    "u": "https://www.bbc.co.uk/sounds/play/m0035k7k"
   },
   {
+   "d": "2026-12-24T21:15:01Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "The Best Hip-Hop of 2026",
+   "u": "https://daily.bandcamp.com/best-of-2026/the-best-hip-hop-of-2026"
+  },
+  {
    "d": "2026-12-24T18:47:49Z",
    "g": "Radio",
    "s": "KEXP: In Our Headphones",
@@ -25,6 +33,14 @@
    "sp": "Joris Voorn: Spectrum Radio Spectrum Radio 504",
    "t": "Spectrum Radio 504",
    "u": "https://jorisvoornspectrum.libsyn.com/spectrum-radio-504"
+  },
+  {
+   "d": "2026-12-24T15:14:29Z",
+   "g": "Writing",
+   "s": "Erratic Aesthetic (Joe Muggs)",
+   "sid": "erratic-aesthetic",
+   "t": "DJ Shadow and the BBC Symphony Orchestra: Fuuuuuuuuuuuckinell",
+   "u": "https://joemuggs.substack.com/p/dj-shadow-and-the-bbc-symphony-orchestra"
   },
   {
    "d": "2026-12-24T08:33:01Z",
@@ -150,26 +166,10 @@
    "sp": "Sound Opinions The Sound Opinions Scholars' Best Albums of 2026",
    "t": "The Sound Opinions Scholars' Best Albums of 2026",
    "u": "https://sound-opinions-0YBNbAs3.simplecast.com/episodes/the-sound-opinions-scholars-best-albums-of-2026-kyKy9vIF"
-  },
-  {
-   "d": "2026-12-23T05:08:39Z",
-   "g": "Radio",
-   "s": "Time To Track (Andrew Wowk, 2SER)",
-   "sid": "time-to-track",
-   "t": "Time To Track on 2SER (17/12/2026 - Special Guest Red Tara)",
-   "u": "https://soundcloud.com/andrew-wowk/time-to-track-on-2ser-17-12"
-  },
-  {
-   "d": "2026-12-23T04:17:09Z",
-   "g": "Radio",
-   "s": "Time To Track (Andrew Wowk, 2SER)",
-   "sid": "time-to-track",
-   "t": "Time To Track on 2SER (26/11/2026 - Special Guests Juicy G & Anthony Lawrence)",
-   "u": "https://soundcloud.com/andrew-wowk/time-to-track-on-2ser-26-11"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 672,
+ "newCount": 674,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -235,5 +235,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-24T23:30:04Z"
+ "updated": "2026-12-25T08:57:02Z"
 }
