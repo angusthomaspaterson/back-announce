@@ -45,16 +45,6 @@
    "url": "http://www.bbc.co.uk/programmes/p0pr90q7"
   },
   {
-   "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pq33dk.mp3",
-   "date": "2026-11-27T12:00:00Z",
-   "desc": "Emily Pilbeam presents a mixtape of her personal selection of tracks from BBC Introducing, including Cliffords, TV For Cats, Esme Emerson, Katie Gregson-MacLeod, Buckfast Barbie, Quinn Oulton, Ciaran Lavery and Joshua Burnside, Estrons, Floor Time, Jake Thompson, Jordan Joy, studio20, Jacob Egglestone and a new Track Of The Week from Heidi Curtis. Produced by BBC Audio for BBC Radio 6 Music.",
-   "duration": "3603",
-   "id": "urn:bbc:podcast:p0pq34c7",
-   "image": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0d7j1yy.jpg",
-   "title": "Heidi Curtis, Cliffords, TV For Cats and more!",
-   "url": "http://www.bbc.co.uk/programmes/p0pq34c7"
-  },
-  {
    "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p08463b4.mp3",
    "date": "2020-02-24T03:00:00Z",
    "desc": "An hour of top tunes from The Dowling Poole, HMS Morris, D-Saro, Paul Lappin, Hivemind, Goan Dogs, Bitmap, Flo, Animal Noise, Ell Ivy, The False Memories, Valeras, Seazoo, Stark, The Daydream Club, Jessie Reid and Moa Moa, handpicked by Tom Robinson from the BBC Introducing Uploader.",
@@ -117,5 +107,5 @@
  ],
  "kind": "rss",
  "name": "BBC Music Introducing Mixtape (6 Music)",
- "updatedAt": "2026-12-25T23:27:09Z"
+ "updatedAt": "2026-12-26T22:49:17Z"
 }
