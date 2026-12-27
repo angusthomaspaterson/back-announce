@@ -17,6 +17,14 @@
    "u": "https://www.bbc.co.uk/sounds/play/m0035qwm"
   },
   {
+   "d": "2026-12-27T15:35:31Z",
+   "g": "Writing",
+   "s": "Herb Sundays",
+   "sid": "herb-sundays",
+   "t": "Herb Sundays MMXXVI: The songs that hit us hardest ’26",
+   "u": "https://herbsundays.substack.com/p/herb-sundays-mmxxvi-the-songs-that"
+  },
+  {
    "d": "2026-12-27T06:00:00Z",
    "g": "Progressive & Trance",
    "s": "Resident by Hernan Cattaneo",
@@ -153,18 +161,10 @@
    "sid": "bbc-radio-1s-essential-mix",
    "t": "Morgan Seatree",
    "u": "https://www.bbc.co.uk/sounds/play/m0035l9y"
-  },
-  {
-   "d": "2026-12-25T23:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Essential Mix",
-   "sid": "bbc-radio-1s-essential-mix",
-   "t": "East End Dubs at Hï Ibiza",
-   "u": "https://www.bbc.co.uk/sounds/play/m002xs36"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 699,
+ "newCount": 700,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -230,5 +230,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-27T22:54:50Z"
+ "updated": "2026-12-27T23:40:07Z"
 }

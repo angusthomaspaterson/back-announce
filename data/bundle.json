@@ -4684,20 +4684,10 @@
      "image": "https://townsquare.media/site/833/files/2026/11/attachment-edc-whispers.jpg?format=natural",
      "title": "Erika de Casier – Whispers",
      "url": "https://www.gorillavsbear.net/erika-de-casier-whispers/"
-    },
-    {
-     "audio": null,
-     "date": "2026-11-12T22:55:31Z",
-     "desc": "Video directed by Warpstr ... Continue reading…",
-     "duration": null,
-     "id": "https:--www.gorillavsbear.net--p-388137",
-     "image": "https://townsquare.media/site/833/files/2026/11/attachment-warpstr-girl.jpg?format=natural",
-     "title": "video: Warpstr – GIRL",
-     "url": "https://www.gorillavsbear.net/video-warpstr-girl/"
     }
    ],
    "kind": "rss",
-   "more": 20,
+   "more": 21,
    "name": "Gorilla vs. Bear",
    "updatedAt": "2026-12-05T01:51:42Z"
   },
@@ -4789,6 +4779,16 @@
    "items": [
     {
      "audio": null,
+     "date": "2026-12-27T15:35:31Z",
+     "desc": "A global survey of Herbal faves of 2026, both new music and old.",
+     "duration": null,
+     "id": "https:--herbsundays.substack.com-p-herb-sundays-mmxxvi-the-songs-that",
+     "image": "https://substackcdn.com/image/fetch/$s_!Beb8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9675d703-7469-449f-a86c-df41504f8252_2576x2576.jpeg",
+     "title": "Herb Sundays MMXXVI: The songs that hit us hardest ’26",
+     "url": "https://herbsundays.substack.com/p/herb-sundays-mmxxvi-the-songs-that"
+    },
+    {
+     "audio": null,
      "date": "2026-12-20T15:43:20Z",
      "desc": "A deep dive into \"Cut-Ups, Glitch & Indietronics, past and present\" by the Pitchfork founder and author of Weird Era: How Pitchfork Changed Music Forever",
      "duration": null,
@@ -4829,9 +4829,9 @@
     }
    ],
    "kind": "rss",
-   "more": 16,
+   "more": 15,
    "name": "Herb Sundays",
-   "updatedAt": "2026-12-20T21:30:06Z"
+   "updatedAt": "2026-12-27T23:40:07Z"
   },
   "ilian-tape": {
    "about": "Munich based record label founded in 2007 and run by the Zenker Brothers. Artists: Andrea, Andrés Zacco, Atrice, Dario Zenker, Deetron presents Soulmate, Djrum, Dj Plant Texture, Etch, Fields of Mist, Fireground, Forest Drive West, Full Bloom, Jake Muir, Jichael Mackson, Kas / G…",
@@ -14015,7 +14015,7 @@
   }
  ],
  "status": {
-  "lastRun": "2026-12-27T22:54:50Z",
+  "lastRun": "2026-12-27T23:40:07Z",
   "sources": {
    "21c-progressive": {
     "at": "2026-12-27T22:54:50Z",
@@ -14055,7 +14055,7 @@
     "ok": true
    },
    "bandcamp-notes": {
-    "at": "2026-12-25T08:57:02Z",
+    "at": "2026-12-27T23:40:07Z",
     "count": 20,
     "newest": "2026-12-04T18:02:00Z",
     "ok": true
@@ -14254,7 +14254,7 @@
     "ok": true
    },
    "erratic-aesthetic": {
-    "at": "2026-12-25T08:57:02Z",
+    "at": "2026-12-27T23:40:07Z",
     "count": 20,
     "newest": "2026-12-24T15:14:29Z",
     "ok": true
@@ -14266,7 +14266,7 @@
     "ok": true
    },
    "first-floor": {
-    "at": "2026-12-25T08:57:02Z",
+    "at": "2026-12-27T23:40:07Z",
     "count": 6,
     "newest": "2026-12-17T11:38:51Z",
     "ok": true
@@ -14278,7 +14278,7 @@
     "ok": true
    },
    "futurism-restated": {
-    "at": "2026-12-25T08:57:02Z",
+    "at": "2026-12-27T23:40:07Z",
     "count": 20,
     "newest": "2026-12-21T11:02:14Z",
     "ok": true
@@ -14308,9 +14308,9 @@
     "ok": true
    },
    "herb-sundays": {
-    "at": "2026-12-25T08:57:02Z",
+    "at": "2026-12-27T23:40:07Z",
     "count": 20,
-    "newest": "2026-12-20T15:43:20Z",
+    "newest": "2026-12-27T15:35:31Z",
     "ok": true
    },
    "ilian-tape": {
@@ -14362,7 +14362,7 @@
     "ok": true
    },
    "money-4-nothing": {
-    "at": "2026-12-25T08:57:02Z",
+    "at": "2026-12-27T23:40:07Z",
     "count": 20,
     "newest": "2026-12-10T11:02:32Z",
     "ok": true
@@ -14387,7 +14387,7 @@
     "ok": false
    },
    "no-tags": {
-    "at": "2026-12-25T08:57:02Z",
+    "at": "2026-12-27T23:40:07Z",
     "count": 25,
     "newest": "2026-12-17T13:54:04Z",
     "ok": true
@@ -15077,7 +15077,7 @@
     "ok": true
    },
    "tone-glow": {
-    "at": "2026-12-25T08:57:02Z",
+    "at": "2026-12-27T23:40:07Z",
     "count": 20,
     "newest": "2026-12-22T17:13:46Z",
     "ok": true
@@ -15149,13 +15149,13 @@
     "ok": true
    },
    "underground-live-forever": {
-    "at": "2026-12-25T08:57:02Z",
+    "at": "2026-12-27T23:40:07Z",
     "count": 13,
     "newest": "2026-12-22T19:00:35Z",
     "ok": true
    },
    "zensounds": {
-    "at": "2026-12-25T08:57:02Z",
+    "at": "2026-12-27T23:40:07Z",
     "count": 20,
     "newest": "2026-12-18T08:03:59Z",
     "ok": true
