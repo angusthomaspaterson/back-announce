@@ -1,6 +1,103 @@
 {
  "items": [
   {
+   "d": "2026-12-27T22:00:00Z",
+   "g": "BBC",
+   "s": "Stuart Maconie's Freak Zone",
+   "sid": "bbc-stuart-maconies-freak-zone",
+   "t": "Best of 2026",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035qwp"
+  },
+  {
+   "d": "2026-12-27T20:00:00Z",
+   "g": "BBC",
+   "s": "Mary Anne Hobbs",
+   "sid": "bbc-mary-anne-hobbs",
+   "t": "Kim Gordon + THE BLACK LIGHTS festival + Space Afrika",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035qwm"
+  },
+  {
+   "d": "2026-12-27T06:00:00Z",
+   "g": "Progressive & Trance",
+   "s": "Resident by Hernan Cattaneo",
+   "sid": "resident",
+   "sp": "Resident by Hernan Cattaneo Resident / Episode 816 / December 26 2026",
+   "t": "Resident / Episode 816 / December 26 2026",
+   "u": "https://podcast.hernancattaneo.com/e/resident-episode-816-december-26-2026/"
+  },
+  {
+   "d": "2026-12-27T04:00:00Z",
+   "g": "BBC",
+   "s": "Pete Tong's Hot Mix",
+   "sid": "bbc-pete-tongs-hot-mix",
+   "t": "Tini Gessler",
+   "u": "https://www.bbc.co.uk/sounds/play/m0030yxl"
+  },
+  {
+   "d": "2026-12-27T03:44:01Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "Prog Is a State of Mind #5",
+   "u": "https://daily.bandcamp.com/best-of-2026/prog-is-a-state-of-mind-5"
+  },
+  {
+   "d": "2026-12-27T03:30:00Z",
+   "g": "BBC",
+   "s": "Pete Tong's Hot Mix",
+   "sid": "bbc-pete-tongs-hot-mix",
+   "t": "Dusky",
+   "u": "https://www.bbc.co.uk/sounds/play/m0031vrd"
+  },
+  {
+   "d": "2026-12-27T03:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Classic Essential Mix",
+   "sid": "bbc-radio-1s-classic-essential-mix",
+   "t": "Sasha 2000",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035qc2"
+  },
+  {
+   "d": "2026-12-27T01:00:00Z",
+   "g": "BBC",
+   "s": "SHERELLE",
+   "sid": "bbc-sherelle",
+   "t": "The Sweatbox - with Juliana Huxtable",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035qm4"
+  },
+  {
+   "d": "2026-12-27T01:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1 Dance Drum & Bass Mix",
+   "sid": "bbc-radio-1-dance-drum-and-bass-mix",
+   "t": "Chilled D&B with Fluro",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035qc0"
+  },
+  {
+   "d": "2026-12-27T00:30:00Z",
+   "g": "BBC",
+   "s": "SHERELLE",
+   "sid": "bbc-sherelle",
+   "t": "SHERELLE's Big Boxing Day Rave",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035qm2"
+  },
+  {
+   "d": "2026-12-27T00:30:00Z",
+   "g": "BBC",
+   "s": "Radio 1 Dance Drum & Bass Mix",
+   "sid": "bbc-radio-1-dance-drum-and-bass-mix",
+   "t": "TJB",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035qby"
+  },
+  {
+   "d": "2026-12-27T00:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Drum & Bass Show",
+   "sid": "bbc-radio-1s-drum-and-bass-show",
+   "t": "with OKO",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035qbw"
+  },
+  {
    "d": "2026-12-26T18:00:00Z",
    "g": "BBC",
    "s": "Gilles Peterson on 6 Music",
@@ -17,12 +114,29 @@
    "u": "https://www.bbc.co.uk/sounds/play/m0035qlt"
   },
   {
+   "d": "2026-12-26T13:54:01Z",
+   "g": "Writing",
+   "s": "Bandcamp Daily",
+   "sid": "bandcamp-daily",
+   "t": "The Best Electronic Music of 2026",
+   "u": "https://daily.bandcamp.com/best-of-2026/the-best-electronic-music-of-2026"
+  },
+  {
    "d": "2026-12-26T12:20:01Z",
    "g": "Writing",
    "s": "Bandcamp Daily",
    "sid": "bandcamp-daily",
    "t": "The Best Metal Albums of 2026",
    "u": "https://daily.bandcamp.com/best-of-2026/the-best-metal-albums-of-2026"
+  },
+  {
+   "d": "2026-12-26T03:01:55Z",
+   "g": "Progressive & Trance",
+   "s": "SkyTop Residency (Alexey Sonar)",
+   "sid": "skytop-residency",
+   "sp": "Alexey Sonar SkyTop Residency 2026",
+   "t": "Alexey Sonar - 2026 Showcase, Pt. 2 (DJ Mix) [SkyTop]",
+   "u": "https://promodj.com/alexeysonar/tracks/8014625/Alexey_Sonar_2026_Showcase_Pt_2_DJ_Mix_SkyTop"
   },
   {
    "d": "2026-12-26T01:00:00Z",
@@ -47,124 +161,10 @@
    "sid": "bbc-radio-1s-essential-mix",
    "t": "East End Dubs at Hï Ibiza",
    "u": "https://www.bbc.co.uk/sounds/play/m002xs36"
-  },
-  {
-   "d": "2026-12-25T22:07:08Z",
-   "g": "Radio",
-   "s": "Soulection Radio",
-   "sid": "soulection",
-   "t": "Show #758 | Best of 2026",
-   "u": "https://soundcloud.com/soulection/show-758"
-  },
-  {
-   "d": "2026-12-25T21:10:55Z",
-   "g": "Progressive & Trance",
-   "s": "Above & Beyond: Group Therapy",
-   "sid": "group-therapy",
-   "t": "Group Therapy Best Of 2026 pt.1 with Above & Beyond",
-   "u": "https://www.mixcloud.com/aboveandbeyond/group-therapy-best-of-2026-pt1-with-above-beyond/"
-  },
-  {
-   "d": "2026-12-25T21:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Essential Mix",
-   "sid": "bbc-radio-1s-essential-mix",
-   "t": "Four Tet @ Boomtown 2026",
-   "u": "https://www.bbc.co.uk/sounds/play/m0030xyh"
-  },
-  {
-   "d": "2026-12-25T19:30:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Essential Mix",
-   "sid": "bbc-radio-1s-essential-mix",
-   "t": "Josh Baker at Amnesia Ibiza - Sunset Set",
-   "u": "https://www.bbc.co.uk/sounds/play/m0033h44"
-  },
-  {
-   "d": "2026-12-25T19:00:00Z",
-   "g": "Bass & DnB",
-   "s": "DJ Flight",
-   "sid": "rinse-dj-flight",
-   "t": "DJ Flight, 25 Dec 2026",
-   "u": "https://www.rinse.fm/episodes/dj-flight-25-12-2026-1900"
-  },
-  {
-   "d": "2026-12-25T16:53:48Z",
-   "g": "Progressive & Trance",
-   "s": "Gai Barone: Patterns",
-   "sid": "gai-barone-patterns",
-   "t": "Patterns 732 (My Best of 2026)",
-   "u": "https://soundcloud.com/gai-barone/patterns-732-my-best-of-2026"
-  },
-  {
-   "d": "2026-12-25T16:00:01Z",
-   "g": "Progressive & Trance",
-   "s": "John Digweed: Transitions",
-   "sid": "transitions",
-   "t": "Transitions with John Digweed - Best of Bedrock 2026",
-   "u": "https://www.mixcloud.com/johndigweed/transitions-bedrock-2026/"
-  },
-  {
-   "d": "2026-12-25T12:51:01Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "The Best Video Game Music of 2026",
-   "u": "https://daily.bandcamp.com/best-of-2026/the-best-video-game-music-of-2026"
-  },
-  {
-   "d": "2026-12-25T12:00:00Z",
-   "g": "Radio",
-   "s": "BBC Music Introducing Mixtape (6 Music)",
-   "sid": "bbc-introducing-mixtape",
-   "sp": "BBC Music Introducing Mixtape (6 Music) Best of 2026, Part Two",
-   "t": "Best of 2026, Part Two",
-   "u": "http://www.bbc.co.uk/programmes/p0ptrdmx"
-  },
-  {
-   "d": "2026-12-25T07:30:00Z",
-   "g": "triple j",
-   "s": "Mix Up with Kailyn Crabbe",
-   "sid": "triplej-mix-up",
-   "t": "Summer Mix: VANNA",
-   "u": "https://www.abc.net.au/triplej/programs/mix-up/vanna-djset-2026/107497300"
-  },
-  {
-   "d": "2026-12-25T06:00:00Z",
-   "g": "Podcasts",
-   "s": "Sound Opinions",
-   "sid": "sound-opinions",
-   "sp": "Sound Opinions Mavis Staples",
-   "t": "Mavis Staples",
-   "u": "https://sound-opinions-0YBNbAs3.simplecast.com/episodes/mavis-staples-etK5jI3U"
-  },
-  {
-   "d": "2026-12-25T05:37:01Z",
-   "g": "Radio",
-   "s": "Bandcamp Radio",
-   "sid": "bandcamp-radio",
-   "t": "The Metal Show: Assumption",
-   "u": "https://bandcamp.com/radio/the-metal-show/1028"
-  },
-  {
-   "d": "2026-12-25T04:00:03Z",
-   "g": "Radio",
-   "s": "RTRFM / RTR2 mixes",
-   "sid": "rtr2",
-   "t": "Full Freq Throwback Ep 1. w/ Micah and Mittens",
-   "u": "https://soundcloud.com/rtrfm-92-1/full-freq-throwback-micah-and-mittens"
-  },
-  {
-   "d": "2026-12-25T02:00:00Z",
-   "g": "BBC",
-   "s": "The Residency on Radio 1 Dance",
-   "sid": "bbc-the-residency-on-radio-1-dance",
-   "t": "Kepler - The sound of Leeds",
-   "u": "https://www.bbc.co.uk/sounds/play/m0035k7p"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 687,
+ "newCount": 699,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -230,5 +230,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-26T22:49:17Z"
+ "updated": "2026-12-27T22:54:50Z"
 }
