@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-28T09:00:45Z",
+   "desc": "Revisiting a gorgeous slab of ambient dreampop with nostalgic Y2K echoes",
+   "duration": null,
+   "id": "https:--www.zensounds.de-p-saint-etienne-ive-been-trying-to",
+   "image": "https://substackcdn.com/image/youtube/w_728,c_limit/0ldhg1I7IgU",
+   "title": "Saint Etienne: I’ve Been Trying to Tell You",
+   "url": "https://www.zensounds.de/p/saint-etienne-ive-been-trying-to"
+  },
+  {
+   "audio": null,
    "date": "2026-12-18T08:03:59Z",
    "desc": "Some year-end reflections and the obligatory list",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!qL67!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff89294ba-3770-44e0-9734-bd7f9fe533df_2160x2880.jpeg",
    "title": "Jordan Christoff: Nonlinear",
    "url": "https://www.zensounds.de/p/jordan-christoff"
-  },
-  {
-   "audio": null,
-   "date": "2026-10-15T08:41:25Z",
-   "desc": "Slushwave inspired by German doom jazz and Japanese environmental music",
-   "duration": null,
-   "id": "https:--www.zensounds.de-p-vapor-talks-46-kagoshima-tangerine",
-   "image": "https://substackcdn.com/image/fetch/$s_!jyo8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4e5de907-0160-49ef-a382-973176153a27_3806x2548.jpeg",
-   "title": "Vapor Talks #46: ⦓🍊⦔ タンジェリン (Kagoshima Tangerine)",
-   "url": "https://www.zensounds.de/p/vapor-talks-46-kagoshima-tangerine"
   }
  ],
  "kind": "rss",
  "name": "zensounds (Stephan Kunze)",
- "updatedAt": "2026-12-18T16:09:44Z"
+ "updatedAt": "2026-12-28T23:03:52Z"
 }

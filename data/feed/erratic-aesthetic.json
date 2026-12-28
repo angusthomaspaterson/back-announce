@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-28T14:36:17Z",
+   "desc": "that’s the way the whole thing ends.",
+   "duration": null,
+   "id": "https:--joemuggs.substack.com-p-thats-the-way-the-cornbread-crumbles",
+   "image": "https://substackcdn.com/image/fetch/$s_!UeAE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8e16951-8b10-499f-bc4d-27f6720521f4_4032x3024.jpeg",
+   "title": "That’s the way the cornbread crumbles,",
+   "url": "https://joemuggs.substack.com/p/thats-the-way-the-cornbread-crumbles"
+  },
+  {
+   "audio": null,
    "date": "2026-12-24T15:14:29Z",
    "desc": "I spoiled my review on social media on the night by just posting “Fuuuuuuuuuuuckinell” - but really that’s it. That’s the review.",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!ywnh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd34d9e9-2032-4bf2-a96d-b50013bc6939_4032x3024.heic",
    "title": "OOPS - Soft Head for Soft Music",
    "url": "https://joemuggs.substack.com/p/oops-soft-head-for-soft-music"
-  },
-  {
-   "audio": null,
-   "date": "2025-11-24T08:02:22Z",
-   "desc": "...to guard my battleground",
-   "duration": null,
-   "id": "https:--joemuggs.substack.com-p-and-i-sailed-through-the-clouds-on",
-   "image": "https://substackcdn.com/image/fetch/$s_!hT6r!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd296dcc2-1c8b-477a-92e9-28e8869372d2_3024x4032.heic",
-   "title": "And I sailed through the clouds on ten crested cardinals",
-   "url": "https://joemuggs.substack.com/p/and-i-sailed-through-the-clouds-on"
   }
  ],
  "kind": "rss",
  "name": "Erratic Aesthetic (Joe Muggs)",
- "updatedAt": "2026-12-25T08:57:02Z"
+ "updatedAt": "2026-12-28T23:03:52Z"
 }
