@@ -5,6 +5,16 @@
  "id": "flow-state",
  "items": [
   {
+   "audio": null,
+   "date": "2026-12-28T08:01:55Z",
+   "desc": "Today we’re listening to Gigi Masin, an Italian ambient artist based in Venice.",
+   "duration": null,
+   "id": "https:--www.flowstate.fm-p-gigi-masin-759",
+   "image": "https://substackcdn.com/image/fetch/$s_!17X5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F95729c0f-a53e-4e5d-9278-e38a5e6b8e4a_2560x1920.jpeg",
+   "title": "Gigi Masin",
+   "url": "https://www.flowstate.fm/p/gigi-masin-759"
+  },
+  {
    "audio": "https://api.substack.com/feed/podcast/230528685/81037e44d4ac216fbb29ee6c2d75c836.mp3",
    "date": "2026-12-23T08:01:41Z",
    "desc": "On today’s episode of Across the Horizon – the season six finale – host Bob Holmes (of SUSS) is joined by ambient/new age artist East Forest.",
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!UH3P!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff317d87a-d414-4943-af42-bb26e99802b2_2178x1570.png",
    "title": "Isaiah Mitchell",
    "url": "https://www.flowstate.fm/p/isaiah-mitchell"
-  },
-  {
-   "audio": "https://api.substack.com/feed/podcast/226449002/7e944bc21c3c3a240025d6a2857950f7.mp3",
-   "date": "2026-11-25T08:03:31Z",
-   "desc": "On today’s episode of Across the Horizon, Bob Holmes of the ambient country band SUSS has Andrew Tuttle & Darren Cross on the show to talk about their new release AT/DC. Hailing from Australia, Andrew and Darren are experimental musicians whose banjo and acoustic guitar collaborations stretch the boundaries of ambient Americana.",
-   "duration": null,
-   "id": "https:--www.flowstate.fm-p-across-the-horizon-ep-75-andrew-tuttle",
-   "image": "https://substackcdn.com/image/fetch/$s_!rS0Y!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F512328f4-598d-4144-91ef-0e2dd360becc_2728x1350.png",
-   "title": "Across the Horizon Ep. 75: Andrew Tuttle & Darren Cross",
-   "url": "https://www.flowstate.fm/p/across-the-horizon-ep-75-andrew-tuttle"
   }
  ],
  "kind": "rss",
  "name": "Flow State",
- "updatedAt": "2026-12-23T21:48:14Z"
+ "updatedAt": "2026-12-28T23:04:16Z"
 }

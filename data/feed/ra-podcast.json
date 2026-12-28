@@ -5,6 +5,16 @@
  "id": "ra-podcast",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2457564600-resident-advisor-ra-1071-sam-alfred.mp3",
+   "date": "2026-12-27T23:00:03Z",
+   "desc": "The house whizz-kid sees 2026 out with a bang. \"Out with the old, in with the new\" is an adage many of us murmur as we cross over into the promise of January. On RA.1071, though, Sam Alfred says goodbye to 2026 with a bit of both. The Australian DJ and producer may have been born in 2000, but his heart lives somewhere around 1996, in a world of hard house pianos, garage swing and roaring diva vocals. Alfred has had quite the year. His crowning glory, \"No More,\" landed on Ninja Tune's Technicolour offshoot: a good old-fashioned banger of piano chords, progressive stabs and soaring vocals. Big …",
+   "duration": "01:04:14",
+   "id": "tag:soundcloud-2010:tracks-2457564600",
+   "image": "https://i1.sndcdn.com/artworks-O3b791f83KWzkoEx-PNM9yQ-t3000x3000.jpg",
+   "title": "RA.1071 Sam Alfred",
+   "url": "https://soundcloud.com/resident-advisor/ra-1071-sam-alfred"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2461081803-resident-advisor-ra1070-carmen-villain.mp3",
    "date": "2026-12-21T12:43:57Z",
    "desc": "Spectral dub for the longest nights, from the artist behind one of 2026's best albums. Decay, decomposition, degradation: Carmen Villain's music has long found beauty in things coming apart. Her latest album, Memoria, released in September on Smalltown Supersound, treated memory as something unstable, reshaping fragments from her own sound archive into spectral dub. It featured in RA's Best Records list and was named Pitchfork's best electronic album of 2026. In Villain's native Norway, the nights now stretch far longer than the days. As we hit the winter solstice, it's traditionally a time t…",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-cJfgyN5zfy2maEVE-FVHVoA-t3000x3000.jpg",
    "title": "RA.1048 Traumer",
    "url": "https://soundcloud.com/resident-advisor/ra-1048-traumer"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2349368897-resident-advisor-ra-1047-deep-creep.mp3",
-   "date": "2026-07-12T21:00:00Z",
-   "desc": "77 minutes of wickedly twitchy grooves from the belly of the New York underground. \"Music is meant to be shared. Music is meant to be shared. Music is meant to be shared.\" This phrase is written again and again in the About section for the mix series and label pi pi pi. For deep creep, the force behind the popular platform, it serves as a radical promise: music is, and must always be, collective and communal. On RA.1047, deep creep digs appropriately deep into her bag with a mix of minimal, tech house and dub, as well as flashes of techno and even a little flirt with electroclash. Pulses of s…",
-   "duration": "01:16:54",
-   "id": "tag:soundcloud-2010:tracks-2349368897",
-   "image": "https://i1.sndcdn.com/artworks-W3CV00UGiEMihsVJ-yuktzg-t3000x3000.jpg",
-   "title": "RA.1047 deep creep",
-   "url": "https://soundcloud.com/resident-advisor/ra-1047-deep-creep"
   }
  ],
  "kind": "rss",
  "name": "RA Podcast",
- "updatedAt": "2026-12-23T21:48:14Z"
+ "updatedAt": "2026-12-28T23:04:16Z"
 }

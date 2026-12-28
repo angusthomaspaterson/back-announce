@@ -5,6 +5,16 @@
  "id": "skytop-residency",
  "items": [
   {
+   "audio": "https://promodj.com/prelisten/8015745/Alexey_Sonar_2026_Showcase_Pt_3_DJ_Mix_SkyTop.mp3?hq=1&podcast=1",
+   "date": "2026-12-28T10:55:50Z",
+   "desc": "Alexey Sonar Socials: Spotify: bit.ly/alexeysonar Soundcloud: soundcloud.com/alexeysonar Instagram: instagram.com/alexeysonar Telegram: t.me/skytopresidency",
+   "duration": "58:34",
+   "id": "https:--promodj.com-alexeysonar-tracks-8015745",
+   "image": "https://cdn.promodj.com/afs/6709ec44717f5454bb785ffc03222e4e12%3Aresize%3A1400x1400xxjpegxffffffxnoupscale%3Asame%3Afd9b4d.jpg",
+   "title": "Alexey Sonar - 2026 Showcase, Pt. 3 (DJ Mix) [SkyTop]",
+   "url": "https://promodj.com/alexeysonar/tracks/8015745/Alexey_Sonar_2026_Showcase_Pt_3_DJ_Mix_SkyTop"
+  },
+  {
    "audio": "https://promodj.com/prelisten/8014625/Alexey_Sonar_2026_Showcase_Pt_2_DJ_Mix_SkyTop.mp3?hq=1&podcast=1",
    "date": "2026-12-26T03:01:55Z",
    "desc": "Alexey Sonar Socials: Spotify: bit.ly/alexeysonar Soundcloud: soundcloud.com/alexeysonar Instagram: instagram.com/alexeysonar Telegram: t.me/skytopresidency",
@@ -243,19 +253,9 @@
    "image": "https://cdn.promodj.com/afs/0adf559a4280eaeda766c71afa4ad66c12%3Aresize%3A1400x1400xxjpegxffffffxnoupscale%3Asame%3A74df3e.jpg",
    "title": "Alexey Sonar - SkyTop Residency 439 #439",
    "url": "https://promodj.com/alexeysonar/radioshows/7955102/Alexey_Sonar_SkyTop_Residency_439_439"
-  },
-  {
-   "audio": "https://promodj.com/download/7951705/Alexey%20Sonar%20-%20SkyTop%20Residency%20438%20%23438%20%28promodj.com%29.mp3?podcast",
-   "date": "2026-08-11T01:19:35Z",
-   "desc": "Alexey Sonar Socials: Spotify: bit.ly/alexeysonar Soundcloud: soundcloud.com/alexeysonar Instagram: instagram.com/alexeysonar Telegram: t.me/skytopresidency 01. Space Food - Siente [Sarcasm Recordings] 02. 84 Avenue - Temperance (Extended Mix) [Hollystone Records] 03. Loveclub, Domingo + - Saffron Sky (Extended Mix) [Amulanga] 04. goodkidd, Shady Vibes - Monsters [Undergroove Music] 05. Agustin Artola - Last One Down [One Of A Kind] 06. Erdi Irmak - Fold (Extended Mix) [Songuara] 07. Makebo - Balance [Mango Alley] 08. Aradya - Abyssal Silence [Kitchen Recordings] 09. Yamil Soggetti - Intencio…",
-   "duration": "60:00",
-   "id": "https:--promodj.com-alexeysonar-radioshows-7951705",
-   "image": "https://cdn.promodj.com/afs/171ee6df0489fa7a641a4cf391b3d78012%3Aresize%3A1400x1400xxjpegxffffffxnoupscale%3Asame%3Ad53529.jpg",
-   "title": "Alexey Sonar - SkyTop Residency 438 #438",
-   "url": "https://promodj.com/alexeysonar/radioshows/7951705/Alexey_Sonar_SkyTop_Residency_438_438"
   }
  ],
  "kind": "rss",
  "name": "SkyTop Residency (Alexey Sonar)",
- "updatedAt": "2026-12-27T22:54:50Z"
+ "updatedAt": "2026-12-28T23:04:16Z"
 }

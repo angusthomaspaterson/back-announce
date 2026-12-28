@@ -5,9 +5,20 @@
  "id": "triplej-mix-up",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rk/Z/8f.mp3",
+   "date": "2026-12-28T07:30:00Z",
+   "desc": "Get ready to go hard with Berlin-based techno punk artist Boys Noize on the Summer Mix! Available until 27 Jan.",
+   "duration": "3600",
+   "id": "107497392",
+   "image": "https://live-production.wcms.abc-cdn.net.au/41be5a9a6bf30d042dfed770ff1a6c45?impolicy=wcms_crop_resize&cropH=2812&cropW=5000&xPos=0&yPos=165&width=862&height=485&imformat=generic",
+   "title": "Summer Mix: Boys Noize",
+   "until": "2027-01-27T07:30:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/mix-up/boysnoize-djset-2026/107497392"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/rk/Z/81.mp3",
    "date": "2026-12-25T07:30:00Z",
-   "desc": "Naarm/Melbourne's VANNA is dropping garage and techno heaters to level up your Christmas party! Available until 24 Jan.",
+   "desc": "Naarm/Melbourne's VANNA is dropping garage and techno heaters to level up your Christmas Day party! Available until 24 Jan.",
    "duration": "3604",
    "id": "107497300",
    "image": "https://live-production.wcms.abc-cdn.net.au/08a386335e8b882c924d23a9a819caed?impolicy=wcms_crop_resize&cropH=528&cropW=939&xPos=0&yPos=627&width=862&height=485&imformat=generic",
@@ -102,20 +113,9 @@
    "title": "Mix Up: Riordan",
    "until": "2027-01-18T11:00:00Z",
    "url": "https://www.abc.net.au/triplej/programs/mix-up/riodan-djset-2026/107495874"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r9/Z/pb.mp3",
-   "date": "2026-12-12T14:00:00Z",
-   "desc": "This set from London’s TSHA was so nice, we had to play it twice! Available until 11 Jan.",
-   "duration": "3613",
-   "id": "107480426",
-   "image": "https://live-production.wcms.abc-cdn.net.au/f7042681410381def0a923676a2beafa?impolicy=wcms_crop_resize&cropH=1125&cropW=2000&xPos=0&yPos=330&width=862&height=485&imformat=generic",
-   "title": "Mix Up Rewind: TSHA",
-   "until": "2027-01-11T14:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/mix-up/tshareplay-djset-2026/107480426"
   }
  ],
  "kind": "abc",
  "name": "Mix Up with Kailyn Crabbe",
- "updatedAt": "2026-12-25T23:27:09Z"
+ "updatedAt": "2026-12-28T23:04:16Z"
 }

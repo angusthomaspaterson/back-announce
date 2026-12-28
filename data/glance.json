@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "d": "2026-12-28T22:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Future Artists with Sian Eleri",
+   "sid": "bbc-radio-1s-future-artists-with-sian-eleri",
+   "t": "with Liv Cowle: 2026 discoveries",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035qcq"
+  },
+  {
    "d": "2026-12-28T14:36:17Z",
    "g": "Writing",
    "s": "Erratic Aesthetic (Joe Muggs)",
@@ -9,12 +17,61 @@
    "u": "https://joemuggs.substack.com/p/thats-the-way-the-cornbread-crumbles"
   },
   {
+   "d": "2026-12-28T12:00:07Z",
+   "g": "Progressive & Trance",
+   "s": "Eelke Kleijn: DAYS like NIGHTS Radio",
+   "sid": "days-like-nights",
+   "t": "DAYS like NIGHTS 476 - Fluffy Cloud @ Burning Man - 2022, Black Rock Desert",
+   "u": "https://soundcloud.com/eelke-kleijn/days-like-nights-476-fluffy"
+  },
+  {
+   "d": "2026-12-28T10:55:50Z",
+   "g": "Progressive & Trance",
+   "s": "SkyTop Residency (Alexey Sonar)",
+   "sid": "skytop-residency",
+   "sp": "Alexey Sonar SkyTop Residency 2026",
+   "t": "Alexey Sonar - 2026 Showcase, Pt. 3 (DJ Mix) [SkyTop]",
+   "u": "https://promodj.com/alexeysonar/tracks/8015745/Alexey_Sonar_2026_Showcase_Pt_3_DJ_Mix_SkyTop"
+  },
+  {
    "d": "2026-12-28T09:00:45Z",
    "g": "Writing",
    "s": "zensounds (Stephan Kunze)",
    "sid": "zensounds",
    "t": "Saint Etienne: I’ve Been Trying to Tell You",
    "u": "https://www.zensounds.de/p/saint-etienne-ive-been-trying-to"
+  },
+  {
+   "d": "2026-12-28T08:01:55Z",
+   "g": "Writing",
+   "s": "Flow State",
+   "sid": "flow-state",
+   "t": "Gigi Masin",
+   "u": "https://www.flowstate.fm/p/gigi-masin-759"
+  },
+  {
+   "d": "2026-12-28T07:30:00Z",
+   "g": "triple j",
+   "s": "Mix Up with Kailyn Crabbe",
+   "sid": "triplej-mix-up",
+   "t": "Summer Mix: Boys Noize",
+   "u": "https://www.abc.net.au/triplej/programs/mix-up/boysnoize-djset-2026/107497392"
+  },
+  {
+   "d": "2026-12-27T23:00:03Z",
+   "g": "Mixes",
+   "s": "RA Podcast",
+   "sid": "ra-podcast",
+   "t": "RA.1071 Sam Alfred",
+   "u": "https://soundcloud.com/resident-advisor/ra-1071-sam-alfred"
+  },
+  {
+   "d": "2026-12-27T23:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Chillest Show with Sian Eleri",
+   "sid": "bbc-radio-1s-chillest-show-with-sian-eleri",
+   "t": "with Lewis Smart",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035qfx"
   },
   {
    "d": "2026-12-27T22:40:01Z",
@@ -104,66 +161,10 @@
    "sid": "bbc-radio-1-dance-drum-and-bass-mix",
    "t": "Chilled D&B with Fluro",
    "u": "https://www.bbc.co.uk/sounds/play/m0035qc0"
-  },
-  {
-   "d": "2026-12-27T00:30:00Z",
-   "g": "BBC",
-   "s": "SHERELLE",
-   "sid": "bbc-sherelle",
-   "t": "SHERELLE's Big Boxing Day Rave",
-   "u": "https://www.bbc.co.uk/sounds/play/m0035qm2"
-  },
-  {
-   "d": "2026-12-27T00:30:00Z",
-   "g": "BBC",
-   "s": "Radio 1 Dance Drum & Bass Mix",
-   "sid": "bbc-radio-1-dance-drum-and-bass-mix",
-   "t": "TJB",
-   "u": "https://www.bbc.co.uk/sounds/play/m0035qby"
-  },
-  {
-   "d": "2026-12-27T00:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Drum & Bass Show",
-   "sid": "bbc-radio-1s-drum-and-bass-show",
-   "t": "with OKO",
-   "u": "https://www.bbc.co.uk/sounds/play/m0035qbw"
-  },
-  {
-   "d": "2026-12-26T18:00:00Z",
-   "g": "BBC",
-   "s": "Gilles Peterson on 6 Music",
-   "sid": "bbc-gilles-peterson",
-   "t": "Best of 2026",
-   "u": "https://www.bbc.co.uk/sounds/play/m0035qlw"
-  },
-  {
-   "d": "2026-12-26T15:00:00Z",
-   "g": "BBC",
-   "s": "Jamz Supernova",
-   "sid": "bbc-jamz-supernova",
-   "t": "Xmas Party",
-   "u": "https://www.bbc.co.uk/sounds/play/m0035qlt"
-  },
-  {
-   "d": "2026-12-26T13:54:01Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "The Best Electronic Music of 2026",
-   "u": "https://daily.bandcamp.com/best-of-2026/the-best-electronic-music-of-2026"
-  },
-  {
-   "d": "2026-12-26T12:20:01Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "The Best Metal Albums of 2026",
-   "u": "https://daily.bandcamp.com/best-of-2026/the-best-metal-albums-of-2026"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 703,
+ "newCount": 704,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -229,5 +230,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-28T23:03:52Z"
+ "updated": "2026-12-28T23:04:16Z"
 }
