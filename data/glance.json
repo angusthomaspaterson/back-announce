@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "d": "2026-12-29T00:00:00Z",
+   "g": "Podcasts",
+   "s": "Tape Notes",
+   "sid": "tape-notes",
+   "sp": "Tape Notes Reissue | TN:64 King Gizzard & the Lizard Wizard",
+   "t": "Reissue | TN:64 King Gizzard & the Lizard Wizard",
+   "u": "https://pscrb.fm/rss/p/traffic.megaphone.fm/TNL1802330095.mp3"
+  },
+  {
    "d": "2026-12-28T22:00:00Z",
    "g": "BBC",
    "s": "Radio 1's Future Artists with Sian Eleri",
@@ -153,18 +162,10 @@
    "sid": "bbc-sherelle",
    "t": "The Sweatbox - with Juliana Huxtable",
    "u": "https://www.bbc.co.uk/sounds/play/m0035qm4"
-  },
-  {
-   "d": "2026-12-27T01:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1 Dance Drum & Bass Mix",
-   "sid": "bbc-radio-1-dance-drum-and-bass-mix",
-   "t": "Chilled D&B with Fluro",
-   "u": "https://www.bbc.co.uk/sounds/play/m0035qc0"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 704,
+ "newCount": 701,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -230,5 +231,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-28T23:04:16Z"
+ "updated": "2026-12-29T02:28:33Z"
 }
