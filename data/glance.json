@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "d": "2026-12-29T22:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Classic Essential Mix",
+   "sid": "bbc-radio-1s-classic-essential-mix",
+   "t": "Shanti Celeste 2018",
+   "u": "https://www.bbc.co.uk/sounds/play/m0034khr"
+  },
+  {
+   "d": "2026-12-29T22:00:00Z",
+   "g": "BBC",
+   "s": "Radio 1's Future Artists with Sian Eleri",
+   "sid": "bbc-radio-1s-future-artists-with-sian-eleri",
+   "t": "with Liv Cowle: Best Next Waves of 2026",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035qdy"
+  },
+  {
    "d": "2026-12-29T19:08:10Z",
    "g": "Writing",
    "s": "Tone Glow",
@@ -16,6 +32,58 @@
    "sp": "Underground Live Forever Episode 056",
    "t": "Underground Live Forever - ULF056: The Best of 2026 Part 2",
    "u": "https://www.youtube.com/watch?v=Cuh5NFs0Axw"
+  },
+  {
+   "d": "2026-12-29T10:00:00Z",
+   "g": "Radio",
+   "s": "NPR: All Songs Considered",
+   "sid": "all-songs-considered",
+   "sp": "NPR: All Songs Considered Songs that hit you hard in 2026",
+   "t": "Songs that hit you hard in 2026",
+   "u": "https://www.npr.org/2026/12/29/nx-s1-6086298/songs-that-hit-you-hard-in-2026"
+  },
+  {
+   "d": "2026-12-29T08:01:57Z",
+   "g": "Writing",
+   "s": "Flow State",
+   "sid": "flow-state",
+   "sp": "Flow State Flow State’s Best of 2026",
+   "t": "Flow State’s Best of 2026",
+   "u": "https://www.flowstate.fm/p/flow-state-best-of-2026"
+  },
+  {
+   "d": "2026-12-29T08:00:00Z",
+   "g": "Podcasts",
+   "s": "Switched On Pop",
+   "sid": "switched-on-pop",
+   "sp": "Switched On Pop In which we solve the reading crisis through the power of pop (LIVE with Jensen McRae)",
+   "t": "In which we solve the reading crisis through the power of pop (LIVE with Jensen McRae)",
+   "u": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8557660946.mp3"
+  },
+  {
+   "d": "2026-12-29T07:30:00Z",
+   "g": "triple j",
+   "s": "Mix Up with Kailyn Crabbe",
+   "sid": "triplej-mix-up",
+   "t": "Summer Mix: Hannah Laing",
+   "u": "https://www.abc.net.au/triplej/programs/mix-up/hannahlaing-djset-2026/107497316"
+  },
+  {
+   "d": "2026-12-29T06:00:53Z",
+   "g": "Progressive & Trance",
+   "s": "Balance Music (Selections)",
+   "sid": "balance-music",
+   "t": "Nick Warren: Live from Balance Croatia 2026",
+   "u": "https://soundcloud.com/balance-series/balance-croatia-2026-nick-warren"
+  },
+  {
+   "d": "2026-12-29T05:52:39Z",
+   "g": "Progressive & Trance",
+   "s": "SkyTop Residency (Alexey Sonar)",
+   "sid": "skytop-residency",
+   "sp": "Alexey Sonar SkyTop Residency 458",
+   "t": "Alexey Sonar - SkyTop Residency 458 #458",
+   "u": "https://promodj.com/alexeysonar/radioshows/8016188/Alexey_Sonar_SkyTop_Residency_458_458"
   },
   {
    "d": "2026-12-29T00:00:00Z",
@@ -98,75 +166,10 @@
    "sid": "bbc-radio-1s-chillest-show-with-sian-eleri",
    "t": "with Lewis Smart",
    "u": "https://www.bbc.co.uk/sounds/play/m0035qfx"
-  },
-  {
-   "d": "2026-12-27T22:40:01Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "The Best Latin Music of 2026",
-   "u": "https://daily.bandcamp.com/best-of-2026/the-best-latin-music-of-2026"
-  },
-  {
-   "d": "2026-12-27T22:00:00Z",
-   "g": "BBC",
-   "s": "Stuart Maconie's Freak Zone",
-   "sid": "bbc-stuart-maconies-freak-zone",
-   "t": "Best of 2026",
-   "u": "https://www.bbc.co.uk/sounds/play/m0035qwp"
-  },
-  {
-   "d": "2026-12-27T20:00:00Z",
-   "g": "BBC",
-   "s": "Mary Anne Hobbs",
-   "sid": "bbc-mary-anne-hobbs",
-   "t": "Kim Gordon + THE BLACK LIGHTS festival + Space Afrika",
-   "u": "https://www.bbc.co.uk/sounds/play/m0035qwm"
-  },
-  {
-   "d": "2026-12-27T15:35:31Z",
-   "g": "Writing",
-   "s": "Herb Sundays",
-   "sid": "herb-sundays",
-   "t": "Herb Sundays MMXXVI: The songs that hit us hardest ’26",
-   "u": "https://herbsundays.substack.com/p/herb-sundays-mmxxvi-the-songs-that"
-  },
-  {
-   "d": "2026-12-27T06:00:00Z",
-   "g": "Progressive & Trance",
-   "s": "Resident by Hernan Cattaneo",
-   "sid": "resident",
-   "sp": "Resident by Hernan Cattaneo Resident / Episode 816 / December 26 2026",
-   "t": "Resident / Episode 816 / December 26 2026",
-   "u": "https://podcast.hernancattaneo.com/e/resident-episode-816-december-26-2026/"
-  },
-  {
-   "d": "2026-12-27T04:00:00Z",
-   "g": "BBC",
-   "s": "Pete Tong's Hot Mix",
-   "sid": "bbc-pete-tongs-hot-mix",
-   "t": "Tini Gessler",
-   "u": "https://www.bbc.co.uk/sounds/play/m0030yxl"
-  },
-  {
-   "d": "2026-12-27T03:44:01Z",
-   "g": "Writing",
-   "s": "Bandcamp Daily",
-   "sid": "bandcamp-daily",
-   "t": "Prog Is a State of Mind #5",
-   "u": "https://daily.bandcamp.com/best-of-2026/prog-is-a-state-of-mind-5"
-  },
-  {
-   "d": "2026-12-27T03:30:00Z",
-   "g": "BBC",
-   "s": "Pete Tong's Hot Mix",
-   "sid": "bbc-pete-tongs-hot-mix",
-   "t": "Dusky",
-   "u": "https://www.bbc.co.uk/sounds/play/m0031vrd"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 703,
+ "newCount": 702,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -232,5 +235,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-29T23:24:21Z"
+ "updated": "2026-12-29T23:24:45Z"
 }

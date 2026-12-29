@@ -5,6 +5,16 @@
  "id": "bbc-radio-1s-classic-essential-mix",
  "items": [
   {
+   "date": "2026-12-29T22:00:00Z",
+   "desc": "On BBC Sounds until 21 Feb. Rewinding to 2018 for two hours of quality from Shanti Celeste.",
+   "duration": "7200",
+   "id": "m0034khr",
+   "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0m2dn9d.jpg",
+   "title": "Shanti Celeste 2018",
+   "until": "2027-02-20T22:00:00Z",
+   "url": "https://www.bbc.co.uk/sounds/play/m0034khr"
+  },
+  {
    "date": "2026-12-27T03:00:00Z",
    "desc": "On BBC Sounds until 26 Jan. Revisiting a classic Sasha mix from February 2000. Featuring tracks from BT, Halo Varga and Timo Maas.",
    "duration": "7200",
@@ -125,16 +135,6 @@
    "url": "https://www.bbc.co.uk/sounds/play/m000nknk"
   },
   {
-   "date": "2026-11-29T03:00:00Z",
-   "desc": "On BBC Sounds until 29 Dec. Rewinding to 2018 for two hours of quality from Shanti Celeste.",
-   "duration": "7200",
-   "id": "m0034khr",
-   "image": "https://ichef.bbci.co.uk/images/ic/640x360/p0m2dn9d.jpg",
-   "title": "Shanti Celeste 2018",
-   "until": "2026-12-29T03:00:00Z",
-   "url": "https://www.bbc.co.uk/sounds/play/m0034khr"
-  },
-  {
    "date": "2026-11-23T22:00:00Z",
    "desc": "On BBC Sounds until 17 Jan. Revisiting Eric Prydz's Essential Mix of the Year from 2013.",
    "duration": "7200",
@@ -177,5 +177,5 @@
  ],
  "kind": "bbc",
  "name": "Radio 1's Classic Essential Mix",
- "updatedAt": "2026-12-27T22:54:50Z"
+ "updatedAt": "2026-12-29T23:24:45Z"
 }

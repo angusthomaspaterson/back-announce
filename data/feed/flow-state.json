@@ -5,6 +5,16 @@
  "id": "flow-state",
  "items": [
   {
+   "audio": "https://api.substack.com/feed/podcast/231353590/2473a0170cc9103ab36332aa913e05e3.mp3",
+   "date": "2026-12-29T08:01:57Z",
+   "desc": "Here are our 50 favorite albums released in 2026 that we recommended.",
+   "duration": null,
+   "id": "https:--www.flowstate.fm-p-flow-state-best-of-2026",
+   "image": "https://substackcdn.com/image/fetch/$s_!AOrD!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71381723-ba9a-49d2-9939-47b26b709019_888x888.png",
+   "title": "Flow State’s Best of 2026",
+   "url": "https://www.flowstate.fm/p/flow-state-best-of-2026"
+  },
+  {
    "audio": null,
    "date": "2026-12-28T08:01:55Z",
    "desc": "Today we’re listening to Gigi Masin, an Italian ambient artist based in Venice.",
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!AOrD!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71381723-ba9a-49d2-9939-47b26b709019_888x888.png",
    "title": "Flow State Ep. 353: Isik Kural Guest Mix",
    "url": "https://www.flowstate.fm/p/flow-state-ep-353-isik-kural-guest"
-  },
-  {
-   "audio": null,
-   "date": "2026-11-30T18:02:06Z",
-   "desc": "Today we’re listening to Isaiah Mitchell, an American guitarist from Encinitas, California.",
-   "duration": null,
-   "id": "https:--www.flowstate.fm-p-isaiah-mitchell",
-   "image": "https://substackcdn.com/image/fetch/$s_!UH3P!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff317d87a-d414-4943-af42-bb26e99802b2_2178x1570.png",
-   "title": "Isaiah Mitchell",
-   "url": "https://www.flowstate.fm/p/isaiah-mitchell"
   }
  ],
  "kind": "rss",
  "name": "Flow State",
- "updatedAt": "2026-12-28T23:04:16Z"
+ "updatedAt": "2026-12-29T23:24:45Z"
 }

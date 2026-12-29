@@ -5,6 +5,16 @@
  "id": "balance-music",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2465801568-balance-series-balance-croatia-2026-nick-warren.mp3",
+   "date": "2026-12-29T06:00:53Z",
+   "desc": "Recording of Nick Warren's set from The Soundgarden Takeover at Balance Croatia 2026. @djnickwarren ________________________________________________ BALANCE CROATIA 2027 Thu 5th Aug - Mon 9th Aug 2026 The Garden Resort, Tisno Early Bird and First Release tickets SOLD OUT _________________________________________________ Balance Croatia full four day festival tickets are SOLD OUT. Day Tickets coming soon. _________________________________________________ Balance x Bedrock @ Barbarellas Discotheque Thu 5th Aug w/ John Digweed Simon Vuarambon SOLD OUT ____________________________________________…",
+   "duration": "02:57:18",
+   "id": "tag:soundcloud-2010:tracks-2465801568",
+   "image": "https://i1.sndcdn.com/artworks-HkOCZ0g3Oscc01f7-Hdf0XQ-t3000x3000.jpg",
+   "title": "Nick Warren: Live from Balance Croatia 2026",
+   "url": "https://soundcloud.com/balance-series/balance-croatia-2026-nick-warren"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2462829900-balance-series-ep-2026-retrospective-mix.mp3",
    "date": "2026-12-23T00:00:00Z",
    "desc": "Across the past 12 months, we’ve explored the many shades of progressive house: from the deeply introspective to the unabashedly euphoric, with a few unexpected detours along the way. A huge thank you to all the artists who entrusted us with their music and to everyone who listened, shared and played these tracks on dancefloors around the world. ❤️ We’ve put together a special 15-track retrospective mix, featuring label moments from the past 12 months. See you in 2027! ------------------------------------- Tracklisting 01. Jody Barr – Mera (Beatless) 02. D-SHIFT – Hikari 03. Mazayr – Echoform…",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-9Q8KQonZY0Mx5htK-mkC8Ng-t3000x3000.jpg",
    "title": "Kamilo Sanclemente: Live from Balance Croatia 2026",
    "url": "https://soundcloud.com/balance-series/kamilo-sanclemente-live-from-balance-croatia"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2411632404-balance-series-balance-selections-fernando-olaya.mp3",
-   "date": "2026-10-02T00:00:00Z",
-   "desc": "Fernando Olaya is no stranger to Balance audiences. At the start of 2026, he made his debut with the label through the four-track ‘We Were Never Lost’ EP, a collaborative release that connected him with several fellow Colombian producers. That release sits within a steadily growing catalogue that has seen his music appear across some of progressive house’s most established platforms. Alongside Kamilo Sanclemente, Olaya has become one of Colombia’s most active producers, building a reputation around a consistent run of detailed, club-focused releases. On this Balance Selections, the producer h…",
-   "duration": "01:33:52",
-   "id": "tag:soundcloud-2010:tracks-2411632404",
-   "image": "https://i1.sndcdn.com/artworks-2BTITqkfHGDKZzxZ-EFRzGw-t3000x3000.jpg",
-   "title": "Balance Selections 386: Fernando Olaya",
-   "url": "https://soundcloud.com/balance-series/balance-selections-fernando-olaya"
   }
  ],
  "kind": "rss",
  "name": "Balance Music (Selections)",
- "updatedAt": "2026-12-23T07:21:52Z"
+ "updatedAt": "2026-12-29T23:24:45Z"
 }
