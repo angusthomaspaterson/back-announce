@@ -5,6 +5,16 @@
  "id": "rtr2",
  "items": [
   {
+   "audio": "https://feeds.soundcloud.com/stream/2453906448-rtrfm-92-1-full-freq-throwback-allstate.mp3",
+   "date": "2026-12-30T04:00:33Z",
+   "desc": "Full Freq Throwback Ep 2. w/ Allstate by RTRFM 92.1",
+   "duration": "01:57:01",
+   "id": "tag:soundcloud-2010:tracks-2453906448",
+   "image": "https://i1.sndcdn.com/artworks-mXYFcKE84sz1Pv6I-pYt1IQ-t3000x3000.jpg",
+   "title": "Full Freq Throwback Ep 2. w/ Allstate",
+   "url": "https://soundcloud.com/rtrfm-92-1/full-freq-throwback-allstate"
+  },
+  {
    "audio": "https://feeds.soundcloud.com/stream/2453897352-rtrfm-92-1-full-freq-throwback-micah-and-mittens.mp3",
    "date": "2026-12-25T04:00:03Z",
    "desc": "Full Freq Throwback Ep 1. w/ Micah and Mittens by RTRFM 92.1",
@@ -243,19 +253,9 @@
    "image": "https://i1.sndcdn.com/artworks-E9PyttAMMMdCUW36-FeaNfw-t3000x3000.jpg",
    "title": "See U at the Speedway Ep. 1 w/ EDN",
    "url": "https://soundcloud.com/rtrfm-92-1/see-u-at-the-speedway-ep-1-edn"
-  },
-  {
-   "audio": "https://feeds.soundcloud.com/stream/2387046189-rtrfm-92-1-functional-dance-music-ep-2-w.mp3",
-   "date": "2026-08-26T04:01:11Z",
-   "desc": "This week on RTR2 we're back at the Functional Dance Music headquarters with Andrew and the enigmatic Sarah! If you were around WA's darkest dancefloors around five years ago, there would have been a mysterious figure pumping out club-ready tunes and turning the dancefloor into a pit of activity... Searching high and low, Andrew has tracked down the slick selector, Sarah; the one who in fact coined the phrase 'Functional Dance Music'! Strap in for a bass-heavy, acid-trippy ride across two entrancing hours where the duo's love of dancing permeates every song choice. And what is Functional Danc…",
-   "duration": "01:59:28",
-   "id": "tag:soundcloud-2010:tracks-2387046189",
-   "image": "https://i1.sndcdn.com/artworks-zz1HdtSpLdeX4ymM-MYgXJA-t3000x3000.jpg",
-   "title": "Functional Dance Music Ep. 2 w/ Andrew & Sarah",
-   "url": "https://soundcloud.com/rtrfm-92-1/functional-dance-music-ep-2-w"
   }
  ],
  "kind": "rss",
  "name": "RTRFM / RTR2 mixes",
- "updatedAt": "2026-12-25T23:27:09Z"
+ "updatedAt": "2026-12-31T00:29:12Z"
 }

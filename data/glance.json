@@ -1,6 +1,31 @@
 {
  "items": [
   {
+   "d": "2026-12-30T07:30:00Z",
+   "g": "triple j",
+   "s": "Mix Up with Kailyn Crabbe",
+   "sid": "triplej-mix-up",
+   "t": "Summer Mix: Jayda G",
+   "u": "https://www.abc.net.au/triplej/programs/mix-up/jaydag-djset-2026/107497286"
+  },
+  {
+   "d": "2026-12-30T06:00:00Z",
+   "g": "Podcasts",
+   "s": "Sound Opinions",
+   "sid": "sound-opinions",
+   "sp": "Sound Opinions Michelle Branch on Touring Again, New Music & More",
+   "t": "Michelle Branch on Touring Again, New Music & More",
+   "u": "https://sound-opinions-0YBNbAs3.simplecast.com/episodes/michelle-branch-on-touring-again-new-music-more-AGfLPxGg"
+  },
+  {
+   "d": "2026-12-30T04:00:33Z",
+   "g": "Radio",
+   "s": "RTRFM / RTR2 mixes",
+   "sid": "rtr2",
+   "t": "Full Freq Throwback Ep 2. w/ Allstate",
+   "u": "https://soundcloud.com/rtrfm-92-1/full-freq-throwback-allstate"
+  },
+  {
    "d": "2026-12-29T22:00:00Z",
    "g": "BBC",
    "s": "Radio 1's Classic Essential Mix",
@@ -142,34 +167,10 @@
    "sid": "flow-state",
    "t": "Gigi Masin",
    "u": "https://www.flowstate.fm/p/gigi-masin-759"
-  },
-  {
-   "d": "2026-12-28T07:30:00Z",
-   "g": "triple j",
-   "s": "Mix Up with Kailyn Crabbe",
-   "sid": "triplej-mix-up",
-   "t": "Summer Mix: Boys Noize",
-   "u": "https://www.abc.net.au/triplej/programs/mix-up/boysnoize-djset-2026/107497392"
-  },
-  {
-   "d": "2026-12-27T23:00:03Z",
-   "g": "Mixes",
-   "s": "RA Podcast",
-   "sid": "ra-podcast",
-   "t": "RA.1071 Sam Alfred",
-   "u": "https://soundcloud.com/resident-advisor/ra-1071-sam-alfred"
-  },
-  {
-   "d": "2026-12-27T23:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Chillest Show with Sian Eleri",
-   "sid": "bbc-radio-1s-chillest-show-with-sian-eleri",
-   "t": "with Lewis Smart",
-   "u": "https://www.bbc.co.uk/sounds/play/m0035qfx"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 702,
+ "newCount": 703,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -235,5 +236,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-30T00:44:48Z"
+ "updated": "2026-12-31T00:29:12Z"
 }
