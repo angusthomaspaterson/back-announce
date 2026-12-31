@@ -6,6 +6,16 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-30T23:06:42Z",
+   "desc": "Our favorite films of the year, from Tone Glow’s expert film critics",
+   "duration": null,
+   "id": "https:--toneglow.substack.com-p-top-20-films-of-2026",
+   "image": "https://substackcdn.com/image/fetch/$s_!819b!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8cbc7b20-a2c0-4247-8a7b-499173ba3e03_1200x675.jpeg",
+   "title": "Top 20 Films of 2026",
+   "url": "https://toneglow.substack.com/p/top-20-films-of-2026"
+  },
+  {
+   "audio": null,
    "date": "2026-12-29T19:08:10Z",
    "desc": "An interview with the wife-and-wife house duo about encouraging each other to be DIY, organizing independent arts infrastructure in the Bay Area, and their debut album ‘Dyke Den’",
    "duration": null,
@@ -193,19 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!mIyg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F621861f1-5320-4278-a572-179c555c7bb2_4000x3200.jpeg",
    "title": "Tone Glow 240: Izaak Schlossman (Topdown Dialectic, False Aralia, Loveshadow)",
    "url": "https://toneglow.substack.com/p/tone-glow-240-izaak-schlossman-topdown"
-  },
-  {
-   "audio": null,
-   "date": "2026-09-19T20:00:24Z",
-   "desc": "An interview with the American film critic and filmmaker about his path towards cinephilia, working with an intimacy coordinator, and his new feature film ‘What Can’t Be Mentioned’ (2026)",
-   "duration": null,
-   "id": "https:--toneglow.substack.com-p-film-show-074-dan-sallitt",
-   "image": "https://substack-post-media.s3.amazonaws.com/public/images/a57a4dd0-81da-41d5-a8e6-d498f8d6eb6e_2000x1321.jpeg",
-   "title": "Film Show 074: Dan Sallitt",
-   "url": "https://toneglow.substack.com/p/film-show-074-dan-sallitt"
   }
  ],
  "kind": "rss",
  "name": "Tone Glow",
- "updatedAt": "2026-12-29T23:24:21Z"
+ "updatedAt": "2026-12-31T01:34:16Z"
 }

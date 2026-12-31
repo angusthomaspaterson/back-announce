@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "d": "2026-12-30T23:06:42Z",
+   "g": "Writing",
+   "s": "Tone Glow",
+   "sid": "tone-glow",
+   "t": "Top 20 Films of 2026",
+   "u": "https://toneglow.substack.com/p/top-20-films-of-2026"
+  },
+  {
    "d": "2026-12-30T07:30:00Z",
    "g": "triple j",
    "s": "Mix Up with Kailyn Crabbe",
@@ -159,18 +167,10 @@
    "sid": "zensounds",
    "t": "Saint Etienne: I’ve Been Trying to Tell You",
    "u": "https://www.zensounds.de/p/saint-etienne-ive-been-trying-to"
-  },
-  {
-   "d": "2026-12-28T08:01:55Z",
-   "g": "Writing",
-   "s": "Flow State",
-   "sid": "flow-state",
-   "t": "Gigi Masin",
-   "u": "https://www.flowstate.fm/p/gigi-masin-759"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 703,
+ "newCount": 704,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -236,5 +236,5 @@
   }
  ],
  "sources": 190,
- "updated": "2026-12-31T00:29:12Z"
+ "updated": "2026-12-31T01:34:16Z"
 }
