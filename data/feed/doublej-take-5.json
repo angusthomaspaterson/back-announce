@@ -5,6 +5,17 @@
  "id": "doublej-take-5",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rd/Z/6q.mp3",
+   "date": "2026-12-31T01:00:00Z",
+   "desc": "Lainey Wilson is one of the biggest stars in country music. She sells out arenas and counted Dolly Parton as a dear friend. But growing up in Baskin, Louisiana, a town of just 170 people, she knew she had to back herself to make her dreams come true. This mini episode comes from Lainey Wilson's Take 5, recorded for this year's TV season of Take 5 With Zan Rowe. Lainey wrote her first song at age nine, during a sleepover. She sang it a cappella to her mum, a gifted and talented teacher who became her first sounding board. That same year she went to Nashville for the first time and knew straigh…",
+   "duration": "673",
+   "id": "107497624",
+   "image": "https://live-production.wcms.abc-cdn.net.au/4906c51838e57d73129840606ae3fe2c?impolicy=wcms_watermark_abc&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
+   "title": "Best of Take 5: Lainey Wilson",
+   "until": "2027-01-28T01:00:00Z",
+   "url": "https://www.abc.net.au/listen/programs/take-5/best-of-take-5-lainey-wilson-lee-ann-womack-i-hope-you-dance/107497624"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/rd/Z/6b.mp3",
    "date": "2026-12-24T01:00:00Z",
    "desc": "Powderfinger just announced their comeback, 16 years after they called it a day. A massive sold-out tour proves the love for this Aussie band is stronger than ever. This mini episode is from Bernard Fanning's Take 5 which was recorded back in 2024. Usually Zan picks a theme for her guests, but Bernard was set on sharing his 'songs of vulnerability and bravado'. Bernard says it took around 15 years, until Powderfinger's fifth record, Vulture Street, before he felt he could really front a band. Part of that confidence came from his oldest brother John, who told him during his illness to \"keep d…",
@@ -25,20 +36,9 @@
    "title": "Best of Take 5: Paul Kelly",
    "until": "2027-01-14T01:00:00Z",
    "url": "https://www.abc.net.au/listen/programs/take-5/best-of-take-5-paul-kelly-go-betweens-cattle-and-cane/107497586"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r0/Z/hg.mp3",
-   "date": "2026-12-03T01:00:00Z",
-   "desc": "2026 was a massive year for Take 5. There were rock 'n' roll legends, Australian icons and a few bucket-list guests as well. Recorded everywhere from New York and LA, to tiny record stores around Australia, it was a fitting way to mark 20 years of the show. In this bumper episode, Zan Rowe looks back at the most popular episodes of 2026. Sophie Ellis-Bextor talks about falling into disco by accident, being dropped by her label as a teenager and finding the magic \"in the gaps.\" Tim Rogers is brutally honest about the money side of being an artist today, even as a Hall of Famer, and about the q…",
-   "duration": "3410",
-   "id": "107454358",
-   "image": "https://live-production.wcms.abc-cdn.net.au/86678515a81342c02f7cf3917c872527?impolicy=wcms_watermark_abc&cropH=1238&cropW=2200&xPos=0&yPos=115&width=862&height=485&imformat=generic",
-   "title": "Best of 2026: Peter Garrett, Poh Ling Yeow, Tim Rogers + more",
-   "until": "2026-12-31T01:00:00Z",
-   "url": "https://www.abc.net.au/listen/programs/take-5/best-of-2026-take-5-peter-garrett-poh-ling-yeow-tim-rogers/107454358"
   }
  ],
  "kind": "abc",
  "name": "Take 5 with Zan Rowe",
- "updatedAt": "2026-12-24T23:30:04Z"
+ "updatedAt": "2027-01-01T00:44:28Z"
 }
