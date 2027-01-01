@@ -10786,6 +10786,36 @@
    "items": [
     {
      "audio": null,
+     "date": "2026-12-31T22:57:56Z",
+     "desc": "Tone Glow writers reflect on 2026 through albums, songs, and more",
+     "duration": null,
+     "id": "https:--toneglow.substack.com-p-our-favorite-albums-2026-individual-contributor-lists",
+     "image": "https://substackcdn.com/image/fetch/$s_!GxKc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7780baf1-c274-45f2-8308-5a05d5945803_1466x1102.png",
+     "title": "Our Favorite Albums, 2026: Individual Contributor Lists & Reflections",
+     "url": "https://toneglow.substack.com/p/our-favorite-albums-2026-individual-contributor-lists"
+    },
+    {
+     "audio": null,
+     "date": "2026-12-31T22:56:22Z",
+     "desc": "Our favorite albums of the year, as voted on by Tone Glow's writers",
+     "duration": null,
+     "id": "https:--toneglow.substack.com-p-our-favorite-albums-2026",
+     "image": "https://substackcdn.com/image/fetch/$s_!aAvg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe581c7ec-c8ed-4030-99c5-82c62eacadd7_1466x1102.png",
+     "title": "Our Favorite Albums, 2026",
+     "url": "https://toneglow.substack.com/p/our-favorite-albums-2026"
+    },
+    {
+     "audio": null,
+     "date": "2026-12-31T15:48:30Z",
+     "desc": "An interview with the Portland-based musician about reconciling rational thought and superstition, her love for muscle cars and drag racing, and her new album as Nivhek, ‘ENGINE’",
+     "duration": null,
+     "id": "https:--toneglow.substack.com-p-tone-glow-255-liz-harris-grouper-nivhek-helen",
+     "image": "https://substackcdn.com/image/fetch/$s_!7b-2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2df30c0c-9773-4a5c-8841-70fd6d62b0c7_848x1280.jpeg",
+     "title": "Tone Glow 255: Liz Harris (Grouper, Nivhek, Helen)",
+     "url": "https://toneglow.substack.com/p/tone-glow-255-liz-harris-grouper-nivhek-helen"
+    },
+    {
+     "audio": null,
      "date": "2026-12-30T23:06:42Z",
      "desc": "Our favorite films of the year, from Tone Glow’s expert film critics",
      "duration": null,
@@ -10886,9 +10916,9 @@
     }
    ],
    "kind": "rss",
-   "more": 10,
+   "more": 7,
    "name": "Tone Glow",
-   "updatedAt": "2026-12-31T01:34:16Z"
+   "updatedAt": "2027-01-01T04:37:18Z"
   },
   "transitions": {
    "about": "Some DJ careers are built on hype. John Digweed’s career is built on substance. One of the planet’s most popular DJs, his sets never fall out of favour with clubbers the world over, as his relentless global gig schedule testifies.",
@@ -13751,7 +13781,7 @@
   }
  ],
  "status": {
-  "lastRun": "2027-01-01T00:44:28Z",
+  "lastRun": "2027-01-01T04:37:18Z",
   "sources": {
    "21c-progressive": {
     "at": "2027-01-01T00:44:28Z",
@@ -13791,7 +13821,7 @@
     "ok": true
    },
    "bandcamp-notes": {
-    "at": "2026-12-31T01:34:16Z",
+    "at": "2027-01-01T04:37:18Z",
     "count": 20,
     "newest": "2026-12-04T18:02:00Z",
     "ok": true
@@ -13990,7 +14020,7 @@
     "ok": true
    },
    "erratic-aesthetic": {
-    "at": "2026-12-31T01:34:16Z",
+    "at": "2027-01-01T04:37:18Z",
     "count": 20,
     "newest": "2026-12-28T14:36:17Z",
     "ok": true
@@ -14002,7 +14032,7 @@
     "ok": true
    },
    "first-floor": {
-    "at": "2026-12-31T01:34:16Z",
+    "at": "2027-01-01T04:37:18Z",
     "count": 6,
     "newest": "2026-12-17T11:38:51Z",
     "ok": true
@@ -14014,7 +14044,7 @@
     "ok": true
    },
    "futurism-restated": {
-    "at": "2026-12-31T01:34:16Z",
+    "at": "2027-01-01T04:37:18Z",
     "count": 20,
     "newest": "2026-12-21T11:02:14Z",
     "ok": true
@@ -14044,7 +14074,7 @@
     "ok": true
    },
    "herb-sundays": {
-    "at": "2026-12-31T01:34:16Z",
+    "at": "2027-01-01T04:37:18Z",
     "count": 20,
     "newest": "2026-12-27T15:35:31Z",
     "ok": true
@@ -14098,7 +14128,7 @@
     "ok": true
    },
    "money-4-nothing": {
-    "at": "2026-12-31T01:34:16Z",
+    "at": "2027-01-01T04:37:18Z",
     "count": 20,
     "newest": "2026-12-10T11:02:32Z",
     "ok": true
@@ -14122,7 +14152,7 @@
     "ok": true
    },
    "no-tags": {
-    "at": "2026-12-31T01:34:16Z",
+    "at": "2027-01-01T04:37:18Z",
     "count": 25,
     "newest": "2026-12-17T13:54:04Z",
     "ok": true
@@ -14813,9 +14843,9 @@
     "ok": true
    },
    "tone-glow": {
-    "at": "2026-12-31T01:34:16Z",
+    "at": "2027-01-01T04:37:18Z",
     "count": 20,
-    "newest": "2026-12-30T23:06:42Z",
+    "newest": "2026-12-31T22:57:56Z",
     "ok": true
    },
    "transitions": {
@@ -14885,13 +14915,14 @@
     "ok": true
    },
    "underground-live-forever": {
-    "at": "2026-12-31T01:34:16Z",
+    "at": "2027-01-01T04:37:18Z",
     "count": 14,
+    "error": "HTTPError: HTTP Error 503: Service Unavailable",
     "newest": "2026-12-29T19:00:15Z",
-    "ok": true
+    "ok": false
    },
    "zensounds": {
-    "at": "2026-12-31T01:34:16Z",
+    "at": "2027-01-01T04:37:18Z",
     "count": 20,
     "newest": "2026-12-28T09:00:45Z",
     "ok": true

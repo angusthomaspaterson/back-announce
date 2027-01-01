@@ -6,6 +6,36 @@
  "items": [
   {
    "audio": null,
+   "date": "2026-12-31T22:57:56Z",
+   "desc": "Tone Glow writers reflect on 2026 through albums, songs, and more",
+   "duration": null,
+   "id": "https:--toneglow.substack.com-p-our-favorite-albums-2026-individual-contributor-lists",
+   "image": "https://substackcdn.com/image/fetch/$s_!GxKc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7780baf1-c274-45f2-8308-5a05d5945803_1466x1102.png",
+   "title": "Our Favorite Albums, 2026: Individual Contributor Lists & Reflections",
+   "url": "https://toneglow.substack.com/p/our-favorite-albums-2026-individual-contributor-lists"
+  },
+  {
+   "audio": null,
+   "date": "2026-12-31T22:56:22Z",
+   "desc": "Our favorite albums of the year, as voted on by Tone Glow's writers",
+   "duration": null,
+   "id": "https:--toneglow.substack.com-p-our-favorite-albums-2026",
+   "image": "https://substackcdn.com/image/fetch/$s_!aAvg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe581c7ec-c8ed-4030-99c5-82c62eacadd7_1466x1102.png",
+   "title": "Our Favorite Albums, 2026",
+   "url": "https://toneglow.substack.com/p/our-favorite-albums-2026"
+  },
+  {
+   "audio": null,
+   "date": "2026-12-31T15:48:30Z",
+   "desc": "An interview with the Portland-based musician about reconciling rational thought and superstition, her love for muscle cars and drag racing, and her new album as Nivhek, ‘ENGINE’",
+   "duration": null,
+   "id": "https:--toneglow.substack.com-p-tone-glow-255-liz-harris-grouper-nivhek-helen",
+   "image": "https://substackcdn.com/image/fetch/$s_!7b-2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2df30c0c-9773-4a5c-8841-70fd6d62b0c7_848x1280.jpeg",
+   "title": "Tone Glow 255: Liz Harris (Grouper, Nivhek, Helen)",
+   "url": "https://toneglow.substack.com/p/tone-glow-255-liz-harris-grouper-nivhek-helen"
+  },
+  {
+   "audio": null,
    "date": "2026-12-30T23:06:42Z",
    "desc": "Our favorite films of the year, from Tone Glow’s expert film critics",
    "duration": null,
@@ -173,39 +203,9 @@
    "image": "https://substackcdn.com/image/fetch/$s_!Jxql!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F70971abc-4636-43c9-a347-704da0c82840_960x1106.jpeg",
    "title": "Tone Glow 242: No.006",
    "url": "https://toneglow.substack.com/p/tone-glow-242-no006"
-  },
-  {
-   "audio": null,
-   "date": "2026-10-05T19:47:06Z",
-   "desc": "An interview with the French director about his path towards filmmaking, creating visual works in our image-inundated landscape, and his new documentary feature ‘For the Moon’ (2026)",
-   "duration": null,
-   "id": "https:--toneglow.substack.com-p-film-show-075-eric-baudelaire",
-   "image": "https://substackcdn.com/image/fetch/$s_!Kv0M!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf40d285-4206-4f49-b818-56842a5f5ecc_1280x934.jpeg",
-   "title": "Film Show 075: Éric Baudelaire",
-   "url": "https://toneglow.substack.com/p/film-show-075-eric-baudelaire"
-  },
-  {
-   "audio": null,
-   "date": "2026-10-02T23:31:11Z",
-   "desc": "An interview with Stephen Mallinder about loving pop music, how Cabaret Voltaire collided the art world with the dancefloor, and the group’s newly remastered 1987 album ‘CODE’",
-   "duration": null,
-   "id": "https:--toneglow.substack.com-p-tone-glow-241-cabaret-voltaire",
-   "image": "https://substackcdn.com/image/fetch/$s_!weNm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb094177e-1d78-44dd-bf08-457c11ed575b_2000x1562.jpeg",
-   "title": "Tone Glow 241: Cabaret Voltaire",
-   "url": "https://toneglow.substack.com/p/tone-glow-241-cabaret-voltaire"
-  },
-  {
-   "audio": null,
-   "date": "2026-09-28T14:50:03Z",
-   "desc": "An interview with the dub techno producer about his subtractive approach to composition, finding musical communities in Philly and Detroit, and the inspirations behind his various projects",
-   "duration": null,
-   "id": "https:--toneglow.substack.com-p-tone-glow-240-izaak-schlossman-topdown",
-   "image": "https://substackcdn.com/image/fetch/$s_!mIyg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F621861f1-5320-4278-a572-179c555c7bb2_4000x3200.jpeg",
-   "title": "Tone Glow 240: Izaak Schlossman (Topdown Dialectic, False Aralia, Loveshadow)",
-   "url": "https://toneglow.substack.com/p/tone-glow-240-izaak-schlossman-topdown"
   }
  ],
  "kind": "rss",
  "name": "Tone Glow",
- "updatedAt": "2026-12-31T01:34:16Z"
+ "updatedAt": "2027-01-01T04:37:18Z"
 }

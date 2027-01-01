@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "d": "2026-12-31T22:57:56Z",
+   "g": "Writing",
+   "s": "Tone Glow",
+   "sid": "tone-glow",
+   "t": "Our Favorite Albums, 2026: Individual Contributor Lists & Reflections",
+   "u": "https://toneglow.substack.com/p/our-favorite-albums-2026-individual-contributor-lists"
+  },
+  {
+   "d": "2026-12-31T22:56:22Z",
+   "g": "Writing",
+   "s": "Tone Glow",
+   "sid": "tone-glow",
+   "t": "Our Favorite Albums, 2026",
+   "u": "https://toneglow.substack.com/p/our-favorite-albums-2026"
+  },
+  {
    "d": "2026-12-31T17:48:52Z",
    "g": "Progressive & Trance",
    "s": "Super Progressive Podcast",
@@ -8,6 +24,14 @@
    "sp": "Super Progressive Podcast Progressive House 2026: The Year in Review with Beyond The Inner Journey",
    "t": "Progressive House 2026: The Year in Review with Beyond The Inner Journey",
    "u": "https://www.buzzsprout.com/1864521/episodes/20348082-progressive-house-2026-the-year-in-review-with-beyond-the-inner-journey.mp3"
+  },
+  {
+   "d": "2026-12-31T15:48:30Z",
+   "g": "Writing",
+   "s": "Tone Glow",
+   "sid": "tone-glow",
+   "t": "Tone Glow 255: Liz Harris (Grouper, Nivhek, Helen)",
+   "u": "https://toneglow.substack.com/p/tone-glow-255-liz-harris-grouper-nivhek-helen"
   },
   {
    "d": "2026-12-31T01:00:00Z",
@@ -143,35 +167,10 @@
    "sp": "Alexey Sonar SkyTop Residency 458",
    "t": "Alexey Sonar - SkyTop Residency 458 #458",
    "u": "https://promodj.com/alexeysonar/radioshows/8016188/Alexey_Sonar_SkyTop_Residency_458_458"
-  },
-  {
-   "d": "2026-12-29T00:00:00Z",
-   "g": "Podcasts",
-   "s": "Tape Notes",
-   "sid": "tape-notes",
-   "sp": "Tape Notes Reissue | TN:64 King Gizzard & the Lizard Wizard",
-   "t": "Reissue | TN:64 King Gizzard & the Lizard Wizard",
-   "u": "https://pscrb.fm/rss/p/traffic.megaphone.fm/TNL1802330095.mp3"
-  },
-  {
-   "d": "2026-12-28T22:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Future Artists with Sian Eleri",
-   "sid": "bbc-radio-1s-future-artists-with-sian-eleri",
-   "t": "with Liv Cowle: 2026 discoveries",
-   "u": "https://www.bbc.co.uk/sounds/play/m0035qcq"
-  },
-  {
-   "d": "2026-12-28T14:36:17Z",
-   "g": "Writing",
-   "s": "Erratic Aesthetic (Joe Muggs)",
-   "sid": "erratic-aesthetic",
-   "t": "That’s the way the cornbread crumbles,",
-   "u": "https://joemuggs.substack.com/p/thats-the-way-the-cornbread-crumbles"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 702,
+ "newCount": 705,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -237,5 +236,5 @@
   }
  ],
  "sources": 190,
- "updated": "2027-01-01T00:44:28Z"
+ "updated": "2027-01-01T04:37:18Z"
 }
