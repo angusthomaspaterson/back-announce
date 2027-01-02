@@ -5,6 +5,16 @@
  "id": "bbc-introducing-mixtape",
  "items": [
   {
+   "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pty6q9.mp3",
+   "date": "2027-01-01T12:00:00Z",
+   "desc": "Emily Pilbeam presents a mixtape of her personal selection of tracks from BBC Introducing, and as the title suggests, this is who could be Hot For 2027! With music from Spanish Horses, IMISSMYMOM, Vehicle, Cowboy Hunters, The Healing Power of Horses, Norman D. Loco, ASIAN BRAT, Pearl2, Another; Country $$$$, MM’99, Long Distance Runner, Big Warm Bed, Cliffords, Wyatt, and Sin Clair. Produced in Salford by BBC Audio for BBC Radio 6 Music.",
+   "duration": "3599",
+   "id": "urn:bbc:podcast:p0pty77m",
+   "image": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0d7j1yy.jpg",
+   "title": "Hot For 2027!",
+   "url": "http://www.bbc.co.uk/programmes/p0pty77m"
+  },
+  {
    "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0ptrd56.mp3",
    "date": "2026-12-25T12:00:00Z",
    "desc": "Happy Christmas! Emily Pilbeam presents a mixtape of her personal selection of tracks from BBC Introducing. This is the second part of her Best of 2026 longlist, with music by The Family Battenberg, Heidi Curtis, Lime Garden, TURNSPIT, The Kitchen Sink Band, Formal Sppeedwear, comfort, Baby Deltic, Buckfast Barbie, Max Winter feat. Asha Lorenz, Rael & Will Lister, Konyikeh, ledbyher, Those Holy, THE NINTH WAVE, Speedial, and pem. Produced in Salford by BBC Audio for BBC Radio 6 Music.",
@@ -107,5 +117,5 @@
  ],
  "kind": "rss",
  "name": "BBC Music Introducing Mixtape (6 Music)",
- "updatedAt": "2026-12-26T22:49:17Z"
+ "updatedAt": "2027-01-02T00:44:48Z"
 }

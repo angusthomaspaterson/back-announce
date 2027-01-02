@@ -1,6 +1,81 @@
 {
  "items": [
   {
+   "d": "2027-01-02T00:00:00Z",
+   "g": "BBC",
+   "s": "The 6 Mix with Mary Anne Hobbs",
+   "sid": "bbc-the-6-mix-with-mary-anne-hobbs",
+   "t": "Saul Williams",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035rdb"
+  },
+  {
+   "d": "2027-01-01T21:11:06Z",
+   "g": "Progressive & Trance",
+   "s": "Above & Beyond: Group Therapy",
+   "sid": "group-therapy",
+   "t": "Group Therapy Best Of 2026 pt.2 with Above & Beyond",
+   "u": "https://www.mixcloud.com/aboveandbeyond/group-therapy-best-of-2026-pt2-with-above-beyond/"
+  },
+  {
+   "d": "2027-01-01T16:00:14Z",
+   "g": "Progressive & Trance",
+   "s": "John Digweed: Transitions",
+   "sid": "transitions",
+   "t": "Transitions with John Digweed - Best of 2026",
+   "u": "https://www.mixcloud.com/johndigweed/transitions-best-of-2026/"
+  },
+  {
+   "d": "2027-01-01T12:00:00Z",
+   "g": "Radio",
+   "s": "BBC Music Introducing Mixtape (6 Music)",
+   "sid": "bbc-introducing-mixtape",
+   "sp": "BBC Music Introducing Mixtape (6 Music) Hot For 2027!",
+   "t": "Hot For 2027!",
+   "u": "http://www.bbc.co.uk/programmes/p0pty77m"
+  },
+  {
+   "d": "2027-01-01T10:00:00Z",
+   "g": "Podcasts",
+   "s": "Popcast (New York Times)",
+   "sid": "popcast",
+   "sp": "Popcast (New York Times) Inside Geese’s Wild 2026: 180 Days on Tour, 5 Grammy Noms & ‘Psyop’ Accusations",
+   "t": "Inside Geese’s Wild 2026: 180 Days on Tour, 5 Grammy Noms & ‘Psyop’ Accusations",
+   "u": "https://www.nytimes.com/column/popcast-pop-music-podcast"
+  },
+  {
+   "d": "2027-01-01T07:30:00Z",
+   "g": "triple j",
+   "s": "Mix Up with Kailyn Crabbe",
+   "sid": "triplej-mix-up",
+   "t": "Summer Mix: DJ Possum & Myles Mac",
+   "u": "https://www.abc.net.au/triplej/programs/mix-up/djpossummylesmac-rewind-2026/107497326"
+  },
+  {
+   "d": "2027-01-01T06:53:49Z",
+   "g": "Progressive & Trance",
+   "s": "Gai Barone: Patterns",
+   "sid": "gai-barone-patterns",
+   "t": "Patterns 733 -A sort of Paterns Classic",
+   "u": "https://soundcloud.com/gai-barone/patterns-733-a-sort-of-paterns"
+  },
+  {
+   "d": "2027-01-01T06:00:00Z",
+   "g": "Podcasts",
+   "s": "Sound Opinions",
+   "sid": "sound-opinions",
+   "sp": "Sound Opinions Greg's Mixtape, 2026 Obits & Best Singles",
+   "t": "Greg's Mixtape, 2026 Obits & Best Singles",
+   "u": "https://sound-opinions-0YBNbAs3.simplecast.com/episodes/gregs-mixtape-2026-obits-best-singles-nHYQsx8t"
+  },
+  {
+   "d": "2027-01-01T00:00:00Z",
+   "g": "Progressive & Trance",
+   "s": "Balance Music (Selections)",
+   "sid": "balance-music",
+   "t": "Hernán Cattáneo: Live from Balance Croatia 2026",
+   "u": "https://soundcloud.com/balance-series/hernan-cattaneo-live-balance-croatia-2026"
+  },
+  {
    "d": "2026-12-31T22:57:56Z",
    "g": "Writing",
    "s": "Tone Glow",
@@ -90,87 +165,10 @@
    "sid": "bbc-radio-1s-classic-essential-mix",
    "t": "Shanti Celeste 2018",
    "u": "https://www.bbc.co.uk/sounds/play/m0034khr"
-  },
-  {
-   "d": "2026-12-29T22:00:00Z",
-   "g": "BBC",
-   "s": "Radio 1's Future Artists with Sian Eleri",
-   "sid": "bbc-radio-1s-future-artists-with-sian-eleri",
-   "t": "with Liv Cowle: Best Next Waves of 2026",
-   "u": "https://www.bbc.co.uk/sounds/play/m0035qdy"
-  },
-  {
-   "d": "2026-12-29T19:08:10Z",
-   "g": "Writing",
-   "s": "Tone Glow",
-   "sid": "tone-glow",
-   "t": "Tone Glow 254: Darlynn",
-   "u": "https://toneglow.substack.com/p/tone-glow-254-darlynn"
-  },
-  {
-   "d": "2026-12-29T19:00:15Z",
-   "g": "Progressive & Trance",
-   "s": "Underground Live Forever (Paul Thomas & Das Pharaoh)",
-   "sid": "underground-live-forever",
-   "sp": "Underground Live Forever Episode 056",
-   "t": "Underground Live Forever - ULF056: The Best of 2026 Part 2",
-   "u": "https://www.youtube.com/watch?v=Cuh5NFs0Axw"
-  },
-  {
-   "d": "2026-12-29T10:00:00Z",
-   "g": "Radio",
-   "s": "NPR: All Songs Considered",
-   "sid": "all-songs-considered",
-   "sp": "NPR: All Songs Considered Songs that hit you hard in 2026",
-   "t": "Songs that hit you hard in 2026",
-   "u": "https://www.npr.org/2026/12/29/nx-s1-6086298/songs-that-hit-you-hard-in-2026"
-  },
-  {
-   "d": "2026-12-29T08:01:57Z",
-   "g": "Writing",
-   "s": "Flow State",
-   "sid": "flow-state",
-   "sp": "Flow State Flow State’s Best of 2026",
-   "t": "Flow State’s Best of 2026",
-   "u": "https://www.flowstate.fm/p/flow-state-best-of-2026"
-  },
-  {
-   "d": "2026-12-29T08:00:00Z",
-   "g": "Podcasts",
-   "s": "Switched On Pop",
-   "sid": "switched-on-pop",
-   "sp": "Switched On Pop In which we solve the reading crisis through the power of pop (LIVE with Jensen McRae)",
-   "t": "In which we solve the reading crisis through the power of pop (LIVE with Jensen McRae)",
-   "u": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8557660946.mp3"
-  },
-  {
-   "d": "2026-12-29T07:30:00Z",
-   "g": "triple j",
-   "s": "Mix Up with Kailyn Crabbe",
-   "sid": "triplej-mix-up",
-   "t": "Summer Mix: Hannah Laing",
-   "u": "https://www.abc.net.au/triplej/programs/mix-up/hannahlaing-djset-2026/107497316"
-  },
-  {
-   "d": "2026-12-29T06:00:53Z",
-   "g": "Progressive & Trance",
-   "s": "Balance Music (Selections)",
-   "sid": "balance-music",
-   "t": "Nick Warren: Live from Balance Croatia 2026",
-   "u": "https://soundcloud.com/balance-series/balance-croatia-2026-nick-warren"
-  },
-  {
-   "d": "2026-12-29T05:52:39Z",
-   "g": "Progressive & Trance",
-   "s": "SkyTop Residency (Alexey Sonar)",
-   "sid": "skytop-residency",
-   "sp": "Alexey Sonar SkyTop Residency 458",
-   "t": "Alexey Sonar - SkyTop Residency 458 #458",
-   "u": "https://promodj.com/alexeysonar/radioshows/8016188/Alexey_Sonar_SkyTop_Residency_458_458"
   }
  ],
  "lastSeen": "2026-11-19T01:04:45Z",
- "newCount": 705,
+ "newCount": 707,
  "paused": 0,
  "releases": [],
  "saved": [
@@ -236,5 +234,5 @@
   }
  ],
  "sources": 190,
- "updated": "2027-01-01T04:37:18Z"
+ "updated": "2027-01-02T00:44:48Z"
 }

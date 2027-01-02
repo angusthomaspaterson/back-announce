@@ -5,6 +5,16 @@
  "id": "popcast",
  "items": [
   {
+   "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/9257fd86-22fe-4866-89a9-12c73a57a552/episodes/062eb92f-b43d-4dcd-8f07-7643a6997941/audio/128/default.mp3?aid=rss_feed&awCollectionId=9257fd86-22fe-4866-89a9-12c73a57a552&awEpisodeId=062eb92f-b43d-4dcd-8f07-7643a6997941&feed=TzbxCT1l",
+   "date": "2027-01-01T10:00:00Z",
+   "desc": "The New York City breakout rock band Geese — Cameron Winter, Max Bassin, Emily Green and Dominic DiGesu — has been playing together since they were teenagers, and now, their third proper album, “Getting Killed,” has become a major breakthrough, earning five Grammy nominations for February’s ceremony. The group sat down with Joe and Jon to discuss the early days of making music together in Brooklyn; Cameron Winter’s wild success as a solo artist; the annoyance of facing “psyop” allegations after the digital marketers known as Chaotic Good claimed some credit for the group’s popularity and what…",
+   "duration": "01:16:27",
+   "id": "aa50ed85-1744-4ad8-a628-5c6da6386650",
+   "image": "https://image.simplecastcdn.com/images/b570f4e2-2ec9-4f50-90e8-55519f0f2550/39feb56f-b088-4108-af12-f7ff6b413e62/3000x3000/cropped_1791476779087.jpg?aid=rss_feed",
+   "title": "Inside Geese’s Wild 2026: 180 Days on Tour, 5 Grammy Noms & ‘Psyop’ Accusations",
+   "url": "https://www.nytimes.com/column/popcast-pop-music-podcast"
+  },
+  {
    "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/9257fd86-22fe-4866-89a9-12c73a57a552/episodes/9fdedbb4-b0ae-4d23-9cd7-9f38d4a89218/audio/128/default.mp3?aid=rss_feed&awCollectionId=9257fd86-22fe-4866-89a9-12c73a57a552&awEpisodeId=9fdedbb4-b0ae-4d23-9cd7-9f38d4a89218&feed=TzbxCT1l",
    "date": "2026-12-23T10:00:00Z",
    "desc": "Jon and Joe run down their favorite overlooked and unavoidable pop culture tidbits that defined the year. Sure, 2026 saw countless excellent albums and songs , but Popcast views the world of pop culture more broadly. And so for a year-end episode, the hosts Jon Caramanica and Joe Coscarelli took on the music, memes and movements that best encapsulated the expanding Popcast worldview — social media micro-trends, fashion swerves, reality television, emotionally jarring song drops in movies, hilarious celebrity interactions and more.   Subscribe today at nytimes.com/podcasts or on Apple Podcasts…",
@@ -27,5 +37,5 @@
  ],
  "kind": "rss",
  "name": "Popcast (New York Times)",
- "updatedAt": "2026-12-23T21:48:14Z"
+ "updatedAt": "2027-01-02T00:44:48Z"
 }

@@ -5,6 +5,17 @@
  "id": "triplej-mix-up",
  "items": [
   {
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/ro/Z/ud.mp3",
+   "date": "2027-01-01T07:30:00Z",
+   "desc": "We're kicking off the new year by revisiting some of the best Mix Up sets of 2026! First up, Naarm/Melbourne's DJ Possum & Myles Mac bring fresh sounds to New Year's Day. Available until 31 Jan.",
+   "duration": "3606",
+   "id": "107497326",
+   "image": "https://live-production.wcms.abc-cdn.net.au/751028a6c1c58c2553ddac04770b3207?impolicy=wcms_crop_resize&cropH=768&cropW=1366&xPos=0&yPos=750&width=862&height=485&imformat=generic",
+   "title": "Summer Mix: DJ Possum & Myles Mac",
+   "until": "2027-01-31T07:30:00Z",
+   "url": "https://www.abc.net.au/triplej/programs/mix-up/djpossummylesmac-rewind-2026/107497326"
+  },
+  {
    "audio": "https://mediacore-live-production.akamaized.net/audio/02/ro/Z/23.mp3",
    "date": "2026-12-30T07:30:00Z",
    "desc": "Lock in with London-based icon Jayda G as she spins sun-soaked disco and soulful vocals on the Summer Mix! Available until 29 Jan.",
@@ -102,20 +113,9 @@
    "title": "Mix Up: Killian",
    "until": "2027-01-18T14:00:00Z",
    "url": "https://www.abc.net.au/triplej/programs/mix-up/killian-djset-2026/107501412"
-  },
-  {
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rh/Z/it.mp3",
-   "date": "2026-12-19T13:00:00Z",
-   "desc": "Boorloo/Perth's KT throws down global club beats and bumping house sounds ahead of Wildlands Festival! Available until 18 Jan.",
-   "duration": "3766",
-   "id": "107495880",
-   "image": "https://live-production.wcms.abc-cdn.net.au/cbfd13c0904662c97543b66bb0651e09?impolicy=wcms_crop_resize&cropH=826&cropW=1469&xPos=0&yPos=532&width=862&height=485&imformat=generic",
-   "title": "Mix Up: KT",
-   "until": "2027-01-18T13:00:00Z",
-   "url": "https://www.abc.net.au/triplej/programs/mix-up/kt-djset-2026/107495880"
   }
  ],
  "kind": "abc",
  "name": "Mix Up with Kailyn Crabbe",
- "updatedAt": "2026-12-31T00:29:12Z"
+ "updatedAt": "2027-01-02T00:44:48Z"
 }
